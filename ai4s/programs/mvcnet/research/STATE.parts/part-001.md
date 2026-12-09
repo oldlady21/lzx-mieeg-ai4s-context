@@ -2,7 +2,7 @@
 
 完整脱敏文件：`ai4s/programs/mvcnet/research/STATE.yaml`（[原文件](../STATE.yaml)）。
 
-完整公开文件 SHA-256：`9a35947775617acba4cb48b62522b338d27a738099b0dac3fe5fafddee3b4b04`。UTF-8 字节范围：[0, 500000) / 1507752。
+完整公开文件 SHA-256：`204edb9cb530ad45281a3572d9dc706e58c6855973df835b416501cdbc63e475`。UTF-8 字节范围：[0, 500000) / 2124675。
 
 这是连续文本片段，可能从 JSON 字段中间开始；按分段顺序拼接代码块可恢复完整脱敏正文。不是单独有效的 State，也不授予执行权限。
 
@@ -39,104 +39,138 @@
     "status": "CLOSED_NO_SIGNAL_EXACT_CONFIGURATION",
     "total_budget_hours": 42
   },
-  "active_round": "mvcnet-paired-temporal-binding-001-development-v1",
+  "active_round": "mvcnet-raw-ce-radius-002-development-v1",
   "active_run": {
-    "budget_admission": {
-      "billable_elapsed_hours": 25.8339935001742,
-      "campaign_cap_hours": 36.0,
-      "check_count": 54,
-      "completed_fit_count": 18,
-      "expected_training_hours": 6.37363551875,
-      "fresh_fit_count": 36,
-      "parent_manifest_path": "ai4s/programs/mvcnet/research/serial_selection_v42_20261130/runtime17_recovery5/science_oom_repair2/PARENT_RECOVERY_MANIFEST.json",
-      "parent_manifest_sha256": "78ca61fa76a5d9c991ba8bc96a4160f66e7c9721d677565d6cdf8386fe3ea04f",
-      "projected_total_hours": 35.207629018924194,
-      "qualification_cost_path": "ai4s/programs/mvcnet/research/serial_selection_v42_20261130/runtime17_recovery5/COST_SIZING_RECOVERY5.json",
-      "qualification_cost_sha256": "ddb666df16ec8a2d03b60d326e648d927b0130653fb6c75d04030ec3bf48bca7",
-      "recovery_cost_path": "ai4s/programs/mvcnet/research/serial_selection_v42_20261130/runtime17_recovery5/science_oom_repair2/RECOVERY_COST.json",
-      "recovery_cost_sha256": "b4050fd435d20e573b9c4624264db6c72c145289b9041d4a1ea0365666b20de2",
-      "reserve_hours": 3.0,
-      "within_cap": true
-    },
-    "budget_reserved_hours": 9.37363551875,
-    "bundle_id": "2026-12-02_mvcnet_paired_temporal_binding_001_lab10_recovery5_repair2-bundle",
-    "contract": "ai4s/programs/mvcnet/research/serial_selection_v42_20261130/runtime17_recovery5/science_oom_repair2/SCIENCE_RECOVERY5_REPAIR2_CONTRACT.yaml",
-    "contract_sha256": "8111c55ef169ba86c41f291e45a24eb120112c2c3353abd8ff4b9d0809b2d28b",
+    "bundle_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-bundle",
     "dispatch_status": "REMOTE_ACCEPTED",
-    "estimated_training_hours": 6.37363551875,
+    "estimated_training_hours": 8.746,
     "execution_mode": "user_managed",
     "executor_id": "lab10",
-    "planned_units": 90,
-    "recorded_at": "2026-12-02T15:55:14.406331+00:00",
-    "replacement_reason_class": "USER_AUTHORIZED_REDEPLOYMENT",
-    "replaces_interrupted_run": "2026-12-02_mvcnet_paired_temporal_binding_001_lab10_recovery5_repair1-full-w1",
-    "reused_parent_fit_task_ids": [
-      "fit-C-001-seed0-outer0",
-      "fit-C-001-seed0-outer1",
-      "fit-C-001-seed0-outer2",
-      "fit-C-001-seed0-outer3",
-      "fit-C-001-seed0-outer4",
-      "fit-C-001-seed0-outer5",
-      "fit-C-001-seed0-outer6",
-      "fit-C-001-seed0-outer7",
-      "fit-C-001-seed0-outer8",
-      "fit-C-001-seed4-outer0",
-      "fit-C-001-seed4-outer1",
-      "fit-C-001-seed4-outer2",
-      "fit-C-001-seed4-outer3",
-      "fit-C-001-seed4-outer4",
-      "fit-C-001-seed4-outer5",
-      "fit-C-001-seed4-outer6",
-      "fit-C-001-seed4-outer7",
-      "fit-C-001-seed4-outer8"
-    ],
-    "round_id": "mvcnet-paired-temporal-binding-001-development-v1",
-    "run_prefix": "2026-12-02_mvcnet_paired_temporal_binding_001_lab10_recovery5_repair2",
-    "source_check_count": 0,
-    "source_completed_fit_count": 18,
-    "source_oom_fit_count": 2,
-    "source_oom_task_ids": [
-      "fit-G0-001-seed0-outer0",
-      "fit-P-001-seed0-outer0"
-    ],
-    "source_task_attempts": 20,
-    "source_unstarted_fit_count": 34,
+    "planned_units": 171,
+    "recorded_at": "2026-12-08T17:07:20.383415+00:00",
+    "round_id": "mvcnet-raw-ce-radius-002-development-v1",
+    "run_prefix": "2026-12-09_mvcnet_raw_ce_radius_002_lab10",
     "transaction_operations": [
       {
         "operation": "upload",
-        "recorded_at": "2026-12-02T15:55:59.212879+00:00",
+        "recorded_at": "2026-12-08T17:09:35.195464+00:00",
         "result": {
           "action": "UPLOADED",
+          "contract_file_sha256": "a1f49f56483e1b5a66c979878517bdc2c22b934c676aced9e9dba9d3f2a3b01a",
+          "files": 65,
+          "manifest_sha256": "de36c8528d16109b698f54d5a3355c2d1805d6b02ad73145976a9e2e78654c75",
           "monitor_powershell": "[REDACTED_MACHINE]",
-          "run_id": "2026-12-02_mvcnet_paired_temporal_binding_001_lab10_recovery5_repair2-full-w1"
+          "run_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1",
+          "transport": "verified_tar_stream",
+          "verified": true
         }
       },
       {
         "operation": "launch",
-        "recorded_at": "2026-12-02T15:58:08.811737+00:00",
+        "recorded_at": "2026-12-08T17:10:31.038189+00:00",
         "result": {
           "action": "SUBMISSION_SENT_NOT_VERIFIED",
           "monitor_powershell": "[REDACTED_MACHINE]",
-          "run_id": "2026-12-02_mvcnet_paired_temporal_binding_001_lab10_recovery5_repair2-full-w1"
+          "run_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1"
         }
       },
       {
         "operation": "probe",
-        "recorded_at": "2026-12-02T15:58:25.548023+00:00",
+        "recorded_at": "2026-12-08T17:10:45.754363+00:00",
         "result": {
-          "action": "RECONCILE_SAME_NODE",
-          "node_id": "science",
-          "run_id": "2026-12-02_mvcnet_paired_temporal_binding_001_lab10_recovery5_repair2-full-w1",
+          "action": "WAIT_FOR_RESOURCES",
+          "node_id": "qualification",
+          "run_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1",
           "status": "RUNNING",
           "timing": {
-            "contract_sha256": "8111c55ef169ba86c41f291e45a24eb120112c2c3353abd8ff4b9d0809b2d28b",
-            "execution_seconds": 13.922448873519897,
-            "queue_seconds": 0.0,
+            "contract_sha256": "09c02d4991d641632bae036359d68687cb2e89faf8d3f402aa66e6b199a35e26",
+            "execution_seconds": 5.333630323410034,
+            "queue_seconds": 6.936496257781982,
             "queue_time_policy": "exclude_resource_wait",
-            "run_id": "2026-12-02_mvcnet_paired_temporal_binding_001_lab10_recovery5_repair2-full-w1",
-            "transaction_id": "2026-12-02_mvcnet_paired_temporal_binding_001_lab10_recovery5_repair2-tx",
+            "run_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1",
+            "transaction_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-tx",
+            "waiting_for_resources": true,
+            "wall_seconds": 12.270126581192017
+          }
+        }
+      },
+      {
+        "operation": "probe",
+        "recorded_at": "2026-12-09T09:17:28.501383+00:00",
+        "result": {
+          "action": "RECONCILE_SAME_NODE",
+          "node_id": "qualification",
+          "run_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1",
+          "status": "FAILED",
+          "timing": {
+            "contract_sha256": "09c02d4991d641632bae036359d68687cb2e89faf8d3f402aa66e6b199a35e26",
+            "execution_seconds": 162.87136697769165,
+            "queue_seconds": 30.24663257598877,
+            "queue_time_policy": "exclude_resource_wait",
+            "run_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1",
+            "transaction_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-tx",
             "waiting_for_resources": false,
-            "wall_seconds": 13.922448873519897
+            "wall_seconds": 193.11799955368042
+          }
+        }
+      },
+      {
+        "operation": "probe",
+        "recorded_at": "2026-12-09T09:21:51.811068+00:00",
+        "result": {
+          "action": "RECONCILE_SAME_NODE",
+          "node_id": "qualification",
+          "run_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1",
+          "status": "FAILED",
+          "timing": {
+            "contract_sha256": "09c02d4991d641632bae036359d68687cb2e89faf8d3f402aa66e6b199a35e26",
+            "execution_seconds": 173.44566559791565,
+            "queue_seconds": 30.24663257598877,
+            "queue_time_policy": "exclude_resource_wait",
+            "run_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1",
+            "transaction_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-tx",
+            "waiting_for_resources": false,
+            "wall_seconds": 203.69229817390442
+          }
+        }
+      },
+      {
+        "operation": "probe",
+        "recorded_at": "2026-12-09T09:23:44.513999+00:00",
+        "result": {
+          "action": "WAIT_FOR_RESOURCES",
+          "node_id": "science",
+          "run_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1",
+          "status": "RUNNING",
+          "timing": {
+            "contract_sha256": "09c02d4991d641632bae036359d68687cb2e89faf8d3f402aa66e6b199a35e26",
+            "execution_seconds": 196.12371397018433,
+            "queue_seconds": 49.351163387298584,
+            "queue_time_policy": "exclude_resource_wait",
+            "run_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1",
+            "transaction_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-tx",
+            "waiting_for_resources": true,
+            "wall_seconds": 245.4748773574829
+          }
+        }
+      },
+      {
+        "operation": "probe",
+        "recorded_at": "2026-12-09T12:18:59.218781+00:00",
+        "result": {
+          "action": "WAIT_FOR_RESOURCES",
+          "node_id": "science",
+          "run_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1",
+          "status": "RUNNING",
+          "timing": {
+            "contract_sha256": "09c02d4991d641632bae036359d68687cb2e89faf8d3f402aa66e6b199a35e26",
+            "execution_seconds": 3345.0448253154755,
+            "queue_seconds": 7415.4690454006195,
+            "queue_time_policy": "exclude_resource_wait",
+            "run_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1",
+            "transaction_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-tx",
+            "waiting_for_resources": true,
+            "wall_seconds": 10760.513870716095
           }
         }
       }
@@ -14078,26 +14112,5 @@
                         "mean_accuracy_change": 0.000347222222222221,
                         "mean_ce_improvement": -7.159496909492358e-07,
                         "mean_relative_to_pre_ce": -1.0334981379901634e-06,
-                        "per_seed_snapshot": [
-                          {
-                            "accuracy_change": 0.001388888888888884,
-                            "ce_improvement": -5.761319777919383e-07,
-                            "pseudo_subject": 6,
-                            "relative_to_pre_ce": -8.312154768131436e-07,
-                            "seed": 0,
-                            "snapshot": 8
-                          },
-                          {
-                            "accuracy_change": 0.001388888888888884,
-                            "ce_improvement": 1.4197245024050176e-07,
-                            "pseudo_subject": 6,
-                            "relative_to_pre_ce": 2.051448372914218e-07,
-                            "seed": 0,
-                            "snapshot": 32
-                          },
-                          {
-                            "accuracy_change": 0.0,
-                            "ce_improvement": -1.52605458492161e-07,
-                            "pseudo_subject": 6,
-                            "re
+                        "per_seed_snapshot": 
 ```

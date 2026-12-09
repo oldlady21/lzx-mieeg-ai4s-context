@@ -2,12 +2,2668 @@
 
 完整脱敏文件：`ai4s/programs/dsainet/research/STATE.yaml`（[原文件](../STATE.yaml)）。
 
-完整公开文件 SHA-256：`caba0e866769750dca8bbdfa54863ab4b2ca49a46129143b01b9b4598903ffb5`。UTF-8 字节范围：[1000000, 1190263) / 1190263。
+完整公开文件 SHA-256：`d7528bb3a50cfbd999f9875f96bf8bfe0ec300c158b2c4cdab89a83f5f72c0f9`。UTF-8 字节范围：[1000000, 1320602) / 1320602。
 
 这是连续文本片段，可能从 JSON 字段中间开始；按分段顺序拼接代码块可恢复完整脱敏正文。不是单独有效的 State，也不授予执行权限。
 
 ```yaml
-0:00",
+   }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-09-29T11:12:54.554264+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "full",
+              "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+              "status": "FAILED",
+              "timing": {
+                "contract_sha256": "d31ee7ce5dfcd8e8919641bf21287290bd05ddd2ca8ffb316242d4616256bab2",
+                "execution_seconds": 2232.2230002880096,
+                "queue_seconds": 1840.5507397651672,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+                "transaction_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 4072.773740053177
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-09-29T11:13:44.362991+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "full",
+              "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+              "status": "FAILED",
+              "timing": {
+                "contract_sha256": "d31ee7ce5dfcd8e8919641bf21287290bd05ddd2ca8ffb316242d4616256bab2",
+                "execution_seconds": 2232.2230002880096,
+                "queue_seconds": 1840.5507397651672,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+                "transaction_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 4072.773740053177
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-09-29T11:14:34.427526+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "full",
+              "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+              "status": "FAILED",
+              "timing": {
+                "contract_sha256": "d31ee7ce5dfcd8e8919641bf21287290bd05ddd2ca8ffb316242d4616256bab2",
+                "execution_seconds": 2232.2230002880096,
+                "queue_seconds": 1840.5507397651672,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+                "transaction_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 4072.773740053177
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-09-29T11:15:24.595659+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "full",
+              "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+              "status": "FAILED",
+              "timing": {
+                "contract_sha256": "d31ee7ce5dfcd8e8919641bf21287290bd05ddd2ca8ffb316242d4616256bab2",
+                "execution_seconds": 2232.2230002880096,
+                "queue_seconds": 1840.5507397651672,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+                "transaction_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 4072.773740053177
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-09-29T11:16:14.485485+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "full",
+              "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+              "status": "FAILED",
+              "timing": {
+                "contract_sha256": "d31ee7ce5dfcd8e8919641bf21287290bd05ddd2ca8ffb316242d4616256bab2",
+                "execution_seconds": 2232.2230002880096,
+                "queue_seconds": 1840.5507397651672,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+                "transaction_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 4072.773740053177
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-09-29T11:17:04.507747+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "full",
+              "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+              "status": "FAILED",
+              "timing": {
+                "contract_sha256": "d31ee7ce5dfcd8e8919641bf21287290bd05ddd2ca8ffb316242d4616256bab2",
+                "execution_seconds": 2232.2230002880096,
+                "queue_seconds": 1840.5507397651672,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+                "transaction_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 4072.773740053177
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-09-29T11:17:54.965881+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "full",
+              "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+              "status": "FAILED",
+              "timing": {
+                "contract_sha256": "d31ee7ce5dfcd8e8919641bf21287290bd05ddd2ca8ffb316242d4616256bab2",
+                "execution_seconds": 2232.2230002880096,
+                "queue_seconds": 1840.5507397651672,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+                "transaction_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 4072.773740053177
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-09-29T11:18:44.888622+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "full",
+              "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+              "status": "FAILED",
+              "timing": {
+                "contract_sha256": "d31ee7ce5dfcd8e8919641bf21287290bd05ddd2ca8ffb316242d4616256bab2",
+                "execution_seconds": 2232.2230002880096,
+                "queue_seconds": 1840.5507397651672,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+                "transaction_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 4072.773740053177
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-09-29T11:19:34.856668+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "full",
+              "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+              "status": "FAILED",
+              "timing": {
+                "contract_sha256": "d31ee7ce5dfcd8e8919641bf21287290bd05ddd2ca8ffb316242d4616256bab2",
+                "execution_seconds": 2232.2230002880096,
+                "queue_seconds": 1840.5507397651672,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+                "transaction_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 4072.773740053177
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-09-29T11:20:24.954048+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "full",
+              "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+              "status": "FAILED",
+              "timing": {
+                "contract_sha256": "d31ee7ce5dfcd8e8919641bf21287290bd05ddd2ca8ffb316242d4616256bab2",
+                "execution_seconds": 2232.2230002880096,
+                "queue_seconds": 1840.5507397651672,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+                "transaction_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 4072.773740053177
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-09-29T11:21:14.891703+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "full",
+              "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+              "status": "FAILED",
+              "timing": {
+                "contract_sha256": "d31ee7ce5dfcd8e8919641bf21287290bd05ddd2ca8ffb316242d4616256bab2",
+                "execution_seconds": 2232.2230002880096,
+                "queue_seconds": 1840.5507397651672,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+                "transaction_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 4072.773740053177
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-09-29T11:22:04.800709+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "full",
+              "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+              "status": "FAILED",
+              "timing": {
+                "contract_sha256": "d31ee7ce5dfcd8e8919641bf21287290bd05ddd2ca8ffb316242d4616256bab2",
+                "execution_seconds": 2232.2230002880096,
+                "queue_seconds": 1840.5507397651672,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+                "transaction_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 4072.773740053177
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-09-29T11:22:54.860214+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "full",
+              "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+              "status": "FAILED",
+              "timing": {
+                "contract_sha256": "d31ee7ce5dfcd8e8919641bf21287290bd05ddd2ca8ffb316242d4616256bab2",
+                "execution_seconds": 2232.2230002880096,
+                "queue_seconds": 1840.5507397651672,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+                "transaction_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 4072.773740053177
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-09-29T11:23:44.735900+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "full",
+              "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+              "status": "FAILED",
+              "timing": {
+                "contract_sha256": "d31ee7ce5dfcd8e8919641bf21287290bd05ddd2ca8ffb316242d4616256bab2",
+                "execution_seconds": 2232.2230002880096,
+                "queue_seconds": 1840.5507397651672,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+                "transaction_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 4072.773740053177
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-09-29T11:24:34.611527+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "full",
+              "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+              "status": "FAILED",
+              "timing": {
+                "contract_sha256": "d31ee7ce5dfcd8e8919641bf21287290bd05ddd2ca8ffb316242d4616256bab2",
+                "execution_seconds": 2232.2230002880096,
+                "queue_seconds": 1840.5507397651672,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+                "transaction_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 4072.773740053177
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-09-29T11:25:24.655083+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "full",
+              "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+              "status": "FAILED",
+              "timing": {
+                "contract_sha256": "d31ee7ce5dfcd8e8919641bf21287290bd05ddd2ca8ffb316242d4616256bab2",
+                "execution_seconds": 2232.2230002880096,
+                "queue_seconds": 1840.5507397651672,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+                "transaction_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 4072.773740053177
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-09-29T11:26:14.727570+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "full",
+              "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+              "status": "FAILED",
+              "timing": {
+                "contract_sha256": "d31ee7ce5dfcd8e8919641bf21287290bd05ddd2ca8ffb316242d4616256bab2",
+                "execution_seconds": 2232.2230002880096,
+                "queue_seconds": 1840.5507397651672,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+                "transaction_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 4072.773740053177
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-09-29T11:27:04.647738+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "full",
+              "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+              "status": "FAILED",
+              "timing": {
+                "contract_sha256": "d31ee7ce5dfcd8e8919641bf21287290bd05ddd2ca8ffb316242d4616256bab2",
+                "execution_seconds": 2232.2230002880096,
+                "queue_seconds": 1840.5507397651672,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+                "transaction_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 4072.773740053177
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-09-29T11:27:54.703765+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "full",
+              "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+              "status": "FAILED",
+              "timing": {
+                "contract_sha256": "d31ee7ce5dfcd8e8919641bf21287290bd05ddd2ca8ffb316242d4616256bab2",
+                "execution_seconds": 2232.2230002880096,
+                "queue_seconds": 1840.5507397651672,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+                "transaction_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 4072.773740053177
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-09-29T11:28:44.835986+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "full",
+              "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+              "status": "FAILED",
+              "timing": {
+                "contract_sha256": "d31ee7ce5dfcd8e8919641bf21287290bd05ddd2ca8ffb316242d4616256bab2",
+                "execution_seconds": 2232.2230002880096,
+                "queue_seconds": 1840.5507397651672,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+                "transaction_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 4072.773740053177
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-09-29T11:29:42.308734+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "full",
+              "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+              "status": "FAILED",
+              "timing": {
+                "contract_sha256": "d31ee7ce5dfcd8e8919641bf21287290bd05ddd2ca8ffb316242d4616256bab2",
+                "execution_seconds": 2232.2230002880096,
+                "queue_seconds": 1840.5507397651672,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+                "transaction_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 4072.773740053177
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-09-29T11:30:33.382709+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "full",
+              "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+              "status": "FAILED",
+              "timing": {
+                "contract_sha256": "d31ee7ce5dfcd8e8919641bf21287290bd05ddd2ca8ffb316242d4616256bab2",
+                "execution_seconds": 2232.2230002880096,
+                "queue_seconds": 1840.5507397651672,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+                "transaction_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 4072.773740053177
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-09-29T11:31:23.543634+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "full",
+              "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+              "status": "FAILED",
+              "timing": {
+                "contract_sha256": "d31ee7ce5dfcd8e8919641bf21287290bd05ddd2ca8ffb316242d4616256bab2",
+                "execution_seconds": 2232.2230002880096,
+                "queue_seconds": 1840.5507397651672,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+                "transaction_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 4072.773740053177
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-09-29T11:32:13.743948+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "full",
+              "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+              "status": "FAILED",
+              "timing": {
+                "contract_sha256": "d31ee7ce5dfcd8e8919641bf21287290bd05ddd2ca8ffb316242d4616256bab2",
+                "execution_seconds": 2232.2230002880096,
+                "queue_seconds": 1840.5507397651672,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+                "transaction_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 4072.773740053177
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-09-29T11:33:04.229478+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "full",
+              "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+              "status": "FAILED",
+              "timing": {
+                "contract_sha256": "d31ee7ce5dfcd8e8919641bf21287290bd05ddd2ca8ffb316242d4616256bab2",
+                "execution_seconds": 2232.2230002880096,
+                "queue_seconds": 1840.5507397651672,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+                "transaction_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 4072.773740053177
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-09-29T11:33:54.422592+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "full",
+              "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+              "status": "FAILED",
+              "timing": {
+                "contract_sha256": "d31ee7ce5dfcd8e8919641bf21287290bd05ddd2ca8ffb316242d4616256bab2",
+                "execution_seconds": 2232.2230002880096,
+                "queue_seconds": 1840.5507397651672,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+                "transaction_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 4072.773740053177
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-09-29T11:34:44.680519+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "full",
+              "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+              "status": "FAILED",
+              "timing": {
+                "contract_sha256": "d31ee7ce5dfcd8e8919641bf21287290bd05ddd2ca8ffb316242d4616256bab2",
+                "execution_seconds": 2232.2230002880096,
+                "queue_seconds": 1840.5507397651672,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+                "transaction_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 4072.773740053177
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-09-29T11:35:34.861778+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "full",
+              "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+              "status": "FAILED",
+              "timing": {
+                "contract_sha256": "d31ee7ce5dfcd8e8919641bf21287290bd05ddd2ca8ffb316242d4616256bab2",
+                "execution_seconds": 2232.2230002880096,
+                "queue_seconds": 1840.5507397651672,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+                "transaction_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 4072.773740053177
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-09-29T11:36:25.422731+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "full",
+              "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+              "status": "FAILED",
+              "timing": {
+                "contract_sha256": "d31ee7ce5dfcd8e8919641bf21287290bd05ddd2ca8ffb316242d4616256bab2",
+                "execution_seconds": 2232.2230002880096,
+                "queue_seconds": 1840.5507397651672,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+                "transaction_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 4072.773740053177
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-09-29T11:37:15.369522+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "full",
+              "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+              "status": "FAILED",
+              "timing": {
+                "contract_sha256": "d31ee7ce5dfcd8e8919641bf21287290bd05ddd2ca8ffb316242d4616256bab2",
+                "execution_seconds": 2232.2230002880096,
+                "queue_seconds": 1840.5507397651672,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+                "transaction_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 4072.773740053177
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-09-29T11:38:05.374790+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "full",
+              "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+              "status": "FAILED",
+              "timing": {
+                "contract_sha256": "d31ee7ce5dfcd8e8919641bf21287290bd05ddd2ca8ffb316242d4616256bab2",
+                "execution_seconds": 2232.2230002880096,
+                "queue_seconds": 1840.5507397651672,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+                "transaction_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 4072.773740053177
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-09-29T11:38:55.704979+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "full",
+              "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+              "status": "FAILED",
+              "timing": {
+                "contract_sha256": "d31ee7ce5dfcd8e8919641bf21287290bd05ddd2ca8ffb316242d4616256bab2",
+                "execution_seconds": 2232.2230002880096,
+                "queue_seconds": 1840.5507397651672,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+                "transaction_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 4072.773740053177
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-09-29T11:39:46.078871+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "full",
+              "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+              "status": "FAILED",
+              "timing": {
+                "contract_sha256": "d31ee7ce5dfcd8e8919641bf21287290bd05ddd2ca8ffb316242d4616256bab2",
+                "execution_seconds": 2232.2230002880096,
+                "queue_seconds": 1840.5507397651672,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+                "transaction_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 4072.773740053177
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-09-29T11:40:36.753605+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "full",
+              "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+              "status": "FAILED",
+              "timing": {
+                "contract_sha256": "d31ee7ce5dfcd8e8919641bf21287290bd05ddd2ca8ffb316242d4616256bab2",
+                "execution_seconds": 2232.2230002880096,
+                "queue_seconds": 1840.5507397651672,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+                "transaction_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 4072.773740053177
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-09-29T11:41:27.231921+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "full",
+              "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+              "status": "FAILED",
+              "timing": {
+                "contract_sha256": "d31ee7ce5dfcd8e8919641bf21287290bd05ddd2ca8ffb316242d4616256bab2",
+                "execution_seconds": 2232.2230002880096,
+                "queue_seconds": 1840.5507397651672,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+                "transaction_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 4072.773740053177
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-09-29T11:42:18.388815+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "full",
+              "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+              "status": "FAILED",
+              "timing": {
+                "contract_sha256": "d31ee7ce5dfcd8e8919641bf21287290bd05ddd2ca8ffb316242d4616256bab2",
+                "execution_seconds": 2232.2230002880096,
+                "queue_seconds": 1840.5507397651672,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+                "transaction_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 4072.773740053177
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-09-29T11:43:08.597332+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "full",
+              "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+              "status": "FAILED",
+              "timing": {
+                "contract_sha256": "d31ee7ce5dfcd8e8919641bf21287290bd05ddd2ca8ffb316242d4616256bab2",
+                "execution_seconds": 2232.2230002880096,
+                "queue_seconds": 1840.5507397651672,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+                "transaction_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 4072.773740053177
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-09-29T11:43:58.898472+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "full",
+              "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+              "status": "FAILED",
+              "timing": {
+                "contract_sha256": "d31ee7ce5dfcd8e8919641bf21287290bd05ddd2ca8ffb316242d4616256bab2",
+                "execution_seconds": 2232.2230002880096,
+                "queue_seconds": 1840.5507397651672,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+                "transaction_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 4072.773740053177
+              }
+            }
+          }
+        ]
+      },
+      "reason": "004target:76complete,2OOM,12blocked; all90training preserved; no scientific decision",
+      "recorded_at": "2026-09-29T11:52:35.025081+00:00",
+      "scientific_decision": false,
+      "source_identity": {
+        "contract_sha256": "d31ee7ce5dfcd8e8919641bf21287290bd05ddd2ca8ffb316242d4616256bab2",
+        "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
+        "transaction_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-tx"
+      }
+    },
+    {
+      "failed_run_id": "2026-09-29_dsainet_sid_v0_1_r1-full-w1",
+      "previous_active_run": {
+        "bundle_id": "2026-09-29_dsainet_sid_v0_1_r1-bundle",
+        "dispatch_status": "REMOTE_ACCEPTED",
+        "estimated_training_hours": 23.0,
+        "execution_mode": "user_managed",
+        "executor_id": "lab10",
+        "planned_units": 254,
+        "recorded_at": "2026-09-29T13:15:56.621863+00:00",
+        "round_id": "dsa-sid-v0.1-r1",
+        "run_prefix": "2026-09-29_dsainet_sid_v0_1_r1",
+        "transaction_operations": [
+          {
+            "operation": "upload",
+            "recorded_at": "2026-09-29T13:16:14.972562+00:00",
+            "result": {
+              "action": "UPLOADED",
+              "monitor_powershell": "[REDACTED_MACHINE]",
+              "run_id": "2026-09-29_dsainet_sid_v0_1_r1-full-w1"
+            }
+          },
+          {
+            "operation": "launch",
+            "recorded_at": "2026-09-29T13:16:46.604302+00:00",
+            "result": {
+              "action": "SUBMISSION_SENT_NOT_VERIFIED",
+              "monitor_powershell": "[REDACTED_MACHINE]",
+              "run_id": "2026-09-29_dsainet_sid_v0_1_r1-full-w1"
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-09-29T13:17:02.892990+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "smoke",
+              "run_id": "2026-09-29_dsainet_sid_v0_1_r1-full-w1",
+              "status": "RUNNING",
+              "timing": {
+                "contract_sha256": "b96941332ced11b61aae3b42c6ffe0a90baf5f2d1f5b9f845c649a270eeaadca",
+                "execution_seconds": 13.3518545627594,
+                "queue_seconds": 0.0,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-09-29_dsainet_sid_v0_1_r1-full-w1",
+                "transaction_id": "2026-09-29_dsainet_sid_v0_1_r1-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 13.3518545627594
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-09-29T13:18:39.798973+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "full",
+              "run_id": "2026-09-29_dsainet_sid_v0_1_r1-full-w1",
+              "status": "RUNNING",
+              "timing": {
+                "contract_sha256": "b96941332ced11b61aae3b42c6ffe0a90baf5f2d1f5b9f845c649a270eeaadca",
+                "execution_seconds": 110.254478931427,
+                "queue_seconds": 0.0,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-09-29_dsainet_sid_v0_1_r1-full-w1",
+                "transaction_id": "2026-09-29_dsainet_sid_v0_1_r1-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 110.254478931427
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-09-29T15:14:43.871198+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "full",
+              "run_id": "2026-09-29_dsainet_sid_v0_1_r1-full-w1",
+              "status": "RUNNING",
+              "timing": {
+                "contract_sha256": "b96941332ced11b61aae3b42c6ffe0a90baf5f2d1f5b9f845c649a270eeaadca",
+                "execution_seconds": 7074.668950557709,
+                "queue_seconds": 0.0,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-09-29_dsainet_sid_v0_1_r1-full-w1",
+                "transaction_id": "2026-09-29_dsainet_sid_v0_1_r1-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 7074.668950557709
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-09-29T16:50:04.977789+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "full",
+              "run_id": "2026-09-29_dsainet_sid_v0_1_r1-full-w1",
+              "status": "RUNNING",
+              "timing": {
+                "contract_sha256": "b96941332ced11b61aae3b42c6ffe0a90baf5f2d1f5b9f845c649a270eeaadca",
+                "execution_seconds": 12796.034311771393,
+                "queue_seconds": 0.0,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-09-29_dsainet_sid_v0_1_r1-full-w1",
+                "transaction_id": "2026-09-29_dsainet_sid_v0_1_r1-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 12796.034311771393
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-09-30T03:55:17.584210+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "full",
+              "run_id": "2026-09-29_dsainet_sid_v0_1_r1-full-w1",
+              "status": "FAILED",
+              "timing": {
+                "contract_sha256": "b96941332ced11b61aae3b42c6ffe0a90baf5f2d1f5b9f845c649a270eeaadca",
+                "execution_seconds": 20970.850610733032,
+                "queue_seconds": 0.0,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-09-29_dsainet_sid_v0_1_r1-full-w1",
+                "transaction_id": "2026-09-29_dsainet_sid_v0_1_r1-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 20970.850610733032
+              }
+            }
+          }
+        ]
+      },
+      "reason": "90 new fits complete;125/126 new targets complete; first-convolution cuDNN failure; user authorized one target retry",
+      "recorded_at": "2026-09-30T04:16:56.738818+00:00",
+      "scientific_decision": false,
+      "source_ledger": "ai4s/programs/dsainet/research/dsa-sid-v0.1-repair1/SOURCE_LEDGER.json"
+    },
+    {
+      "attempt_class": "user_confirmed_redeployment_waiting_resources",
+      "engineering_reason": "User authorized incremental memory-capacity dispatch without distinct-four-GPU gate; preserve4 complete inputs,68 remaining fits,72 audits and24h cumulative ceiling",
+      "failed_run": {
+        "bundle_id": "2026-10-13_dsainet_rcd_v0_1_resume1-bundle",
+        "dispatch_status": "REMOTE_ACCEPTED",
+        "estimated_training_hours": 19.283,
+        "execution_mode": "user_managed",
+        "executor_id": "lab10",
+        "planned_units": 76,
+        "recorded_at": "2026-10-13T12:18:01.656857+00:00",
+        "round_id": "dsa-rcd-v0.1-resume1",
+        "run_prefix": "2026-10-13_dsainet_rcd_v0_1_resume1",
+        "transaction_operations": [
+          {
+            "operation": "upload",
+            "recorded_at": "2026-10-13T12:18:39.561738+00:00",
+            "result": {
+              "action": "UPLOADED",
+              "monitor_powershell": "[REDACTED_MACHINE]",
+              "run_id": "2026-10-13_dsainet_rcd_v0_1_resume1-full-w1"
+            }
+          },
+          {
+            "operation": "launch",
+            "recorded_at": "2026-10-13T12:18:42.131747+00:00",
+            "result": {
+              "action": "SUBMISSION_SENT_NOT_VERIFIED",
+              "monitor_powershell": "[REDACTED_MACHINE]",
+              "run_id": "2026-10-13_dsainet_rcd_v0_1_resume1-full-w1"
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-10-13T12:19:01.313387+00:00",
+            "result": {
+              "action": "WAIT_FOR_RESOURCES",
+              "node_id": "screen",
+              "run_id": "2026-10-13_dsainet_rcd_v0_1_resume1-full-w1",
+              "status": "RUNNING",
+              "timing": {
+                "contract_sha256": "5991469137ac958860e8363ddd79ad53a2d3d681da0c259aeaf4800e051c6b29",
+                "execution_seconds": 9.184878587722778,
+                "queue_seconds": 6.056146144866943,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-10-13_dsainet_rcd_v0_1_resume1-full-w1",
+                "transaction_id": "2026-10-13_dsainet_rcd_v0_1_resume1-tx",
+                "waiting_for_resources": true,
+                "wall_seconds": 15.241024732589722
+              }
+            }
+          }
+        ]
+      },
+      "failed_run_id": "2026-10-13_dsainet_rcd_v0_1_resume1-full-w1",
+      "partial_artifacts_eligible": false,
+      "recorded_at": "2026-10-14T00:14:24.741680+00:00",
+      "redeployment_report": "ai4s/programs/dsainet/research/dsa-rcd-v0.1-resume2/REDEPLOYMENT_REPORT.json",
+      "round_id": "dsa-rcd-v0.1-resume1"
+    },
+    {
+      "attempt_class": "engineering_technical_evidence_aggregation_failed",
+      "authorization_ref": {
+        "path": "ai4s/programs/dsainet/research/dsa-ord-v0.1/repair1/AUTHORIZATION.json",
+        "sha256": "61ae711dbb185c28240b9cf0a2a9f264da0e7bbf50821fd1f7827fbf29c1dbbf"
+      },
+      "campaign_id": "dsainet-ord-v0.1-stageA-20261015",
+      "failed_run": {
+        "bundle_id": "2026-10-15_dsainet_ord_v0_1_stageA-bundle",
+        "dispatch_status": "REMOTE_ACCEPTED",
+        "estimated_training_hours": 22.491,
+        "execution_mode": "user_managed",
+        "executor_id": "lab10",
+        "planned_units": 57,
+        "recorded_at": "2026-10-15T07:03:36.692924+00:00",
+        "round_id": "dsa-ord-v0.1-stageA",
+        "run_prefix": "2026-10-15_dsainet_ord_v0_1_stageA",
+        "transaction_operations": [
+          {
+            "operation": "upload",
+            "recorded_at": "2026-10-15T07:04:01.411525+00:00",
+            "result": {
+              "action": "UPLOADED",
+              "monitor_powershell": "[REDACTED_MACHINE]",
+              "run_id": "2026-10-15_dsainet_ord_v0_1_stageA-full-w1"
+            }
+          },
+          {
+            "operation": "launch",
+            "recorded_at": "2026-10-15T07:04:03.515079+00:00",
+            "result": {
+              "action": "SUBMISSION_SENT_NOT_VERIFIED",
+              "monitor_powershell": "[REDACTED_MACHINE]",
+              "run_id": "2026-10-15_dsainet_ord_v0_1_stageA-full-w1"
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-10-15T07:04:21.877241+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "smoke",
+              "run_id": "2026-10-15_dsainet_ord_v0_1_stageA-full-w1",
+              "status": "RUNNING",
+              "timing": {
+                "contract_sha256": "15b3e5be41d9af185e7c0a2ce8f6ba9ca54dce9448d91a9f63224c689d6f5d1c",
+                "execution_seconds": 10.856500148773193,
+                "queue_seconds": 5.114879369735718,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-10-15_dsainet_ord_v0_1_stageA-full-w1",
+                "transaction_id": "2026-10-15_dsainet_ord_v0_1_stageA-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 15.971379518508911
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-10-15T07:05:53.072910+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "smoke",
+              "run_id": "2026-10-15_dsainet_ord_v0_1_stageA-full-w1",
+              "status": "RUNNING",
+              "timing": {
+                "contract_sha256": "15b3e5be41d9af185e7c0a2ce8f6ba9ca54dce9448d91a9f63224c689d6f5d1c",
+                "execution_seconds": 65.73059010505676,
+                "queue_seconds": 41.42785358428955,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-10-15_dsainet_ord_v0_1_stageA-full-w1",
+                "transaction_id": "2026-10-15_dsainet_ord_v0_1_stageA-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 107.15844368934631
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-10-15T08:38:22.948286+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "smoke",
+              "run_id": "2026-10-15_dsainet_ord_v0_1_stageA-full-w1",
+              "status": "FAILED",
+              "timing": {
+                "contract_sha256": "15b3e5be41d9af185e7c0a2ce8f6ba9ca54dce9448d91a9f63224c689d6f5d1c",
+                "execution_seconds": 352.208957195282,
+                "queue_seconds": 82.44010066986084,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-10-15_dsainet_ord_v0_1_stageA-full-w1",
+                "transaction_id": "2026-10-15_dsainet_ord_v0_1_stageA-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 434.6490578651428
+              }
+            }
+          }
+        ]
+      },
+      "failed_run_id": "2026-10-15_dsainet_ord_v0_1_stageA-full-w1",
+      "recorded_at": "2026-10-15T09:08:23.930815+00:00",
+      "repair_contract": "ai4s/programs/dsainet/research/dsa-ord-v0.1-stageA-repair1.yaml",
+      "repaired_by_bundle_id": "2026-10-15_dsainet_ord_v0_1_stageA_repair1-bundle",
+      "repaired_by_run_prefix": "2026-10-15_dsainet_ord_v0_1_stageA_repair1",
+      "round_id": "dsa-ord-v0.1-stageA",
+      "scientific_fits_started": 0,
+      "scientific_partial_artifacts_eligible": false,
+      "source_contract_sha256": "15b3e5be41d9af185e7c0a2ce8f6ba9ca54dce9448d91a9f63224c689d6f5d1c",
+      "source_inventory_sha256": "32513c4e91e8f6bcc4a1a8fbd9e5b0267001443b340422d31a1f500bd17ac5f5",
+      "source_ledger_sha256": "84887d863ef341b28e0a203ac353b883decf619462a1f61657acb3653f3a4868",
+      "technical_artifacts_replay_eligible": true,
+      "technical_fit_retries": 0
+    },
+    {
+      "attempt_class": "engineering_technical_replay_output_precondition_failed",
+      "authorization_ref": {
+        "path": "ai4s/programs/dsainet/research/dsa-ord-v0.1/repair1/AUTHORIZATION.json",
+        "sha256": "61ae711dbb185c28240b9cf0a2a9f264da0e7bbf50821fd1f7827fbf29c1dbbf"
+      },
+      "campaign_id": "dsainet-ord-v0.1-stageA-20261015",
+      "failed_run": {
+        "bundle_id": "2026-10-15_dsainet_ord_v0_1_stageA_repair1-bundle",
+        "dispatch_status": "REMOTE_ACCEPTED",
+        "estimated_training_hours": 19.92,
+        "execution_mode": "user_managed",
+        "executor_id": "lab10",
+        "planned_units": 57,
+        "recorded_at": "2026-10-15T09:08:23.268567+00:00",
+        "repair_kind": "technical_evidence_consumer_replay",
+        "replaces_failed_run": "2026-10-15_dsainet_ord_v0_1_stageA-full-w1",
+        "round_id": "dsa-ord-v0.1-stageA-repair1",
+        "run_prefix": "2026-10-15_dsainet_ord_v0_1_stageA_repair1",
+        "transaction_operations": [
+          {
+            "operation": "upload",
+            "recorded_at": "2026-10-15T09:09:16.664700+00:00",
+            "result": {
+              "action": "UPLOADED",
+              "monitor_powershell": "[REDACTED_MACHINE]",
+              "run_id": "2026-10-15_dsainet_ord_v0_1_stageA_repair1-full-w1"
+            }
+          },
+          {
+            "operation": "launch",
+            "recorded_at": "2026-10-15T09:09:19.183515+00:00",
+            "result": {
+              "action": "SUBMISSION_SENT_NOT_VERIFIED",
+              "monitor_powershell": "[REDACTED_MACHINE]",
+              "run_id": "2026-10-15_dsainet_ord_v0_1_stageA_repair1-full-w1"
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-10-15T09:09:44.835759+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "smoke",
+              "run_id": "2026-10-15_dsainet_ord_v0_1_stageA_repair1-full-w1",
+              "status": "FAILED",
+              "timing": {
+                "contract_sha256": "52184ec023043b377d4b86d24a4f2d712936084b89e0639a50833aa92789ad34",
+                "execution_seconds": 0.9257984161376953,
+                "queue_seconds": 0.0,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-10-15_dsainet_ord_v0_1_stageA_repair1-full-w1",
+                "transaction_id": "2026-10-15_dsainet_ord_v0_1_stageA_repair1-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 0.9257984161376953
+              }
+            }
+          }
+        ]
+      },
+      "failed_run_id": "2026-10-15_dsainet_ord_v0_1_stageA_repair1-full-w1",
+      "failure_report_sha256": "1b1e24f9f6347bf964e57e4d25b6f64db3cb54ee99c8f23eef2e0d17390c9e1a",
+      "original_technical_source_run": "2026-10-15_dsainet_ord_v0_1_stageA-full-w1",
+      "recorded_at": "2026-10-15T09:22:35.680075+00:00",
+      "repair_contract": "ai4s/programs/dsainet/research/dsa-ord-v0.1-stageA-repair2.yaml",
+      "repaired_by_bundle_id": "2026-10-15_dsainet_ord_v0_1_stageA_repair2-bundle",
+      "repaired_by_run_prefix": "2026-10-15_dsainet_ord_v0_1_stageA_repair2",
+      "round_id": "dsa-ord-v0.1-stageA-repair1",
+      "scientific_fits_started": 0,
+      "scientific_partial_artifacts_eligible": false,
+      "source_contract_sha256": "52184ec023043b377d4b86d24a4f2d712936084b89e0639a50833aa92789ad34",
+      "technical_artifacts_replay_eligible": false,
+      "technical_fit_retries": 0
+    },
+    {
+      "attempt_class": "pretraining_resource_admission_failed",
+      "authorization_ref": {
+        "path": "ai4s/programs/dsainet/research/dsa-ord-v0.1/repair3/AUTHORIZATION.json",
+        "sha256": "b750bee0dab18a7c31b96861601fb8315e7e99df8bbed3bf8d6dd10c5f733058"
+      },
+      "campaign_id": "dsainet-ord-v0.1-stageA-20261015",
+      "eligible_fit_ids": [
+        "B0_s0_t0",
+        "B0_s0_t1",
+        "B0_s0_t2",
+        "B0_s0_t3",
+        "B0_s0_t4",
+        "B0_s0_t5",
+        "B0_s0_t6",
+        "B0_s0_t7",
+        "B0_s0_t8",
+        "B0_s1_t0",
+        "B0_s1_t1",
+        "B0_s1_t2",
+        "B0_s1_t3",
+        "B0_s1_t4",
+        "B0_s1_t5",
+        "B0_s1_t6",
+        "B0_s1_t7",
+        "B0_s1_t8",
+        "P0_s0_t0",
+        "P0_s0_t2",
+        "P0_s0_t3",
+        "P0_s0_t4",
+        "P0_s0_t5",
+        "P0_s0_t6",
+        "P0_s0_t7",
+        "P0_s0_t8",
+        "P0_s1_t0",
+        "P0_s1_t1",
+        "P0_s1_t3",
+        "P0_s1_t4",
+        "P0_s1_t5",
+        "P0_s1_t6",
+        "P0_s1_t7",
+        "P0_s1_t8",
+        "S0_s0_t0",
+        "S0_s0_t1",
+        "S0_s0_t2",
+        "S0_s0_t3",
+        "S0_s0_t4",
+        "S0_s0_t5",
+        "S0_s0_t6",
+        "S0_s0_t7",
+        "S0_s0_t8",
+        "S0_s1_t0",
+        "S0_s1_t1",
+        "S0_s1_t2",
+        "S0_s1_t4",
+        "S0_s1_t5",
+        "S0_s1_t6",
+        "S0_s1_t7"
+      ],
+      "failed_run": {
+        "bundle_id": "2026-10-15_dsainet_ord_v0_1_stageA_repair2-bundle",
+        "dispatch_status": "REMOTE_ACCEPTED",
+        "estimated_training_hours": 19.701,
+        "execution_mode": "user_managed",
+        "executor_id": "lab10",
+        "planned_units": 57,
+        "recorded_at": "2026-10-15T09:22:35.128664+00:00",
+        "repair_kind": "technical_evidence_consumer_replay",
+        "replaces_failed_run": "2026-10-15_dsainet_ord_v0_1_stageA_repair1-full-w1",
+        "round_id": "dsa-ord-v0.1-stageA-repair2",
+        "run_prefix": "2026-10-15_dsainet_ord_v0_1_stageA_repair2",
+        "technical_source_run": "2026-10-15_dsainet_ord_v0_1_stageA-full-w1",
+        "transaction_operations": [
+          {
+            "operation": "upload",
+            "recorded_at": "2026-10-15T09:23:00.072775+00:00",
+            "result": {
+              "action": "UPLOADED",
+              "monitor_powershell": "[REDACTED_MACHINE]",
+              "run_id": "2026-10-15_dsainet_ord_v0_1_stageA_repair2-full-w1"
+            }
+          },
+          {
+            "operation": "launch",
+            "recorded_at": "2026-10-15T09:23:02.567881+00:00",
+            "result": {
+              "action": "SUBMISSION_SENT_NOT_VERIFIED",
+              "monitor_powershell": "[REDACTED_MACHINE]",
+              "run_id": "2026-10-15_dsainet_ord_v0_1_stageA_repair2-full-w1"
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-10-15T09:23:36.241500+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "screen",
+              "run_id": "2026-10-15_dsainet_ord_v0_1_stageA_repair2-full-w1",
+              "status": "RUNNING",
+              "timing": {
+                "contract_sha256": "a4499422c3a0809b17d780e316632cdb8942b741daf51c45e5bce92825e947f7",
+                "execution_seconds": 30.41254734992981,
+                "queue_seconds": 0.0,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-10-15_dsainet_ord_v0_1_stageA_repair2-full-w1",
+                "transaction_id": "2026-10-15_dsainet_ord_v0_1_stageA_repair2-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 30.41254734992981
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-10-15T09:25:33.728865+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "screen",
+              "run_id": "2026-10-15_dsainet_ord_v0_1_stageA_repair2-full-w1",
+              "status": "RUNNING",
+              "timing": {
+                "contract_sha256": "a4499422c3a0809b17d780e316632cdb8942b741daf51c45e5bce92825e947f7",
+                "execution_seconds": 147.91074633598328,
+                "queue_seconds": 0.0,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-10-15_dsainet_ord_v0_1_stageA_repair2-full-w1",
+                "transaction_id": "2026-10-15_dsainet_ord_v0_1_stageA_repair2-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 147.91074633598328
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-10-15T13:28:02.134970+00:00",
+            "result": {
+              "action": "WAIT_FOR_RESOURCES",
+              "node_id": "screen",
+              "run_id": "2026-10-15_dsainet_ord_v0_1_stageA_repair2-full-w1",
+              "status": "RUNNING",
+              "timing": {
+                "contract_sha256": "a4499422c3a0809b17d780e316632cdb8942b741daf51c45e5bce92825e947f7",
+                "execution_seconds": 13981.431732416153,
+                "queue_seconds": 712.4521403312683,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-10-15_dsainet_ord_v0_1_stageA_repair2-full-w1",
+                "transaction_id": "2026-10-15_dsainet_ord_v0_1_stageA_repair2-tx",
+                "waiting_for_resources": true,
+                "wall_seconds": 14693.883872747421
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-10-15T15:26:04.589878+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "screen",
+              "run_id": "2026-10-15_dsainet_ord_v0_1_stageA_repair2-full-w1",
+              "status": "RUNNING",
+              "timing": {
+                "contract_sha256": "a4499422c3a0809b17d780e316632cdb8942b741daf51c45e5bce92825e947f7",
+                "execution_seconds": 18503.435101270676,
+                "queue_seconds": 3272.3565516471863,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-10-15_dsainet_ord_v0_1_stageA_repair2-full-w1",
+                "transaction_id": "2026-10-15_dsainet_ord_v0_1_stageA_repair2-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 21775.791652917862
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-10-16T01:09:14.850964+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "screen",
+              "run_id": "2026-10-15_dsainet_ord_v0_1_stageA_repair2-full-w1",
+              "status": "FAILED",
+              "timing": {
+                "contract_sha256": "a4499422c3a0809b17d780e316632cdb8942b741daf51c45e5bce92825e947f7",
+                "execution_seconds": 32998.367760419846,
+                "queue_seconds": 5626.83117890358,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-10-15_dsainet_ord_v0_1_stageA_repair2-full-w1",
+                "transaction_id": "2026-10-15_dsainet_ord_v0_1_stageA_repair2-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 38625.198939323425
+              }
+            }
+          }
+        ]
+      },
+      "failed_run_id": "2026-10-15_dsainet_ord_v0_1_stageA_repair2-full-w1",
+      "ineligible_failed_fit_ids": [
+        "P0_s0_t1",
+        "P0_s1_t2",
+        "S0_s1_t3",
+        "S0_s1_t8"
+      ],
+      "recorded_at": "2026-10-16T01:41:04.738740+00:00",
+      "repaired_by_run_prefix": "2026-10-16_dsainet_ord_v0_1_stageA_repair3",
+      "round_id": "dsa-ord-v0.1-stageA-repair2",
+      "scientific_partial_artifacts_eligible": true,
+      "source_contract_sha256": "a4499422c3a0809b17d780e316632cdb8942b741daf51c45e5bce92825e947f7",
+      "source_inventory_ref": {
+        "path": "ai4s/programs/dsainet/research/dsa-ord-v0.1/repair3/SOURCE_INVENTORY.json",
+        "sha256": "7cd86b941d25a3dc17fc1acc3e9714dc2fb1946d4d940c70f76da63cc206bc2f"
+      },
+      "technical_artifacts_replay_eligible": true
+    },
+    {
+      "attempt_class": "subset_family_cap_preworker_failure",
+      "authorization_ref": {
+        "path": "ai4s/programs/dsainet/research/dsa-ord-v0.1/repair3/AUTHORIZATION4.json",
+        "sha256": "d133b86428e359e9f2414fc4f6c94fe661ae8d642a845048eaf404c70d18f8e5"
+      },
+      "campaign_id": "dsainet-ord-v0.1-stageA-20261015",
+      "eligible_fit_ids": [
+        "B0_s0_t0",
+        "B0_s0_t1",
+        "B0_s0_t2",
+        "B0_s0_t3",
+        "B0_s0_t4",
+        "B0_s0_t5",
+        "B0_s0_t6",
+        "B0_s0_t7",
+        "B0_s0_t8",
+        "B0_s1_t0",
+        "B0_s1_t1",
+        "B0_s1_t2",
+        "B0_s1_t3",
+        "B0_s1_t4",
+        "B0_s1_t5",
+        "B0_s1_t6",
+        "B0_s1_t7",
+        "B0_s1_t8",
+        "P0_s0_t0",
+        "P0_s0_t2",
+        "P0_s0_t3",
+        "P0_s0_t4",
+        "P0_s0_t5",
+        "P0_s0_t6",
+        "P0_s0_t7",
+        "P0_s0_t8",
+        "P0_s1_t0",
+        "P0_s1_t1",
+        "P0_s1_t3",
+        "P0_s1_t4",
+        "P0_s1_t5",
+        "P0_s1_t6",
+        "P0_s1_t7",
+        "P0_s1_t8",
+        "S0_s0_t0",
+        "S0_s0_t1",
+        "S0_s0_t2",
+        "S0_s0_t3",
+        "S0_s0_t4",
+        "S0_s0_t5",
+        "S0_s0_t6",
+        "S0_s0_t7",
+        "S0_s0_t8",
+        "S0_s1_t0",
+        "S0_s1_t1",
+        "S0_s1_t2",
+        "S0_s1_t4",
+        "S0_s1_t5",
+        "S0_s1_t6",
+        "S0_s1_t7"
+      ],
+      "failed_run": {
+        "bundle_id": "2026-10-16_dsainet_ord_v0_1_stageA_repair3-bundle",
+        "dispatch_status": "REMOTE_ACCEPTED",
+        "estimated_training_hours": 15.5,
+        "execution_mode": "user_managed",
+        "executor_id": "lab10",
+        "formal_fits_to_run": 4,
+        "planned_units": 57,
+        "recorded_at": "2026-10-16T01:41:04.738740+00:00",
+        "repair_kind": "completed_fit_recovery",
+        "replaces_failed_run": "2026-10-15_dsainet_ord_v0_1_stageA_repair2-full-w1",
+        "reused_formal_fits": 50,
+        "round_id": "dsa-ord-v0.1-stageA-repair3",
+        "run_prefix": "2026-10-16_dsainet_ord_v0_1_stageA_repair3",
+        "transaction_operations": [
+          {
+            "operation": "upload",
+            "recorded_at": "2026-10-16T01:41:50.286478+00:00",
+            "result": {
+              "action": "UPLOADED",
+              "monitor_powershell": "[REDACTED_MACHINE]",
+              "run_id": "2026-10-16_dsainet_ord_v0_1_stageA_repair3-full-w1"
+            }
+          },
+          {
+            "operation": "launch",
+            "recorded_at": "2026-10-16T01:41:57.006375+00:00",
+            "result": {
+              "action": "SUBMISSION_SENT_NOT_VERIFIED",
+              "monitor_powershell": "[REDACTED_MACHINE]",
+              "run_id": "2026-10-16_dsainet_ord_v0_1_stageA_repair3-full-w1"
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-10-16T01:42:22.147663+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "screen",
+              "run_id": "2026-10-16_dsainet_ord_v0_1_stageA_repair3-full-w1",
+              "status": "RUNNING",
+              "timing": {
+                "contract_sha256": "684777dccc61f2eee41964fc81b1842ef0faef29c3b1cef7dc240ea39658c534",
+                "execution_seconds": 15.906128883361816,
+                "queue_seconds": 0.0,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-10-16_dsainet_ord_v0_1_stageA_repair3-full-w1",
+                "transaction_id": "2026-10-16_dsainet_ord_v0_1_stageA_repair3-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 15.906128883361816
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-10-16T01:43:27.713141+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "screen",
+              "run_id": "2026-10-16_dsainet_ord_v0_1_stageA_repair3-full-w1",
+              "status": "FAILED",
+              "timing": {
+                "contract_sha256": "684777dccc61f2eee41964fc81b1842ef0faef29c3b1cef7dc240ea39658c534",
+                "execution_seconds": 47.25245499610901,
+                "queue_seconds": 25.0,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-10-16_dsainet_ord_v0_1_stageA_repair3-full-w1",
+                "transaction_id": "2026-10-16_dsainet_ord_v0_1_stageA_repair3-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 72.25245499610901
+              }
+            }
+          }
+        ]
+      },
+      "failed_run_id": "2026-10-16_dsainet_ord_v0_1_stageA_repair3-full-w1",
+      "ineligible_failed_fit_ids": [
+        "P0_s0_t1",
+        "P0_s1_t2",
+        "S0_s1_t3",
+        "S0_s1_t8"
+      ],
+      "new_scientific_fits": 0,
+      "original_training_source_run": "2026-10-15_dsainet_ord_v0_1_stageA_repair2-full-w1",
+      "predecessor_zero_task_ref": {
+        "path": "ai4s/programs/dsainet/research/dsa-ord-v0.1/repair3/PREDECESSOR4_ZERO_TASK_PROOF.json",
+        "sha256": "80ef10fb8bb5f83bbb0d19525eaf0509542f145172d668f0e07820f0630df542"
+      },
+      "recorded_at": "2026-10-16T17:06:05.208371+00:00",
+      "repaired_by_run_prefix": "2026-10-16_dsainet_ord_v0_1_stageA_repair4",
+      "round_id": "dsa-ord-v0.1-stageA-repair3",
+      "scientific_partial_artifacts_eligible": true,
+      "source_contract_sha256": "684777dccc61f2eee41964fc81b1842ef0faef29c3b1cef7dc240ea39658c534",
+      "source_inventory_ref": {
+        "path": "ai4s/programs/dsainet/research/dsa-ord-v0.1/repair3/SOURCE_INVENTORY.json",
+        "sha256": "7cd86b941d25a3dc17fc1acc3e9714dc2fb1946d4d940c70f76da63cc206bc2f"
+      },
+      "technical_artifacts_replay_eligible": true
+    },
+    {
+      "attempt_class": "single_audit_cudnn_runtime_failure",
+      "campaign_id": "dsainet-ord-v0.1-stageA-20261015",
+      "eligible_audit_ids": [
+        "B0_s0_t0",
+        "B0_s0_t1",
+        "B0_s0_t2",
+        "B0_s0_t3",
+        "B0_s0_t4",
+        "B0_s0_t5",
+        "B0_s0_t6",
+        "B0_s0_t7",
+        "B0_s0_t8",
+        "B0_s1_t0",
+        "B0_s1_t1",
+        "B0_s1_t2",
+        "B0_s1_t3",
+        "B0_s1_t4",
+        "B0_s1_t5",
+        "B0_s1_t7",
+        "B0_s1_t8",
+        "P0_s0_t0",
+        "P0_s0_t1",
+        "P0_s0_t2",
+        "P0_s0_t3",
+        "P0_s0_t4",
+        "P0_s0_t5",
+        "P0_s0_t6",
+        "P0_s0_t7",
+        "P0_s0_t8",
+        "P0_s1_t0",
+        "P0_s1_t1",
+        "P0_s1_t2",
+        "P0_s1_t3",
+        "P0_s1_t4",
+        "P0_s1_t5",
+        "P0_s1_t6",
+        "P0_s1_t7",
+        "P0_s1_t8",
+        "S0_s0_t0",
+        "S0_s0_t1",
+        "S0_s0_t2",
+        "S0_s0_t3",
+        "S0_s0_t4",
+        "S0_s0_t5",
+        "S0_s0_t6",
+        "S0_s0_t7",
+        "S0_s0_t8",
+        "S0_s1_t0",
+        "S0_s1_t1",
+        "S0_s1_t2",
+        "S0_s1_t3",
+        "S0_s1_t4",
+        "S0_s1_t5",
+        "S0_s1_t6",
+        "S0_s1_t7",
+        "S0_s1_t8"
+      ],
+      "eligible_fit_ids": [
+        "B0_s0_t0",
+        "B0_s0_t1",
+        "B0_s0_t2",
+        "B0_s0_t3",
+        "B0_s0_t4",
+        "B0_s0_t5",
+        "B0_s0_t6",
+        "B0_s0_t7",
+        "B0_s0_t8",
+        "B0_s1_t0",
+        "B0_s1_t1",
+        "B0_s1_t2",
+        "B0_s1_t3",
+        "B0_s1_t4",
+        "B0_s1_t5",
+        "B0_s1_t6",
+        "B0_s1_t7",
+        "B0_s1_t8",
+        "P0_s0_t0",
+        "P0_s0_t1",
+        "P0_s0_t2",
+        "P0_s0_t3",
+        "P0_s0_t4",
+        "P0_s0_t5",
+        "P0_s0_t6",
+        "P0_s0_t7",
+        "P0_s0_t8",
+        "P0_s1_t0",
+        "P0_s1_t1",
+        "P0_s1_t2",
+        "P0_s1_t3",
+        "P0_s1_t4",
+        "P0_s1_t5",
+        "P0_s1_t6",
+        "P0_s1_t7",
+        "P0_s1_t8",
+        "S0_s0_t0",
+        "S0_s0_t1",
+        "S0_s0_t2",
+        "S0_s0_t3",
+        "S0_s0_t4",
+        "S0_s0_t5",
+        "S0_s0_t6",
+        "S0_s0_t7",
+        "S0_s0_t8",
+        "S0_s1_t0",
+        "S0_s1_t1",
+        "S0_s1_t2",
+        "S0_s1_t3",
+        "S0_s1_t4",
+        "S0_s1_t5",
+        "S0_s1_t6",
+        "S0_s1_t7",
+        "S0_s1_t8"
+      ],
+      "failed_audit_ids": [
+        "B0_s1_t6"
+      ],
+      "failed_run": {
+        "bundle_id": "2026-10-16_dsainet_ord_v0_1_stageA_repair4-bundle",
+        "dispatch_status": "REMOTE_ACCEPTED",
+        "estimated_training_hours": 15.5,
+        "execution_mode": "user_managed",
+        "executor_id": "lab10",
+        "formal_fits_to_run": 4,
+        "planned_units": 57,
+        "recorded_at": "2026-10-16T17:06:05.208371+00:00",
+        "repair_kind": "completed_fit_recovery",
+        "replaces_failed_run": "2026-10-16_dsainet_ord_v0_1_stageA_repair3-full-w1",
+        "reused_formal_fits": 50,
+        "round_id": "dsa-ord-v0.1-stageA-repair4",
+        "run_prefix": "2026-10-16_dsainet_ord_v0_1_stageA_repair4",
+        "transaction_operations": [
+          {
+            "operation": "upload",
+            "recorded_at": "2026-10-16T17:10:34.972113+00:00",
+            "result": {
+              "action": "UPLOADED",
+              "monitor_powershell": "[REDACTED_MACHINE]",
+              "run_id": "2026-10-16_dsainet_ord_v0_1_stageA_repair4-full-w1"
+            }
+          },
+          {
+            "operation": "launch",
+            "recorded_at": "2026-10-16T17:10:48.178800+00:00",
+            "result": {
+              "action": "SUBMISSION_SENT_NOT_VERIFIED",
+              "monitor_powershell": "[REDACTED_MACHINE]",
+              "run_id": "2026-10-16_dsainet_ord_v0_1_stageA_repair4-full-w1"
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-10-16T17:11:27.785399+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "screen",
+              "run_id": "2026-10-16_dsainet_ord_v0_1_stageA_repair4-full-w1",
+              "status": "RUNNING",
+              "timing": {
+                "contract_sha256": "2e8545f8a053fe7c819d407f593b001847cf617d0c751edb1c1468b0ff879fa6",
+                "execution_seconds": 27.413994073867798,
+                "queue_seconds": 0.0,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-10-16_dsainet_ord_v0_1_stageA_repair4-full-w1",
+                "transaction_id": "2026-10-16_dsainet_ord_v0_1_stageA_repair4-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 27.413994073867798
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-10-16T17:12:50.723514+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "screen",
+              "run_id": "2026-10-16_dsainet_ord_v0_1_stageA_repair4-full-w1",
+              "status": "RUNNING",
+              "timing": {
+                "contract_sha256": "2e8545f8a053fe7c819d407f593b001847cf617d0c751edb1c1468b0ff879fa6",
+                "execution_seconds": 80.5348973274231,
+                "queue_seconds": 30.0,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-10-16_dsainet_ord_v0_1_stageA_repair4-full-w1",
+                "transaction_id": "2026-10-16_dsainet_ord_v0_1_stageA_repair4-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 110.5348973274231
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-10-17T02:13:01.949038+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "screen",
+              "run_id": "2026-10-16_dsainet_ord_v0_1_stageA_repair4-full-w1",
+              "status": "FAILED",
+              "timing": {
+                "contract_sha256": "2e8545f8a053fe7c819d407f593b001847cf617d0c751edb1c1468b0ff879fa6",
+                "execution_seconds": 12751.280703783035,
+                "queue_seconds": 2183.1906900405884,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-10-16_dsainet_ord_v0_1_stageA_repair4-full-w1",
+                "transaction_id": "2026-10-16_dsainet_ord_v0_1_stageA_repair4-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 14934.471393823624
+              }
+            }
+          }
+        ]
+      },
+      "failed_run_id": "2026-10-16_dsainet_ord_v0_1_stageA_repair4-full-w1",
+      "recorded_at": "2026-10-17T04:34:27.217955+00:00",
+      "repaired_by_run_prefix": "2026-10-17_dsainet_ord_v0_1_stageA_repair5",
+      "round_id": "dsa-ord-v0.1-stageA-repair4",
+      "source_contract_sha256": "2e8545f8a053fe7c819d407f593b001847cf617d0c751edb1c1468b0ff879fa6",
+      "source_inventory_ref": {
+        "path": "ai4s/programs/dsainet/research/dsa-ord-v0.1/repair5/SOURCE_INVENTORY.json",
+        "sha256": "1b0ccb61c74f3e8e1d3a57116ba271a83990b49c57ad9dea59aeffbc6aa8cada"
+      }
+    },
+    {
+      "attempt_class": "audit_dispatch_budget_double_counted_reused_audits",
+      "campaign_id": "dsainet-ord-v0.1-stageA-20261015",
+      "eligible_audit_ids": [
+        "B0_s0_t0",
+        "B0_s0_t1",
+        "B0_s0_t2",
+        "B0_s0_t3",
+        "B0_s0_t4",
+        "B0_s0_t5",
+        "B0_s0_t6",
+        "B0_s0_t7",
+        "B0_s0_t8",
+        "B0_s1_t0",
+        "B0_s1_t1",
+        "B0_s1_t2",
+        "B0_s1_t3",
+        "B0_s1_t4",
+        "B0_s1_t5",
+        "B0_s1_t7",
+        "B0_s1_t8",
+        "P0_s0_t0",
+        "P0_s0_t1",
+        "P0_s0_t2",
+        "P0_s0_t3",
+        "P0_s0_t4",
+        "P0_s0_t5",
+        "P0_s0_t6",
+        "P0_s0_t7",
+        "P0_s0_t8",
+        "P0_s1_t0",
+        "P0_s1_t1",
+        "P0_s1_t2",
+        "P0_s1_t3",
+        "P0_s1_t4",
+        "P0_s1_t5",
+        "P0_s1_t6",
+        "P0_s1_t7",
+        "P0_s1_t8",
+        "S0_s0_t0",
+        "S0_s0_t1",
+        "S0_s0_t2",
+        "S0_s0_t3",
+        "S0_s0_t4",
+        "S0_s0_t5",
+        "S0_s0_t6",
+        "S0_s0_t7",
+        "S0_s0_t8",
+        "S0_s1_t0",
+        "S0_s1_t1",
+        "S0_s1_t2",
+        "S0_s1_t3",
+        "S0_s1_t4",
+        "S0_s1_t5",
+        "S0_s1_t6",
+        "S0_s1_t7",
+        "S0_s1_t8"
+      ],
+      "eligible_fit_ids": [
+        "B0_s0_t0",
+        "B0_s0_t1",
+        "B0_s0_t2",
+        "B0_s0_t3",
+        "B0_s0_t4",
+        "B0_s0_t5",
+        "B0_s0_t6",
+        "B0_s0_t7",
+        "B0_s0_t8",
+        "B0_s1_t0",
+        "B0_s1_t1",
+        "B0_s1_t2",
+        "B0_s1_t3",
+        "B0_s1_t4",
+        "B0_s1_t5",
+        "B0_s1_t6",
+        "B0_s1_t7",
+        "B0_s1_t8",
+        "P0_s0_t0",
+        "P0_s0_t1",
+        "P0_s0_t2",
+        "P0_s0_t3",
+        "P0_s0_t4",
+        "P0_s0_t5",
+        "P0_s0_t6",
+        "P0_s0_t7",
+        "P0_s0_t8",
+        "P0_s1_t0",
+        "P0_s1_t1",
+        "P0_s1_t2",
+        "P0_s1_t3",
+        "P0_s1_t4",
+        "P0_s1_t5",
+        "P0_s1_t6",
+        "P0_s1_t7",
+        "P0_s1_t8",
+        "S0_s0_t0",
+        "S0_s0_t1",
+        "S0_s0_t2",
+        "S0_s0_t3",
+        "S0_s0_t4",
+        "S0_s0_t5",
+        "S0_s0_t6",
+        "S0_s0_t7",
+        "S0_s0_t8",
+        "S0_s1_t0",
+        "S0_s1_t1",
+        "S0_s1_t2",
+        "S0_s1_t3",
+        "S0_s1_t4",
+        "S0_s1_t5",
+        "S0_s1_t6",
+        "S0_s1_t7",
+        "S0_s1_t8"
+      ],
+      "failed_audit_ids": [
+        "B0_s1_t6"
+      ],
+      "failed_run": {
+        "bundle_id": "2026-10-17_dsainet_ord_v0_1_stageA_repair5-bundle",
+        "dispatch_status": "REMOTE_ACCEPTED",
+        "estimated_training_hours": 1.0,
+        "execution_mode": "user_managed",
+        "executor_id": "lab10",
+        "formal_audits_to_run": 1,
+        "formal_fits_to_run": 0,
+        "planned_units": 57,
+        "recorded_at": "2026-10-17T04:34:27.217955+00:00",
+        "repair_kind": "completed_audit_recovery",
+        "replaces_failed_run": "2026-10-16_dsainet_ord_v0_1_stageA_repair4-full-w1",
+        "reused_formal_audits": 53,
+        "reused_formal_fits": 54,
+        "round_id": "dsa-ord-v0.1-stageA-repair5",
+        "run_prefix": "2026-10-17_dsainet_ord_v0_1_stageA_repair5",
+        "transaction_operations": [
+          {
+            "operation": "upload",
+            "recorded_at": "2026-10-17T04:44:17.751621+00:00",
+            "result": {
+              "action": "UPLOADED",
+              "monitor_powershell": "[REDACTED_MACHINE]",
+              "remote_verified_files": 2185,
+              "run_id": "2026-10-17_dsainet_ord_v0_1_stageA_repair5-full-w1",
+              "transport": "sha256_verified_archive_exclusive_destination"
+            }
+          },
+          {
+            "operation": "launch",
+            "recorded_at": "2026-10-17T04:44:43.449282+00:00",
+            "result": {
+              "action": "SUBMISSION_SENT_NOT_VERIFIED",
+              "monitor_powershell": "[REDACTED_MACHINE]",
+              "run_id": "2026-10-17_dsainet_ord_v0_1_stageA_repair5-full-w1"
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-10-17T04:45:28.108690+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "smoke",
+              "run_id": "2026-10-17_dsainet_ord_v0_1_stageA_repair5-full-w1",
+              "status": "RUNNING",
+              "timing": {
+                "contract_sha256": "62a2cfa0bb09c71f7d1c89ced501f795c327230fa5e406b5acacb3355d3d7f5b",
+                "execution_seconds": 27.808178424835205,
+                "queue_seconds": 0.0,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-10-17_dsainet_ord_v0_1_stageA_repair5-full-w1",
+                "transaction_id": "2026-10-17_dsainet_ord_v0_1_stageA_repair5-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 27.808178424835205
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-10-17T04:51:36.965520+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "screen",
+              "run_id": "2026-10-17_dsainet_ord_v0_1_stageA_repair5-full-w1",
+              "status": "RUNNING",
+              "timing": {
+                "contract_sha256": "62a2cfa0bb09c71f7d1c89ced501f795c327230fa5e406b5acacb3355d3d7f5b",
+                "execution_seconds": 134.34614324569702,
+                "queue_seconds": 260.0,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-10-17_dsainet_ord_v0_1_stageA_repair5-full-w1",
+                "transaction_id": "2026-10-17_dsainet_ord_v0_1_stageA_repair5-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 394.346143245697
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-10-17T06:39:28.760151+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "screen",
+              "run_id": "2026-10-17_dsainet_ord_v0_1_stageA_repair5-full-w1",
+              "status": "FAILED",
+              "timing": {
+                "contract_sha256": "62a2cfa0bb09c71f7d1c89ced501f795c327230fa5e406b5acacb3355d3d7f5b",
+                "execution_seconds": 330.6122536659241,
+                "queue_seconds": 725.0,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-10-17_dsainet_ord_v0_1_stageA_repair5-full-w1",
+                "transaction_id": "2026-10-17_dsainet_ord_v0_1_stageA_repair5-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 1055.612253665924
+              }
+            }
+          }
+        ]
+      },
+      "failed_run_id": "2026-10-17_dsainet_ord_v0_1_stageA_repair5-full-w1",
+      "recorded_at": "2026-10-17T11:30:12.478148+00:00",
+      "repaired_by_run_prefix": "2026-10-17_dsainet_ord_v0_1_stageA_repair6",
+      "round_id": "dsa-ord-v0.1-stageA-repair5",
+      "source_contract_sha256": "62a2cfa0bb09c71f7d1c89ced501f795c327230fa5e406b5acacb3355d3d7f5b",
+      "source_inventory_ref": {
+        "path": "ai4s/programs/dsainet/research/dsa-ord-v0.1/repair5/SOURCE_INVENTORY.json",
+        "sha256": "1b0ccb61c74f3e8e1d3a57116ba271a83990b49c57ad9dea59aeffbc6aa8cada"
+      }
+    },
+    {
+      "attempt_class": "user_authorized_packaging_dependency_repair_zero_training",
+      "failed_run": {
+        "bundle_id": "2026-10-19_dsainet_dsa_nrc_v0_1_NRC1-bundle-r3",
+        "contract": "ai4s/programs/dsainet/research/dsa-nrc-v0.1-NRC1.yaml",
+        "contract_sha256": "6cef465a2e649cbdc9eb266cf24cb24d68d263adeb145f1b32a281dc4e679628",
+        "dispatch_status": "REMOTE_ACCEPTED",
+        "estimated_training_hours": 19.0,
+        "execution_mode": "user_managed",
+        "executor_id": "lab10",
+        "planned_units": 251,
+        "recorded_at": "2026-10-19T09:55:13.128798+00:00",
+        "round_id": "dsa-nrc-v0.1-NRC1",
+        "run_prefix": "2026-10-19_dsainet_dsa_nrc_v0_1_NRC1",
+        "transaction_operations": [
+          {
+            "operation": "upload",
+            "recorded_at": "2026-10-19T09:56:09.111369+00:00",
+            "result": {
+              "action": "UPLOADED",
+              "monitor_powershell": "[REDACTED_MACHINE]",
+              "run_id": "2026-10-19_dsainet_dsa_nrc_v0_1_NRC1-full-w1"
+            }
+          },
+          {
+            "operation": "launch",
+            "recorded_at": "2026-10-19T09:56:12.717302+00:00",
+            "result": {
+              "action": "SUBMISSION_SENT_NOT_VERIFIED",
+              "monitor_powershell": "[REDACTED_MACHINE]",
+              "run_id": "2026-10-19_dsainet_dsa_nrc_v0_1_NRC1-full-w1"
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-10-19T09:56:30.456118+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "tech",
+              "run_id": "2026-10-19_dsainet_dsa_nrc_v0_1_NRC1-full-w1",
+              "status": "RUNNING",
+              "timing": {
+                "contract_sha256": "6cef465a2e649cbdc9eb266cf24cb24d68d263adeb145f1b32a281dc4e679628",
+                "execution_seconds": 12.07155466079712,
+                "queue_seconds": 0.0,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-10-19_dsainet_dsa_nrc_v0_1_NRC1-full-w1",
+                "transaction_id": "2026-10-19_dsainet_dsa_nrc_v0_1_NRC1-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 12.07155466079712
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-10-19T10:02:27.061283+00:00",
+            "result": {
+              "action": "WAIT_FOR_RESOURCES",
+              "node_id": "tech",
+              "run_id": "2026-10-19_dsainet_dsa_nrc_v0_1_NRC1-full-w1",
+              "status": "RUNNING",
+              "timing": {
+                "contract_sha256": "6cef465a2e649cbdc9eb266cf24cb24d68d263adeb145f1b32a281dc4e679628",
+                "execution_seconds": 215.48438143730164,
+                "queue_seconds": 153.20870900154114,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-10-19_dsainet_dsa_nrc_v0_1_NRC1-full-w1",
+                "transaction_id": "2026-10-19_dsainet_dsa_nrc_v0_1_NRC1-tx",
+                "waiting_for_resources": true,
+                "wall_seconds": 368.6930904388428
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-10-19T15:21:54.191886+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "tech",
+              "run_id": "2026-10-19_dsainet_dsa_nrc_v0_1_NRC1-full-w1",
+              "status": "FAILED",
+              "timing": {
+                "contract_sha256": "6cef465a2e649cbdc9eb266cf24cb24d68d263adeb145f1b32a281dc4e679628",
+                "execution_seconds": 622.2952656745911,
+                "queue_seconds": 398.91890811920166,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-10-19_dsainet_dsa_nrc_v0_1_NRC1-full-w1",
+                "transaction_id": "2026-10-19_dsainet_dsa_nrc_v0_1_NRC1-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 1021.2141737937927
+              }
+            }
+          }
+        ]
+      },
+      "failed_run_id": "2026-10-19_dsainet_dsa_nrc_v0_1_NRC1-full-w1",
+      "partial_artifacts_eligible": false,
+      "recorded_at": "2026-10-19T15:34:30.284521+00:00",
+      "repair_authorization": "ai4s/programs/dsainet/research/dsa-nrc-v0.1/execution/repair1/AUTHORIZATION.md",
+      "scientific_effect_evaluated": false,
+      "source_forensics": "ai4s/programs/dsainet/research/dsa-nrc-v0.1/execution/repair1/SOURCE_FORENSICS.json",
+      "source_forensics_sha256": "ee29b647d2a91c3907513355beeef7a63bd64bd9544c3ceeef78d287f4600605"
+    },
+    {
+      "attempt_class": "user_authorized_worker_device_validation_repair_zero_training",
+      "failed_run": {
+        "bundle_id": "2026-10-19_dsainet_dsa_nrc_v0_1_NRC1repair1-bundle",
+        "contract": "ai4s/programs/dsainet/research/dsa-nrc-v0.1-NRC1-repair1.yaml",
+        "contract_sha256": "ef6dd910b4556a97574e613db375d7ce319b7a0164d8755e3940455c2d3325aa",
+        "dispatch_status": "REMOTE_ACCEPTED",
+        "estimated_training_hours": 19.0,
+        "execution_mode": "user_managed",
+        "executor_id": "lab10",
+        "planned_units": 251,
+        "recorded_at": "2026-10-19T15:34:30.287560+00:00",
+        "retry_of": "2026-10-19_dsainet_dsa_nrc_v0_1_NRC1-full-w1",
+        "round_id": "dsa-nrc-v0.1-NRC1",
+        "run_prefix": "2026-10-19_dsainet_dsa_nrc_v0_1_NRC1repair1",
+        "transaction_operations": [
+          {
+            "operation": "upload",
+            "recorded_at": "2026-10-19T15:35:19.832692+00:00",
+            "result": {
+              "action": "UPLOADED",
+              "monitor_powershell": "[REDACTED_MACHINE]",
+              "run_id": "2026-10-19_dsainet_dsa_nrc_v0_1_NRC1repair1-full-w1"
+            }
+          },
+          {
+            "operation": "launch",
+            "recorded_at": "2026-10-19T15:35:23.741816+00:00",
+            "result": {
+              "action": "SUBMISSION_SENT_NOT_VERIFIED",
+              "monitor_powershell": "[REDACTED_MACHINE]",
+              "run_id": "2026-10-19_dsainet_dsa_nrc_v0_1_NRC1repair1-full-w1"
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-10-19T15:35:40.144256+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "tech",
+              "run_id": "2026-10-19_dsainet_dsa_nrc_v0_1_NRC1repair1-full-w1",
+              "status": "RUNNING",
+              "timing": {
+                "contract_sha256": "ef6dd910b4556a97574e613db375d7ce319b7a0164d8755e3940455c2d3325aa",
+                "execution_seconds": 12.234907865524292,
+                "queue_seconds": 0.0,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-10-19_dsainet_dsa_nrc_v0_1_NRC1repair1-full-w1",
+                "transaction_id": "2026-10-19_dsainet_dsa_nrc_v0_1_NRC1repair1-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 12.234907865524292
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-10-19T15:37:27.144914+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "tech",
+              "run_id": "2026-10-19_dsainet_dsa_nrc_v0_1_NRC1repair1-full-w1",
+              "status": "RUNNING",
+              "timing": {
+                "contract_sha256": "ef6dd910b4556a97574e613db375d7ce319b7a0164d8755e3940455c2d3325aa",
+                "execution_seconds": 119.24664044380188,
+                "queue_seconds": 0.0,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-10-19_dsainet_dsa_nrc_v0_1_NRC1repair1-full-w1",
+                "transaction_id": "2026-10-19_dsainet_dsa_nrc_v0_1_NRC1repair1-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 119.24664044380188
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-10-19T15:38:52.333273+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "tech",
+              "run_id": "2026-10-19_dsainet_dsa_nrc_v0_1_NRC1repair1-full-w1",
+              "status": "FAILED",
+              "timing": {
+                "contract_sha256": "ef6dd910b4556a97574e613db375d7ce319b7a0164d8755e3940455c2d3325aa",
+                "execution_seconds": 161.70412230491638,
+                "queue_seconds": 0.0,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-10-19_dsainet_dsa_nrc_v0_1_NRC1repair1-full-w1",
+                "transaction_id": "2026-10-19_dsainet_dsa_nrc_v0_1_NRC1repair1-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 161.70412230491638
+              }
+            }
+          }
+        ]
+      },
+      "failed_run_id": "2026-10-19_dsainet_dsa_nrc_v0_1_NRC1repair1-full-w1",
+      "partial_artifacts_eligible": false,
+      "recorded_at": "2026-10-19T15:40:22.426329+00:00",
+      "repair_authorization": "ai4s/programs/dsainet/research/dsa-nrc-v0.1/execution/repair2/AUTHORIZATION.md",
+      "scientific_effect_evaluated": false,
+      "source_forensics": "ai4s/programs/dsainet/research/dsa-nrc-v0.1/execution/repair2/SOURCE_FORENSICS.json",
+      "source_forensics_sha256": "bfd244e96e7b94b56a95b51503dc6086797f59cabfc5f3099792d8fc111682f6"
+    },
+    {
+      "attempt_class": "user_authorized_worker_timeout_accounting_repair_zero_formal_training",
+      "failed_run": {
+        "bundle_id": "2026-10-19_dsainet_dsa_nrc_v0_1_NRC1repair2-bundle",
+        "contract": "ai4s/programs/dsainet/research/dsa-nrc-v0.1-NRC1-repair2.yaml",
+        "contract_sha256": "9ab1cda662c6d7461e50693d861a68f3815c4eaa414a399f094ecbf5d8baf373",
+        "dispatch_status": "REMOTE_ACCEPTED",
+        "estimated_training_hours": 19.0,
+        "execution_mode": "user_managed",
+        "executor_id": "lab10",
+        "planned_units": 251,
+        "recorded_at": "2026-10-19T15:40:22.427370+00:00",
+        "retry_of": "2026-10-19_dsainet_dsa_nrc_v0_1_NRC1repair1-full-w1",
+        "round_id": "dsa-nrc-v0.1-NRC1",
+        "run_prefix": "2026-10-19_dsainet_dsa_nrc_v0_1_NRC1repair2",
+        "transaction_operations": [
+          {
+            "operation": "upload",
+            "recorded_at": "2026-10-19T15:40:48.762617+00:00",
+            "result": {
+              "action": "UPLOADED",
+              "monitor_powershell": "[REDACTED_MACHINE]",
+              "run_id": "2026-10-19_dsainet_dsa_nrc_v0_1_NRC1repair2-full-w1"
+            }
+          },
+          {
+            "operation": "launch",
+            "recorded_at": "2026-10-19T15:40:53.561320+00:00",
+            "result": {
+              "action": "SUBMISSION_SENT_NOT_VERIFIED",
+              "monitor_powershell": "[REDACTED_MACHINE]",
+              "run_id": "2026-10-19_dsainet_dsa_nrc_v0_1_NRC1repair2-full-w1"
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-10-19T15:41:06.336052+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "tech",
+              "run_id": "2026-10-19_dsainet_dsa_nrc_v0_1_NRC1repair2-full-w1",
+              "status": "RUNNING",
+              "timing": {
+                "contract_sha256": "9ab1cda662c6d7461e50693d861a68f3815c4eaa414a399f094ecbf5d8baf373",
+                "execution_seconds": 8.62845778465271,
+                "queue_seconds": 0.0,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-10-19_dsainet_dsa_nrc_v0_1_NRC1repair2-full-w1",
+                "transaction_id": "2026-10-19_dsainet_dsa_nrc_v0_1_NRC1repair2-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 8.62845778465271
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-10-19T15:44:38.438672+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "screen",
+              "run_id": "2026-10-19_dsainet_dsa_nrc_v0_1_NRC1repair2-full-w1",
+              "status": "RUNNING",
+              "timing": {
+                "contract_sha256": "9ab1cda662c6d7461e50693d861a68f3815c4eaa414a399f094ecbf5d8baf373",
+                "execution_seconds": 220.72219824790955,
+                "queue_seconds": 0.0,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-10-19_dsainet_dsa_nrc_v0_1_NRC1repair2-full-w1",
+                "transaction_id": "2026-10-19_dsainet_dsa_nrc_v0_1_NRC1repair2-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 220.72219824790955
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-10-19T15:48:39.624035+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "screen",
+              "run_id": "2026-10-19_dsainet_dsa_nrc_v0_1_NRC1repair2-full-w1",
+              "status": "FAILED",
+              "timing": {
+                "contract_sha256": "9ab1cda662c6d7461e50693d861a68f3815c4eaa414a399f094ecbf5d8baf373",
+                "execution_seconds": 416.5798225402832,
+                "queue_seconds": 0.0,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-10-19_dsainet_dsa_nrc_v0_1_NRC1repair2-full-w1",
+                "transaction_id": "2026-10-19_dsainet_dsa_nrc_v0_1_NRC1repair2-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 416.5798225402832
+              }
+            }
+          }
+        ]
+      },
+      "failed_run_id": "2026-10-19_dsainet_dsa_nrc_v0_1_NRC1repair2-full-w1",
+      "partial_artifacts_eligible": false,
+      "recorded_at": "2026-10-19T15:52:05.591927+00:00",
+      "repair_authorization": "ai4s/programs/dsainet/research/dsa-nrc-v0.1/execution/repair3/AUTHORIZATION.md",
+      "scientific_effect_evaluated": false,
+      "source_forensics": "ai4s/programs/dsainet/research/dsa-nrc-v0.1/execution/repair3/SOURCE_FORENSICS.json",
+      "source_forensics_sha256": "96e4643d9da63102c72586d257e01a5e217504437ef87ea18571947e1e8ac507"
+    },
+    {
+      "attempt_class": "engineering_invalid_pre_science_readerfix1",
+      "campaign_id": "dsainet-ds07-r1",
+      "engineering_disposition": "INVALID_ENGINEERING_PRE_SCIENCE",
+      "failed_run": {
+        "bundle_id": "2026-11-02_dsainet_ds07_r1_science1",
+        "dispatch_status": "REMOTE_ACCEPTED",
+        "estimated_training_hours": 39.0,
+        "execution_mode": "user_managed",
+        "executor_id": "lab10",
+        "planned_units": 2,
+        "recorded_at": "2026-11-02T12:26:00.562320+00:00",
+        "round_id": "ds07-r1-science1",
+        "run_prefix": "2026-11-02_dsainet_ds07_r1_science1",
+        "transaction_operations": [
+          {
+            "operation": "upload",
+            "recorded_at": "2026-11-02T12:26:59.119881+00:00",
+            "result": {
+              "action": "UPLOADED",
+              "monitor_powershell": "[REDACTED_MACHINE]",
+              "run_id": "2026-11-02_dsainet_ds07_r1_science1-full-w1"
+            }
+          },
+          {
+            "operation": "launch",
+            "recorded_at": "2026-11-02T12:29:06.630293+00:00",
+            "result": {
+              "action": "SUBMISSION_SENT_NOT_VERIFIED",
+              "monitor_powershell": "[REDACTED_MACHINE]",
+              "run_id": "2026-11-02_dsainet_ds07_r1_science1-full-w1"
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-11-02T12:29:23.771743+00:00",
+            "result": {
+              "action": "WAIT_FOR_RESOURCES",
+              "node_id": "technical_reuse",
+              "run_id": "2026-11-02_dsainet_ds07_r1_science1-full-w1",
+              "status": "RUNNING",
+              "timing": {
+                "contract_sha256": "2bb53a03bdaadd9040b7159254b2ddba1a707b98f8222f7a5e715dbf3897cdd8",
+                "execution_seconds": 5.084010601043701,
+                "queue_seconds": 9.55618691444397,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-11-02_dsainet_ds07_r1_science1-full-w1",
+                "transaction_id": "dsainet-ds07-r1-science1",
+                "waiting_for_resources": true,
+                "wall_seconds": 14.640197515487671
+              }
+            }
+          }
+        ]
+      },
+      "failed_run_id": "2026-11-02_dsainet_ds07_r1_science1-full-w1",
+      "failure_proof_ref": "ai4s/programs/dsainet/research/ds07-r1/science_preparation/readerfix1/FAILURE_PROOF.json",
+      "failure_proof_sha256": "603b251d599280190614e3de9bff7abca1a292d3e7f7308c94e7f3a1edece5dc",
+      "partial_artifacts_eligible": false,
+      "recorded_at": "2026-11-02T13:45:25.816291+00:00",
+      "round_id": "ds07-r1-science1",
+      "scientific_decision": false
+    },
+    {
+      "attempt_class": "engineering_invalid_pre_science_telemetryfix1",
+      "campaign_id": "dsainet-ds07-r1",
+      "engineering_disposition": "INVALID_ENGINEERING_N_TELEMETRY",
+      "failed_run": {
+        "bundle_id": "2026-11-02_dsainet_ds07_r1_science1-readerfix1",
+        "dispatch_status": "REMOTE_ACCEPTED",
+        "estimated_training_hours": 39.0,
+        "execution_mode": "user_managed",
+        "executor_id": "lab10",
+        "planned_units": 2,
+        "recorded_at": "2026-11-02T13:45:45.558543+00:00",
+        "round_id": "ds07-r1-science1-readerfix1",
+        "run_prefix": "2026-11-02_dsainet_ds07_r1_science1-readerfix1",
+        "transaction_operations": [
+          {
+            "operation": "upload",
+            "recorded_at": "2026-11-02T13:47:08.648857+00:00",
+            "result": {
+              "action": "UPLOADED",
+              "monitor_powershell": "[REDACTED_MACHINE]",
+              "run_id": "2026-11-02_dsainet_ds07_r1_science1-readerfix1-full-w1"
+            }
+          },
+          {
+            "operation": "launch",
+            "recorded_at": "2026-11-02T13:48:29.044661+00:00",
+            "result": {
+              "action": "SUBMISSION_SENT_NOT_VERIFIED",
+              "monitor_powershell": "[REDACTED_MACHINE]",
+              "run_id": "2026-11-02_dsainet_ds07_r1_science1-readerfix1-full-w1"
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-11-02T13:48:45.189302+00:00",
+            "result": {
+              "action": "WAIT_FOR_RESOURCES",
+              "node_id": "technical_reuse",
+              "run_id": "2026-11-02_dsainet_ds07_r1_science1-readerfix1-full-w1",
+              "status": "RUNNING",
+              "timing": {
+                "contract_sha256": "d82104284d7dadd6a47831998c32727a97bca76aff0236c224fd56bfad02f243",
+                "execution_seconds": 4.447636604309082,
+                "queue_seconds": 9.206525564193726,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-11-02_dsainet_ds07_r1_science1-readerfix1-full-w1",
+                "transaction_id": "dsainet-ds07-r1-science1-readerfix1",
+                "waiting_for_resources": true,
+                "wall_seconds": 13.654162168502808
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-11-02T13:51:27.710314+00:00",
+            "result": {
+              "action": "WAIT_FOR_RESOURCES",
+              "node_id": "technical_reuse",
+              "run_id": "2026-11-02_dsainet_ds07_r1_science1-readerfix1-full-w1",
+              "status": "RUNNING",
+              "timing": {
+                "contract_sha256": "d82104284d7dadd6a47831998c32727a97bca76aff0236c224fd56bfad02f243",
+                "execution_seconds": 4.974616765975952,
+                "queue_seconds": 171.19521069526672,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-11-02_dsainet_ds07_r1_science1-readerfix1-full-w1",
+                "transaction_id": "dsainet-ds07-r1-science1-readerfix1",
+                "waiting_for_resources": true,
+                "wall_seconds": 176.16982746124268
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-11-02T15:46:48.540867+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "technical_reuse",
+              "run_id": "2026-11-02_dsainet_ds07_r1_science1-readerfix1-full-w1",
+              "status": "FAILED",
+              "timing": {
+                "contract_sha256": "d82104284d7dadd6a47831998c32727a97bca76aff0236c224fd56bfad02f243",
+                "execution_seconds": 200.95534825325012,
+                "queue_seconds": 5744.736851215363,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-11-02_dsainet_ds07_r1_science1-readerfix1-full-w1",
+                "transaction_id": "dsainet-ds07-r1-science1-readerfix1",
+                "waiting_for_resources": false,
+                "wall_seconds": 5945.692199468613
+              }
+            }
+          }
+        ]
+      },
+      "failed_run_id": "2026-11-02_dsainet_ds07_r1_science1-readerfix1-full-w1",
+      "failure_proof_ref": "ai4s/programs/dsainet/research/ds07-r1/science_preparation/telemetryfix1/FAILURE_PROOF.json",
+      "failure_proof_sha256": "09c3bfa6b5498a16f01a7e306015e318c8e5af403f9937d9c5bd5d27a73c195c",
+      "partial_artifacts_eligible": false,
+      "recorded_at": "2026-11-02T16:50:07.348007+00:00",
+      "round_id": "ds07-r1-science1-readerfix1",
+      "scientific_decision": false,
+      "scientific_disposition": "NONE; N checkpoint retained but not qualified or reusable"
+    },
+    {
+      "attempt_class": "engineering_invalid_summaryfix1_tech_closure",
+      "campaign_id": "dsainet-ds07-r1",
+      "engineering_disposition": "INVALID_TECH_SUMMARY_INTERFACE",
+      "failed_run": {
+        "bundle_id": "2026-11-03_dsainet_ds07_r1_science1-telemetryfix1",
+        "dispatch_status": "REMOTE_ACCEPTED",
+        "estimated_training_hours": 47.0,
+        "execution_mode": "user_managed",
+        "executor_id": "lab10",
+        "planned_units": 2,
+        "recorded_at": "2026-11-02T16:50:29.882840+00:00",
+        "round_id": "ds07-r1-science1-telemetryfix1",
+        "run_prefix": "2026-11-03_dsainet_ds07_r1_science1-telemetryfix1",
+        "transaction_operations": [
+          {
+            "operation": "upload",
+            "recorded_at": "2026-11-02T16:51:09.837173+00:00",
+            "result": {
+              "action": "UPLOADED",
+              "monitor_powershell": "[REDACTED_MACHINE]",
+              "run_id": "2026-11-03_dsainet_ds07_r1_science1-telemetryfix1-full-w1"
+            }
+          },
+          {
+            "operation": "launch",
+            "recorded_at": "2026-11-02T16:51:13.456023+00:00",
+            "result": {
+              "action": "SUBMISSION_SENT_NOT_VERIFIED",
+              "monitor_powershell": "[REDACTED_MACHINE]",
+              "run_id": "2026-11-03_dsainet_ds07_r1_science1-telemetryfix1-full-w1"
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-11-02T16:52:11.815333+00:00",
+            "result": {
+              "action": "WAIT_FOR_RESOURCES",
+              "node_id": "technical_reuse",
+              "run_id": "2026-11-03_dsainet_ds07_r1_science1-telemetryfix1-full-w1",
+              "status": "RUNNING",
+              "timing": {
+                "contract_sha256": "ee394e5bc6ddf2b0bf5603fd8dc10419e5b88e2e36f9c032db8df5e8d77afb68",
+                "execution_seconds": 4.650516986846924,
+                "queue_seconds": 50.88400745391846,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-11-03_dsainet_ds07_r1_science1-telemetryfix1-full-w1",
+                "transaction_id": "dsainet-ds07-r1-science1-telemetryfix1",
+                "waiting_for_resources": true,
+                "wall_seconds": 55.53452444076538
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-11-02T16:54:23.631079+00:00",
+            "result": {
+              "action": "WAIT_FOR_RESOURCES",
+              "node_id": "technical_reuse",
+              "run_id": "2026-11-03_dsainet_ds07_r1_science1-telemetryfix1-full-w1",
+              "status": "RUNNING",
+              "timing": {
+                "contract_sha256": "ee394e5bc6ddf2b0bf5603fd8dc10419e5b88e2e36f9c032db8df5e8d77afb68",
+                "execution_seconds": 5.271691083908081,
+                "queue_seconds": 182.07463479042053,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-11-03_dsainet_ds07_r1_science1-telemetryfix1-full-w1",
+                "transaction_id": "dsainet-ds07-r1-science1-telemetryfix1",
+                "waiting_for_resources": true,
+                "wall_seconds": 187.3463258743286
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-11-03T13:09:53.853737+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "technical_reuse",
+              "run_id": "2026-11-03_dsainet_ds07_r1_science1-telemetryfix1-full-w1",
+              "status": "FAILED",
+              "timing": {
+                "contract_sha256": "ee394e5bc6ddf2b0bf5603fd8dc10419e5b88e2e36f9c032db8df5e8d77afb68",
+                "execution_seconds": 164.34781575202942,
+                "queue_seconds": 1763.9529342651367,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-11-03_dsainet_ds07_r1_science1-telemetryfix1-full-w1",
+                "transaction_id": "dsainet-ds07-r1-science1-telemetryfix1",
+                "waiting_for_resources": false,
+                "wall_seconds": 1928.3007500171661
+              }
+            }
+          }
+        ]
+      },
+      "failed_run_id": "2026-11-03_dsainet_ds07_r1_science1-telemetryfix1-full-w1",
+      "failure_proof_ref": "ai4s/programs/dsainet/research/ds07-r1/science_preparation/summaryfix1/FAILURE_PROOF.json",
+      "failure_proof_sha256": "ddc071fdf3a34d914d644d1e72b403f01388fee0002883b0e41a3d9bb3270893",
+      "partial_artifacts_eligible": false,
+      "recorded_at": "2026-11-03T14:09:52.027274+00:00",
+      "round_id": "ds07-r1-science1-telemetryfix1",
+      "scientific_decision": false,
+      "scientific_disposition": "NONE; N/C/S/R qualified parent results remain reusable only through CPU evidence replay"
+    },
+    {
+      "attempt_class": "engineering_invalid_device_index_before_training",
+      "campaign_id": "dsainet-ds07-r1",
+      "engineering_disposition": "INVALID_CUDA_DEVICE_INDEX_BEFORE_TRAINING",
+      "failed_run": {
+        "bundle_id": "2026-11-03_dsainet_ds07_r1_science1-summaryfix1",
+        "dispatch_status": "REMOTE_ACCEPTED",
+        "estimated_training_hours": 47.0,
+        "execution_mode": "user_managed",
+        "executor_id": "lab10",
+        "planned_units": 2,
+        "recorded_at": "2026-11-03T14:11:11.000321+00:00",
+        "round_id": "ds07-r1-science1-summaryfix1",
+        "run_prefix": "2026-11-03_dsainet_ds07_r1_science1-summaryfix1",
+        "transaction_operations": [
+          {
+            "operation": "upload",
+            "recorded_at": "2026-11-03T14:13:38.472077+00:00",
+            "result": {
+              "action": "UPLOADED",
+              "monitor_powershell": "[REDACTED_MACHINE]",
+              "run_id": "2026-11-03_dsainet_ds07_r1_science1-summaryfix1-full-w1"
+            }
+          },
+          {
+            "operation": "launch",
+            "recorded_at": "2026-11-03T14:13:42.763647+00:00",
+            "result": {
+              "action": "SUBMISSION_SENT_NOT_VERIFIED",
+              "monitor_powershell": "[REDACTED_MACHINE]",
+              "run_id": "2026-11-03_dsainet_ds07_r1_science1-summaryfix1-full-w1"
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-11-03T14:14:23.572639+00:00",
+            "result": {
+              "action": "WAIT_FOR_RESOURCES",
+              "node_id": "science",
+              "run_id": "2026-11-03_dsainet_ds07_r1_science1-summaryfix1-full-w1",
+              "status": "RUNNING",
+              "timing": {
+                "contract_sha256": "e72dd5f020f21d4b52fb749265c08a3759befee5507f392ccf5b7355e019b59e",
+                "execution_seconds": 6.7571306228637695,
+                "queue_seconds": 30.665966987609863,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-11-03_dsainet_ds07_r1_science1-summaryfix1-full-w1",
+                "transaction_id": "dsainet-ds07-r1-science1-summaryfix1",
+                "waiting_for_resources": true,
+                "wall_seconds": 37.42309761047363
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-11-03T14:20:35.583175+00:00",
+            "result": {
+              "action": "WAIT_FOR_RESOURCES",
+              "node_id": "science",
+              "run_id": "2026-11-03_dsainet_ds07_r1_science1-summaryfix1-full-w1",
+              "status": "RUNNING",
+              "timing": {
+                "contract_sha256": "e72dd5f020f21d4b52fb749265c08a3759befee5507f392ccf5b7355e019b59e",
+                "execution_seconds": 8.093563795089722,
+                "queue_seconds": 400.7561135292053,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-11-03_dsainet_ds07_r1_science1-summaryfix1-full-w1",
+                "transaction_id": "dsainet-ds07-r1-science1-summaryfix1",
+                "waiting_for_resources": true,
+                "wall_seconds": 408.84967732429504
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-11-04T05:42:34.314015+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "science",
+              "run_id": "2026-11-03_dsainet_ds07_r1_science1-summaryfix1-full-w1",
+              "status": "FAILED",
+              "timing": {
+                "contract_sha256": "e72dd5f020f21d4b52fb749265c08a3759befee5507f392ccf5b7355e019b59e",
+                "execution_seconds": 19.086092948913574,
+                "queue_seconds": 1498.042162656784,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-11-03_dsainet_ds07_r1_science1-summaryfix1-full-w1",
+                "transaction_id": "dsainet-ds07-r1-science1-summaryfix1",
+                "waiting_for_resources": false,
+                "wall_seconds": 1517.1282556056976
+              }
+            }
+          }
+        ]
+      },
+      "failed_run_id": "2026-11-03_dsainet_ds07_r1_science1-summaryfix1-full-w1",
+      "failure_proof_ref": "ai4s/programs/dsainet/research/ds07-r1/science_preparation/devicefix1/FAILURE_PROOF.json",
+      "failure_proof_sha256": "3b73f29709b6e739e0306dd39a3ab2a93eae20f2a60f5228e747e0572fd7af2f",
+      "partial_artifacts_eligible": false,
+      "recorded_at": "2026-11-04T06:25:28.927092+00:00",
       "round_id": "ds07-r1-science1-summaryfix1",
       "scientific_decision": false,
       "scientific_disposition": "NONE; parent TECH PASS and prior qualified evidence remain reusable only through bound CPU replay"
@@ -339,6 +2995,469 @@
       "round_id": "dsainet-spatial-bank-tied-projection-r1-queue1",
       "source_inventory_sha256": "dddfe0c26aed4a375ded14b9a98d4174a555795593765fc0610127baecc1b236",
       "verified_fit_count": 53
+    },
+    {
+      "attempt_class": "user_authorized_2048_mib_capacity_redeployment",
+      "campaign_id": "dsainet-tokenizer-pair-coactivation-r1-20261207",
+      "failed_run": {
+        "bundle_id": "2026-12-07_dsainet_tokenizer_pair_coactivation_r1_bundle",
+        "dispatch_status": "REMOTE_ACCEPTED",
+        "estimated_training_hours": 4.5,
+        "execution_mode": "user_managed",
+        "executor_id": "lab10",
+        "planned_units": 109,
+        "recorded_at": "2026-12-07T11:38:52.362269+00:00",
+        "round_id": "dsainet-tokenizer-pair-coactivation-r1",
+        "run_prefix": "2026-12-07_dsainet_tokenizer_pair_coactivation_r1",
+        "transaction_operations": [
+          {
+            "operation": "upload",
+            "recorded_at": "2026-12-07T11:39:15.593040+00:00",
+            "result": {
+              "action": "UPLOADED",
+              "monitor_powershell": "[REDACTED_MACHINE]",
+              "run_id": "2026-12-07_dsainet_tokenizer_pair_coactivation_r1-full-w1"
+            }
+          },
+          {
+            "operation": "launch",
+            "recorded_at": "2026-12-07T11:39:23.902887+00:00",
+            "result": {
+              "action": "SUBMISSION_SENT_NOT_VERIFIED",
+              "monitor_powershell": "[REDACTED_MACHINE]",
+              "run_id": "2026-12-07_dsainet_tokenizer_pair_coactivation_r1-full-w1"
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-12-07T11:39:39.009635+00:00",
+            "result": {
+              "action": "WAIT_FOR_RESOURCES",
+              "node_id": "smoke",
+              "run_id": "2026-12-07_dsainet_tokenizer_pair_coactivation_r1-full-w1",
+              "status": "RUNNING",
+              "timing": {
+                "contract_sha256": "304bf1131bfa29e4c66369fe83618029e1571b1f58daa9f61a6e1c2f0dec36d8",
+                "execution_seconds": 6.32228946685791,
+                "queue_seconds": 3.756204128265381,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-12-07_dsainet_tokenizer_pair_coactivation_r1-full-w1",
+                "transaction_id": "2026-12-07_dsainet_tokenizer_pair_coactivation_r1-tx",
+                "waiting_for_resources": true,
+                "wall_seconds": 10.078493595123291
+              }
+            }
+          }
+        ]
+      },
+      "failed_run_id": "2026-12-07_dsainet_tokenizer_pair_coactivation_r1-full-w1",
+      "recorded_at": "2026-12-07T13:06:50.320626+00:00",
+      "rerun_task_ids": [
+        "B0_s0_t2",
+        "B0_s0_t3",
+        "B0_s0_t4",
+        "B0_s0_t5",
+        "B0_s0_t6",
+        "B0_s0_t7",
+        "B0_s0_t8",
+        "B0_s1_t0",
+        "B0_s1_t1",
+        "B0_s1_t2",
+        "B0_s1_t3",
+        "B0_s1_t4",
+        "B0_s1_t5",
+        "B0_s1_t6",
+        "B0_s1_t7",
+        "B0_s1_t8",
+        "C_s0_t1",
+        "C_s0_t2",
+        "C_s0_t3",
+        "C_s0_t4",
+        "C_s0_t5",
+        "C_s0_t6",
+        "C_s0_t7",
+        "C_s0_t8",
+        "C_s1_t0",
+        "C_s1_t1",
+        "C_s1_t2",
+        "C_s1_t3",
+        "C_s1_t4",
+        "C_s1_t5",
+        "C_s1_t6",
+        "C_s1_t7",
+        "C_s1_t8",
+        "P_s0_t1",
+        "P_s0_t2",
+        "P_s0_t3",
+        "P_s0_t4",
+        "P_s0_t5",
+        "P_s0_t6",
+        "P_s0_t7",
+        "P_s0_t8",
+        "P_s1_t0",
+        "P_s1_t1",
+        "P_s1_t2",
+        "P_s1_t3",
+        "P_s1_t4",
+        "P_s1_t5",
+        "P_s1_t6",
+        "P_s1_t7",
+        "P_s1_t8"
+      ],
+      "reused_task_ids": [
+        "B0_s0_t0",
+        "B0_s0_t1",
+        "C_s0_t0",
+        "P_s0_t0"
+      ],
+      "round_id": "dsainet-tokenizer-pair-coactivation-r1",
+      "scientific_decision": false,
+      "source_ledger": "ai4s/programs/dsainet/research/tokenizer_pair_coactivation_20261207/CAPACITY_PARENT_HANDOFF.json"
+    },
+    {
+      "attempt_class": "verified_fit_stage_gpu_failure",
+      "campaign_id": "dsainet-inter-head-consensus-recheck-v1-20261208",
+      "failed_run": {
+        "bundle_id": "2026-12-08_dsainet_inter_head_consensus_recheck_v1_bundle",
+        "dispatch_status": "REMOTE_ACCEPTED",
+        "estimated_training_hours": 4.5,
+        "execution_mode": "user_managed",
+        "executor_id": "lab10",
+        "planned_units": 109,
+        "recorded_at": "2026-12-07T16:41:47.924214+00:00",
+        "round_id": "dsainet-inter-head-consensus-recheck-v1",
+        "run_prefix": "2026-12-08_dsainet_inter_head_consensus_recheck_v1",
+        "transaction_operations": [
+          {
+            "operation": "upload",
+            "recorded_at": "2026-12-07T16:42:27.630504+00:00",
+            "result": {
+              "action": "UPLOADED",
+              "monitor_powershell": "[REDACTED_MACHINE]",
+              "run_id": "2026-12-08_dsainet_inter_head_consensus_recheck_v1-full-w1"
+            }
+          },
+          {
+            "operation": "launch",
+            "recorded_at": "2026-12-07T16:42:33.981453+00:00",
+            "result": {
+              "action": "SUBMISSION_SENT_NOT_VERIFIED",
+              "monitor_powershell": "[REDACTED_MACHINE]",
+              "run_id": "2026-12-08_dsainet_inter_head_consensus_recheck_v1-full-w1"
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-12-07T16:43:00.588356+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "smoke",
+              "run_id": "2026-12-08_dsainet_inter_head_consensus_recheck_v1-full-w1",
+              "status": "RUNNING",
+              "timing": {
+                "contract_sha256": "6df5bedc0701528e31177fe85cb2f327cdda7e24c5034809fe0cf329a7d76341",
+                "execution_seconds": 8.121284484863281,
+                "queue_seconds": 14.666537761688232,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-12-08_dsainet_inter_head_consensus_recheck_v1-full-w1",
+                "transaction_id": "2026-12-08_dsainet_inter_head_consensus_recheck_v1-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 22.787822246551514
+              }
+            }
+          }
+        ]
+      },
+      "failed_run_id": "2026-12-08_dsainet_inter_head_consensus_recheck_v1-full-w1",
+      "recorded_at": "2026-12-08T03:30:57.710486+00:00",
+      "rerun_task_ids": [
+        "B0_s0_t5",
+        "B0_s0_t6",
+        "B0_s0_t8",
+        "B0_s1_t0",
+        "B0_s1_t1",
+        "B0_s1_t2",
+        "B0_s1_t3",
+        "B0_s1_t4",
+        "B0_s1_t5",
+        "B0_s1_t6",
+        "B0_s1_t7",
+        "B0_s1_t8",
+        "C_H_s0_t0",
+        "C_H_s0_t4",
+        "C_H_s0_t6",
+        "C_H_s0_t7",
+        "C_H_s0_t8",
+        "C_H_s1_t0",
+        "C_H_s1_t1",
+        "C_H_s1_t2",
+        "C_H_s1_t3",
+        "C_H_s1_t4",
+        "C_H_s1_t5",
+        "C_H_s1_t6",
+        "C_H_s1_t7",
+        "C_H_s1_t8",
+        "P_s0_t0",
+        "P_s0_t6",
+        "P_s0_t7",
+        "P_s0_t8",
+        "P_s1_t0",
+        "P_s1_t1",
+        "P_s1_t2",
+        "P_s1_t3",
+        "P_s1_t4",
+        "P_s1_t5",
+        "P_s1_t6",
+        "P_s1_t7",
+        "P_s1_t8"
+      ],
+      "reused_task_ids": [
+        "B0_s0_t0",
+        "B0_s0_t1",
+        "B0_s0_t2",
+        "B0_s0_t3",
+        "B0_s0_t4",
+        "B0_s0_t7",
+        "C_H_s0_t1",
+        "C_H_s0_t2",
+        "C_H_s0_t3",
+        "C_H_s0_t5",
+        "P_s0_t1",
+        "P_s0_t2",
+        "P_s0_t3",
+        "P_s0_t4",
+        "P_s0_t5"
+      ],
+      "round_id": "dsainet-inter-head-consensus-recheck-v1",
+      "scientific_decision": false,
+      "source_ledger": "ai4s/programs/dsainet/research/inter_head_consensus_recheck_20261208/capacity_repair1/PARENT_HANDOFF.json"
+    },
+    {
+      "attempt_class": "verified_fit_stage_execution_timeout",
+      "campaign_id": "dsainet-inter-head-consensus-recheck-v1-20261208",
+      "failed_run": {
+        "bundle_id": "2026-12-08_dsainet_inter_head_consensus_recheck_v1_capacity_repair1_bundle",
+        "contract": "ai4s/programs/dsainet/research/inter_head_consensus_recheck_20261208/capacity_repair1/REPAIR_CONTRACT.yaml",
+        "contract_sha256": "c38d2021f2c2391a55dd15104956bfd2bebe3537f1136e3e2bc83148fff20fa9",
+        "dispatch_status": "REMOTE_ACCEPTED",
+        "dispatch_units": 94,
+        "estimated_training_hours": 2.098888888888889,
+        "execution_mode": "user_managed",
+        "executor_id": "lab10",
+        "planned_units": 109,
+        "recorded_at": "2026-12-08T03:30:57.709960+00:00",
+        "recovery_of": "2026-12-08_dsainet_inter_head_consensus_recheck_v1-full-w1",
+        "replaces_interrupted_run": "2026-12-08_dsainet_inter_head_consensus_recheck_v1-full-w1",
+        "round_id": "dsainet-inter-head-consensus-recheck-v1",
+        "run_prefix": "2026-12-08_dsainet_inter_head_consensus_recheck_v1_capacity_repair1",
+        "transaction_operations": [
+          {
+            "operation": "upload",
+            "recorded_at": "2026-12-08T03:31:45.710276+00:00",
+            "result": {
+              "action": "UPLOADED",
+              "monitor_powershell": "[REDACTED_MACHINE]",
+              "run_id": "2026-12-08_dsainet_inter_head_consensus_recheck_v1_capacity_repair1-full-w1"
+            }
+          },
+          {
+            "operation": "launch",
+            "recorded_at": "2026-12-08T03:31:51.057966+00:00",
+            "result": {
+              "action": "SUBMISSION_SENT_NOT_VERIFIED",
+              "monitor_powershell": "[REDACTED_MACHINE]",
+              "run_id": "2026-12-08_dsainet_inter_head_consensus_recheck_v1_capacity_repair1-full-w1"
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-12-08T03:32:03.251482+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "smoke",
+              "run_id": "2026-12-08_dsainet_inter_head_consensus_recheck_v1_capacity_repair1-full-w1",
+              "status": "RUNNING",
+              "timing": {
+                "contract_sha256": "c38d2021f2c2391a55dd15104956bfd2bebe3537f1136e3e2bc83148fff20fa9",
+                "execution_seconds": 8.480359554290771,
+                "queue_seconds": 0.0,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-12-08_dsainet_inter_head_consensus_recheck_v1_capacity_repair1-full-w1",
+                "transaction_id": "2026-12-08_dsainet_inter_head_consensus_recheck_v1_capacity_repair1-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 8.480359554290771
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-12-08T03:34:42.740974+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "screen",
+              "run_id": "2026-12-08_dsainet_inter_head_consensus_recheck_v1_capacity_repair1-full-w1",
+              "status": "RUNNING",
+              "timing": {
+                "contract_sha256": "c38d2021f2c2391a55dd15104956bfd2bebe3537f1136e3e2bc83148fff20fa9",
+                "execution_seconds": 139.80087327957153,
+                "queue_seconds": 28.140483617782593,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-12-08_dsainet_inter_head_consensus_recheck_v1_capacity_repair1-full-w1",
+                "transaction_id": "2026-12-08_dsainet_inter_head_consensus_recheck_v1_capacity_repair1-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 167.94135689735413
+              }
+            }
+          }
+        ]
+      },
+      "failed_run_id": "2026-12-08_dsainet_inter_head_consensus_recheck_v1_capacity_repair1-full-w1",
+      "recorded_at": "2026-12-08T07:26:38.722964+00:00",
+      "rerun_task_ids": [
+        "B0_s1_t1",
+        "B0_s1_t2",
+        "B0_s1_t3",
+        "B0_s1_t5",
+        "B0_s1_t6",
+        "B0_s1_t7",
+        "B0_s1_t8",
+        "C_H_s0_t7",
+        "C_H_s0_t8",
+        "C_H_s1_t0",
+        "C_H_s1_t2",
+        "C_H_s1_t3",
+        "C_H_s1_t4",
+        "C_H_s1_t5",
+        "C_H_s1_t6",
+        "C_H_s1_t7",
+        "C_H_s1_t8",
+        "P_s0_t7",
+        "P_s1_t1",
+        "P_s1_t2",
+        "P_s1_t3",
+        "P_s1_t4",
+        "P_s1_t5",
+        "P_s1_t6",
+        "P_s1_t7",
+        "P_s1_t8"
+      ],
+      "reused_task_ids": [
+        "B0_s0_t0",
+        "B0_s0_t1",
+        "B0_s0_t2",
+        "B0_s0_t3",
+        "B0_s0_t4",
+        "B0_s0_t5",
+        "B0_s0_t6",
+        "B0_s0_t7",
+        "B0_s0_t8",
+        "B0_s1_t0",
+        "B0_s1_t4",
+        "C_H_s0_t0",
+        "C_H_s0_t1",
+        "C_H_s0_t2",
+        "C_H_s0_t3",
+        "C_H_s0_t4",
+        "C_H_s0_t5",
+        "C_H_s0_t6",
+        "C_H_s1_t1",
+        "P_s0_t0",
+        "P_s0_t1",
+        "P_s0_t2",
+        "P_s0_t3",
+        "P_s0_t4",
+        "P_s0_t5",
+        "P_s0_t6",
+        "P_s0_t8",
+        "P_s1_t0"
+      ],
+      "round_id": "dsainet-inter-head-consensus-recheck-v1",
+      "scientific_decision": false,
+      "source_ledger": "ai4s/programs/dsainet/research/inter_head_consensus_recheck_20261208/capacity_repair2/PARENT_HANDOFF.json"
+    },
+    {
+      "attempt_class": "dsainet_inter_value_reference_torch113_failed_smoke_zero_fit",
+      "engineering_reason": "本轮唯一 GPU 预检触发 PyTorch 1.13 接口错误，确认为零拟合。沿用户本轮授权修复 API，保持原比较和预算。",
+      "failed_run": {
+        "bundle_id": "2026-12-08_dsainet_inter_value_reference_r1_bundle",
+        "dispatch_status": "REMOTE_ACCEPTED",
+        "estimated_training_hours": 4.0,
+        "execution_mode": "user_managed",
+        "executor_id": "lab10",
+        "planned_units": 109,
+        "recorded_at": "2026-12-08T14:41:54.912220+00:00",
+        "round_id": "dsainet-inter-value-reference-r1",
+        "run_prefix": "2026-12-08_dsainet_inter_value_reference_r1",
+        "transaction_operations": [
+          {
+            "operation": "upload",
+            "recorded_at": "2026-12-08T14:42:31.111707+00:00",
+            "result": {
+              "action": "UPLOADED",
+              "monitor_powershell": "[REDACTED_MACHINE]",
+              "run_id": "2026-12-08_dsainet_inter_value_reference_r1-full-w1"
+            }
+          },
+          {
+            "operation": "launch",
+            "recorded_at": "2026-12-08T14:42:37.207009+00:00",
+            "result": {
+              "action": "SUBMISSION_SENT_NOT_VERIFIED",
+              "monitor_powershell": "[REDACTED_MACHINE]",
+              "run_id": "2026-12-08_dsainet_inter_value_reference_r1-full-w1"
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-12-08T14:42:53.557913+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "smoke",
+              "run_id": "2026-12-08_dsainet_inter_value_reference_r1-full-w1",
+              "status": "RUNNING",
+              "timing": {
+                "contract_sha256": "ca8eafaf08d1c0435f499861a4cfceb9fc01bff0b478034575d6260328983d0e",
+                "execution_seconds": 9.317208766937256,
+                "queue_seconds": 1.1798374652862549,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-12-08_dsainet_inter_value_reference_r1-full-w1",
+                "transaction_id": "2026-12-08_dsainet_inter_value_reference_r1-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 10.49704623222351
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-12-08T14:45:18.795341+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "smoke",
+              "run_id": "2026-12-08_dsainet_inter_value_reference_r1-full-w1",
+              "status": "FAILED",
+              "timing": {
+                "contract_sha256": "ca8eafaf08d1c0435f499861a4cfceb9fc01bff0b478034575d6260328983d0e",
+                "execution_seconds": 43.2801787853241,
+                "queue_seconds": 1.1798374652862549,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-12-08_dsainet_inter_value_reference_r1-full-w1",
+                "transaction_id": "2026-12-08_dsainet_inter_value_reference_r1-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 44.46001625061035
+              }
+            }
+          }
+        ]
+      },
+      "failed_run_id": "2026-12-08_dsainet_inter_value_reference_r1-full-w1",
+      "partial_artifacts_eligible": false,
+      "recorded_at": "2026-12-08T14:48:58.060998+00:00",
+      "redeployment_report": "ai4s/programs/dsainet/research/inter_value_reference_20261208_torch113_repair1/REDEPLOYMENT.json",
+      "round_id": "dsainet-inter-value-reference-r1",
+      "scientific_fits": 0,
+      "scientific_intake": false,
+      "source_failure_sha256": "e40250a780dc743e7fde3019f0748a120352fff4dce2b8bb205c67aaf9e03af6",
+      "task_attempts": 1
     }
   ],
   "follow_up": {
@@ -1410,7 +4529,7 @@
   "last_decision": {
     "decision": "NO_SIGNAL",
     "disposition": "NO_SIGNAL",
-    "round_id": "dsainet-mid-cross-gate-r1"
+    "round_id": "dsainet-inter-ffn-cross-gate-r1"
   },
   "last_ds07_activation": {
     "authorization_id": "DS07-R1-SCIENCE1-266H-20261102",
@@ -2939,8 +6058,8 @@
     "standard_verified_intake": false
   },
   "last_round_evidence": {
-    "decision_record": "ai4s/programs/dsainet/research/dsainet-mid-cross-gate-r1_decision.yaml",
-    "evidence_id": "AI4S-DSAINET-dsainet-mid-cross-gate-r1",
+    "decision_record": "ai4s/programs/dsainet/research/dsainet-inter-ffn-cross-gate-r1_decision.yaml",
+    "evidence_id": "AI4S-DSAINET-dsainet-inter-ffn-cross-gate-r1",
     "role": "exact_negative_boundary"
   },
   "last_status_check": {
@@ -2977,16 +6096,16 @@
     "technical_acceptance": "PASS_OFFLINE_REPLAY"
   },
   "last_verified_intake": {
-    "analysis_receipt_sha256": "2db9c2a3700a503735ae62f380bd053b113298644cc18b658ec88c6725851054",
-    "artifact_manifest_sha256": "7ab03adc64fa2f342f0736ecfd580d66a0f748feed2234846a51bd4912f2aa5e",
-    "contract_sha256": "78a8b566307ba3eb9e95ca5211c31da68785957eff8c0142382b48edccc87df0",
+    "analysis_receipt_sha256": "2bc710f43e751f806ff5cad0ae78af8ec6e6e8d6d24cb10efcca583a6ce4a918",
+    "artifact_manifest_sha256": "3fde81075c6edec9944e44bea6f76da193a600f0ce9e336ac0696aafe16449a9",
+    "contract_sha256": "46f263d9c6298c7258dbd52e3eebaf12bb5b9ed19e915e7b121b6d2e4a338282",
     "full_payload_local": false,
-    "intake_path": "results/logs/remote/2026-12-02_dsainet_mid_cross_gate_r1-full-w1",
+    "intake_path": "results/logs/remote/2026-12-09_dsainet_inter_ffn_cross_gate_r1_contractfix1-full-w1",
     "intake_scope": "analysis_v1",
-    "run_id": "2026-12-02_dsainet_mid_cross_gate_r1-full-w1",
+    "run_id": "2026-12-09_dsainet_inter_ffn_cross_gate_r1_contractfix1-full-w1",
     "run_status": "complete",
-    "transaction_id": "2026-12-02_dsainet_mid_cross_gate_r1-tx",
-    "transfer_bytes": 4972260,
+    "transaction_id": "2026-12-09_dsainet_inter_ffn_cross_gate_r1_contractfix1-tx",
+    "transfer_bytes": 5070710,
     "verified": true,
     "verified_at": null
   },
@@ -4055,7 +7174,7 @@
     "night_budget_hours": 5.0,
     "queue_time_policy": "exclude_resource_wait",
     "round_index": 0,
-    "started_at": "2026-12-02T16:38:00.766051+00:00"
+    "started_at": "2026-12-09T10:26:34.835242+00:00"
   },
   "schema_version": "mieeg-ai4s-state-v1",
   "scientific_interpretation": {
@@ -4116,7 +7235,7 @@
     "total_hours": 276,
     "transaction_ceiling_hours": 47
   },
-  "updated_at": "2026-12-02T16:39:34.885259+00:00",
+  "updated_at": "2026-12-09T10:29:46.993315+00:00",
   "user_pause": {
     "archive_reason": "解除 PhysioNet 用户暂停：恢复指令见本轮 AUTHORIZATION.md。",
     "archived": true,
@@ -4131,8 +7250,8 @@
     ]
   },
   "v3_follow_up": {
-    "decision_record": "ai4s/programs/dsainet/research/dsainet-mid-cross-gate-r1_decision.yaml",
-    "evidence_id": "AI4S-DSAINET-dsainet-mid-cross-gate-r1",
+    "decision_record": "ai4s/programs/dsainet/research/dsainet-inter-ffn-cross-gate-r1_decision.yaml",
+    "evidence_id": "AI4S-DSAINET-dsainet-inter-ffn-cross-gate-r1",
     "next_design": null,
     "reason": "round_limit"
   },

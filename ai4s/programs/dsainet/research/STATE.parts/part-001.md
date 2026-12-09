@@ -2,7 +2,7 @@
 
 完整脱敏文件：`ai4s/programs/dsainet/research/STATE.yaml`（[原文件](../STATE.yaml)）。
 
-完整公开文件 SHA-256：`caba0e866769750dca8bbdfa54863ab4b2ca49a46129143b01b9b4598903ffb5`。UTF-8 字节范围：[0, 500000) / 1190263。
+完整公开文件 SHA-256：`d7528bb3a50cfbd999f9875f96bf8bfe0ec300c158b2c4cdab89a83f5f72c0f9`。UTF-8 字节范围：[0, 500000) / 1320602。
 
 这是连续文本片段，可能从 JSON 字段中间开始；按分段顺序拼接代码块可恢复完整脱敏正文。不是单独有效的 State，也不授予执行权限。
 
@@ -11,53 +11,73 @@
   "active_local_experiment": null,
   "active_operation": null,
   "active_research": null,
-  "active_round": "dsainet-cov-conditioned-spatial-r1",
+  "active_round": "dsainet-tokenizer-pair-differential-r1",
   "active_run": {
-    "bundle_id": "2026-12-03_dsainet_cov_conditioned_spatial_r1_bundle",
+    "bundle_id": "2026-12-09_dsainet_tokenizer_pair_differential_r1_bundle",
     "dispatch_status": "REMOTE_ACCEPTED",
-    "estimated_training_hours": 4.5,
+    "estimated_training_hours": 4.0,
     "execution_mode": "user_managed",
     "executor_id": "lab10",
     "planned_units": 109,
-    "recorded_at": "2026-12-02T16:38:13.802503+00:00",
-    "round_id": "dsainet-cov-conditioned-spatial-r1",
-    "run_prefix": "2026-12-03_dsainet_cov_conditioned_spatial_r1",
+    "recorded_at": "2026-12-09T10:26:55.563359+00:00",
+    "round_id": "dsainet-tokenizer-pair-differential-r1",
+    "run_prefix": "2026-12-09_dsainet_tokenizer_pair_differential_r1",
     "transaction_operations": [
       {
         "operation": "upload",
-        "recorded_at": "2026-12-02T16:38:49.975981+00:00",
+        "recorded_at": "2026-12-09T10:27:49.580363+00:00",
         "result": {
           "action": "UPLOADED",
           "monitor_powershell": "[REDACTED_MACHINE]",
-          "run_id": "2026-12-03_dsainet_cov_conditioned_spatial_r1-full-w1"
+          "run_id": "2026-12-09_dsainet_tokenizer_pair_differential_r1-full-w1"
         }
       },
       {
         "operation": "launch",
-        "recorded_at": "2026-12-02T16:38:54.666171+00:00",
+        "recorded_at": "2026-12-09T10:28:04.863238+00:00",
         "result": {
           "action": "SUBMISSION_SENT_NOT_VERIFIED",
           "monitor_powershell": "[REDACTED_MACHINE]",
-          "run_id": "2026-12-03_dsainet_cov_conditioned_spatial_r1-full-w1"
+          "run_id": "2026-12-09_dsainet_tokenizer_pair_differential_r1-full-w1"
         }
       },
       {
         "operation": "probe",
-        "recorded_at": "2026-12-02T16:39:34.884704+00:00",
+        "recorded_at": "2026-12-09T10:28:19.453370+00:00",
         "result": {
-          "action": "WAIT_FOR_RESOURCES",
-          "node_id": "screen",
-          "run_id": "2026-12-03_dsainet_cov_conditioned_spatial_r1-full-w1",
+          "action": "RECONCILE_SAME_NODE",
+          "node_id": "smoke",
+          "run_id": "2026-12-09_dsainet_tokenizer_pair_differential_r1-full-w1",
           "status": "RUNNING",
           "timing": {
-            "contract_sha256": "8e0463f65477942f022286e8aa3209eb1f07ef55b20ba6b68b3b9a6fc68eaa7a",
-            "execution_seconds": 30.979164838790894,
-            "queue_seconds": 6.6357526779174805,
+            "contract_sha256": "f0501bec74d06a8009a243977092525731f496f03e0c7c294462afef7956c2e5",
+            "execution_seconds": 9.847906589508057,
+            "queue_seconds": 0.9629597663879395,
             "queue_time_policy": "exclude_resource_wait",
-            "run_id": "2026-12-03_dsainet_cov_conditioned_spatial_r1-full-w1",
-            "transaction_id": "2026-12-03_dsainet_cov_conditioned_spatial_r1-tx",
-            "waiting_for_resources": true,
-            "wall_seconds": 37.614917516708374
+            "run_id": "2026-12-09_dsainet_tokenizer_pair_differential_r1-full-w1",
+            "transaction_id": "2026-12-09_dsainet_tokenizer_pair_differential_r1-tx",
+            "waiting_for_resources": false,
+            "wall_seconds": 10.810866355895996
+          }
+        }
+      },
+      {
+        "operation": "probe",
+        "recorded_at": "2026-12-09T10:29:46.992279+00:00",
+        "result": {
+          "action": "RECONCILE_SAME_NODE",
+          "node_id": "screen",
+          "run_id": "2026-12-09_dsainet_tokenizer_pair_differential_r1-full-w1",
+          "status": "RUNNING",
+          "timing": {
+            "contract_sha256": "f0501bec74d06a8009a243977092525731f496f03e0c7c294462afef7956c2e5",
+            "execution_seconds": 96.61713409423828,
+            "queue_seconds": 1.730837345123291,
+            "queue_time_policy": "exclude_resource_wait",
+            "run_id": "2026-12-09_dsainet_tokenizer_pair_differential_r1-full-w1",
+            "transaction_id": "2026-12-09_dsainet_tokenizer_pair_differential_r1-tx",
+            "waiting_for_resources": false,
+            "wall_seconds": 98.34797143936157
           }
         }
       }
@@ -3269,6 +3289,526 @@
       },
       "closing_status": "COMPLETE_MAX_ROUNDS",
       "closure_reason": "User authorized first qualified cross-mechanism candidate for Lab10 dispatch"
+    },
+    {
+      "campaign_id": "dsainet-cov-conditioned-spatial-r1-20261203",
+      "closed_at": "2026-12-03T09:46:24.407034+00:00",
+      "closing_decision": {
+        "decision": "NO_SIGNAL",
+        "disposition": "NO_SIGNAL",
+        "round_id": "dsainet-cov-conditioned-spatial-r1"
+      },
+      "closing_round": "dsainet-cov-conditioned-spatial-r1",
+      "closing_run": {
+        "analysis_receipt_sha256": "8c04b4474d31ffee170ca2f3bf1b2657a4e7b4301a3336589b7c77c0efcc73f2",
+        "artifact_manifest_sha256": "4b2a142980917941f1df09f652238e99f1e6463c81a4ecd9cdd44fa931f9332d",
+        "contract_sha256": "8e0463f65477942f022286e8aa3209eb1f07ef55b20ba6b68b3b9a6fc68eaa7a",
+        "full_payload_local": false,
+        "intake_path": "results/logs/remote/2026-12-03_dsainet_cov_conditioned_spatial_r1-full-w1",
+        "intake_scope": "analysis_v1",
+        "run_id": "2026-12-03_dsainet_cov_conditioned_spatial_r1-full-w1",
+        "run_status": "complete",
+        "transaction_id": "2026-12-03_dsainet_cov_conditioned_spatial_r1-tx",
+        "transfer_bytes": 4987373,
+        "verified": true,
+        "verified_at": null
+      },
+      "closing_status": "COMPLETE_MAX_ROUNDS",
+      "closure_reason": "User authorized first qualified cross-mechanism candidate for Lab10 dispatch"
+    },
+    {
+      "campaign_id": "dsainet-paired-spacetime-rank-r1-20261203",
+      "closed_at": "2026-12-03T13:52:10.072457+00:00",
+      "closing_decision": {
+        "decision": "NO_SIGNAL",
+        "disposition": "NO_SIGNAL",
+        "round_id": "dsainet-paired-spacetime-rank-r1"
+      },
+      "closing_round": "dsainet-paired-spacetime-rank-r1",
+      "closing_run": {
+        "analysis_receipt_sha256": "5184f4ae6c6cd97e06de11725e49fa4471449180a2c46d93b2727f91cfc26d5a",
+        "artifact_manifest_sha256": "8026abb84961e4c6f43d314b91302a0c1a4738606e2c818842adb2ae4ad532ca",
+        "contract_sha256": "ebc89bb7a9a2061582731f1646ea8111f53f2ee568d3b7a18e525c125cecea23",
+        "full_payload_local": false,
+        "intake_path": "results/logs/remote/2026-12-03_dsainet_paired_spacetime_rank_r1-full-w1",
+        "intake_scope": "analysis_v1",
+        "run_id": "2026-12-03_dsainet_paired_spacetime_rank_r1-full-w1",
+        "run_status": "complete",
+        "transaction_id": "2026-12-03_dsainet_paired_spacetime_rank_r1-tx",
+        "transfer_bytes": 4976312,
+        "verified": true,
+        "verified_at": null
+      },
+      "closing_status": "COMPLETE_MAX_ROUNDS",
+      "closure_reason": "User authorized first qualified cross-mechanism candidate for Lab10 dispatch"
+    },
+    {
+      "campaign_id": "dsainet-cross-route-own-value-r1-20261203",
+      "closed_at": "2026-12-03T16:32:29.794110+00:00",
+      "closing_decision": {
+        "decision": "NO_SIGNAL",
+        "disposition": "NO_SIGNAL",
+        "round_id": "dsainet-cross-route-own-value-r1"
+      },
+      "closing_round": "dsainet-cross-route-own-value-r1",
+      "closing_run": {
+        "analysis_receipt_sha256": "46b4e56b4a44d034535f581654ae95bc197a899a7668e99016a95f844fed4c36",
+        "artifact_manifest_sha256": "b7158486630138d92172ebc706540a9e30bd0ff23123786441ee1486ed2217a4",
+        "contract_sha256": "b07f2f23678152525a27456d58aea6713ea3b6c3102d38cd3a6006a2063aeba4",
+        "full_payload_local": false,
+        "intake_path": "results/logs/remote/2026-12-03_dsainet_cross_route_own_value_r1-full-w1",
+        "intake_scope": "analysis_v1",
+        "run_id": "2026-12-03_dsainet_cross_route_own_value_r1-full-w1",
+        "run_status": "complete",
+        "transaction_id": "2026-12-03_dsainet_cross_route_own_value_r1-tx",
+        "transfer_bytes": 4979657,
+        "verified": true,
+        "verified_at": null
+      },
+      "closing_status": "COMPLETE_MAX_ROUNDS",
+      "closure_reason": "User authorized first qualified cross-mechanism candidate for Lab10 dispatch"
+    },
+    {
+      "campaign_id": "dsainet-group-route-diversity-r1-20261204",
+      "closed_at": "2026-12-04T06:18:26.455926+00:00",
+      "closing_decision": {
+        "decision": "NO_SIGNAL",
+        "disposition": "NO_SIGNAL",
+        "round_id": "dsainet-group-route-diversity-r1"
+      },
+      "closing_round": "dsainet-group-route-diversity-r1",
+      "closing_run": {
+        "analysis_receipt_sha256": "1004dda957a08e8e20d96de7dec3029a1354f2a466fee37c86ef6c3f02104d42",
+        "artifact_manifest_sha256": "6674762459fdad290e4d0e937c779a8d43326823b352c2d7bd95e0060f76ad17",
+        "contract_sha256": "f3718d4bda70cb5216322208a2141ad17f3df999c958919c05fa30cb7421c0cb",
+        "full_payload_local": false,
+        "intake_path": "results/logs/remote/2026-12-04_dsainet_group_route_diversity_r1-full-w1",
+        "intake_scope": "analysis_v1",
+        "run_id": "2026-12-04_dsainet_group_route_diversity_r1-full-w1",
+        "run_status": "complete",
+        "transaction_id": "2026-12-04_dsainet_group_route_diversity_r1-tx",
+        "transfer_bytes": 4987143,
+        "verified": true,
+        "verified_at": null
+      },
+      "closing_status": "COMPLETE_MAX_ROUNDS",
+      "closure_reason": "User authorized separate fixed ninth-fold three-arm replication on seeds 2/3/4"
+    },
+    {
+      "campaign_id": "dsainet-group-route-replication-r1-20261204",
+      "closed_at": "2026-12-04T13:20:05.903620+00:00",
+      "closing_decision": {
+        "decision": "NO_SIGNAL",
+        "disposition": "NO_SIGNAL",
+        "round_id": "dsainet-group-route-replication-r1"
+      },
+      "closing_round": "dsainet-group-route-replication-r1",
+      "closing_run": {
+        "analysis_receipt_sha256": "3f7d8282204c5fd0ac6378e2257f2265921db97691a09c746f7b21d8349f94b6",
+        "artifact_manifest_sha256": "d1347efb892a145a88053c63350b04efcc4a9e84bdae133ad96a611ae93e894d",
+        "contract_sha256": "4dbbe731485ced45814a979e566433147f8d109da82506b5d0f6eb8a6eb71f8a",
+        "full_payload_local": false,
+        "intake_path": "results/logs/remote/2026-12-04_dsainet_group_route_replication_r1-full-w1",
+        "intake_scope": "analysis_v1",
+        "run_id": "2026-12-04_dsainet_group_route_replication_r1-full-w1",
+        "run_status": "complete",
+        "transaction_id": "2026-12-04_dsainet_group_route_replication_r1-tx",
+        "transfer_bytes": 7474288,
+        "verified": true,
+        "verified_at": null
+      },
+      "closing_status": "COMPLETE_MAX_ROUNDS",
+      "closure_reason": "User authorized first qualified cross-mechanism candidate for Lab10 dispatch"
+    },
+    {
+      "campaign_id": "dsainet-intra-direct-readout-r1-20261204",
+      "closed_at": "2026-12-04T15:22:54.915610+00:00",
+      "closing_decision": {
+        "decision": "NO_SIGNAL",
+        "disposition": "NO_SIGNAL",
+        "round_id": "dsainet-intra-direct-readout-r1"
+      },
+      "closing_round": "dsainet-intra-direct-readout-r1",
+      "closing_run": {
+        "analysis_receipt_sha256": "1e84db0f7ddb7e9383d6fbb1551b86f953804f30dd9553c3774811e949633f5f",
+        "artifact_manifest_sha256": "f2a6d0ba1d1ff0ffa323526b78f2cc20ed072e573f1c54786f6ccf048e7d4e84",
+        "contract_sha256": "ee9a33512eb3e7f7b0ea22d7949a40ebc6dbafcf4b4b275a243048a9517e33d6",
+        "full_payload_local": false,
+        "intake_path": "results/logs/remote/2026-12-04_dsainet_intra_direct_readout_r1-full-w1",
+        "intake_scope": "analysis_v1",
+        "run_id": "2026-12-04_dsainet_intra_direct_readout_r1-full-w1",
+        "run_status": "complete",
+        "transaction_id": "2026-12-04_dsainet_intra_direct_readout_r1-tx",
+        "transfer_bytes": 4990260,
+        "verified": true,
+        "verified_at": null
+      },
+      "closing_status": "COMPLETE_MAX_ROUNDS",
+      "closure_reason": "User authorized a separate three-arm replication on the original nine folds with seeds 2/3/4"
+    },
+    {
+      "campaign_id": "dsainet-intra-direct-readout-replication-r1-20261204",
+      "closed_at": "2026-12-04T18:42:52.382323+00:00",
+      "closing_decision": {
+        "decision": "NO_SIGNAL",
+        "disposition": "NO_SIGNAL",
+        "round_id": "dsainet-intra-direct-readout-replication-r1"
+      },
+      "closing_round": "dsainet-intra-direct-readout-replication-r1",
+      "closing_run": {
+        "analysis_receipt_sha256": "dd50a9aff3097b61b5fb0c18cc0ab1a0422fa18830f2d642d2b7ef290a0edb6a",
+        "artifact_manifest_sha256": "037c6dddfc726353de723595f5a139a5bdd609c8cb9753d40fd50f136244c592",
+        "contract_sha256": "29e0cfe62b427ae2f9c7e0251c2d19393400749049c699068292137513fa8570",
+        "full_payload_local": false,
+        "intake_path": "results/logs/remote/2026-12-04_dsainet_intra_direct_readout_replication_r1-full-w1",
+        "intake_scope": "analysis_v1",
+        "run_id": "2026-12-04_dsainet_intra_direct_readout_replication_r1-full-w1",
+        "run_status": "complete",
+        "transaction_id": "2026-12-04_dsainet_intra_direct_readout_replication_r1-tx",
+        "transfer_bytes": 7531596,
+        "verified": true,
+        "verified_at": null
+      },
+      "closing_status": "COMPLETE_MAX_ROUNDS",
+      "closure_reason": "User explicitly authorized composed spatial trajectory B0/P/C on Lab10, 5h cumulative"
+    },
+    {
+      "campaign_id": "dsainet-composed-spatial-trajectory-r1-20261205",
+      "closed_at": "2026-12-05T05:12:57.225110+00:00",
+      "closing_decision": {
+        "decision": "NO_SIGNAL",
+        "disposition": "NO_SIGNAL",
+        "round_id": "dsainet-composed-spatial-trajectory-r1"
+      },
+      "closing_round": "dsainet-composed-spatial-trajectory-r1",
+      "closing_run": {
+        "analysis_receipt_sha256": "ba667d82d3566ed9e738210221ccdf2e4d7536d201bf76075e955cba668dd8cd",
+        "artifact_manifest_sha256": "2549ec99b1b6b7afd84b059cf37293dd125ca28c6f12fb51265fe8bdf774ef3c",
+        "contract_sha256": "88da078ac9b6afa031e9a2f438427ba27b38034de59025497f0071cdf28c987d",
+        "full_payload_local": false,
+        "intake_path": "results/logs/remote/2026-12-05_dsainet_composed_spatial_trajectory_r1-full-w1",
+        "intake_scope": "analysis_v1",
+        "run_id": "2026-12-05_dsainet_composed_spatial_trajectory_r1-full-w1",
+        "run_status": "complete",
+        "transaction_id": "2026-12-05_dsainet_composed_spatial_trajectory_r1-tx",
+        "transfer_bytes": 4986296,
+        "verified": true,
+        "verified_at": null
+      },
+      "closing_status": "COMPLETE_MAX_ROUNDS",
+      "closure_reason": "User explicitly authorized coarse joint activation B0/P/C on Lab10, 5h cumulative"
+    },
+    {
+      "campaign_id": "dsainet-coarse-joint-activation-r1-20261205",
+      "closed_at": "2026-12-05T07:44:13.861394+00:00",
+      "closing_decision": {
+        "decision": "NO_SIGNAL",
+        "disposition": "NO_SIGNAL",
+        "round_id": "dsainet-coarse-joint-activation-r1"
+      },
+      "closing_round": "dsainet-coarse-joint-activation-r1",
+      "closing_run": {
+        "analysis_receipt_sha256": "8ee510c069647062a1fe53db99d6d5e7de69c6d08c3fabb5b0a832a636b8ba7a",
+        "artifact_manifest_sha256": "33b790d79aa6fe460c12cfed324fa526057ac8737a8548d4e8ae5e6163536ca7",
+        "contract_sha256": "7b9c51124ba5809be58ad2ac25acae63cef14b064e32947101cd7e0eb8f9e00e",
+        "full_payload_local": false,
+        "intake_path": "results/logs/remote/2026-12-05_dsainet_coarse_joint_activation_r1-full-w1",
+        "intake_scope": "analysis_v1",
+        "run_id": "2026-12-05_dsainet_coarse_joint_activation_r1-full-w1",
+        "run_status": "complete",
+        "transaction_id": "2026-12-05_dsainet_coarse_joint_activation_r1-tx",
+        "transfer_bytes": 4984149,
+        "verified": true,
+        "verified_at": null
+      },
+      "closing_status": "COMPLETE_MAX_ROUNDS",
+      "closure_reason": "User explicitly authorized coarse shared local gain B0/P/C on Lab10, 5h cumulative"
+    },
+    {
+      "campaign_id": "dsainet-coarse-local-gain-r1-20261205",
+      "closed_at": "2026-12-05T17:17:14.446869+00:00",
+      "closing_decision": {
+        "decision": "NO_SIGNAL",
+        "disposition": "NO_SIGNAL",
+        "round_id": "dsainet-coarse-local-gain-r1"
+      },
+      "closing_round": "dsainet-coarse-local-gain-r1",
+      "closing_run": {
+        "analysis_receipt_sha256": "87171ac6993c33bbd06f2d353e7818547a1e78b57d29d47aa22cb844c66b147d",
+        "artifact_manifest_sha256": "fc0469cfc70f45de508a71a298f3ee176b087d31178d11b3e5538bd51ad4b5d9",
+        "contract_sha256": "285383c9bfced285caf73ed0d6800ff42b0c78f1f5f8a507d32a332541f85520",
+        "full_payload_local": false,
+        "intake_path": "results/logs/remote/2026-12-05_dsainet_coarse_local_gain_r1-full-w1",
+        "intake_scope": "analysis_v1",
+        "run_id": "2026-12-05_dsainet_coarse_local_gain_r1-full-w1",
+        "run_status": "complete",
+        "transaction_id": "2026-12-05_dsainet_coarse_local_gain_r1-tx",
+        "transfer_bytes": 4974578,
+        "verified": true,
+        "verified_at": null
+      },
+      "closing_status": "COMPLETE_MAX_ROUNDS",
+      "closure_reason": "User directed dispatch of the first qualified screen on Lab10; bounded this campaign to 5h"
+    },
+    {
+      "campaign_id": "dsainet-inter-temporal-tangent-r1-20261206",
+      "closed_at": "2026-12-06T04:24:41.006123+00:00",
+      "closing_decision": {
+        "decision": "NO_SIGNAL",
+        "disposition": "NO_SIGNAL",
+        "round_id": "dsainet-inter-temporal-tangent-r1"
+      },
+      "closing_round": "dsainet-inter-temporal-tangent-r1",
+      "closing_run": {
+        "analysis_receipt_sha256": "3d51533cde5ba384de6344224a0f4d9e321ad44921da752f3c7f572fc54f52a4",
+        "artifact_manifest_sha256": "661684c8c3d60ea21b859f0e46ae91f10d5caaf7a0f4ec290121a0953f1367bf",
+        "contract_sha256": "421ceb3744783e499529ce43af7ee36fb19475a0bcfd92bca83251d3a45c068a",
+        "full_payload_local": false,
+        "intake_path": "results/logs/remote/2026-12-06_dsainet_inter_temporal_tangent_r1-full-w1",
+        "intake_scope": "analysis_v1",
+        "run_id": "2026-12-06_dsainet_inter_temporal_tangent_r1-full-w1",
+        "run_status": "complete",
+        "transaction_id": "2026-12-06_dsainet_inter_temporal_tangent_r1-tx",
+        "transfer_bytes": 4982561,
+        "verified": true,
+        "verified_at": null
+      },
+      "closing_status": "COMPLETE_MAX_ROUNDS",
+      "closure_reason": "User directed dispatch of the first qualified screen on Lab10; bounded this campaign to 5h"
+    },
+    {
+      "campaign_id": "dsainet-coarse-local-span-r1-20261206",
+      "closed_at": "2026-12-06T11:27:56.416190+00:00",
+      "closing_decision": {
+        "decision": "NO_SIGNAL",
+        "disposition": "NO_SIGNAL",
+        "round_id": "dsainet-coarse-local-span-r1"
+      },
+      "closing_round": "dsainet-coarse-local-span-r1",
+      "closing_run": {
+        "analysis_receipt_sha256": "f74c3c3732a082fc63f5b446c04beb5c90c602516dd6d633b037f3e2f41732a6",
+        "artifact_manifest_sha256": "ea559054a4c6378e7aeba3e5d1df3cf66efdd0b82326f94bbdefbeff85592f28",
+        "contract_sha256": "058387e3d908a5ce48774fb8a0840c7df055561a3307bb84b24ef420ee2a97e7",
+        "full_payload_local": false,
+        "intake_path": "results/logs/remote/2026-12-06_dsainet_coarse_local_span_r1-full-w1",
+        "intake_scope": "analysis_v1",
+        "run_id": "2026-12-06_dsainet_coarse_local_span_r1-full-w1",
+        "run_status": "complete",
+        "transaction_id": "2026-12-06_dsainet_coarse_local_span_r1-tx",
+        "transfer_bytes": 4975422,
+        "verified": true,
+        "verified_at": null
+      },
+      "closing_status": "COMPLETE_MAX_ROUNDS",
+      "closure_reason": "User authorized one static-span Lab10 screen, 81 fits and 81 sealed audits; bounded to 5h"
+    },
+    {
+      "campaign_id": "dsainet-coarse-static-span-r1-20261206",
+      "closed_at": "2026-12-06T16:51:27.765887+00:00",
+      "closing_decision": {
+        "decision": "NO_SIGNAL",
+        "disposition": "NO_SIGNAL",
+        "round_id": "dsainet-coarse-static-span-r1"
+      },
+      "closing_round": "dsainet-coarse-static-span-r1",
+      "closing_run": {
+        "analysis_receipt_sha256": "f333af9e0156cd296f0878e8c54b455ddd08329af5394874bb21f99026af76f5",
+        "artifact_manifest_sha256": "326f0004923c240a006855e3e8f2b30638a0d9aabb4b68e2ca0fa8e8fa915f57",
+        "contract_sha256": "882f063c12c9fbe8e9ada212cbce72bb7a0f21339ef13470779680ec19b59c9f",
+        "full_payload_local": false,
+        "intake_path": "results/logs/remote/2026-12-06_dsainet_coarse_static_span_r1-full-w1",
+        "intake_scope": "analysis_v1",
+        "run_id": "2026-12-06_dsainet_coarse_static_span_r1-full-w1",
+        "run_status": "complete",
+        "transaction_id": "2026-12-06_dsainet_coarse_static_span_r1-tx",
+        "transfer_bytes": 7507980,
+        "verified": true,
+        "verified_at": null
+      },
+      "closing_status": "COMPLETE_MAX_ROUNDS",
+      "closure_reason": "User authorized one inter-head-consensus Lab10 screen, 54 fits and 54 sealed audits; bounded to 5h"
+    },
+    {
+      "campaign_id": "dsainet-inter-head-consensus-r1-20261207",
+      "closed_at": "2026-12-07T11:38:34.993490+00:00",
+      "closing_decision": {
+        "decision": "NO_SIGNAL",
+        "disposition": "NO_SIGNAL",
+        "round_id": "dsainet-inter-head-consensus-r1"
+      },
+      "closing_round": "dsainet-inter-head-consensus-r1",
+      "closing_run": {
+        "analysis_receipt_sha256": "cc5c686b23a1cf4b1e7abe6953a17c7111f82c4e7d1db98af9840525ab609c59",
+        "artifact_manifest_sha256": "737f0248f0d32d8b720114bfb2bc4bb528f30e435dcc11be44d8b59e2595c10b",
+        "contract_sha256": "99dcf8c8ac91794e6b827ae9df0b44056a2f46180714838749b82b383ee8e4d8",
+        "full_payload_local": false,
+        "intake_path": "results/logs/remote/2026-12-07_dsainet_inter_head_consensus_r1-full-w1",
+        "intake_scope": "analysis_v1",
+        "run_id": "2026-12-07_dsainet_inter_head_consensus_r1-full-w1",
+        "run_status": "complete",
+        "transaction_id": "2026-12-07_dsainet_inter_head_consensus_r1-tx",
+        "transfer_bytes": 4989695,
+        "verified": true,
+        "verified_at": null
+      },
+      "closing_status": "COMPLETE_MAX_ROUNDS",
+      "closure_reason": "User authorized one tokenizer-pair-coactivation Lab10 screen, 54 fits and 54 sealed audits; bounded to 5h"
+    },
+    {
+      "campaign_id": "dsainet-tokenizer-pair-coactivation-r1-20261207",
+      "closed_at": "2026-12-07T16:41:26.728813+00:00",
+      "closing_decision": {
+        "decision": "NO_SIGNAL",
+        "disposition": "NO_SIGNAL",
+        "round_id": "dsainet-tokenizer-pair-coactivation-r1"
+      },
+      "closing_round": "dsainet-tokenizer-pair-coactivation-r1",
+      "closing_run": {
+        "analysis_receipt_sha256": "a9344a22289832d373da1c1f1c2b7b9b4a6e7c661848197177c078a6a016fdb3",
+        "artifact_manifest_sha256": "b7f370a456d1b60cc606a16c4e587025fdd3d6066b3c18a524c423f32d5c6d81",
+        "contract_sha256": "c678b68d8a8ed4942407dfcd4da9e0dfa226cd78a4346943f535933d06f11c18",
+        "full_payload_local": false,
+        "intake_path": "results/logs/remote/2026-12-07_dsainet_tokenizer_pair_coactivation_r1_capacity2g-full-w1",
+        "intake_scope": "analysis_v1",
+        "run_id": "2026-12-07_dsainet_tokenizer_pair_coactivation_r1_capacity2g-full-w1",
+        "run_status": "complete",
+        "transaction_id": "2026-12-07_dsainet_tokenizer_pair_coactivation_r1_capacity2g-tx",
+        "transfer_bytes": 5006498,
+        "verified": true,
+        "verified_at": null
+      },
+      "closing_status": "COMPLETE_MAX_ROUNDS",
+      "closure_reason": "User authorized one exact selection-window recheck at Lab10 through upload/launch/probe; operator cap 5h within Program default, 4.5h execution."
+    },
+    {
+      "campaign_id": "dsainet-inter-head-consensus-recheck-v1-20261208",
+      "closed_at": "2026-12-08T09:12:00.867885+00:00",
+      "closing_decision": {
+        "decision": "NO_SIGNAL",
+        "disposition": "NO_SIGNAL",
+        "round_id": "dsainet-inter-head-consensus-recheck-v1"
+      },
+      "closing_round": "dsainet-inter-head-consensus-recheck-v1",
+      "closing_run": {
+        "analysis_receipt_sha256": "f101bf8a21e5127bfdee776194a55d4cb50182a329e271d65ef956457352c182",
+        "artifact_manifest_sha256": "fa8bc6a30e46f0d9dae06398b7a776708b20d40a73f56528ddfd67b46d3c132f",
+        "contract_sha256": "a85c52f0379a8292e3a77df02f3b5311b1b2e7696436602c6efb69ca21e4720c",
+        "full_payload_local": false,
+        "intake_path": "results/logs/remote/2026-12-08_dsainet_inter_head_consensus_recheck_v1_capacity_repair2-full-w1",
+        "intake_scope": "analysis_v1",
+        "run_id": "2026-12-08_dsainet_inter_head_consensus_recheck_v1_capacity_repair2-full-w1",
+        "run_status": "complete",
+        "transaction_id": "2026-12-08_dsainet_inter_head_consensus_recheck_v1_capacity_repair2-tx",
+        "transfer_bytes": 5068215,
+        "verified": true,
+        "verified_at": null
+      },
+      "closing_status": "COMPLETE_MAX_ROUNDS",
+      "closure_reason": "2026-12-08 用户授权按活动链选择首个合格候选并派发核验。双尺度同刻共波动读出，单轮 54 拟合与 54 审计，远端执行上限 6 小时。"
+    },
+    {
+      "campaign_id": "dsainet-coscale-readout-r1-20261208",
+      "closed_at": "2026-12-08T10:45:12.320074+00:00",
+      "closing_decision": {
+        "decision": "NO_SIGNAL",
+        "disposition": "NO_SIGNAL",
+        "round_id": "dsainet-coscale-readout-r1"
+      },
+      "closing_round": "dsainet-coscale-readout-r1",
+      "closing_run": {
+        "analysis_receipt_sha256": "40801164a0ba0786be4197d792dda4374b5a68711d7c697dc69071852cca8501",
+        "artifact_manifest_sha256": "f9a71cbbbc6ced25e9f01e19340ced19d58483081e5d94dc10f8fffab29a05e3",
+        "contract_sha256": "4cb9494e1d96aca37a4ff93886bb6e70d4d2b88ddeb27753e4002941f70d67c2",
+        "full_payload_local": false,
+        "intake_path": "results/logs/remote/2026-12-08_dsainet_coscale_readout_r1-full-w1",
+        "intake_scope": "analysis_v1",
+        "run_id": "2026-12-08_dsainet_coscale_readout_r1-full-w1",
+        "run_status": "complete",
+        "transaction_id": "2026-12-08_dsainet_coscale_readout_r1-tx",
+        "transfer_bytes": 5007678,
+        "verified": true,
+        "verified_at": null
+      },
+      "closing_status": "COMPLETE_MAX_ROUNDS",
+      "closure_reason": "用户授权按活动链派发首个合格候选。粗支共享 token 跳连带宽，单轮 54 拟合加 54 审计，远端执行上限 4 小时。"
+    },
+    {
+      "campaign_id": "dsainet-coarse-skip-bandwidth-r1-20261208",
+      "closed_at": "2026-12-08T14:41:34.951662+00:00",
+      "closing_decision": {
+        "decision": "NO_SIGNAL",
+        "disposition": "NO_SIGNAL",
+        "round_id": "dsainet-coarse-skip-bandwidth-r1"
+      },
+      "closing_round": "dsainet-coarse-skip-bandwidth-r1",
+      "closing_run": {
+        "analysis_receipt_sha256": "70b9ac0c3b0182bd8bd4e9295c70f7f3cc24199328e95365246134013ead45c7",
+        "artifact_manifest_sha256": "3da9902df7e4b311a785962201218dce6e16324e87c73b8c3f854e695bb88c80",
+        "contract_sha256": "ea5f43fdc4bc6e13cd51259bf1874a1d216e46abc9798a04d365228456a6a0eb",
+        "full_payload_local": false,
+        "intake_path": "results/logs/remote/2026-12-08_dsainet_coarse_skip_bandwidth_r1-full-w1",
+        "intake_scope": "analysis_v1",
+        "run_id": "2026-12-08_dsainet_coarse_skip_bandwidth_r1-full-w1",
+        "run_status": "complete",
+        "transaction_id": "2026-12-08_dsainet_coarse_skip_bandwidth_r1-tx",
+        "transfer_bytes": 5032593,
+        "verified": true,
+        "verified_at": null
+      },
+      "closing_status": "COMPLETE_MAX_ROUNDS",
+      "closure_reason": "用户授权首个合格候选。双向跨支消息以接收侧作同刻参照，单轮 54 拟合与 54 审计，远端上限 4 小时。"
+    },
+    {
+      "campaign_id": "dsainet-inter-value-reference-r1-20261208",
+      "closed_at": "2026-12-08T17:39:39.791501+00:00",
+      "closing_decision": {
+        "decision": "NO_SIGNAL",
+        "disposition": "NO_SIGNAL",
+        "round_id": "dsainet-inter-value-reference-r1"
+      },
+      "closing_round": "dsainet-inter-value-reference-r1",
+      "closing_run": {
+        "analysis_receipt_sha256": "d64938a49b04059b542aff5358c71d05b8a6588a0a347138114dfa0f29a9a679",
+        "artifact_manifest_sha256": "d10b45d2e4c49f3256b3a873643275f22d1efb7950df80a5fc51303e8aedc9fc",
+        "contract_sha256": "45997a3ac59ffcdea4a86493fce34e8d58ef823f528d674ef89bb3c3c466021a",
+        "full_payload_local": false,
+        "intake_path": "results/logs/remote/2026-12-08_dsainet_inter_value_reference_r1_torch113_repair1-full-w1",
+        "intake_scope": "analysis_v1",
+        "run_id": "2026-12-08_dsainet_inter_value_reference_r1_torch113_repair1-full-w1",
+        "run_status": "complete",
+        "transaction_id": "2026-12-08_dsainet_inter_value_reference_r1_torch113_repair1-tx",
+        "transfer_bytes": 5086299,
+        "verified": true,
+        "verified_at": null
+      },
+      "closing_status": "COMPLETE_MAX_ROUNDS",
+      "closure_reason": "ai4s/programs/dsainet/research/inter_ffn_cross_gate_20261209/AUTHORIZATION.md"
+    },
+    {
+      "campaign_id": "dsainet-inter-ffn-cross-gate-r1-20261209",
+      "closed_at": "2026-12-09T10:26:34.835242+00:00",
+      "closing_decision": {
+        "decision": "NO_SIGNAL",
+        "disposition": "NO_SIGNAL",
+        "round_id": "dsainet-inter-ffn-cross-gate-r1"
+      },
+      "closing_round": "dsainet-inter-ffn-cross-gate-r1",
+      "closing_run": {
+        "analysis_receipt_sha256": "2bc710f43e751f806ff5cad0ae78af8ec6e6e8d6d24cb10efcca583a6ce4a918",
+        "artifact_manifest_sha256": "3fde81075c6edec9944e44bea6f76da193a600f0ce9e336ac0696aafe16449a9",
+        "contract_sha256": "46f263d9c6298c7258dbd52e3eebaf12bb5b9ed19e915e7b121b6d2e4a338282",
+        "full_payload_local": false,
+        "intake_path": "results/logs/remote/2026-12-09_dsainet_inter_ffn_cross_gate_r1_contractfix1-full-w1",
+        "intake_scope": "analysis_v1",
+        "run_id": "2026-12-09_dsainet_inter_ffn_cross_gate_r1_contractfix1-full-w1",
+        "run_status": "complete",
+        "transaction_id": "2026-12-09_dsainet_inter_ffn_cross_gate_r1_contractfix1-tx",
+        "transfer_bytes": 5070710,
+        "verified": true,
+        "verified_at": null
+      },
+      "closing_status": "COMPLETE_MAX_ROUNDS",
+      "closure_reason": "ai4s/programs/dsainet/research/tokenizer_pair_differential_20261209/AUTHORIZATION.md"
     }
   ],
   "automatic_follow_up": false,
@@ -3368,8 +3908,8 @@
     "allowed_transitions": [
       "SCREEN_NEW"
     ],
-    "authorization_reason": "User authorized first qualified cross-mechanism candidate for Lab10 dispatch",
-    "campaign_id": "dsainet-cov-conditioned-spatial-r1-20261203",
+    "authorization_reason": "ai4s/programs/dsainet/research/tokenizer_pair_differential_20261209/AUTHORIZATION.md",
+    "campaign_id": "dsainet-tokenizer-pair-differential-r1-20261209",
     "continuation_policy_version": "evidence_to_design_v1",
     "decision_policy": "stop_at_positive",
     "execution_authorization": {
@@ -3381,37 +3921,37 @@
       "allowed_transitions": [
         "SCREEN_NEW"
       ],
-      "authorization_ref": "ai4s/programs/dsainet/research/serial_screen_v42_20261203b/AUTHORIZATION.md",
-      "campaign_id": "dsainet-cov-conditioned-spatial-r1-20261203",
+      "authorization_ref": "ai4s/programs/dsainet/research/tokenizer_pair_differential_20261209/AUTHORIZATION.md",
+      "campaign_id": "dsainet-tokenizer-pair-differential-r1-20261209",
       "executor_id": "lab10",
-      "recorded_at": "2026-12-02T16:38:04.383540+00:00",
+      "recorded_at": "2026-12-09T10:26:38.997789+00:00",
       "research_scope": {
-        "allow_new_module": false,
+        "allow_new_module": true,
         "allowed_module_ids": [
-          "dsainet.cov-conditioned-spatial.r1"
+          "dsainet.tokenizer-pair-differential.r1"
         ],
         "allowed_stages": [
-          "COV_CONDITIONED_SPATIAL_MULTISUBJECT_SCREEN"
+          "TOKENIZER_PAIR_DIFFERENTIAL_MULTISUBJECT_SCREEN"
         ],
         "data_scope_id": "bnci001-cue4-exposed-nine-contexts-fit5-select2-audit1-excluded1",
-        "question_id": "covariance-versus-diagonal-conditioned-spatial-filter"
+        "question_id": "same-temporal-filter-signed-spatial-differential"
       },
-      "source_sha256": "f6e301a14e064ea30b794e2d31af1416bf13b10352690c92dc9a4622bb7cf8b8"
+      "source_sha256": "e282a29c8711eb21d4a6ebc7759a4750a322769dbd922e4b550a33fd79300d11"
     },
-    "governance_chain_id": "dsainet-transaction-v4.2",
+    "governance_chain_id": "dsainet-transaction-v4.3",
     "invalid_behavior": "fail_closed_without_advancing",
     "positive_signal_behavior": "pause_for_human_review",
     "purpose": "user-authorized bounded AI4S campaign",
     "queue_accounting": {
-      "2026-12-03_dsainet_cov_conditioned_spatial_r1-full-w1": {
-        "contract_sha256": "8e0463f65477942f022286e8aa3209eb1f07ef55b20ba6b68b3b9a6fc68eaa7a",
-        "queue_seconds": 6.6357526779174805,
-        "run_id": "2026-12-03_dsainet_cov_conditioned_spatial_r1-full-w1",
-        "transaction_id": "2026-12-03_dsainet_cov_conditioned_spatial_r1-tx"
+      "2026-12-09_dsainet_tokenizer_pair_differential_r1-full-w1": {
+        "contract_sha256": "f0501bec74d06a8009a243977092525731f496f03e0c7c294462afef7956c2e5",
+        "queue_seconds": 1.730837345123291,
+        "run_id": "2026-12-09_dsainet_tokenizer_pair_differential_r1-full-w1",
+        "transaction_id": "2026-12-09_dsainet_tokenizer_pair_differential_r1-tx"
       }
     },
     "round_decisions": [],
-    "started_at": "2026-12-02T16:38:00.766051+00:00"
+    "started_at": "2026-12-09T10:26:34.835242+00:00"
   },
   "capacity_calibration_recovery": {
     "added_budget_seconds": 0,
@@ -10520,599 +11060,5 @@
                 "wall_seconds": 21.723200798034668
               }
             }
-          },
-          {
-            "operation": "fetch",
-            "recorded_at": "2026-11-28T05:53:37.902478+00:00",
-            "result": {
-              "analysis_receipt_sha256": "12572115142ac1f81c26192258a01014ef602adb3f5cace43da69d4f2f5952ac",
-              "artifact_manifest_sha256": "4883cfea744802bbbf2e35a896ab7c39c8cc9ca8a395e175347d787cca718b58",
-              "contract_sha256": "5d3e2201ad0ed133394d4102ce24d5121b902194db3484e3fbae5aa9a5da3402",
-              "full_payload_local": false,
-              "intake_path": "ai4s/programs/dsainet/research/serial_screen_20261128b/closeout/intake",
-              "intake_scope": "analysis_v1",
-              "run_id": "2026-11-28_dsainet_b0_paired_lag_shape_r1-full-w1",
-              "transaction_id": "2026-11-28_dsainet_b0_paired_lag_shape_r1-tx",
-              "transfer_bytes": 332946,
-              "verified": true
-            }
-          }
-        ]
-      }
-    },
-    {
-      "decision": {
-        "decision": "NO_SIGNAL",
-        "disposition": "STOP_PHASE_CENTER_BANK",
-        "round_id": "dsainet-b0-phase-center-bank-r1"
-      },
-      "decision_record": "ai4s/programs/dsainet/research/serial_screen_20261128c/closeout/DECISION.json",
-      "evidence_id": "AI4S-DSAINET-PHASE-CENTER-BANK-R1",
-      "round_id": "dsainet-b0-phase-center-bank-r1",
-      "run": {
-        "bundle_id": "2026-11-28_dsainet_b0_phase_center_bank_r1_bundle",
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 1.5,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 19,
-        "recorded_at": "2026-11-28T06:07:05.115515+00:00",
-        "round_id": "dsainet-b0-phase-center-bank-r1",
-        "run_prefix": "2026-11-28_dsainet_b0_phase_center_bank_r1",
-        "terminal_status": "COMPLETE_VERIFIED",
-        "transaction_operations": [
-          {
-            "operation": "upload",
-            "recorded_at": "2026-11-28T06:08:04.374989+00:00",
-            "result": {
-              "action": "UPLOADED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-11-28_dsainet_b0_phase_center_bank_r1-full-w1"
-            }
-          },
-          {
-            "operation": "launch",
-            "recorded_at": "2026-11-28T06:08:08.396185+00:00",
-            "result": {
-              "action": "SUBMISSION_SENT_NOT_VERIFIED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-11-28_dsainet_b0_phase_center_bank_r1-full-w1"
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-11-28T06:08:25.448067+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "smoke",
-              "run_id": "2026-11-28_dsainet_b0_phase_center_bank_r1-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "9fb01090b967a066884286e2cb289373167dfcfad98df5ff2c57c3871c744c19",
-                "execution_seconds": 12.391982555389404,
-                "queue_seconds": 3.7437076568603516,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-11-28_dsainet_b0_phase_center_bank_r1-full-w1",
-                "transaction_id": "2026-11-28_dsainet_b0_phase_center_bank_r1-tx",
-                "waiting_for_resources": false,
-                "wall_seconds": 16.135690212249756
-              }
-            }
-          },
-          {
-            "operation": "fetch",
-            "recorded_at": "2026-11-28T08:28:57.095484+00:00",
-            "result": {
-              "analysis_receipt_sha256": "e93433f314b7f7898d88db1570356648b618d68a30fb0b7c0c6e05cdf086553f",
-              "artifact_manifest_sha256": "d739d626f0d968cb7fd699c7610ee3804759ef4754d6db99576cb216e499cfe8",
-              "contract_sha256": "9fb01090b967a066884286e2cb289373167dfcfad98df5ff2c57c3871c744c19",
-              "full_payload_local": false,
-              "intake_path": "ai4s/programs/dsainet/research/serial_screen_20261128c/closeout/intake",
-              "intake_scope": "analysis_v1",
-              "run_id": "2026-11-28_dsainet_b0_phase_center_bank_r1-full-w1",
-              "transaction_id": "2026-11-28_dsainet_b0_phase_center_bank_r1-tx",
-              "transfer_bytes": 814595,
-              "verified": true
-            }
-          }
-        ]
-      }
-    },
-    {
-      "decision": {
-        "decision": "NO_SIGNAL",
-        "disposition": "STOP_LATERAL_HAND_READOUT",
-        "round_id": "dsainet-b0-lateral-hand-readout-r1"
-      },
-      "decision_record": "ai4s/programs/dsainet/research/serial_screen_20261128d/closeout/DECISION.json",
-      "evidence_id": "AI4S-DSAINET-LATERAL-HAND-READOUT-R1",
-      "round_id": "dsainet-b0-lateral-hand-readout-r1",
-      "run": {
-        "bundle_id": "2026-11-28_dsainet_b0_lateral_hand_readout_r1_bundle",
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 1.5,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 19,
-        "recorded_at": "2026-11-28T08:38:35.834885+00:00",
-        "round_id": "dsainet-b0-lateral-hand-readout-r1",
-        "run_prefix": "2026-11-28_dsainet_b0_lateral_hand_readout_r1",
-        "terminal_status": "COMPLETE_VERIFIED",
-        "transaction_operations": [
-          {
-            "operation": "upload",
-            "recorded_at": "2026-11-28T08:39:22.147335+00:00",
-            "result": {
-              "action": "UPLOADED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-11-28_dsainet_b0_lateral_hand_readout_r1-full-w1"
-            }
-          },
-          {
-            "operation": "launch",
-            "recorded_at": "2026-11-28T08:39:27.301735+00:00",
-            "result": {
-              "action": "SUBMISSION_SENT_NOT_VERIFIED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-11-28_dsainet_b0_lateral_hand_readout_r1-full-w1"
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-11-28T08:40:01.078533+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "screen",
-              "run_id": "2026-11-28_dsainet_b0_lateral_hand_readout_r1-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "e41316d9cbd5e9c994c5c3d26d9909e88182b9674c68f97d883c8ae7e47986e4",
-                "execution_seconds": 24.218071460723877,
-                "queue_seconds": 7.883708953857422,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-11-28_dsainet_b0_lateral_hand_readout_r1-full-w1",
-                "transaction_id": "2026-11-28_dsainet_b0_lateral_hand_readout_r1-tx",
-                "waiting_for_resources": false,
-                "wall_seconds": 32.1017804145813
-              }
-            }
-          },
-          {
-            "operation": "fetch",
-            "recorded_at": "2026-11-28T11:05:58.563273+00:00",
-            "result": {
-              "analysis_receipt_sha256": "4503cdd61c1f4130e82fdbaa406bccf9b168bd78258e40918783309a0e656425",
-              "artifact_manifest_sha256": "906b206b5070f51531984e71d8b8efce7e8fe48abe80f56e5d68247c94af1efe",
-              "contract_sha256": "e41316d9cbd5e9c994c5c3d26d9909e88182b9674c68f97d883c8ae7e47986e4",
-              "full_payload_local": false,
-              "intake_path": "ai4s/programs/dsainet/research/serial_screen_20261128d/closeout/intake",
-              "intake_scope": "analysis_v1",
-              "run_id": "2026-11-28_dsainet_b0_lateral_hand_readout_r1-full-w1",
-              "transaction_id": "2026-11-28_dsainet_b0_lateral_hand_readout_r1-tx",
-              "transfer_bytes": 322145,
-              "verified": true
-            }
-          }
-        ]
-      }
-    },
-    {
-      "decision": {
-        "decision": "NO_SIGNAL",
-        "disposition": "STOP_SOURCE_SCALE_SHRINKAGE",
-        "round_id": "dsainet-b0-source-scale-shrinkage-r1"
-      },
-      "decision_record": "ai4s/programs/dsainet/research/serial_screen_20261129a/closeout/DECISION.json",
-      "evidence_id": "AI4S-DSAINET-SOURCE-SCALE-SHRINKAGE-R1",
-      "round_id": "dsainet-b0-source-scale-shrinkage-r1",
-      "run": {
-        "bundle_id": "2026-11-29_dsainet_b0_source_scale_shrinkage_r1_bundle",
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 1.5,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 19,
-        "recorded_at": "2026-11-28T17:20:51.627568+00:00",
-        "round_id": "dsainet-b0-source-scale-shrinkage-r1",
-        "run_prefix": "2026-11-29_dsainet_b0_source_scale_shrinkage_r1",
-        "terminal_status": "COMPLETE_VERIFIED",
-        "transaction_operations": [
-          {
-            "operation": "upload",
-            "recorded_at": "2026-11-28T17:21:34.262355+00:00",
-            "result": {
-              "action": "UPLOADED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-11-29_dsainet_b0_source_scale_shrinkage_r1-full-w1"
-            }
-          },
-          {
-            "operation": "launch",
-            "recorded_at": "2026-11-28T17:21:39.172052+00:00",
-            "result": {
-              "action": "SUBMISSION_SENT_NOT_VERIFIED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-11-29_dsainet_b0_source_scale_shrinkage_r1-full-w1"
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-11-28T17:21:49.476355+00:00",
-            "result": {
-              "action": "WAIT_FOR_RESOURCES",
-              "node_id": "smoke",
-              "run_id": "2026-11-29_dsainet_b0_source_scale_shrinkage_r1-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "5f182453b6038a2bc24615955058a646a235e3023d9829d0dc02d035744837bf",
-                "execution_seconds": 3.4840729236602783,
-                "queue_seconds": 5.115790605545044,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-11-29_dsainet_b0_source_scale_shrinkage_r1-full-w1",
-                "transaction_id": "2026-11-29_dsainet_b0_source_scale_shrinkage_r1-tx",
-                "waiting_for_resources": true,
-                "wall_seconds": 8.599863529205322
-              }
-            }
-          },
-          {
-            "operation": "fetch",
-            "recorded_at": "2026-11-29T02:41:54.496945+00:00",
-            "result": {
-              "analysis_receipt_sha256": "130716029ff8671d8ed00474ce5630bbe7f820af68a42dab699c7d242da463f9",
-              "artifact_manifest_sha256": "6ae0746f2125fa2ab72e9740bee69da605577fd73632633dca77ca2aae5385bf",
-              "contract_sha256": "5f182453b6038a2bc24615955058a646a235e3023d9829d0dc02d035744837bf",
-              "full_payload_local": false,
-              "intake_path": "ai4s/programs/dsainet/research/serial_screen_20261129a/closeout/intake",
-              "intake_scope": "analysis_v1",
-              "run_id": "2026-11-29_dsainet_b0_source_scale_shrinkage_r1-full-w1",
-              "transaction_id": "2026-11-29_dsainet_b0_source_scale_shrinkage_r1-tx",
-              "transfer_bytes": 326434,
-              "verified": true
-            }
-          }
-        ]
-      }
-    },
-    {
-      "decision": {
-        "decision": "NO_SIGNAL",
-        "disposition": "STOP_CONVTIME_BOUNDARY_SUPPORT",
-        "round_id": "dsainet-b0-convtime-boundary-support-r1"
-      },
-      "decision_record": "ai4s/programs/dsainet/research/serial_screen_20261129b/closeout/DECISION.json",
-      "evidence_id": "AI4S-DSAINET-CONVTIME-BOUNDARY-SUPPORT-R1",
-      "round_id": "dsainet-b0-convtime-boundary-support-r1",
-      "run": {
-        "bundle_id": "2026-11-29_dsainet_b0_convtime_boundary_support_r1_bundle",
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 1.5,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 19,
-        "recorded_at": "2026-11-29T03:32:51.095503+00:00",
-        "round_id": "dsainet-b0-convtime-boundary-support-r1",
-        "run_prefix": "2026-11-29_dsainet_b0_convtime_boundary_support_r1",
-        "terminal_status": "COMPLETE_VERIFIED",
-        "transaction_operations": [
-          {
-            "operation": "upload",
-            "recorded_at": "2026-11-29T03:33:47.501758+00:00",
-            "result": {
-              "action": "UPLOADED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-11-29_dsainet_b0_convtime_boundary_support_r1-full-w1"
-            }
-          },
-          {
-            "operation": "launch",
-            "recorded_at": "2026-11-29T03:33:52.454440+00:00",
-            "result": {
-              "action": "SUBMISSION_SENT_NOT_VERIFIED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-11-29_dsainet_b0_convtime_boundary_support_r1-full-w1"
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-11-29T03:34:02.112275+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "smoke",
-              "run_id": "2026-11-29_dsainet_b0_convtime_boundary_support_r1-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "cb2bf77ce1d84a1afaf4232aae367efefeac4eabb42a05b1ed0757dbe9a399f2",
-                "execution_seconds": 7.812169551849365,
-                "queue_seconds": 0.8346498012542725,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-11-29_dsainet_b0_convtime_boundary_support_r1-full-w1",
-                "transaction_id": "2026-11-29_dsainet_b0_convtime_boundary_support_r1-tx",
-                "waiting_for_resources": false,
-                "wall_seconds": 8.646819353103638
-              }
-            }
-          },
-          {
-            "operation": "fetch",
-            "recorded_at": "2026-11-29T09:26:39.760259+00:00",
-            "result": {
-              "analysis_receipt_sha256": "660849a6993b1fcc2dea724ae31c98772aa03686d6d8e7ae0c2580f8f92abc66",
-              "artifact_manifest_sha256": "51e6bc8ca821a0e2c01e3e818308ad47b50979d382b8e0aca2858a108347e0ea",
-              "contract_sha256": "cb2bf77ce1d84a1afaf4232aae367efefeac4eabb42a05b1ed0757dbe9a399f2",
-              "full_payload_local": false,
-              "intake_path": "ai4s/programs/dsainet/research/serial_screen_20261129b/closeout/intake",
-              "intake_scope": "analysis_v1",
-              "run_id": "2026-11-29_dsainet_b0_convtime_boundary_support_r1-full-w1",
-              "transaction_id": "2026-11-29_dsainet_b0_convtime_boundary_support_r1-tx",
-              "transfer_bytes": 327219,
-              "verified": true
-            }
-          }
-        ]
-      }
-    },
-    {
-      "decision": {
-        "decision": "NO_SIGNAL",
-        "disposition": "STOP_BAND_LIMITED_CENTRAL_COLUMNS",
-        "round_id": "dsainet-b0-band-limited-central-columns-r1"
-      },
-      "decision_record": "ai4s/programs/dsainet/research/serial_screen_20261130/closeout/DECISION.json",
-      "evidence_id": "AI4S-DSAINET-BAND-LIMITED-CENTRAL-COLUMNS-R1",
-      "round_id": "dsainet-b0-band-limited-central-columns-r1",
-      "run": {
-        "bundle_id": "2026-11-30_dsainet_b0_band_limited_central_columns_r1_bundle",
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 4.5,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 109,
-        "recorded_at": "2026-11-29T17:16:33.614849+00:00",
-        "round_id": "dsainet-b0-band-limited-central-columns-r1",
-        "run_prefix": "2026-11-30_dsainet_b0_band_limited_central_columns_r1",
-        "terminal_status": "COMPLETE_VERIFIED",
-        "transaction_operations": [
-          {
-            "operation": "upload",
-            "recorded_at": "2026-11-29T17:17:33.640701+00:00",
-            "result": {
-              "action": "UPLOADED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-11-30_dsainet_b0_band_limited_central_columns_r1-full-w1"
-            }
-          },
-          {
-            "operation": "launch",
-            "recorded_at": "2026-11-29T17:17:38.915295+00:00",
-            "result": {
-              "action": "SUBMISSION_SENT_NOT_VERIFIED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-11-30_dsainet_b0_band_limited_central_columns_r1-full-w1"
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-11-29T17:17:52.369649+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "smoke",
-              "run_id": "2026-11-30_dsainet_b0_band_limited_central_columns_r1-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "9efb4aac5c2e5f4ae117032f67281ba47789da6baf6f174cb2997e12919e0806",
-                "execution_seconds": 11.734946727752686,
-                "queue_seconds": 0.8068978786468506,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-11-30_dsainet_b0_band_limited_central_columns_r1-full-w1",
-                "transaction_id": "2026-11-30_dsainet_b0_band_limited_central_columns_r1-tx",
-                "waiting_for_resources": false,
-                "wall_seconds": 12.541844606399536
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-11-29T17:18:13.793342+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "screen",
-              "run_id": "2026-11-30_dsainet_b0_band_limited_central_columns_r1-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "9efb4aac5c2e5f4ae117032f67281ba47789da6baf6f174cb2997e12919e0806",
-                "execution_seconds": 32.34894251823425,
-                "queue_seconds": 1.6066784858703613,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-11-30_dsainet_b0_band_limited_central_columns_r1-full-w1",
-                "transaction_id": "2026-11-30_dsainet_b0_band_limited_central_columns_r1-tx",
-                "waiting_for_resources": false,
-                "wall_seconds": 33.955621004104614
-              }
-            }
-          },
-          {
-            "operation": "fetch",
-            "recorded_at": "2026-11-30T08:25:45.127405+00:00",
-            "result": {
-              "analysis_receipt_sha256": "d095133b6b27531a294f4add20c83660744c798f91d2669b314523b4b875e7e5",
-              "artifact_manifest_sha256": "fc22f73be4c0243f430fbaafb236433d764eb7bbea443ca9f059a5784e89e26d",
-              "contract_sha256": "9efb4aac5c2e5f4ae117032f67281ba47789da6baf6f174cb2997e12919e0806",
-              "full_payload_local": false,
-              "intake_path": "ai4s/programs/dsainet/research/serial_screen_20261130/closeout/intake",
-              "intake_scope": "analysis_v1",
-              "run_id": "2026-11-30_dsainet_b0_band_limited_central_columns_r1-full-w1",
-              "transaction_id": "2026-11-30_dsainet_b0_band_limited_central_columns_r1-tx",
-              "transfer_bytes": 4996012,
-              "verified": true
-            }
-          }
-        ]
-      }
-    },
-    {
-      "decision": {
-        "decision": "SCREEN_POSITIVE",
-        "disposition": "SCREEN_POSITIVE",
-        "round_id": "dsainet-spatial-bank-tied-projection-r1-repair-c0"
-      },
-      "decision_record": "ai4s/programs/dsainet/research/dsainet-spatial-bank-tied-projection-r1-repair-c0_decision.yaml",
-      "evidence_id": "AI4S-DSAINET-dsainet-spatial-bank-tied-projection-r1-repair-c0",
-      "round_id": "dsainet-spatial-bank-tied-projection-r1-repair-c0",
-      "run": {
-        "bundle_id": "2026-12-01_dsainet_spatial_bank_tied_projection_r1_repair_c0_bundle",
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 0.5,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 56,
-        "recorded_at": "2026-12-01T16:00:42.957396+00:00",
-        "replaces_interrupted_run": "2026-12-01_dsainet_spatial_bank_tied_projection_r1_queue1-full-w1",
-        "round_id": "dsainet-spatial-bank-tied-projection-r1-repair-c0",
-        "run_prefix": "2026-12-01_dsainet_spatial_bank_tied_projection_r1_repair_c0",
-        "source_inventory": "ai4s/programs/dsainet/research/serial_screen_v42_20261201c/repair_c0/SOURCE_INVENTORY.json",
-        "transaction_operations": [
-          {
-            "operation": "upload",
-            "recorded_at": "2026-12-01T16:01:10.809434+00:00",
-            "result": {
-              "action": "UPLOADED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-12-01_dsainet_spatial_bank_tied_projection_r1_repair_c0-full-w1"
-            }
-          },
-          {
-            "operation": "launch",
-            "recorded_at": "2026-12-01T16:01:15.713300+00:00",
-            "result": {
-              "action": "SUBMISSION_SENT_NOT_VERIFIED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-12-01_dsainet_spatial_bank_tied_projection_r1_repair_c0-full-w1"
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-12-01T16:01:27.365571+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "screen",
-              "run_id": "2026-12-01_dsainet_spatial_bank_tied_projection_r1_repair_c0-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "ae81200fe7451f173d047623c4c092253b30380191317ec7ae9941f172a11856",
-                "execution_seconds": 9.173015117645264,
-                "queue_seconds": 0.0,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-12-01_dsainet_spatial_bank_tied_projection_r1_repair_c0-full-w1",
-                "transaction_id": "2026-12-01_dsainet_spatial_bank_tied_projection_r1_repair_c0-tx",
-                "waiting_for_resources": false,
-                "wall_seconds": 9.173015117645264
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-12-01T16:17:09.132953+00:00",
-            "result": {
-              "action": "FETCH_VERIFY_INTAKE",
-              "run_id": "2026-12-01_dsainet_spatial_bank_tied_projection_r1_repair_c0-full-w1",
-              "scientific_stop_boundary": "NEXT_SCIENTIFIC_DECISION",
-              "timing": {
-                "contract_sha256": "ae81200fe7451f173d047623c4c092253b30380191317ec7ae9941f172a11856",
-                "execution_seconds": 872.1423418521881,
-                "queue_seconds": 59.297850131988525,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-12-01_dsainet_spatial_bank_tied_projection_r1_repair_c0-full-w1",
-                "transaction_id": "2026-12-01_dsainet_spatial_bank_tied_projection_r1_repair_c0-tx",
-                "waiting_for_resources": false,
-                "wall_seconds": 931.4401919841766
-              }
-            }
-          }
-        ],
-        "user_authorization": "ai4s/programs/dsainet/research/serial_screen_v42_20261201c/repair_c0/REPAIR_AUTHORIZATION.md"
-      }
-    },
-    {
-      "decision": {
-        "decision": "NO_SIGNAL",
-        "disposition": "NO_SIGNAL",
-        "round_id": "dsainet-spatial-projection-replication-r1"
-      },
-      "decision_record": "ai4s/programs/dsainet/research/dsainet-spatial-projection-replication-r1_decision.yaml",
-      "evidence_id": "AI4S-DSAINET-dsainet-spatial-projection-replication-r1",
-      "round_id": "dsainet-spatial-projection-replication-r1",
-      "run": {
-        "bundle_id": "2026-12-02_dsainet_spatial_projection_replication_r1_bundle",
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 4.5,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 109,
-        "recorded_at": "2026-12-01T16:44:47.235218+00:00",
-        "round_id": "dsainet-spatial-projection-replication-r1",
-        "run_prefix": "2026-12-02_dsainet_spatial_projection_replication_r1",
-        "transaction_operations": [
-          {
-            "operation": "upload",
-            "recorded_at": "2026-12-01T16:45:08.175233+00:00",
-            "result": {
-              "action": "UPLOADED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-12-02_dsainet_spatial_projection_replication_r1-full-w1"
-            }
-          },
-          {
-            "operation": "launch",
-            "recorded_at": "2026-12-01T16:45:12.697829+00:00",
-            "result": {
-              "action": "SUBMISSION_SENT_NOT_VERIFIED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-12-02_dsainet_spatial_projection_replication_r1-full-w1"
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-12-01T16:45:25.403608+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "smoke",
-              "run_id": "2026-12-02_dsainet_spatial_projection_replication_r1-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "09dc1a80a340a897fcb16d047102525df092a41b8bf7b9d492b50c3d4ddf8a79",
-                "execution_seconds": 7.6780524253845215,
-                "queue_seconds": 1.784226417541504,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-12-02_dsainet_spatial_projection_replication_r1-full-w1",
-                "transaction_id": "2026-12-02_dsainet_spatial_projection_replication_r1-tx",
-                "waiting_for_resources": false,
-                "wall_seconds": 9.462278842926025
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-12-02T08:21:31.271278+00:00",
-            "result": {
-              "action": "FETCH_VERIFY_INTAKE",
-              "run_id": "2026-12-02_dsainet_spatial_projection_replication_r1-full-w1",
-              "scientific_stop_boundary": "NEXT_SCIENTIFIC_DECISION",
-              "timing": {
-                "contract_sha256": "09dc1a80a340a897fcb16d047102525df092a41b8bf7b9d492b50c3d4ddf8a79",
-                "execution_seconds": 4428.8931183815,
-                "queue_seconds": 5.610205411911011,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-12-02_dsainet_spatial_projection_replication_r1-full-w1",
-                "transaction_id": "2026-12-02_dsainet_spatial_projection_replication_r1-tx",
-                "waiting_for_resources": false,
-                "wall_seconds": 4434.503323793411
-              }
-            }
-          }
-        ]
-      }
-    },
-    {
-      "dec
+ 
 ```
