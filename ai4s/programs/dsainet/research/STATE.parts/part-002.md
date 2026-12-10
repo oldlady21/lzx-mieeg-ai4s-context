@@ -2,12 +2,50 @@
 
 完整脱敏文件：`ai4s/programs/dsainet/research/STATE.yaml`（[原文件](../STATE.yaml)）。
 
-完整公开文件 SHA-256：`d7528bb3a50cfbd999f9875f96bf8bfe0ec300c158b2c4cdab89a83f5f72c0f9`。UTF-8 字节范围：[500000, 1000000) / 1320602。
+完整公开文件 SHA-256：`3de8e94cd1b485a807d2e3ecb1f81f44687fc1af920b16e60754b5f49b85fd01`。UTF-8 字节范围：[500000, 1000000) / 1332614。
 
 这是连续文本片段，可能从 JSON 字段中间开始；按分段顺序拼接代码块可恢复完整脱敏正文。不是单独有效的 State，也不授予执行权限。
 
 ```yaml
-         },
+s": [
+          {
+            "operation": "upload",
+            "recorded_at": "2026-11-28T03:23:51.689365+00:00",
+            "result": {
+              "action": "UPLOADED",
+              "monitor_powershell": "[REDACTED_MACHINE]",
+              "run_id": "2026-11-28_dsainet_b0_paired_lag_shape_r1-full-w1"
+            }
+          },
+          {
+            "operation": "launch",
+            "recorded_at": "2026-11-28T03:23:56.742179+00:00",
+            "result": {
+              "action": "SUBMISSION_SENT_NOT_VERIFIED",
+              "monitor_powershell": "[REDACTED_MACHINE]",
+              "run_id": "2026-11-28_dsainet_b0_paired_lag_shape_r1-full-w1"
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-11-28T03:24:19.842609+00:00",
+            "result": {
+              "action": "WAIT_FOR_RESOURCES",
+              "node_id": "screen",
+              "run_id": "2026-11-28_dsainet_b0_paired_lag_shape_r1-full-w1",
+              "status": "RUNNING",
+              "timing": {
+                "contract_sha256": "5d3e2201ad0ed133394d4102ce24d5121b902194db3484e3fbae5aa9a5da3402",
+                "execution_seconds": 18.533995866775513,
+                "queue_seconds": 3.1892049312591553,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-11-28_dsainet_b0_paired_lag_shape_r1-full-w1",
+                "transaction_id": "2026-11-28_dsainet_b0_paired_lag_shape_r1-tx",
+                "waiting_for_resources": true,
+                "wall_seconds": 21.723200798034668
+              }
+            }
+          },
           {
             "operation": "fetch",
             "recorded_at": "2026-11-28T05:53:37.902478+00:00",
@@ -2593,6 +2631,238 @@
               "run_id": "2026-12-09_dsainet_inter_ffn_cross_gate_r1_contractfix1-full-w1",
               "transaction_id": "2026-12-09_dsainet_inter_ffn_cross_gate_r1_contractfix1-tx",
               "transfer_bytes": 5070710,
+              "verified": true
+            }
+          }
+        ]
+      }
+    },
+    {
+      "decision": {
+        "decision": "NO_SIGNAL",
+        "disposition": "NO_SIGNAL",
+        "round_id": "dsainet-tokenizer-pair-differential-r1"
+      },
+      "decision_record": "ai4s/programs/dsainet/research/dsainet-tokenizer-pair-differential-r1_decision.yaml",
+      "evidence_id": "AI4S-DSAINET-dsainet-tokenizer-pair-differential-r1",
+      "round_id": "dsainet-tokenizer-pair-differential-r1",
+      "run": {
+        "bundle_id": "2026-12-09_dsainet_tokenizer_pair_differential_r1_bundle",
+        "dispatch_status": "REMOTE_ACCEPTED",
+        "estimated_training_hours": 4.0,
+        "execution_mode": "user_managed",
+        "executor_id": "lab10",
+        "planned_units": 109,
+        "recorded_at": "2026-12-09T10:26:55.563359+00:00",
+        "round_id": "dsainet-tokenizer-pair-differential-r1",
+        "run_prefix": "2026-12-09_dsainet_tokenizer_pair_differential_r1",
+        "transaction_operations": [
+          {
+            "operation": "upload",
+            "recorded_at": "2026-12-09T10:27:49.580363+00:00",
+            "result": {
+              "action": "UPLOADED",
+              "monitor_powershell": "[REDACTED_MACHINE]",
+              "run_id": "2026-12-09_dsainet_tokenizer_pair_differential_r1-full-w1"
+            }
+          },
+          {
+            "operation": "launch",
+            "recorded_at": "2026-12-09T10:28:04.863238+00:00",
+            "result": {
+              "action": "SUBMISSION_SENT_NOT_VERIFIED",
+              "monitor_powershell": "[REDACTED_MACHINE]",
+              "run_id": "2026-12-09_dsainet_tokenizer_pair_differential_r1-full-w1"
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-12-09T10:28:19.453370+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "smoke",
+              "run_id": "2026-12-09_dsainet_tokenizer_pair_differential_r1-full-w1",
+              "status": "RUNNING",
+              "timing": {
+                "contract_sha256": "f0501bec74d06a8009a243977092525731f496f03e0c7c294462afef7956c2e5",
+                "execution_seconds": 9.847906589508057,
+                "queue_seconds": 0.9629597663879395,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-12-09_dsainet_tokenizer_pair_differential_r1-full-w1",
+                "transaction_id": "2026-12-09_dsainet_tokenizer_pair_differential_r1-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 10.810866355895996
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-12-09T10:29:46.992279+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "screen",
+              "run_id": "2026-12-09_dsainet_tokenizer_pair_differential_r1-full-w1",
+              "status": "RUNNING",
+              "timing": {
+                "contract_sha256": "f0501bec74d06a8009a243977092525731f496f03e0c7c294462afef7956c2e5",
+                "execution_seconds": 96.61713409423828,
+                "queue_seconds": 1.730837345123291,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-12-09_dsainet_tokenizer_pair_differential_r1-full-w1",
+                "transaction_id": "2026-12-09_dsainet_tokenizer_pair_differential_r1-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 98.34797143936157
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-12-09T13:53:13.124573+00:00",
+            "result": {
+              "action": "FETCH_VERIFY_INTAKE",
+              "run_id": "2026-12-09_dsainet_tokenizer_pair_differential_r1-full-w1",
+              "scientific_stop_boundary": "NEXT_SCIENTIFIC_DECISION",
+              "timing": {
+                "contract_sha256": "f0501bec74d06a8009a243977092525731f496f03e0c7c294462afef7956c2e5",
+                "execution_seconds": 12196.492280244827,
+                "queue_seconds": 46.77259874343872,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-12-09_dsainet_tokenizer_pair_differential_r1-full-w1",
+                "transaction_id": "2026-12-09_dsainet_tokenizer_pair_differential_r1-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 12243.264878988266
+              }
+            }
+          },
+          {
+            "operation": "fetch",
+            "recorded_at": "2026-12-09T13:53:49.937044+00:00",
+            "result": {
+              "analysis_receipt_sha256": "85972cb904f7484bfe3d2100e744f51cc97368eb8211c26732db21bdbc0e706a",
+              "artifact_manifest_sha256": "b169753aebf0c21c03c7e4a87a0ed18b8074cf545e5e522897efa7e0241572dd",
+              "contract_sha256": "f0501bec74d06a8009a243977092525731f496f03e0c7c294462afef7956c2e5",
+              "full_payload_local": false,
+              "intake_scope": "analysis_v1",
+              "run_id": "2026-12-09_dsainet_tokenizer_pair_differential_r1-full-w1",
+              "transaction_id": "2026-12-09_dsainet_tokenizer_pair_differential_r1-tx",
+              "transfer_bytes": 5063355,
+              "verified": true
+            }
+          }
+        ]
+      }
+    },
+    {
+      "decision": {
+        "decision": "NO_SIGNAL",
+        "disposition": "NO_SIGNAL",
+        "round_id": "dsainet-token-pyramid-r1"
+      },
+      "decision_record": "ai4s/programs/dsainet/research/dsainet-token-pyramid-r1_decision.yaml",
+      "evidence_id": "AI4S-DSAINET-dsainet-token-pyramid-r1",
+      "round_id": "dsainet-token-pyramid-r1",
+      "run": {
+        "bundle_id": "2026-12-10_dsainet_token_pyramid_r1_bundle",
+        "dispatch_status": "REMOTE_ACCEPTED",
+        "estimated_training_hours": 14.0,
+        "execution_mode": "user_managed",
+        "executor_id": "lab10",
+        "planned_units": 73,
+        "recorded_at": "2026-12-09T16:48:36.361555+00:00",
+        "round_id": "dsainet-token-pyramid-r1",
+        "run_prefix": "2026-12-10_dsainet_token_pyramid_r1",
+        "transaction_operations": [
+          {
+            "operation": "upload",
+            "recorded_at": "2026-12-09T16:49:11.344417+00:00",
+            "result": {
+              "action": "UPLOADED",
+              "monitor_powershell": "[REDACTED_MACHINE]",
+              "run_id": "2026-12-10_dsainet_token_pyramid_r1-full-w1"
+            }
+          },
+          {
+            "operation": "launch",
+            "recorded_at": "2026-12-09T16:49:46.553171+00:00",
+            "result": {
+              "action": "SUBMISSION_SENT_NOT_VERIFIED",
+              "monitor_powershell": "[REDACTED_MACHINE]",
+              "run_id": "2026-12-10_dsainet_token_pyramid_r1-full-w1"
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-12-09T16:50:02.132224+00:00",
+            "result": {
+              "action": "WAIT_FOR_RESOURCES",
+              "node_id": "smoke",
+              "run_id": "2026-12-10_dsainet_token_pyramid_r1-full-w1",
+              "status": "RUNNING",
+              "timing": {
+                "contract_sha256": "fc58e57c201ba288928a75e9e80c70d2ab6131387848add999fa6c53238222ca",
+                "execution_seconds": 5.39270806312561,
+                "queue_seconds": 5.435716390609741,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-12-10_dsainet_token_pyramid_r1-full-w1",
+                "transaction_id": "2026-12-10_dsainet_token_pyramid_r1-tx",
+                "waiting_for_resources": true,
+                "wall_seconds": 10.828424453735352
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-12-10T04:44:53.877605+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "screen",
+              "run_id": "2026-12-10_dsainet_token_pyramid_r1-full-w1",
+              "status": "FAILED",
+              "timing": {
+                "contract_sha256": "fc58e57c201ba288928a75e9e80c70d2ab6131387848add999fa6c53238222ca",
+                "execution_seconds": 21649.586170196533,
+                "queue_seconds": 42.15080451965332,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-12-10_dsainet_token_pyramid_r1-full-w1",
+                "transaction_id": "2026-12-10_dsainet_token_pyramid_r1-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 21691.736974716187
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-12-10T07:03:21.651929+00:00",
+            "result": {
+              "action": "FETCH_VERIFY_INTAKE",
+              "run_id": "2026-12-10_dsainet_token_pyramid_r1-full-w1",
+              "scientific_stop_boundary": "NEXT_SCIENTIFIC_DECISION",
+              "timing": {
+                "calendar_wall_seconds": 47521.33923959732,
+                "contract_sha256": "fc58e57c201ba288928a75e9e80c70d2ab6131387848add999fa6c53238222ca",
+                "execution_seconds": 25779.785439252853,
+                "queue_seconds": 89.13330030441284,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-12-10_dsainet_token_pyramid_r1-full-w1",
+                "stopped_between_segments_seconds": 21652.420500040054,
+                "transaction_id": "2026-12-10_dsainet_token_pyramid_r1-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 25868.918739557266
+              }
+            }
+          },
+          {
+            "operation": "fetch",
+            "recorded_at": "2026-12-10T07:08:38.154626+00:00",
+            "result": {
+              "analysis_receipt_sha256": "4e508d7e23e8af3f8f01f2e4e34a94ab915e81a0d477baf8289935a055487c2b",
+              "artifact_manifest_sha256": "94775e62c345c9d80bf9a7e9fe260869145472fe4077daa677a9acee255a6222",
+              "contract_sha256": "fc58e57c201ba288928a75e9e80c70d2ab6131387848add999fa6c53238222ca",
+              "full_payload_local": false,
+              "intake_scope": "analysis_v1",
+              "run_id": "2026-12-10_dsainet_token_pyramid_r1-full-w1",
+              "transaction_id": "2026-12-10_dsainet_token_pyramid_r1-tx",
+              "transfer_bytes": 3528424,
               "verified": true
             }
           }
@@ -11499,263 +11769,5 @@
                 "wall_seconds": 4072.773740053177
               }
             }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-29T11:02:05.905137+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "full",
-              "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
-              "status": "FAILED",
-              "timing": {
-                "contract_sha256": "d31ee7ce5dfcd8e8919641bf21287290bd05ddd2ca8ffb316242d4616256bab2",
-                "execution_seconds": 2232.2230002880096,
-                "queue_seconds": 1840.5507397651672,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
-                "transaction_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-tx",
-                "waiting_for_resources": false,
-                "wall_seconds": 4072.773740053177
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-29T11:02:55.802264+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "full",
-              "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
-              "status": "FAILED",
-              "timing": {
-                "contract_sha256": "d31ee7ce5dfcd8e8919641bf21287290bd05ddd2ca8ffb316242d4616256bab2",
-                "execution_seconds": 2232.2230002880096,
-                "queue_seconds": 1840.5507397651672,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
-                "transaction_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-tx",
-                "waiting_for_resources": false,
-                "wall_seconds": 4072.773740053177
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-29T11:03:45.683186+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "full",
-              "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
-              "status": "FAILED",
-              "timing": {
-                "contract_sha256": "d31ee7ce5dfcd8e8919641bf21287290bd05ddd2ca8ffb316242d4616256bab2",
-                "execution_seconds": 2232.2230002880096,
-                "queue_seconds": 1840.5507397651672,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
-                "transaction_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-tx",
-                "waiting_for_resources": false,
-                "wall_seconds": 4072.773740053177
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-29T11:04:35.577235+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "full",
-              "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
-              "status": "FAILED",
-              "timing": {
-                "contract_sha256": "d31ee7ce5dfcd8e8919641bf21287290bd05ddd2ca8ffb316242d4616256bab2",
-                "execution_seconds": 2232.2230002880096,
-                "queue_seconds": 1840.5507397651672,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
-                "transaction_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-tx",
-                "waiting_for_resources": false,
-                "wall_seconds": 4072.773740053177
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-29T11:05:25.411477+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "full",
-              "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
-              "status": "FAILED",
-              "timing": {
-                "contract_sha256": "d31ee7ce5dfcd8e8919641bf21287290bd05ddd2ca8ffb316242d4616256bab2",
-                "execution_seconds": 2232.2230002880096,
-                "queue_seconds": 1840.5507397651672,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
-                "transaction_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-tx",
-                "waiting_for_resources": false,
-                "wall_seconds": 4072.773740053177
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-29T11:06:15.394570+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "full",
-              "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
-              "status": "FAILED",
-              "timing": {
-                "contract_sha256": "d31ee7ce5dfcd8e8919641bf21287290bd05ddd2ca8ffb316242d4616256bab2",
-                "execution_seconds": 2232.2230002880096,
-                "queue_seconds": 1840.5507397651672,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
-                "transaction_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-tx",
-                "waiting_for_resources": false,
-                "wall_seconds": 4072.773740053177
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-29T11:07:05.282261+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "full",
-              "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
-              "status": "FAILED",
-              "timing": {
-                "contract_sha256": "d31ee7ce5dfcd8e8919641bf21287290bd05ddd2ca8ffb316242d4616256bab2",
-                "execution_seconds": 2232.2230002880096,
-                "queue_seconds": 1840.5507397651672,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
-                "transaction_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-tx",
-                "waiting_for_resources": false,
-                "wall_seconds": 4072.773740053177
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-29T11:07:55.187779+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "full",
-              "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
-              "status": "FAILED",
-              "timing": {
-                "contract_sha256": "d31ee7ce5dfcd8e8919641bf21287290bd05ddd2ca8ffb316242d4616256bab2",
-                "execution_seconds": 2232.2230002880096,
-                "queue_seconds": 1840.5507397651672,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
-                "transaction_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-tx",
-                "waiting_for_resources": false,
-                "wall_seconds": 4072.773740053177
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-29T11:08:44.957206+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "full",
-              "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
-              "status": "FAILED",
-              "timing": {
-                "contract_sha256": "d31ee7ce5dfcd8e8919641bf21287290bd05ddd2ca8ffb316242d4616256bab2",
-                "execution_seconds": 2232.2230002880096,
-                "queue_seconds": 1840.5507397651672,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
-                "transaction_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-tx",
-                "waiting_for_resources": false,
-                "wall_seconds": 4072.773740053177
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-29T11:09:34.908391+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "full",
-              "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
-              "status": "FAILED",
-              "timing": {
-                "contract_sha256": "d31ee7ce5dfcd8e8919641bf21287290bd05ddd2ca8ffb316242d4616256bab2",
-                "execution_seconds": 2232.2230002880096,
-                "queue_seconds": 1840.5507397651672,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
-                "transaction_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-tx",
-                "waiting_for_resources": false,
-                "wall_seconds": 4072.773740053177
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-29T11:10:24.818296+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "full",
-              "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
-              "status": "FAILED",
-              "timing": {
-                "contract_sha256": "d31ee7ce5dfcd8e8919641bf21287290bd05ddd2ca8ffb316242d4616256bab2",
-                "execution_seconds": 2232.2230002880096,
-                "queue_seconds": 1840.5507397651672,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
-                "transaction_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-tx",
-                "waiting_for_resources": false,
-                "wall_seconds": 4072.773740053177
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-29T11:11:14.638232+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "full",
-              "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
-              "status": "FAILED",
-              "timing": {
-                "contract_sha256": "d31ee7ce5dfcd8e8919641bf21287290bd05ddd2ca8ffb316242d4616256bab2",
-                "execution_seconds": 2232.2230002880096,
-                "queue_seconds": 1840.5507397651672,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
-                "transaction_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-tx",
-                "waiting_for_resources": false,
-                "wall_seconds": 4072.773740053177
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-29T11:12:04.545320+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "full",
-              "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
-              "status": "FAILED",
-              "timing": {
-                "contract_sha256": "d31ee7ce5dfcd8e8919641bf21287290bd05ddd2ca8ffb316242d4616256bab2",
-                "execution_seconds": 2232.2230002880096,
-                "queue_seconds": 1840.5507397651672,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-full-w1",
-                "transaction_id": "2026-09-29_dsainet_pfc_xds_v0_1_repair3_004-tx",
-                "waiting_for_resources": false,
-                "wall_seconds": 4072.773740053177
-           
+    
 ```

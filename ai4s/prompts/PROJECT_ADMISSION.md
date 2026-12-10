@@ -1,6 +1,6 @@
 # 项目接入与三级生成
 
-1. 按基模查找已有 Program；同一基模的新 research 进入原 Program，不按 idea 新建 Program。无对应 Program 时，默认以[共享 L1 v4.1](LEVEL1_RESEARCH_v4.1.md) 和[共享 L2 v4.1](LEVEL2_EXECUTION_v4.1.md) 准备候选链，核对用户长期目标、基模来源、保留模块及探索边界。已有 Program 从唯一 Prompt Index 取其适用链，活动及冻结对象沿原绑定。
+1. 按基模查找已有 Program；同一基模的新 research 进入原 Program，不按 idea 新建 Program。无对应 Program 时，默认以[共享 L1 v4.2](LEVEL1_RESEARCH_v4.2.md) 和[共享 L2 v4.2](LEVEL2_EXECUTION_v4.2.md) 准备候选链，核对用户长期目标、基模身份、目标判别问题、拟研究的应用条件及探索边界。可提出模块改造、架构重组或独立结构，保留哪些模块取决于具体科学主张。已有 Program 从唯一 Prompt Index 取其适用链，活动及冻结对象沿原绑定。
 2. 定位 Program、State、Evidence Index、handoff、训练/分析入口及数据协议；逐项记录来源和 VERIFIED/INFERRED/MISSING。
 3. 生成独立 L3，给出长期目标、稳定事实地图、研究接口、数据与指标风险、能力引用。说明规范基线、当前科学问题和首项能区分机制的强对照。没有可信主创新时，从可复现基模和最能检验该问题的合法开发集起步。若带入既有方法 A，引用与此实现、协议和数据角色相符的证据，再选择巩固 A 或检验 B。薄弱库的取舍、原优势库回测及辅助项去留由该 Program 按共享规则具体化。L3 必须说明“论文问题→可证伪干预→最小配对检验→结果去向”的接口；诊断按是否改变取舍决定，当前候选、预算、Run 和结果留在动态层。
 4. 运行候选链兼容检查，核验准确路径、父版本、单位和 stage/arm。v3 `SCREEN_NEW` 只核对单份 `research_brief` 的路径和 SHA-256；旧链继续核对 Problem/Literature/Implementation 三卡。新 campaign 的 continuation policy 使用 `evidence_to_design_v1`；新执行授权必须包含 `research_scope.question_id`、`data_scope_id`、`allowed_stages`、`allowed_module_ids` 和 `allow_new_module`，新合同的 `governance_binding` 精确键为 `chain_id`、`continuation_policy_version`、`campaign_id`、`question_id`、`data_scope_id`。缺少科学关键事实保持草案，可选能力按实际 readiness 标记。
