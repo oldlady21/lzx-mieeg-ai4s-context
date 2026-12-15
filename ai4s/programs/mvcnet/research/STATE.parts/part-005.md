@@ -2,12 +2,1205 @@
 
 完整脱敏文件：`ai4s/programs/mvcnet/research/STATE.yaml`（[原文件](../STATE.yaml)）。
 
-完整公开文件 SHA-256：`204edb9cb530ad45281a3572d9dc706e58c6855973df835b416501cdbc63e475`。UTF-8 字节范围：[2000000, 2124675) / 2124675。
+完整公开文件 SHA-256：`41dbff66331b14f8e7d321b150b59c9b546157f43ca552e54956428d46fdc2fc`。UTF-8 字节范围：[2000000, 2187821) / 2187821。
 
 这是连续文本片段，可能从 JSON 字段中间开始；按分段顺序拼接代码块可恢复完整脱敏正文。不是单独有效的 State，也不授予执行权限。
 
 ```yaml
-mvcnet-cue-aligned-two-arm-full-lab10-r1",
+",
+        "S0-seed32-subject5",
+        "P0-seed32-subject5",
+        "N0-seed32-subject5",
+        "S0-seed32-subject6",
+        "P0-seed32-subject6",
+        "N0-seed32-subject6",
+        "S0-seed32-subject7",
+        "P0-seed32-subject7",
+        "N0-seed32-subject7",
+        "S0-seed32-subject8",
+        "P0-seed32-subject8",
+        "N0-seed32-subject8"
+      ],
+      "reused_task_ids": [
+        "N0-seed31-subject0",
+        "N0-seed31-subject1",
+        "P0-seed31-subject0",
+        "P0-seed31-subject1",
+        "P0-seed31-subject2",
+        "S0-seed31-subject0",
+        "S0-seed31-subject1",
+        "S0-seed31-subject2"
+      ],
+      "round_id": "mvcnet-source-factorized-head-screen-lab10-r1",
+      "scientific_decision": false,
+      "source_ledger": "ai4s/programs/mvcnet/research/source_factorized_head/repair_r2/capture/run/transaction_status.json"
+    },
+    {
+      "attempt_class": "engineering_capacity_repair",
+      "campaign_id": "mvcnet-energy-complementarity-20260910",
+      "engineering_reason": "authorized energy device diagnostic recovery after nonfinite on GPU2 and scheduler family OOM",
+      "failed_run_id": "2026-09-10_mvcnet_energy_lab10_r1-full-w1",
+      "partial_artifacts_eligible": "engineering_reuse_until_verified_intake",
+      "recorded_at": "2026-09-11T09:01:05.901282+00:00",
+      "recovery_manifest": "ai4s/programs/mvcnet/staging/2026-09-11_mvcnet_energy_lab10_bundle_r2/recovery_source/manifest.json",
+      "rerun_task_ids": [
+        "C0-seed33-subject7",
+        "C0-seed34-subject2",
+        "C0-seed34-subject4",
+        "S0-seed34-subject5",
+        "S0-seed34-subject8",
+        "C0-seed34-subject8",
+        "P0-seed34-subject8"
+      ],
+      "reused_task_ids": [
+        "C0-seed33-subject0",
+        "C0-seed33-subject1",
+        "C0-seed33-subject2",
+        "C0-seed33-subject3",
+        "C0-seed33-subject4",
+        "C0-seed33-subject5",
+        "C0-seed33-subject6",
+        "C0-seed33-subject8",
+        "C0-seed34-subject0",
+        "C0-seed34-subject1",
+        "C0-seed34-subject3",
+        "C0-seed34-subject5",
+        "C0-seed34-subject6",
+        "C0-seed34-subject7",
+        "P0-seed33-subject0",
+        "P0-seed33-subject1",
+        "P0-seed33-subject2",
+        "P0-seed33-subject3",
+        "P0-seed33-subject4",
+        "P0-seed33-subject5",
+        "P0-seed33-subject6",
+        "P0-seed33-subject7",
+        "P0-seed33-subject8",
+        "P0-seed34-subject0",
+        "P0-seed34-subject1",
+        "P0-seed34-subject2",
+        "P0-seed34-subject3",
+        "P0-seed34-subject4",
+        "P0-seed34-subject5",
+        "P0-seed34-subject6",
+        "P0-seed34-subject7",
+        "S0-seed33-subject0",
+        "S0-seed33-subject1",
+        "S0-seed33-subject2",
+        "S0-seed33-subject3",
+        "S0-seed33-subject4",
+        "S0-seed33-subject5",
+        "S0-seed33-subject6",
+        "S0-seed33-subject7",
+        "S0-seed33-subject8",
+        "S0-seed34-subject0",
+        "S0-seed34-subject1",
+        "S0-seed34-subject2",
+        "S0-seed34-subject3",
+        "S0-seed34-subject4",
+        "S0-seed34-subject6",
+        "S0-seed34-subject7"
+      ],
+      "round_id": "mvcnet-energy-complementarity-screen-lab10-r1",
+      "scientific_decision": false,
+      "source_ledger": "ai4s/programs/mvcnet/research/energy_complementarity/failure_capture_r1/run/transaction_status.json"
+    },
+    {
+      "attempt_class": "engineering_capacity_repair",
+      "campaign_id": "mvcnet-energy-complementarity-20260910",
+      "engineering_reason": "bounded operational retry after nonfinite diagnostic was not reproduced; original scheduler OOM remains; root cause unresolved",
+      "failed_run_id": "2026-09-11_mvcnet_energy_lab10_r2-full-w1",
+      "partial_artifacts_eligible": "engineering_reuse_until_verified_intake",
+      "recorded_at": "2026-09-11T09:10:36.901187+00:00",
+      "recovery_manifest": "ai4s/programs/mvcnet/staging/2026-09-11_mvcnet_energy_lab10_bundle_r3/recovery_source/manifest.json",
+      "rerun_task_ids": [
+        "C0-seed33-subject7",
+        "C0-seed34-subject2",
+        "C0-seed34-subject4",
+        "S0-seed34-subject5",
+        "S0-seed34-subject8",
+        "C0-seed34-subject8",
+        "P0-seed34-subject8"
+      ],
+      "reused_task_ids": [
+        "C0-seed33-subject0",
+        "C0-seed33-subject1",
+        "C0-seed33-subject2",
+        "C0-seed33-subject3",
+        "C0-seed33-subject4",
+        "C0-seed33-subject5",
+        "C0-seed33-subject6",
+        "C0-seed33-subject8",
+        "C0-seed34-subject0",
+        "C0-seed34-subject1",
+        "C0-seed34-subject3",
+        "C0-seed34-subject5",
+        "C0-seed34-subject6",
+        "C0-seed34-subject7",
+        "P0-seed33-subject0",
+        "P0-seed33-subject1",
+        "P0-seed33-subject2",
+        "P0-seed33-subject3",
+        "P0-seed33-subject4",
+        "P0-seed33-subject5",
+        "P0-seed33-subject6",
+        "P0-seed33-subject7",
+        "P0-seed33-subject8",
+        "P0-seed34-subject0",
+        "P0-seed34-subject1",
+        "P0-seed34-subject2",
+        "P0-seed34-subject3",
+        "P0-seed34-subject4",
+        "P0-seed34-subject5",
+        "P0-seed34-subject6",
+        "P0-seed34-subject7",
+        "S0-seed33-subject0",
+        "S0-seed33-subject1",
+        "S0-seed33-subject2",
+        "S0-seed33-subject3",
+        "S0-seed33-subject4",
+        "S0-seed33-subject5",
+        "S0-seed33-subject6",
+        "S0-seed33-subject7",
+        "S0-seed33-subject8",
+        "S0-seed34-subject0",
+        "S0-seed34-subject1",
+        "S0-seed34-subject2",
+        "S0-seed34-subject3",
+        "S0-seed34-subject4",
+        "S0-seed34-subject6",
+        "S0-seed34-subject7"
+      ],
+      "round_id": "mvcnet-energy-complementarity-screen-lab10-r2",
+      "scientific_decision": false,
+      "source_ledger": "ai4s/programs/mvcnet/research/energy_complementarity/recovery_r2/capture/run/transaction_status.json"
+    },
+    {
+      "attempt_class": "user_authorized_scheduler_repair_before_any_fit",
+      "campaign_id": "mvcnet-source-selection-transfer-d0-20260911",
+      "failed_run_id": "2026-09-11_mvcnet_sstd0_lab10_r1-full-w1",
+      "failure_ledger_sha256": "3729b7e29f156e399a816bb4703c1cc045e54277e5428c05d499297b8d7034be",
+      "partial_artifacts_eligible": false,
+      "reason": "r1 smoke timeout during resource admission; no scientific task started",
+      "recorded_at": "2026-09-12T08:37:33.697491+00:00",
+      "repaired_by_bundle_id": "2026-09-12_mvcnet_sstd0_lab10_bundle_r2",
+      "repaired_by_run_prefix": "2026-09-12_mvcnet_sstd0_lab10_r2",
+      "round_id": "mvcnet-source-selection-transfer-d0-lab10-r1",
+      "scientific_result": false,
+      "source_contract_sha256": "6af4a173b4d12a501527c4c96b66efb679273f0f71a0c5a9cc594da5bd75f68e",
+      "zero_fit_tasks_verified": true
+    },
+    {
+      "reason": "USER_RESOURCE_REVISION_7680_TOTAL",
+      "recorded_at": "2026-09-13T01:04:10.603742+00:00",
+      "repaired_by_run_prefix": "2026-09-13_mvcnet_sstd0_lab10_r3",
+      "round_id": "mvcnet-source-selection-transfer-d0-lab10-r2",
+      "scientific_result": false,
+      "source_contract_sha256": "444a985cef226691e75e0243814f5e7d6ca7f726098341c349ab46395f87423a",
+      "source_ledger_sha256": "89bc814a3633e69991809e4148a41533e75093994a1c0824a10a22aed07807fa",
+      "source_run_id": "2026-09-12_mvcnet_sstd0_lab10_r2-full-w1",
+      "source_smoke_preserved": true,
+      "stop_receipt_sha256": "6433b3d7942caf18ef8fdec6429784ad04f998b90940e3a4fffa55e101491810"
+    },
+    {
+      "contract_sha256": "da616313867f0097ab132b750c141554ed09e125fa6ebc4cfad32bdb1f3fa2eb",
+      "reason": "execution_budget_stop_extended_by_user",
+      "recorded_at": "2026-09-13T05:29:12.094452+00:00",
+      "remaining_tasks": [
+        "train-seed36-outer0",
+        "train-seed36-outer1",
+        "train-seed36-outer2",
+        "train-seed36-outer3",
+        "train-seed36-outer4",
+        "train-seed36-outer5",
+        "train-seed36-outer6",
+        "train-seed36-outer7",
+        "train-seed36-outer8"
+      ],
+      "replacement_run_id": "2026-09-13_mvcnet_sstd0_lab10_r4-full-w1",
+      "reused_tasks": [
+        "train-seed35-outer0",
+        "train-seed35-outer1",
+        "train-seed35-outer2",
+        "train-seed35-outer3",
+        "train-seed35-outer4",
+        "train-seed35-outer5",
+        "train-seed35-outer6",
+        "train-seed35-outer7",
+        "train-seed35-outer8"
+      ],
+      "run_id": "2026-09-13_mvcnet_sstd0_lab10_r3-full-w1",
+      "scientific_result": false,
+      "transaction_id": "mvcnet-sstd0-tx-20260913-r3"
+    },
+    {
+      "contract_sha256": "8e6bb74ef9c449bcf5d1599eb41574184421ea3a5d68156fe1e271033a644a60",
+      "reason": "cuda_oom_bounded_missing_only_recovery",
+      "recorded_at": "2026-09-13T16:55:24.642375+00:00",
+      "remaining_tasks": [
+        "train-seed36-outer4",
+        "train-seed36-outer5",
+        "train-seed36-outer6",
+        "train-seed36-outer7",
+        "train-seed36-outer8"
+      ],
+      "replacement_run_id": "2026-09-14_mvcnet_sstd0_lab10_r5-full-w1",
+      "reused_tasks": [
+        "train-seed35-outer5",
+        "train-seed35-outer0",
+        "train-seed35-outer3",
+        "train-seed35-outer8",
+        "train-seed35-outer1",
+        "train-seed35-outer2",
+        "train-seed35-outer4",
+        "train-seed35-outer6",
+        "train-seed35-outer7",
+        "train-seed36-outer3",
+        "train-seed36-outer0",
+        "train-seed36-outer2",
+        "train-seed36-outer1"
+      ],
+      "run_id": "2026-09-13_mvcnet_sstd0_lab10_r4-full-w1",
+      "scientific_result": false,
+      "transaction_id": "mvcnet-sstd0-tx-20260913-r4"
+    },
+    {
+      "contract_sha256": "e2a567a1d84a706ebb04b028f1218ea269ea10375b78bbb0aeb2f11ded245ca3",
+      "reason": "cuda_oom_bounded_missing_only_recovery",
+      "recorded_at": "2026-09-14T04:22:27.235564+00:00",
+      "remaining_tasks": [
+        "train-seed36-outer8"
+      ],
+      "replacement_run_id": "2026-09-14_mvcnet_sstd0_lab10_r6-full-w1",
+      "reused_tasks": [
+        "train-seed35-outer5",
+        "train-seed36-outer3",
+        "train-seed35-outer0",
+        "train-seed36-outer0",
+        "train-seed35-outer3",
+        "train-seed36-outer2",
+        "train-seed35-outer8",
+        "train-seed35-outer1",
+        "train-seed36-outer1",
+        "train-seed35-outer2",
+        "train-seed35-outer4",
+        "train-seed35-outer6",
+        "train-seed35-outer7",
+        "train-seed36-outer7",
+        "train-seed36-outer4",
+        "train-seed36-outer5",
+        "train-seed36-outer6"
+      ],
+      "run_id": "2026-09-14_mvcnet_sstd0_lab10_r5-full-w1",
+      "scientific_result": false,
+      "transaction_id": "mvcnet-sstd0-tx-20260914-r5"
+    },
+    {
+      "contract_sha256": "42e57443ab22da82bd686dbedae420bf404581ba2c2e1830b5229e0385cb6664",
+      "reason": "cuda_oom_bounded_missing_only_recovery",
+      "recorded_at": "2026-09-14T14:46:08.342240+00:00",
+      "remaining_tasks": [
+        "train-seed36-outer8"
+      ],
+      "replacement_run_id": "2026-09-14_mvcnet_sstd0_lab10_r7-full-w1",
+      "reused_tasks": [
+        "train-seed35-outer5",
+        "train-seed36-outer3",
+        "train-seed35-outer0",
+        "train-seed36-outer0",
+        "train-seed35-outer3",
+        "train-seed36-outer2",
+        "train-seed35-outer8",
+        "train-seed35-outer1",
+        "train-seed36-outer1",
+        "train-seed35-outer2",
+        "train-seed35-outer4",
+        "train-seed35-outer6",
+        "train-seed35-outer7",
+        "train-seed36-outer7",
+        "train-seed36-outer4",
+        "train-seed36-outer5",
+        "train-seed36-outer6"
+      ],
+      "run_id": "2026-09-14_mvcnet_sstd0_lab10_r6-full-w1",
+      "scientific_result": false,
+      "transaction_id": "mvcnet-sstd0-tx-20260914-r6"
+    },
+    {
+      "contract_sha256": "f0f463f54dc2186e0bfca5d728c497f5a92f2adbe1fb546eeca44548de756242",
+      "reason": "cross_check_model_return_interface_repair_no_training",
+      "recorded_at": "2026-09-14T15:28:04.530324+00:00",
+      "remaining_tasks": [],
+      "replacement_run_id": "2026-09-14_mvcnet_sstd0_lab10_r8-full-w1",
+      "reused_tasks": [
+        "train-seed36-outer7",
+        "train-seed35-outer5",
+        "train-seed36-outer3",
+        "train-seed35-outer0",
+        "train-seed36-outer0",
+        "train-seed35-outer3",
+        "train-seed36-outer2",
+        "train-seed36-outer4",
+        "train-seed35-outer8",
+        "train-seed35-outer1",
+        "train-seed36-outer1",
+        "train-seed35-outer2",
+        "train-seed36-outer5",
+        "train-seed35-outer4",
+        "train-seed35-outer6",
+        "train-seed35-outer7",
+        "train-seed36-outer6",
+        "train-seed36-outer8"
+      ],
+      "run_id": "2026-09-14_mvcnet_sstd0_lab10_r7-full-w1",
+      "scientific_result": false,
+      "transaction_id": "mvcnet-sstd0-tx-20260914-r7"
+    },
+    {
+      "attempt_class": "planned_capacity_adjustment",
+      "contract_sha256": "38b88c774f9c2349edbeb7e5b492c2ed81ccad420ee2456afeed2ed93696acb0",
+      "evidence_ref": "ai4s/programs/mvcnet/research/shared_subnetwork/resource_r2/STOP_EVIDENCE.json",
+      "reason": "user requests measured-peak plus512MiB reserve; no tasks started",
+      "recorded_at": "2026-09-14T17:51:35.500045+00:00",
+      "replacement_run_id": "2026-09-15_mvcnet_ssn_lab10_r2-full-w1",
+      "run_id": "2026-09-15_mvcnet_ssn_lab10_r1-full-w1",
+      "scientific_result": false,
+      "transaction_id": "mvcnet-shared-subnetwork-tx-20260915-r1"
+    },
+    {
+      "attempt_class": "bounded_oom_missing_only_recovery",
+      "contract_sha256": "fd497d056abc9cdacb39fc6627d28dee3a1df632f16599c0d301bec43649d5d0",
+      "evidence_ref": "ai4s/programs/mvcnet/research/shared_subnetwork/recovery_r3/SOURCE_EVIDENCE.json",
+      "recorded_at": "2026-09-15T07:06:13.012664+00:00",
+      "remaining_training": 42,
+      "replacement_run_id": "2026-09-15_mvcnet_ssn_lab10_r3-full-w1",
+      "reused_training": 12,
+      "run_id": "2026-09-15_mvcnet_ssn_lab10_r2-full-w1",
+      "scientific_result": false,
+      "transaction_id": "mvcnet-shared-subnetwork-tx-20260915-r2"
+    },
+    {
+      "attempt_class": "bounded_oom_missing_smoke_recovery",
+      "contract_sha256": "836317c6e1e20d6cd7a1e3afbf63344f6073b0fb89c2a627a681190e006c0913",
+      "evidence_ref": "ai4s/programs/mvcnet/research/contrastive_factorial/recovery_r2/SOURCE_EVIDENCE.json",
+      "recorded_at": "2026-09-15T17:26:41.540391+00:00",
+      "replacement_run_id": "2026-09-15_mvcnet_ccf_lab10_r2-full-w1",
+      "run_id": "2026-09-15_mvcnet_ccf_lab10_r1-full-w1",
+      "scientific_result": false,
+      "transaction_id": "mvcnet-contrastive-factorial-tx-20260915-r1"
+    },
+    {
+      "attempt_class": "bounded_oom_missing_training_recovery",
+      "contract_sha256": "5edad2203718cffb02d1cba9d5476388b7665ee4bfe750b58d6bc728fa304ec5",
+      "evidence_ref": "ai4s/programs/mvcnet/research/contrastive_factorial/recovery_r3/SOURCE_EVIDENCE.json",
+      "recorded_at": "2026-09-16T04:01:08.957913+00:00",
+      "replacement_run_id": "2026-09-15_mvcnet_ccf_lab10_r3-full-w1",
+      "run_id": "2026-09-15_mvcnet_ccf_lab10_r2a-full-w1",
+      "scientific_result": false,
+      "transaction_id": "mvcnet-contrastive-factorial-tx-20260915-r2a"
+    },
+    {
+      "attempt_class": "engineering_capacity_repair",
+      "campaign_id": "mvcnet-cross-objective-collision-20260917",
+      "contract_sha256": "7951dede3c3d527306f68c8bc38433ea18629e851efe35af71fc350f0b96107a",
+      "evidence_ref": "ai4s/programs/mvcnet/research/cross_objective_collision/recovery_r2/SOURCE_EVIDENCE.json",
+      "recorded_at": "2026-09-17T05:44:14.865920+00:00",
+      "replacement_run_id": "2026-09-17_mvcnet_coc_lab10_r2-full-w1",
+      "run_id": "2026-09-17_mvcnet_coc_lab10_r1-full-w1",
+      "scientific_result": false,
+      "scientific_tasks_rerun": 0,
+      "successful_tasks": 0,
+      "transaction_id": "mvcnet-cross-objective-collision-tx-20260917-r1"
+    },
+    {
+      "attempt_class": "engineering_capacity_repair",
+      "campaign_id": "mvcnet-cross-objective-collision-20260917",
+      "contract_sha256": "afa7aa5a347e5e5489dcd78ffd63d9fda87f4b869928750699c0ff26f98e9ebe",
+      "evidence_ref": "ai4s/programs/mvcnet/research/cross_objective_collision/recovery_r3/SOURCE_EVIDENCE.json",
+      "recorded_at": "2026-09-17T05:51:26.834512+00:00",
+      "replacement_run_id": "2026-09-17_mvcnet_coc_lab10_r3-full-w1",
+      "run_id": "2026-09-17_mvcnet_coc_lab10_r2-full-w1",
+      "scientific_result": false,
+      "scientific_tasks_rerun": 0,
+      "successful_tasks": 0,
+      "transaction_id": "mvcnet-cross-objective-collision-tx-20260917-r2"
+    },
+    {
+      "attempt_class": "engineering_capacity_repair",
+      "campaign_id": "mvcnet-cross-objective-collision-20260917",
+      "contract_sha256": "c28be88306c78e28ba4abdcb6cfbc6bc457ed2cd1bda88f060e1ec2dfb2a910c",
+      "evidence_ref": "ai4s/programs/mvcnet/research/cross_objective_collision/recovery_r4/SOURCE_EVIDENCE.json",
+      "explicit_user_authorization_ref": "ai4s/programs/mvcnet/staging/2026-09-17_mvcnet_coc_lab10_bundle_r4/ai4s/programs/mvcnet/research/cross_objective_collision/AUTHORIZATION_R4.md",
+      "explicit_user_authorization_sha256": "3ab071b65584650c799c9a3df5ad0f1a054b5dba384101dd169be12aa14b4750",
+      "manual_extra_repair": true,
+      "recorded_at": "2026-09-17T09:15:01.550182+00:00",
+      "replacement_run_id": "2026-09-17_mvcnet_coc_lab10_r4-full-w1",
+      "run_id": "2026-09-17_mvcnet_coc_lab10_r3-full-w1",
+      "scientific_result": false,
+      "scientific_tasks_rerun": 0,
+      "successful_tasks": 2,
+      "transaction_id": "mvcnet-cross-objective-collision-tx-20260917-r3"
+    },
+    {
+      "attempt_class": "engineering_capacity_repair",
+      "campaign_id": "mvcnet-cross-objective-collision-20260917",
+      "contract_sha256": "287d183c7af5f8efc5698b3d8f67c37f22da5425d8268679afc0a1e00a1037d6",
+      "evidence_ref": "ai4s/programs/mvcnet/research/cross_objective_collision/recovery_r5/SOURCE_EVIDENCE.json",
+      "explicit_user_authorization_ref": "ai4s/programs/mvcnet/staging/2026-09-17_mvcnet_coc_lab10_bundle_r5/ai4s/programs/mvcnet/research/cross_objective_collision/AUTHORIZATION_R5.md",
+      "explicit_user_authorization_sha256": "a0a901235d26ef53bd1a0b08f27e54ca14f13492ea7c7fb1bd709463654e958e",
+      "manual_extra_repair": true,
+      "recorded_at": "2026-09-17T13:01:54.981952+00:00",
+      "replacement_run_id": "2026-09-17_mvcnet_coc_lab10_r5-full-w1",
+      "run_id": "2026-09-17_mvcnet_coc_lab10_r4-full-w1",
+      "scientific_result": false,
+      "scientific_tasks_rerun": 0,
+      "successful_tasks": 5,
+      "transaction_id": "mvcnet-cross-objective-collision-tx-20260917-r4",
+      "unstarted_tasks": 51
+    },
+    {
+      "attempt_class": "engineering_capacity_repair",
+      "campaign_id": "mvcnet-cross-objective-collision-20260917",
+      "contract_sha256": "546201575438b4c1a2922996313bc01410a049b33971d952647e873528501199",
+      "evidence_ref": "ai4s/programs/mvcnet/research/cross_objective_collision/recovery_r6/SOURCE_EVIDENCE.json",
+      "explicit_user_authorization_ref": "ai4s/programs/mvcnet/staging/2026-09-17_mvcnet_coc_lab10_bundle_r6/ai4s/programs/mvcnet/research/cross_objective_collision/AUTHORIZATION_R6.md",
+      "explicit_user_authorization_sha256": "3885dc0b11099d4d1b7040f95284ec3ddd460df6d6e8d14947f575606e3d8470",
+      "manual_extra_repair": true,
+      "recorded_at": "2026-09-18T06:56:01.504893+00:00",
+      "replacement_run_id": "2026-09-17_mvcnet_coc_lab10_r6-full-w1",
+      "run_id": "2026-09-17_mvcnet_coc_lab10_r5-full-w1",
+      "scientific_result": false,
+      "scientific_tasks_rerun": 0,
+      "successful_tasks": 13,
+      "transaction_id": "mvcnet-cross-objective-collision-tx-20260917-r5",
+      "unstarted_tasks": 43
+    },
+    {
+      "attempt_class": "engineering_capacity_repair",
+      "campaign_id": "mvcnet-cross-objective-collision-20260917",
+      "contract_sha256": "3bbdf04f094bb2dab326513a49939bc53fc8608c28a20ab3142cd12a76db5a3e",
+      "evidence_ref": "ai4s/programs/mvcnet/research/cross_objective_collision/recovery_r7/SOURCE_EVIDENCE.json",
+      "explicit_user_authorization_ref": "ai4s/programs/mvcnet/staging/2026-09-17_mvcnet_coc_lab10_bundle_r7/ai4s/programs/mvcnet/research/cross_objective_collision/AUTHORIZATION_R7.md",
+      "explicit_user_authorization_sha256": "044183dc4b92c48aac1a02f4c1ae0ff77c14429e4536467be3d87b9e6b52988e",
+      "incomplete_train": 13,
+      "manual_extra_repair": true,
+      "recorded_at": "2026-09-19T02:21:52.463417+00:00",
+      "replacement_run_id": "2026-09-17_mvcnet_coc_lab10_r7-full-w1",
+      "run_id": "2026-09-17_mvcnet_coc_lab10_r6-full-w1",
+      "scientific_result": false,
+      "scientific_tasks_rerun": 0,
+      "successful_tasks": 44,
+      "transaction_id": "mvcnet-cross-objective-collision-tx-20260917-r6"
+    },
+    {
+      "attempt_class": "engineering_capacity_repair",
+      "campaign_id": "mvcnet-cross-objective-collision-20260917",
+      "contract_sha256": "2b4e683ca16eb48ead0a004ba5a3148b6622a67d0a44aa9a2c08b05949892028",
+      "evidence_ref": "ai4s/programs/mvcnet/research/cross_objective_collision/recovery_r8/SOURCE_EVIDENCE.json",
+      "explicit_user_authorization_ref": "ai4s/programs/mvcnet/staging/2026-09-17_mvcnet_coc_lab10_bundle_r8/ai4s/programs/mvcnet/research/cross_objective_collision/AUTHORIZATION_R8.md",
+      "explicit_user_authorization_sha256": "d3ee0cfef52ca1669951610d25ca3efc662e24f4b66d4efe3e0164e55130a492",
+      "incomplete_train": 1,
+      "manual_extra_repair": true,
+      "recorded_at": "2026-09-19T07:43:26.307662+00:00",
+      "replacement_run_id": "2026-09-17_mvcnet_coc_lab10_r8-full-w1",
+      "run_id": "2026-09-17_mvcnet_coc_lab10_r7-full-w1",
+      "scientific_result": false,
+      "scientific_tasks_rerun": 0,
+      "successful_tasks": 56,
+      "transaction_id": "mvcnet-cross-objective-collision-tx-20260917-r7"
+    },
+    {
+      "attempt_class": "engineering_missing_check_recovery",
+      "authorization_ref": "ai4s/programs/mvcnet/research/dual_atom/repair3/AUTHORIZATION.md",
+      "campaign_id": "mvcnet-dual-atom-20260920",
+      "reason": "one terminal cuDNN backend check failure, oom=false",
+      "recorded_at": "2026-09-23T06:40:11.911056+00:00",
+      "remaining_check": [
+        "check-N0-seed44-outer8"
+      ],
+      "replacement_run_id": "2026-09-23_mvcnet_mv03_lab10_r3-full-w1",
+      "reused_check": 71,
+      "reused_train": 72,
+      "scientific_result": false,
+      "source_contract_sha256": "446be208600284dfc3041a39f603463770fd63f7020632f8a4ff421dc64dc0fe",
+      "source_inventory_sha256": "ca7a223b4dd5f853baf8df22d6b1a8f571e27f82bd21a1e609df335ff370b15f",
+      "source_ledger_sha256": "57dc5695ac7155132bd4dcc84749d3cecb6cadc0052b5f7dedae3d2393da3b33",
+      "source_run_id": "2026-09-21_mvcnet_mv03_lab10_r2-full-w1",
+      "source_transaction_id": "mvcnet-dual-atom-tx-20260921-r2"
+    },
+    {
+      "attempt_class": "engineering_technical_telemetry_recovery",
+      "authorization_ref": "ai4s/programs/mvcnet/research/dual_atom/repair4/AUTHORIZATION.md",
+      "campaign_id": "mvcnet-dual-atom-20260920",
+      "reason": "r3 smoke execution complete but P0/C0 full-process-memory telemetry absent",
+      "recorded_at": "2026-09-24T01:40:59.804767+00:00",
+      "remaining_check": [
+        "check-N0-seed44-outer8"
+      ],
+      "replacement_run_id": "2026-09-24_mvcnet_mv03_lab10_r4-full-w1",
+      "reused_check": 71,
+      "reused_smoke": 4,
+      "reused_train": 72,
+      "scientific_result": false,
+      "source_contract_sha256": "f2e720a332d8d995978f763066c55abc793100f2aaa1aa016bc33cf879b53f26",
+      "source_inventory_sha256": "1733b6955353f05394cbbd6db62bdca936d0dd3233a70374235b8cf29c446cfb",
+      "source_ledger_sha256": "ec6d998194b98c8801ad64d5e0299cffd69396a56f5dd660a337d59d44362824",
+      "source_run_id": "2026-09-23_mvcnet_mv03_lab10_r3-full-w1",
+      "source_transaction_id": "mvcnet-dual-atom-tx-20260923-r3"
+    },
+    {
+      "attempt_class": "engineering_finite_cudnn_retry",
+      "authorization_ref": "ai4s/programs/mvcnet/research/ordered_pool/repair2/AUTHORIZATION.md",
+      "campaign_id": "mvcnet-ordered-pool-20260925",
+      "recorded_at": "2026-09-25T15:11:53.754479+00:00",
+      "remaining_check": 54,
+      "remaining_train": [
+        "train-P0-seed49-outer2"
+      ],
+      "replacement_run_id": "2026-09-25_mvcnet_ordered_pool_lab10_r2-full-w1",
+      "reused_train": 53,
+      "scientific_result": false,
+      "source_contract_sha256": "0c0f1a6c505b02d3273c60a67dc550739761e0c709e5a65257fbbb349822f92e",
+      "source_inventory_sha256": "06ec9ce028fbf92fa3c50b2c8156f46652e685555396225d8873b22e5f47b35a",
+      "source_run_id": "2026-09-25_mvcnet_ordered_pool_lab10_r1-full-w1",
+      "source_transaction_id": "mvcnet-ordered-pool-tx-20260925-r1"
+    },
+    {
+      "attempt_class": "engineering_post_training_seal_metadata_recovery",
+      "authorization_ref": "ai4s/programs/mvcnet/research/source_head_meta/recovery_r3/AUTHORIZATION.md",
+      "budget_clock_preserved": true,
+      "campaign_id": "mvcnet-source-head-meta-20261008",
+      "failed_run_id": "2026-10-08_mvcnet_source_head_meta_ccmu_r2-full-w1",
+      "new_dispatch_training_equivalent_units": 9,
+      "reason": "all 72 training fits succeeded; global seal metadata identity mismatch",
+      "recorded_at": "2026-10-08T09:04:34.507439+00:00",
+      "remaining_tasks": 73,
+      "replacement_run_id": "2026-10-08_mvcnet_source_head_meta_ccmu_r3-full-w1",
+      "reused_technical": 23,
+      "reused_train": 72,
+      "round_id": "mvcnet-source-head-meta-screen-ccmu-r2",
+      "scientific_result": false,
+      "source_contract_sha256": "f7708138f61aaf3eaae14dda54f3068ecb29844ba807d73d7de6c6ff04e9f32a",
+      "source_ledger_sha256": "be285b3f5e70650ecd07eafd3500913865501e3f66c124a4bac4951c13f568b6",
+      "source_manifest_sha256": "e055dfd5152b81a6a00c65a4f36906921aedd2efddfd6302fb1c5553aa804d22",
+      "source_report_sha256": "f05a6bc75a28c68ca5cef1b92fb1953016b3b03a8a5b0e46f3a6734886a58c17",
+      "source_run": {
+        "bundle_id": "2026-10-08_mvcnet_source_head_meta_ccmu_bundle_r2",
+        "dispatch_status": "REMOTE_ACCEPTED",
+        "dispatch_units": 81,
+        "estimated_training_hours": 16.667,
+        "execution_mode": "ai4s_autopilot",
+        "executor_id": "ccmu_lab",
+        "planned_units": 168,
+        "recorded_at": "2026-10-07T17:37:46.338352+00:00",
+        "round_id": "mvcnet-source-head-meta-screen-ccmu-r2",
+        "run_prefix": "2026-10-08_mvcnet_source_head_meta_ccmu_r2",
+        "transaction_operations": [
+          {
+            "operation": "upload",
+            "recorded_at": "2026-10-07T17:38:26.550237+00:00",
+            "result": {
+              "action": "UPLOADED",
+              "monitor_powershell": "[REDACTED_MACHINE]",
+              "run_id": "2026-10-08_mvcnet_source_head_meta_ccmu_r2-full-w1"
+            }
+          },
+          {
+            "operation": "launch",
+            "recorded_at": "2026-10-07T17:38:28.337643+00:00",
+            "result": {
+              "action": "SUBMISSION_SENT_NOT_VERIFIED",
+              "monitor_powershell": "[REDACTED_MACHINE]",
+              "run_id": "2026-10-08_mvcnet_source_head_meta_ccmu_r2-full-w1"
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-10-07T17:38:41.338575+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "coverage",
+              "run_id": "2026-10-08_mvcnet_source_head_meta_ccmu_r2-full-w1",
+              "status": "RUNNING",
+              "timing": {
+                "contract_sha256": "f7708138f61aaf3eaae14dda54f3068ecb29844ba807d73d7de6c6ff04e9f32a",
+                "execution_seconds": 12.424733638763428,
+                "queue_seconds": 0.0,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-10-08_mvcnet_source_head_meta_ccmu_r2-full-w1",
+                "transaction_id": "mvcnet-source-head-meta-tx-20261008-r2",
+                "waiting_for_resources": false,
+                "wall_seconds": 12.424733638763428
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-10-07T17:39:33.209612+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "diagnostic",
+              "run_id": "2026-10-08_mvcnet_source_head_meta_ccmu_r2-full-w1",
+              "status": "RUNNING",
+              "timing": {
+                "contract_sha256": "f7708138f61aaf3eaae14dda54f3068ecb29844ba807d73d7de6c6ff04e9f32a",
+                "execution_seconds": 64.29411888122559,
+                "queue_seconds": 0.0,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-10-08_mvcnet_source_head_meta_ccmu_r2-full-w1",
+                "transaction_id": "mvcnet-source-head-meta-tx-20261008-r2",
+                "waiting_for_resources": false,
+                "wall_seconds": 64.29411888122559
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-10-08T02:46:27.130840+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "diagnostic",
+              "run_id": "2026-10-08_mvcnet_source_head_meta_ccmu_r2-full-w1",
+              "status": "RUNNING",
+              "timing": {
+                "contract_sha256": "f7708138f61aaf3eaae14dda54f3068ecb29844ba807d73d7de6c6ff04e9f32a",
+                "execution_seconds": 32878.373270750046,
+                "queue_seconds": 0.0,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-10-08_mvcnet_source_head_meta_ccmu_r2-full-w1",
+                "transaction_id": "mvcnet-source-head-meta-tx-20261008-r2",
+                "waiting_for_resources": false,
+                "wall_seconds": 32878.373270750046
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-10-08T05:31:12.906424+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "diagnostic",
+              "run_id": "2026-10-08_mvcnet_source_head_meta_ccmu_r2-full-w1",
+              "status": "RUNNING",
+              "timing": {
+                "contract_sha256": "f7708138f61aaf3eaae14dda54f3068ecb29844ba807d73d7de6c6ff04e9f32a",
+                "execution_seconds": 42764.852850437164,
+                "queue_seconds": 0.0,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-10-08_mvcnet_source_head_meta_ccmu_r2-full-w1",
+                "transaction_id": "mvcnet-source-head-meta-tx-20261008-r2",
+                "waiting_for_resources": false,
+                "wall_seconds": 42764.852850437164
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "attempt_class": "engineering_post_training_seal_metadata_recovery",
+      "authorization_ref": "ai4s/programs/mvcnet/research/source_head_meta/recovery_r4/AUTHORIZATION.md",
+      "budget_clock_preserved": true,
+      "campaign_id": "mvcnet-source-head-meta-20261008",
+      "failed_run_id": "2026-10-08_mvcnet_source_head_meta_ccmu_r3-full-w1",
+      "new_dispatch_training_equivalent_units": 9,
+      "reason": "r3 check entry rejected seal_summary missing operative/finite/shape/identity; all 72 failures occurred before check-data reads; GPU peak 0",
+      "recorded_at": "2026-10-08T09:28:27.036406+00:00",
+      "remaining_tasks": 73,
+      "replacement_run_id": "2026-10-08_mvcnet_source_head_meta_ccmu_r4-full-w1",
+      "reused_technical": 23,
+      "reused_train": 72,
+      "round_id": "mvcnet-source-head-meta-screen-ccmu-r3",
+      "scientific_result": false,
+      "source_contract_sha256": "6f24e4ee7de261ef02e8720dfa03e51019d28b000994f21fc2283c2bb97fe983",
+      "source_ledger_sha256": "36951ac48d4ad59d84ba62b98ad78e2e6f6364c736de60dd338df4e39a5df179",
+      "source_manifest_sha256": "5da3f176f4c049af586767bce033eda15a584c7dcf2b04cf60bc4e2289b3dfea",
+      "source_report_sha256": "3518cef9b9a3967b36d076477c046620db45dfa43f688e7a5229dd2b1dee2534",
+      "source_run": {
+        "bundle_id": "2026-10-08_mvcnet_source_head_meta_ccmu_bundle_r3",
+        "contract": "ai4s/programs/mvcnet/research/mvcnet-source-head-meta-screen-ccmu-r3.yaml",
+        "contract_sha256": "6f24e4ee7de261ef02e8720dfa03e51019d28b000994f21fc2283c2bb97fe983",
+        "dispatch_status": "REMOTE_ACCEPTED",
+        "dispatch_units": 9,
+        "estimated_training_hours": 1.852,
+        "execution_mode": "ai4s_autopilot",
+        "executor_id": "ccmu_lab",
+        "planned_units": 168,
+        "recorded_at": "2026-10-08T09:04:34.507439+00:00",
+        "recovery_of": "2026-10-08_mvcnet_source_head_meta_ccmu_r2-full-w1",
+        "round_id": "mvcnet-source-head-meta-screen-ccmu-r3",
+        "run_prefix": "2026-10-08_mvcnet_source_head_meta_ccmu_r3",
+        "transaction_operations": [
+          {
+            "operation": "upload",
+            "recorded_at": "2026-10-08T09:05:27.949051+00:00",
+            "result": {
+              "action": "UPLOADED",
+              "monitor_powershell": "[REDACTED_MACHINE]",
+              "run_id": "2026-10-08_mvcnet_source_head_meta_ccmu_r3-full-w1"
+            }
+          },
+          {
+            "operation": "launch",
+            "recorded_at": "2026-10-08T09:05:29.730497+00:00",
+            "result": {
+              "action": "SUBMISSION_SENT_NOT_VERIFIED",
+              "monitor_powershell": "[REDACTED_MACHINE]",
+              "run_id": "2026-10-08_mvcnet_source_head_meta_ccmu_r3-full-w1"
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-10-08T09:05:42.063651+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "diagnostic",
+              "run_id": "2026-10-08_mvcnet_source_head_meta_ccmu_r3-full-w1",
+              "status": "RUNNING",
+              "timing": {
+                "contract_sha256": "6f24e4ee7de261ef02e8720dfa03e51019d28b000994f21fc2283c2bb97fe983",
+                "execution_seconds": 11.654631853103638,
+                "queue_seconds": 0.0,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-10-08_mvcnet_source_head_meta_ccmu_r3-full-w1",
+                "transaction_id": "mvcnet-source-head-meta-tx-20261008-r3",
+                "waiting_for_resources": false,
+                "wall_seconds": 11.654631853103638
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "attempt_class": "user_confirmed_redeployment_waiting_resources",
+      "engineering_reason": "The original R5 formal Run failed at science node validation before task creation; preserved the failed Run evidence and registered the exact same-round repair1 contract without reusing partial artifacts.",
+      "failed_run": {
+        "bundle_id": "2026-12-02_mvcnet_paired_temporal_binding_001_lab10_recovery5-bundle",
+        "dispatch_status": "REMOTE_ACCEPTED",
+        "estimated_training_hours": 10.89,
+        "execution_mode": "user_managed",
+        "executor_id": "lab10",
+        "planned_units": 108,
+        "recorded_at": "2026-12-02T12:28:12.170854+00:00",
+        "round_id": "mvcnet-paired-temporal-binding-001-development-v1",
+        "run_prefix": "2026-12-02_mvcnet_paired_temporal_binding_001_lab10_recovery5",
+        "transaction_operations": [
+          {
+            "operation": "upload",
+            "recorded_at": "2026-12-02T12:29:30.595455+00:00",
+            "result": {
+              "action": "UPLOADED",
+              "monitor_powershell": "[REDACTED_MACHINE]",
+              "run_id": "2026-12-02_mvcnet_paired_temporal_binding_001_lab10_recovery5-full-w1"
+            }
+          },
+          {
+            "operation": "launch",
+            "recorded_at": "2026-12-02T12:29:34.654294+00:00",
+            "result": {
+              "action": "SUBMISSION_SENT_NOT_VERIFIED",
+              "monitor_powershell": "[REDACTED_MACHINE]",
+              "run_id": "2026-12-02_mvcnet_paired_temporal_binding_001_lab10_recovery5-full-w1"
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-12-02T12:31:44.270306+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "science",
+              "run_id": "2026-12-02_mvcnet_paired_temporal_binding_001_lab10_recovery5-full-w1",
+              "status": "FAILED",
+              "timing": {
+                "contract_sha256": "70a2034ab918dcb6d8fc51f62963686f3d27c970030a5853b706b67d45898dde",
+                "execution_seconds": 3.9108216762542725,
+                "queue_seconds": 0.0,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-12-02_mvcnet_paired_temporal_binding_001_lab10_recovery5-full-w1",
+                "transaction_id": "2026-12-02_mvcnet_paired_temporal_binding_001_lab10_recovery5-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 3.9108216762542725
+              }
+            }
+          }
+        ]
+      },
+      "failed_run_id": "2026-12-02_mvcnet_paired_temporal_binding_001_lab10_recovery5-full-w1",
+      "partial_artifacts_eligible": false,
+      "recorded_at": "2026-12-02T12:43:45.361131+00:00",
+      "redeployment_report": "ai4s/programs/mvcnet/research/serial_selection_v42_20261130/runtime17_recovery5/science_launch_repair1/REDEPLOYMENT_REPORT.json",
+      "round_id": "mvcnet-paired-temporal-binding-001-development-v1"
+    },
+    {
+      "attempt_class": "user_authorized_mvcnet_r5_two_oom_fit_recovery",
+      "budget_admission": {
+        "billable_elapsed_hours": 25.8339935001742,
+        "campaign_cap_hours": 36.0,
+        "check_count": 54,
+        "completed_fit_count": 18,
+        "expected_training_hours": 6.37363551875,
+        "fresh_fit_count": 36,
+        "parent_manifest_path": "ai4s/programs/mvcnet/research/serial_selection_v42_20261130/runtime17_recovery5/science_oom_repair2/PARENT_RECOVERY_MANIFEST.json",
+        "parent_manifest_sha256": "78ca61fa76a5d9c991ba8bc96a4160f66e7c9721d677565d6cdf8386fe3ea04f",
+        "projected_total_hours": 35.207629018924194,
+        "qualification_cost_path": "ai4s/programs/mvcnet/research/serial_selection_v42_20261130/runtime17_recovery5/COST_SIZING_RECOVERY5.json",
+        "qualification_cost_sha256": "ddb666df16ec8a2d03b60d326e648d927b0130653fb6c75d04030ec3bf48bca7",
+        "recovery_cost_path": "ai4s/programs/mvcnet/research/serial_selection_v42_20261130/runtime17_recovery5/science_oom_repair2/RECOVERY_COST.json",
+        "recovery_cost_sha256": "b4050fd435d20e573b9c4624264db6c72c145289b9041d4a1ea0365666b20de2",
+        "reserve_hours": 3.0,
+        "within_cap": true
+      },
+      "checks_started": 0,
+      "engineering_reason": "User authorized repair2 for the exact terminal repair1 Run: reuse only the 18 fully completed C fits, rerun the two OOM fits and 34 unstarted fits under the frozen replacement contract, then perform the 54 checks. Independent remote probe confirmed FAILED terminal, no live Run process, and the source manifest/scheduler hashes match the parent manifest.",
+      "failed_run": {
+        "bundle_id": "2026-12-02_mvcnet_paired_temporal_binding_001_lab10_recovery5_repair1-bundle",
+        "contract": "ai4s/programs/mvcnet/research/serial_selection_v42_20261130/runtime17_recovery5/science_launch_repair1/SCIENCE_RECOVERY5_REPAIR1_CONTRACT.yaml",
+        "contract_sha256": "178edb1417426af35cd79787928b27881abfb38dd15669accb54aef44765d228",
+        "dispatch_status": "REMOTE_ACCEPTED",
+        "estimated_training_hours": 10.89,
+        "execution_mode": "user_managed",
+        "executor_id": "lab10",
+        "planned_units": 108,
+        "recorded_at": "2026-12-02T12:43:45.362026+00:00",
+        "replacement_reason_class": "USER_AUTHORIZED_REDEPLOYMENT",
+        "replaces_interrupted_run": "2026-12-02_mvcnet_paired_temporal_binding_001_lab10_recovery5-full-w1",
+        "round_id": "mvcnet-paired-temporal-binding-001-development-v1",
+        "run_prefix": "2026-12-02_mvcnet_paired_temporal_binding_001_lab10_recovery5_repair1",
+        "transaction_operations": [
+          {
+            "operation": "upload",
+            "recorded_at": "2026-12-02T12:46:55.057471+00:00",
+            "result": {
+              "action": "UPLOADED",
+              "monitor_powershell": "[REDACTED_MACHINE]",
+              "run_id": "2026-12-02_mvcnet_paired_temporal_binding_001_lab10_recovery5_repair1-full-w1"
+            }
+          },
+          {
+            "operation": "launch",
+            "recorded_at": "2026-12-02T12:47:07.859242+00:00",
+            "result": {
+              "action": "SUBMISSION_SENT_NOT_VERIFIED",
+              "monitor_powershell": "[REDACTED_MACHINE]",
+              "run_id": "2026-12-02_mvcnet_paired_temporal_binding_001_lab10_recovery5_repair1-full-w1"
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-12-02T12:47:23.506098+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "science",
+              "run_id": "2026-12-02_mvcnet_paired_temporal_binding_001_lab10_recovery5_repair1-full-w1",
+              "status": "RUNNING",
+              "timing": {
+                "contract_sha256": "178edb1417426af35cd79787928b27881abfb38dd15669accb54aef44765d228",
+                "execution_seconds": 8.100057363510132,
+                "queue_seconds": 5.604743957519531,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-12-02_mvcnet_paired_temporal_binding_001_lab10_recovery5_repair1-full-w1",
+                "transaction_id": "2026-12-02_mvcnet_paired_temporal_binding_001_lab10_recovery5_repair1-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 13.704801321029663
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-12-02T14:39:25.091347+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "science",
+              "run_id": "2026-12-02_mvcnet_paired_temporal_binding_001_lab10_recovery5_repair1-full-w1",
+              "status": "FAILED",
+              "timing": {
+                "contract_sha256": "178edb1417426af35cd79787928b27881abfb38dd15669accb54aef44765d228",
+                "execution_seconds": 6564.5286338329315,
+                "queue_seconds": 8.268731355667114,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-12-02_mvcnet_paired_temporal_binding_001_lab10_recovery5_repair1-full-w1",
+                "transaction_id": "2026-12-02_mvcnet_paired_temporal_binding_001_lab10_recovery5_repair1-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 6572.797365188599
+              }
+            }
+          }
+        ]
+      },
+      "failed_run_id": "2026-12-02_mvcnet_paired_temporal_binding_001_lab10_recovery5_repair1-full-w1",
+      "oom_fit_attempts": 2,
+      "parent_recovery_manifest": "ai4s/programs/mvcnet/research/serial_selection_v42_20261130/runtime17_recovery5/science_oom_repair2/PARENT_RECOVERY_MANIFEST.json",
+      "parent_recovery_manifest_sha256": "78ca61fa76a5d9c991ba8bc96a4160f66e7c9721d677565d6cdf8386fe3ea04f",
+      "partial_artifacts_eligible": false,
+      "recorded_at": "2026-12-02T15:55:14.404891+00:00",
+      "recovery_cost": "ai4s/programs/mvcnet/research/serial_selection_v42_20261130/runtime17_recovery5/science_oom_repair2/RECOVERY_COST.json",
+      "recovery_cost_sha256": "b4050fd435d20e573b9c4624264db6c72c145289b9041d4a1ea0365666b20de2",
+      "redeployment_report": "ai4s/programs/mvcnet/research/serial_selection_v42_20261130/runtime17_recovery5/science_oom_repair2/REDEPLOYMENT_REPORT.json",
+      "round_id": "mvcnet-paired-temporal-binding-001-development-v1",
+      "scientific_fits": 18,
+      "task_attempts": 20,
+      "unstarted_fit_tasks": 34
+    }
+  ],
+  "frozen_modules": [
+    {
+      "evidence_record": "ai4s/programs/mvcnet/research/vbr-r1/execution/repair3/analysis_20261029/PRECISE_CLOSURE.json",
+      "frozen_at": "2026-10-28T18:31:35.458828+00:00",
+      "module_id": "vcn-view-batch-renorm-v01",
+      "prohibited_follow_up": [
+        "Extra seeds, reruns or gate changes to rescue the exact v01 configuration",
+        "Post-result tuning or rebranding of the same v01 BRN schedule, clipping or recipe",
+        "Promoting N0 or secondary contrasts to new training or paper Claim without separate authorization"
+      ],
+      "reason": "Frozen VBR-R1 screen NO_SIGNAL: P0-S0 +0.019290pp, one negative seed,4/9 positive subjects; close only this fixed developmental instance",
+      "status": "FROZEN_EVIDENCE_ONLY"
+    },
+    {
+      "evidence_record": "ai4s/programs/mvcnet/research/xsn-r1/execution/budget480/analysis_20261104/PRECISE_CLOSURE.json",
+      "frozen_at": "2026-11-04T13:06:08.408292+00:00",
+      "module_id": "xsn-cross-source-same-class-negative-protection-v01",
+      "prohibited_follow_up": [
+        "No extra seeds, changed thresholds, masks, temperature or rescue reruns for this exact configuration",
+        "No automatic promotion of control arms, recombinations or ACM training"
+      ],
+      "reason": "Frozen XSN NO_SIGNAL: P0-S0 -0.192901pp, both seeds negative,5/9positive subjects; exact developmental instance only",
+      "status": "FROZEN_EVIDENCE_ONLY"
+    }
+  ],
+  "frozen_output_correction_boundary": {
+    "basis": "user direction after verified SRTD-C1",
+    "next_design": "ai4s/programs/mvcnet/research/source_factorized_head/PREPARATION.md",
+    "preserve": "D0 labeled correctability; prior decisions and VCN-P1 anchor",
+    "scope": "current SRTD frozen-logit donor/affine/condition/regularization search",
+    "status": "PAUSED_BY_USER"
+  },
+  "handoff": {
+    "completed_at": "2026-08-30",
+    "confirmed_by_user": true,
+    "note": "MVCNet evidence is imported as anchor, route boundary, or reference only; no proposed-research state transfers.",
+    "record": "ai4s/archive/programs/mvcnet/research/PROPOSED_HANDOFF_2026-08-30.md"
+  },
+  "invalid_repair_authorizations": [
+    {
+      "authorized_at": "2026-09-03T01:07:08.856607+00:00",
+      "reason": "v0.1 的 SCVA 投影未进入官方 MVCNet_LOSO 的优化器与 CVC 损失路径；v0.2 已以 release-owned IFNet 动态回归测试验证投影被优化且仅选择 CVC 表征。",
+      "repair_contract": "ai4s/archive/programs/mvcnet/research/mvcnet-scva-cvc-s0p0-screen-lab10-v0.2.yaml",
+      "repair_round_id": "mvcnet-scva-cvc-s0p0-screen-lab10-v0.2",
+      "source_decision_record": "ai4s/archive/programs/mvcnet/research/mvcnet-scva-cvc-s0p0-screen-lab10-v0.1_decision.yaml",
+      "source_round_id": "mvcnet-scva-cvc-s0p0-screen-lab10-v0.1",
+      "source_run_id": "2026-09-03_ai4s_mvcnet_scva_s0p0_lab10_r1-full-w1"
+    },
+    {
+      "authorized_at": "2026-09-09T16:30:48.401183+00:00",
+      "reason": "CPU generator CUDA smoke mismatch; technical operative field and task data hash binding; no scientific tasks executed",
+      "repair_contract": "ai4s/programs/mvcnet/research/mvcnet-srtd-t1-diagnostic-lab10-r2.yaml",
+      "repair_round_id": "mvcnet-srtd-t1-diagnostic-lab10-r2",
+      "source_decision_record": "ai4s/programs/mvcnet/research/mvcnet-srtd-t1-diagnostic-lab10-r1_decision.yaml",
+      "source_round_id": "mvcnet-srtd-t1-diagnostic-lab10-r1",
+      "source_run_id": "2026-09-10_mvcnet_srtd_t1_lab10_r1-full-w1"
+    },
+    {
+      "authorized_at": "2026-09-21T07:34:58.130254+00:00",
+      "reason": "Fix duplicate reserve_mib in admission status merge before first GPU task; no scientific changes or reused partial outputs",
+      "repair_contract": "ai4s/programs/mvcnet/research/mvcnet-dual-atom-screen-lab10-r2.yaml",
+      "repair_round_id": "mvcnet-dual-atom-screen-lab10-r2",
+      "source_decision_record": "ai4s/programs/mvcnet/research/mvcnet-dual-atom-screen-lab10-r1_decision.yaml",
+      "source_round_id": "mvcnet-dual-atom-screen-lab10-r1",
+      "source_run_id": "2026-09-21_mvcnet_mv03_lab10_r1-full-w1"
+    },
+    {
+      "authorized_at": "2026-09-28T06:13:29.441832+00:00",
+      "reason": "Explicitly include unchanged dynamically loaded DBConformer source; validate final package initialization; zero science started in r1.",
+      "repair_contract": "ai4s/programs/mvcnet/research/mvcnet-conv-sam-screen-lab10-r2.yaml",
+      "repair_round_id": "mvcnet-conv-sam-screen-lab10-r2",
+      "source_decision_record": "ai4s/programs/mvcnet/research/mvcnet-conv-sam-screen-lab10-r1_decision.yaml",
+      "source_round_id": "mvcnet-conv-sam-screen-lab10-r1",
+      "source_run_id": "2026-09-27_mvcnet_conv_sam_lab10_r1-full-w1"
+    },
+    {
+      "authorized_at": "2026-09-28T06:22:38.629197+00:00",
+      "reason": "Second and final bounded engineering repair: retry exact cuDNN initialization failures per task with existing capped attempts/cooldowns; original algorithm and scientific matrix unchanged.",
+      "repair_contract": "ai4s/programs/mvcnet/research/mvcnet-conv-sam-screen-lab10-r3.yaml",
+      "repair_round_id": "mvcnet-conv-sam-screen-lab10-r3",
+      "source_decision_record": "ai4s/programs/mvcnet/research/mvcnet-conv-sam-screen-lab10-r2_decision.yaml",
+      "source_round_id": "mvcnet-conv-sam-screen-lab10-r2",
+      "source_run_id": "2026-09-27_mvcnet_conv_sam_lab10_r2-full-w1"
+    },
+    {
+      "authorized_at": "2026-09-28T08:57:49.289112+00:00",
+      "reason": "User authorized one further engineering recovery after idle-GPU original-source replay passed; failed task retries require coordinated peers; add error-only step telemetry; no scientific design change.",
+      "repair_contract": "ai4s/programs/mvcnet/research/mvcnet-conv-sam-screen-lab10-r4.yaml",
+      "repair_round_id": "mvcnet-conv-sam-screen-lab10-r4",
+      "source_decision_record": "ai4s/programs/mvcnet/research/mvcnet-conv-sam-screen-lab10-r3_decision.yaml",
+      "source_round_id": "mvcnet-conv-sam-screen-lab10-r3",
+      "source_run_id": "2026-09-27_mvcnet_conv_sam_lab10_r3-full-w1"
+    },
+    {
+      "authorized_at": "2026-09-29T03:13:11.961502+00:00",
+      "reason": "User-authorized engineering recovery after independent source-artifact qualification; six failures rerun from seed on alternative GPUs, mandatory finite 16-step production prefix; no nonfinite repair or automatic scientific error retry.",
+      "repair_contract": "ai4s/programs/mvcnet/research/mvcnet-conv-sam-screen-lab10-r5.yaml",
+      "repair_round_id": "mvcnet-conv-sam-screen-lab10-r5",
+      "source_decision_record": "ai4s/programs/mvcnet/research/mvcnet-conv-sam-screen-lab10-r4_decision.yaml",
+      "source_round_id": "mvcnet-conv-sam-screen-lab10-r4",
+      "source_run_id": "2026-09-27_mvcnet_conv_sam_lab10_r4-full-w1"
+    },
+    {
+      "authorized_at": "2026-09-29T08:32:04.144924+00:00",
+      "reason": "User-authorized bounded technical repair: missing positive driver-memory sample retries only technical smoke up to existing three-attempt limit, never scientific training; preserve r4 qualified 48 plus six recovery tasks.",
+      "repair_contract": "ai4s/programs/mvcnet/research/mvcnet-conv-sam-screen-lab10-r6.yaml",
+      "repair_round_id": "mvcnet-conv-sam-screen-lab10-r6",
+      "source_decision_record": "ai4s/programs/mvcnet/research/mvcnet-conv-sam-screen-lab10-r5_decision.yaml",
+      "source_round_id": "mvcnet-conv-sam-screen-lab10-r5",
+      "source_run_id": "2026-09-27_mvcnet_conv_sam_lab10_r5-full-w1"
+    },
+    {
+      "authorized_at": "2026-09-29T13:32:17.147385+00:00",
+      "reason": "User-authorized memory-only retry admission on any GPU. Preserve 54 training, 53 successful checks and original seal; execute only the remaining N0 check. Idle source scheduler intentionally stopped; no scientific change.",
+      "repair_contract": "ai4s/programs/mvcnet/research/mvcnet-conv-sam-screen-lab10-r7.yaml",
+      "repair_round_id": "mvcnet-conv-sam-screen-lab10-r7",
+      "source_decision_record": "ai4s/programs/mvcnet/research/mvcnet-conv-sam-screen-lab10-r6_decision.yaml",
+      "source_round_id": "mvcnet-conv-sam-screen-lab10-r6",
+      "source_run_id": "2026-09-27_mvcnet_conv_sam_lab10_r6-full-w1"
+    },
+    {
+      "authorized_at": "2026-09-30T04:20:48.738372+00:00",
+      "reason": "User-authorized bounded engineering retry: preserve 32 independently validated teachers; four failed teachers restart from seed after a finite 16-update prefix. No loss, gradient, precision, data, GPU eligibility, or science matrix change.",
+      "repair_contract": "ai4s/programs/mvcnet/research/mvcnet-source-excluded-distillation-screen-lab10-r2.yaml",
+      "repair_round_id": "mvcnet-source-excluded-distillation-screen-lab10-r2",
+      "source_decision_record": "ai4s/programs/mvcnet/research/mvcnet-source-excluded-distillation-screen-lab10-r1_decision.yaml",
+      "source_round_id": "mvcnet-source-excluded-distillation-screen-lab10-r1",
+      "source_run_id": "2026-09-30_mvcnet_source_excluded_distillation_lab10_r1-full-w1"
+    },
+    {
+      "authorized_at": "2026-09-30T05:19:44.796843+00:00",
+      "reason": "User confirmed temporary GPU2 exclusion after repeated finite-gradient failures. Rerun all three technical smokes, then retain the same qualified 32 R1 teachers and retry the same four. No hardware-fault claim; no algorithm or gradient-rule change.",
+      "repair_contract": "ai4s/programs/mvcnet/research/mvcnet-source-excluded-distillation-screen-lab10-r3.yaml",
+      "repair_round_id": "mvcnet-source-excluded-distillation-screen-lab10-r3",
+      "source_decision_record": "ai4s/programs/mvcnet/research/mvcnet-source-excluded-distillation-screen-lab10-r2_decision.yaml",
+      "source_round_id": "mvcnet-source-excluded-distillation-screen-lab10-r2",
+      "source_run_id": "2026-09-30_mvcnet_source_excluded_distillation_lab10_r2-full-w1"
+    },
+    {
+      "authorized_at": "2026-10-03T13:30:25.826480+00:00",
+      "reason": "User requested repair and rerun; qualify 36 teachers, 18 caches, 53 students independently; retry only train-N0-seed59-outer1, then seal and all 54 checks. No scientific change or cuDNN-error automatic retry.",
+      "repair_contract": "ai4s/programs/mvcnet/research/mvcnet-source-excluded-distillation-screen-lab10-r4.yaml",
+      "repair_round_id": "mvcnet-source-excluded-distillation-screen-lab10-r4",
+      "source_decision_record": "ai4s/programs/mvcnet/research/mvcnet-source-excluded-distillation-screen-lab10-r3_decision.yaml",
+      "source_round_id": "mvcnet-source-excluded-distillation-screen-lab10-r3",
+      "source_run_id": "2026-09-30_mvcnet_source_excluded_distillation_lab10_r3-full-w1"
+    },
+    {
+      "authorized_at": "2026-10-05T13:17:43.794392+00:00",
+      "reason": "Bounded technical repair of the R4 global Q-seal/node-result filename collision and Q file-hash comparison; same scientific screen, no reuse of R4 Q seal, students, checks, or GPU-smoke outputs.",
+      "repair_contract": "ai4s/programs/mvcnet/research/mvcnet-source-class-relation-screen-ccmu-r5.yaml",
+      "repair_round_id": "mvcnet-source-class-relation-screen-ccmu-r5",
+      "source_decision_record": "ai4s/programs/mvcnet/research/mvcnet-source-class-relation-screen-ccmu-r4_decision.yaml",
+      "source_round_id": "mvcnet-source-class-relation-screen-ccmu-r4",
+      "source_run_id": "2026-10-05_mvcnet_source_class_relation_ccmu_r4-full-w1"
+    },
+    {
+      "authorized_at": "2026-10-05T13:36:09.179082+00:00",
+      "reason": "Final bounded technical repair of the R5 C0 GPU-smoke device-routing failure; same scientific screen and frozen matrix, with no reuse of any R5 Q/seal/smoke output or student/check artifact.",
+      "repair_contract": "ai4s/programs/mvcnet/research/mvcnet-source-class-relation-screen-ccmu-r6.yaml",
+      "repair_round_id": "mvcnet-source-class-relation-screen-ccmu-r6",
+      "source_decision_record": "ai4s/programs/mvcnet/research/mvcnet-source-class-relation-screen-ccmu-r5_decision.yaml",
+      "source_round_id": "mvcnet-source-class-relation-screen-ccmu-r5",
+      "source_run_id": "2026-10-05_mvcnet_source_class_relation_ccmu_r5-full-w1"
+    },
+    {
+      "authorized_at": "2026-10-11T05:20:28.358391+00:00",
+      "reason": "same zero-training scientific screen; explicitly authorized new permissive deployment and storage-only memory repair",
+      "repair_contract": "ai4s/programs/mvcnet/research/mvcnet-augmentation-readout-screen-lab10-r1-permissive-redeploy1.yaml",
+      "repair_round_id": "mvcnet-augmentation-readout-screen-lab10-r1-permissive-redeploy1",
+      "source_decision_record": "ai4s/programs/mvcnet/research/mvcnet-augmentation-readout-screen-lab10-r1_decision.yaml",
+      "source_round_id": "mvcnet-augmentation-readout-screen-lab10-r1",
+      "source_run_id": "2026-10-09_mvcnet_augmentation_readout_lab10_r1-full-w1"
+    },
+    {
+      "authorized_at": "2026-10-17T05:17:47.373855+00:00",
+      "reason": "2026-10-17 user-authorized engineering recovery: verified exact3 complete students; remaining69 original fits; original72 seal before72 checks; same campaign cumulative300h.",
+      "repair_contract": "ai4s/programs/mvcnet/research/mvcnet-augmentation-readout-screen-lab10-r1-resume69-repair1.yaml",
+      "repair_round_id": "mvcnet-augmentation-readout-screen-lab10-r1-resume69-repair1",
+      "source_decision_record": "ai4s/programs/mvcnet/research/mvcnet-augmentation-readout-screen-lab10-r1-permissive-redeploy1_decision.yaml",
+      "source_round_id": "mvcnet-augmentation-readout-screen-lab10-r1-permissive-redeploy1",
+      "source_run_id": "2026-10-11_mvcnet_augmentation_readout_lab10_r1_permissive_redeploy1-full-w1"
+    },
+    {
+      "authorized_at": "2026-10-18T04:11:15.478517+00:00",
+      "reason": "2026-10-18 authorized shared-GPU admission margin and bounded OOM recovery; original three students and scientific configuration preserved",
+      "repair_contract": "ai4s/programs/mvcnet/research/mvcnet-augmentation-readout-screen-lab10-r1-resume69-repair2.yaml",
+      "repair_round_id": "mvcnet-augmentation-readout-screen-lab10-r1-resume69-repair2",
+      "source_decision_record": "ai4s/programs/mvcnet/research/mvcnet-augmentation-readout-screen-lab10-r1-resume69-repair1_decision.yaml",
+      "source_round_id": "mvcnet-augmentation-readout-screen-lab10-r1-resume69-repair1",
+      "source_run_id": "2026-10-17_mvcnet_augmentation_readout_lab10_r1_resume69_repair1-full-w1"
+    },
+    {
+      "authorized_at": "2026-10-30T04:05:05.300245+00:00",
+      "reason": "Isolated lazy package exports prevent unrelated DBConformer eager import; no scientific task started in failed Run",
+      "repair_contract": "ai4s/programs/mvcnet/research/mvcnet-xsn-r1-screen-lab10-r1-repair1.yaml",
+      "repair_round_id": "mvcnet-xsn-r1-screen-lab10-r1-repair1",
+      "source_decision_record": "ai4s/programs/mvcnet/research/mvcnet-xsn-r1-screen-lab10-r1_decision.yaml",
+      "source_round_id": "mvcnet-xsn-r1-screen-lab10-r1",
+      "source_run_id": "2026-10-29_mvcnet_xsn_r1_lab10_r1-full-w1"
+    },
+    {
+      "authorized_at": "2026-10-30T20:52:22.854460+00:00",
+      "reason": "Explicit cumulative480h extension after frozen cost stop; reuse ten remotely verified completed technical qualifications, same science and fresh scientific fits only",
+      "repair_contract": "ai4s/programs/mvcnet/research/mvcnet-xsn-r1-screen-lab10-r1-budget480.yaml",
+      "repair_round_id": "mvcnet-xsn-r1-screen-lab10-r1-budget480",
+      "source_decision_record": "ai4s/programs/mvcnet/research/mvcnet-xsn-r1-screen-lab10-r1-repair1_decision.yaml",
+      "source_round_id": "mvcnet-xsn-r1-screen-lab10-r1-repair1",
+      "source_run_id": "2026-10-30_mvcnet_xsn_r1_lab10_r1_repair1-full-w1"
+    },
+    {
+      "authorized_at": "2026-11-04T15:41:10.382694+00:00",
+      "budget_reset": false,
+      "queue_credit_seconds": 0,
+      "reason": "non-operative implementation repair",
+      "repair_authorization_ref": "ai4s/programs/mvcnet/research/acm-r1/execution/repair1/AUTHORIZATION.json",
+      "repair_authorization_sha256": "401affd9c0ff0ca62878e3ca440f43d88e206e4de03cd3cf2b8d65077ff82cfe",
+      "repair_contract": "ai4s/programs/mvcnet/research/mvcnet-acm-r1-screen-lab10-r1-repair1.yaml",
+      "repair_contract_sha256": "c67eb18a7d6915267d13dab4380e4a743fd0d47dc0c8216ec1c3b77c86478286",
+      "repair_round_id": "mvcnet-acm-r1-screen-lab10-r1-repair1",
+      "source_decision_record": "ai4s/programs/mvcnet/research/mvcnet-acm-r1-screen-lab10-r1_decision.yaml",
+      "source_round_id": "mvcnet-acm-r1-screen-lab10-r1",
+      "source_run_id": "2026-11-04_mvcnet_acm_r1_lab10_r1-full-w1",
+      "stopped_time_credit": false
+    },
+    {
+      "authorized_at": "2026-11-05T13:14:49.287654+00:00",
+      "budget_reset": false,
+      "provenance_correction": {
+        "backup_path": "ai4s/programs/mvcnet/research/acm-r1/execution/checkrepair2/packfix1/PROVENANCE_CORRECTION_BEFORE.json",
+        "contract_sha256": "012358fb085a8f819ac864e361677901f025123a73695726355b437fccca06e7",
+        "corrected_at": "2026-11-05T13:20:09.233911+00:00",
+        "correction_id": "acm-r1-checkrepair2-packfix1-authref-20261105",
+        "new_authorization_ref": "ai4s/programs/mvcnet/research/acm-r1/execution/checkrepair2/packfix1/AUTHORIZATION.json",
+        "new_authorization_sha256": "1f366eb28c3b316cd442dc33d06d78661abe2e18157a20278b9fd34d73475f6a",
+        "old_authorization_ref": "ai4s/programs/mvcnet/research/acm-r1/execution/checkrepair2/AUTHORIZATION.json",
+        "old_authorization_sha256": "1f366eb28c3b316cd442dc33d06d78661abe2e18157a20278b9fd34d73475f6a",
+        "reason": "packfix1 AUTH SHA was recorded with the pre-packfix1 path"
+      },
+      "queue_credit_seconds": 0,
+      "reason": "non-operative implementation repair",
+      "repair_authorization_ref": "ai4s/programs/mvcnet/research/acm-r1/execution/checkrepair2/packfix1/AUTHORIZATION.json",
+      "repair_authorization_sha256": "1f366eb28c3b316cd442dc33d06d78661abe2e18157a20278b9fd34d73475f6a",
+      "repair_contract": "ai4s/programs/mvcnet/research/mvcnet-acm-r1-screen-lab10-checkrepair2.yaml",
+      "repair_contract_sha256": "012358fb085a8f819ac864e361677901f025123a73695726355b437fccca06e7",
+      "repair_round_id": "mvcnet-acm-r1-screen-lab10-checkrepair2",
+      "source_decision_record": "ai4s/programs/mvcnet/research/mvcnet-acm-r1-screen-lab10-r1-repair1_decision.yaml",
+      "source_round_id": "mvcnet-acm-r1-screen-lab10-r1-repair1",
+      "source_run_id": "2026-11-04_mvcnet_acm_r1_lab10_r1_repair1-full-w1",
+      "stopped_time_credit": false
+    },
+    {
+      "authorized_at": "2026-11-06T05:39:46.331383+00:00",
+      "reason": "Python 3.9 Path.write_text compatibility before any scheduler task dispatch",
+      "repair_contract": "ai4s/programs/mvcnet/research/mvcnet-cue-aligned-two-arm-full-lab10-r1-py39fix1.yaml",
+      "repair_round_id": "mvcnet-cue-aligned-two-arm-full-lab10-r1-py39fix1",
+      "source_decision_record": "ai4s/programs/mvcnet/research/mvcnet-cue-aligned-two-arm-full-lab10-r1_decision.yaml",
+      "source_round_id": "mvcnet-cue-aligned-two-arm-full-lab10-r1",
       "source_run_id": "2026-11-06_mvcnet_cue4_b0_ce_lab10_full_r1-full-w1"
     },
     {
@@ -116,98 +1309,100 @@ mvcnet-cue-aligned-two-arm-full-lab10-r1",
   ],
   "last_decision": {
     "claim_status": "no_paper_claim",
-    "cross_band_readout_analysis": {
+    "decision": "NO_SIGNAL",
+    "next_training_authorized": false,
+    "raw_ce_radius_analysis": {
       "P_C_E_auc_gain_pp_descriptive": {
         "by_seed": {
-          "0": 1.4285714285714286,
-          "4": 0.21428571428571427
+          "0": -0.5555555555555556,
+          "4": 0.07936507936507936
         },
-        "mean": 0.8214285714285714
+        "mean": -0.23809523809523808
       },
       "P_S0_individual_accuracy_pp": {
-        "0": 0.0,
-        "1": -0.9375,
-        "10": -2.5,
-        "11": 1.25,
-        "12": -2.5,
-        "13": 1.5625,
-        "2": -2.5,
-        "3": -10.0,
-        "4": -0.3125,
-        "5": -2.8125,
-        "6": 0.625,
-        "7": 0.625,
-        "8": 0.3125,
-        "9": 3.125
+        "0": 3.4375,
+        "1": 7.5,
+        "10": 5.9375,
+        "11": 2.1875,
+        "12": 0.9375,
+        "13": 2.8125,
+        "2": -9.0625,
+        "3": -11.25,
+        "4": -4.0625,
+        "5": -4.6875,
+        "6": -5.9375,
+        "7": -0.9375,
+        "8": 1.5625,
+        "9": 0.3125
       },
       "P_S0_phase_class_recall_gain_pp": {
         "E_foot": {
           "by_seed": {
-            "0": -3.3333333333333335,
-            "4": 1.1904761904761905
+            "0": 4.0476190476190474,
+            "4": 6.190476190476191
           },
-          "mean": -1.0714285714285714
+          "mean": 5.119047619047619
         },
         "E_hand": {
           "by_seed": {
-            "0": 1.4285714285714286,
-            "4": -2.142857142857143
+            "0": -5.9523809523809526,
+            "4": -5.476190476190476
           },
-          "mean": -0.35714285714285715
+          "mean": -5.714285714285714
         },
         "T_foot": {
           "by_seed": {
-            "0": -3.4285714285714284,
-            "4": 2.0
+            "0": 3.7142857142857144,
+            "4": 6.285714285714286
           },
-          "mean": -0.7142857142857143
+          "mean": 5.0
         },
         "T_hand": {
           "by_seed": {
-            "0": -0.14285714285714285,
-            "4": -3.142857142857143
+            "0": -7.571428571428571,
+            "4": -6.857142857142857
           },
-          "mean": -1.6428571428571428
+          "mean": -7.214285714285714
         }
       },
       "P_accuracy_gain_pp": {
         "C": {
           "by_seed": {
-            "0": -0.5357142857142857,
-            "4": -1.2053571428571428
+            "0": -3.169642857142857,
+            "4": -1.1607142857142858
           },
-          "mean": -0.8705357142857143
+          "mean": -2.1651785714285716
         },
         "S0": {
           "by_seed": {
-            "0": -1.4732142857142858,
-            "4": -0.5357142857142857
+            "0": -1.5625,
+            "4": -0.044642857142857144
           },
-          "mean": -1.0044642857142858
+          "mean": -0.8035714285714286
         }
       },
       "arm_accuracy_pct": {
-        "C": 69.35267857142857,
-        "P": 68.48214285714286,
-        "S0": 69.48660714285714
+        "C": 70.24553571428571,
+        "P": 68.08035714285714,
+        "S0": 68.88392857142857
       },
       "check_count": 84,
-      "contract_sha256": "93b94c0a3eb0fa57164e3706c9e0a1ba889e7b901169b8806304cd327eed2597",
+      "contract_sha256": "09c02d4991d641632bae036359d68687cb2e89faf8d3f402aa66e6b199a35e26",
       "fit_count": 84,
-      "fit_seal_sha256": "c5adc834b8d90190bc30ffb2f479989d72531e723f791c79997b718d51a93a6a",
+      "fit_seal_sha256": "ccef4ab6157cbcbacaf7f776fafb2893d397a74e0ccb7b89da3a2a0c3d8746cd",
       "fold_metrics": {
         "seed0-outer0": {
           "arms": {
             "C": {
-              "E_auc": 50.888888888888886,
-              "E_foot": 0.0,
+              "E_auc": 49.111111111111114,
+              "E_foot": 10.0,
               "E_hand": 96.66666666666667,
-              "T_foot": 0.0,
-              "T_hand": 100.0,
-              "clean": 49.375
+              "T_foot": 10.0,
+              "T_hand": 96.0,
+              "clean": 53.125
             },
             "P": {
-              "E_auc": 50.0,
+              "E_auc": 48.55555555555556,
               "E_foot": 0.0,
               "E_hand": 96.66666666666667,
               "T_foot": 0.0,
@@ -227,48 +1422,48 @@ mvcnet-cue-aligned-two-arm-full-lab10-r1",
         "seed0-outer1": {
           "arms": {
             "C": {
-              "E_auc": 96.0,
-              "E_foot": 83.33333333333333,
-              "E_hand": 96.66666666666667,
+              "E_auc": 92.88888888888889,
+              "E_foot": 70.0,
+              "E_hand": 100.0,
               "T_foot": 72.0,
-              "T_hand": 86.0,
-              "clean": 83.125
+              "T_hand": 88.0,
+              "clean": 81.875
             },
             "P": {
-              "E_auc": 93.66666666666667,
-              "E_foot": 76.66666666666667,
-              "E_hand": 93.33333333333333,
-              "T_foot": 72.0,
-              "T_hand": 90.0,
-              "clean": 82.5
-            },
-            "S0": {
-              "E_auc": 94.22222222222223,
+              "E_auc": 92.44444444444444,
               "E_foot": 63.333333333333336,
               "E_hand": 100.0,
               "T_foot": 68.0,
               "T_hand": 96.0,
               "clean": 81.875
+            },
+            "S0": {
+              "E_auc": 61.111111111111114,
+              "E_foot": 26.666666666666668,
+              "E_hand": 96.66666666666667,
+              "T_foot": 42.0,
+              "T_hand": 94.0,
+              "clean": 65.625
             }
           }
         },
         "seed0-outer10": {
           "arms": {
             "C": {
-              "E_auc": 68.11111111111111,
-              "E_foot": 10.0,
+              "E_auc": 79.0,
+              "E_foot": 20.0,
               "E_hand": 100.0,
-              "T_foot": 62.0,
-              "T_hand": 92.0,
-              "clean": 68.75
+              "T_foot": 70.0,
+              "T_hand": 90.0,
+              "clean": 72.5
             },
             "P": {
-              "E_auc": 79.22222222222223,
-              "E_foot": 13.333333333333334,
+              "E_auc": 79.0,
+              "E_foot": 30.0,
               "E_hand": 100.0,
-              "T_foot": 62.0,
-              "T_hand": 92.0,
-              "clean": 69.375
+              "T_foot": 82.0,
+              "T_hand": 82.0,
+              "clean": 75.625
             },
             "S0": {
               "E_auc": 79.22222222222223,
@@ -283,20 +1478,20 @@ mvcnet-cue-aligned-two-arm-full-lab10-r1",
         "seed0-outer11": {
           "arms": {
             "C": {
-              "E_auc": 73.33333333333333,
-              "E_foot": 66.66666666666667,
-              "E_hand": 53.333333333333336,
-              "T_foot": 80.0,
-              "T_hand": 52.0,
-              "clean": 63.75
+              "E_auc": 75.44444444444444,
+              "E_foot": 63.333333333333336,
+              "E_hand": 76.66666666666667,
+              "T_foot": 60.0,
+              "T_hand": 76.0,
+              "clean": 68.75
             },
             "P": {
-              "E_auc": 75.11111111111111,
-              "E_foot": 73.33333333333333,
-              "E_hand": 73.33333333333333,
-              "T_foot": 76.0,
-              "T_hand": 48.0,
-              "clean": 66.25
+              "E_auc": 79.22222222222223,
+              "E_foot": 80.0,
+              "E_hand": 63.333333333333336,
+              "T_foot": 82.0,
+              "T_hand": 38.0,
+              "clean": 64.375
             },
             "S0": {
               "E_auc": 72.33333333333333,
@@ -311,20 +1506,20 @@ mvcnet-cue-aligned-two-arm-full-lab10-r1",
         "seed0-outer12": {
           "arms": {
             "C": {
-              "E_auc": 62.111111111111114,
-              "E_foot": 86.66666666666667,
-              "E_hand": 30.0,
-              "T_foot": 68.0,
-              "T_hand": 42.0,
-              "clean": 56.25
+              "E_auc": 61.44444444444444,
+              "E_foot": 60.0,
+              "E_hand": 50.0,
+              "T_foot": 54.0,
+              "T_hand": 58.0,
+              "clean": 55.625
             },
             "P": {
-              "E_auc": 63.111111111111114,
-              "E_foot": 76.66666666666667,
-              "E_hand": 36.666666666666664,
-              "T_foot": 56.0,
-              "T_hand": 52.0,
-              "clean": 55.0
+              "E_auc": 64.55555555555556,
+              "E_foot": 80.0,
+              "E_hand": 50.0,
+              "T_foot": 54.0,
+              "T_hand": 58.0,
+              "clean": 59.375
             },
             "S0": {
               "E_auc": 61.0,
@@ -339,20 +1534,20 @@ mvcnet-cue-aligned-two-arm-full-lab10-r1",
         "seed0-outer13": {
           "arms": {
             "C": {
-              "E_auc": 52.77777777777778,
-              "E_foot": 20.0,
-              "E_hand": 83.33333333333333,
-              "T_foot": 28.0,
-              "T_hand": 64.0,
-              "clean": 48.125
+              "E_auc": 49.77777777777778,
+              "E_foot": 13.333333333333334,
+              "E_hand": 93.33333333333333,
+              "T_foot": 16.0,
+              "T_hand": 76.0,
+              "clean": 48.75
             },
             "P": {
-              "E_auc": 54.333333333333336,
-              "E_foot": 3.3333333333333335,
-              "E_hand": 96.66666666666667,
-              "T_foot": 10.0,
-              "T_hand": 76.0,
-              "clean": 45.625
+              "E_auc": 54.44444444444444,
+              "E_foot": 16.666666666666668,
+              "E_hand": 90.0,
+              "T_foot": 24.0,
+              "T_hand": 68.0,
+              "clean": 48.75
             },
             "S0": {
               "E_auc": 50.111111111111114,
@@ -367,20 +1562,20 @@ mvcnet-cue-aligned-two-arm-full-lab10-r1",
         "seed0-outer2": {
           "arms": {
             "C": {
-              "E_auc": 99.66666666666667,
-              "E_foot": 100.0,
-              "E_hand": 43.333333333333336,
-              "T_foot": 96.0,
-              "T_hand": 68.0,
-              "clean": 78.125
+              "E_auc": 98.77777777777777,
+              "E_foot": 96.66666666666667,
+              "E_hand": 66.66666666666667,
+              "T_foot": 94.0,
+              "T_hand": 84.0,
+              "clean": 86.25
             },
             "P": {
-              "E_auc": 98.66666666666667,
-              "E_foot": 100.0,
-              "E_hand": 63.333333333333336,
-              "T_foot": 96.0,
-              "T_hand": 82.0,
-              "clean": 86.25
+              "E_auc": 96.77777777777777,
+              "E_foot": 96.66666666666667,
+              "E_hand": 46.666666666666664,
+              "T_foot": 90.0,
+              "T_hand": 70.0,
+              "clean": 76.875
             },
             "S0": {
               "E_auc": 99.11111111111111,
@@ -395,20 +1590,20 @@ mvcnet-cue-aligned-two-arm-full-lab10-r1",
         "seed0-outer3": {
           "arms": {
             "C": {
-              "E_auc": 91.11111111111111,
-              "E_foot": 73.33333333333333,
-              "E_hand": 93.33333333333333,
-              "T_foot": 76.0,
+              "E_auc": 97.66666666666667,
+              "E_foot": 76.66666666666667,
+              "E_hand": 96.66666666666667,
+              "T_foot": 92.0,
               "T_hand": 80.0,
-              "clean": 80.0
+              "clean": 86.25
             },
             "P": {
-              "E_auc": 97.11111111111111,
-              "E_foot": 60.0,
-              "E_hand": 100.0,
-              "T_foot": 48.0,
-              "T_hand": 90.0,
-              "clean": 73.125
+              "E_auc": 97.33333333333333,
+              "E_foot": 66.66666666666667,
+              "E_hand": 96.66666666666667,
+              "T_foot": 62.0,
+              "T_hand": 86.0,
+              "clean": 76.875
             },
             "S0": {
               "E_auc": 97.11111111111111,
@@ -423,20 +1618,20 @@ mvcnet-cue-aligned-two-arm-full-lab10-r1",
         "seed0-outer4": {
           "arms": {
             "C": {
-              "E_auc": 82.88888888888889,
-              "E_foot": 76.66666666666667,
-              "E_hand": 60.0,
+              "E_auc": 82.33333333333333,
+              "E_foot": 86.66666666666667,
+              "E_hand": 53.333333333333336,
               "T_foot": 96.0,
-              "T_hand": 26.0,
-              "clean": 63.75
+              "T_hand": 20.0,
+              "clean": 62.5
             },
             "P": {
-              "E_auc": 83.11111111111111,
-              "E_foot": 76.66666666666667,
-              "E_hand": 63.333333333333336,
-              "T_foot": 96.0,
-              "T_hand": 22.0,
-              "clean": 63.125
+              "E_auc": 76.88888888888889,
+              "E_foot": 93.33333333333333,
+              "E_hand": 30.0,
+              "T_foot": 98.0,
+              "T_hand": 6.0,
+              "clean": 55.625
             },
             "S0": {
               "E_auc": 84.22222222222223,
@@ -451,20 +1646,20 @@ mvcnet-cue-aligned-two-arm-full-lab10-r1",
         "seed0-outer5": {
           "arms": {
             "C": {
-              "E_auc": 92.33333333333333,
-              "E_foot": 80.0,
+              "E_auc": 88.0,
+              "E_foot": 76.66666666666667,
               "E_hand": 86.66666666666667,
-              "T_foot": 82.0,
-              "T_hand": 68.0,
-              "clean": 78.125
+              "T_foot": 70.0,
+              "T_hand": 76.0,
+              "clean": 76.25
             },
             "P": {
-              "E_auc": 90.66666666666667,
-              "E_foot": 66.66666666666667,
-              "E_hand": 96.66666666666667,
-              "T_foot": 70.0,
-              "T_hand": 78.0,
-              "clean": 76.875
+              "E_auc": 91.55555555555556,
+              "E_foot": 83.33333333333333,
+              "E_hand": 80.0,
+              "T_foot": 86.0,
+              "T_hand": 52.0,
+              "clean": 73.75
             },
             "S0": {
               "E_auc": 92.77777777777777,
@@ -479,20 +1674,20 @@ mvcnet-cue-aligned-two-arm-full-lab10-r1",
         "seed0-outer6": {
           "arms": {
             "C": {
-              "E_auc": 100.0,
+              "E_auc": 98.77777777777777,
               "E_foot": 96.66666666666667,
-              "E_hand": 100.0,
-              "T_foot": 98.0,
-              "T_hand": 76.0,
-              "clean": 91.25
+              "E_hand": 86.66666666666667,
+              "T_foot": 100.0,
+              "T_hand": 66.0,
+              "clean": 86.25
             },
             "P": {
-              "E_auc": 100.0,
+              "E_auc": 99.44444444444444,
               "E_foot": 100.0,
-              "E_hand": 100.0,
+              "E_hand": 76.66666666666667,
               "T_foot": 100.0,
-              "T_hand": 78.0,
-              "clean": 93.125
+              "T_hand": 48.0,
+              "clean": 79.375
             },
             "S0": {
               "E_auc": 99.66666666666667,
@@ -507,20 +1702,20 @@ mvcnet-cue-aligned-two-arm-full-lab10-r1",
         "seed0-outer7": {
           "arms": {
             "C": {
-              "E_auc": 82.77777777777777,
-              "E_foot": 66.66666666666667,
-              "E_hand": 83.33333333333333,
+              "E_auc": 84.88888888888889,
+              "E_foot": 60.0,
+              "E_hand": 90.0,
               "T_foot": 100.0,
               "T_hand": 0.0,
               "clean": 59.375
             },
             "P": {
-              "E_auc": 83.77777777777777,
-              "E_foot": 33.333333333333336,
+              "E_auc": 79.0,
+              "E_foot": 16.666666666666668,
               "E_hand": 96.66666666666667,
               "T_foot": 100.0,
               "T_hand": 2.0,
-              "clean": 56.25
+              "clean": 53.125
             },
             "S0": {
               "E_auc": 77.55555555555556,
@@ -535,20 +1730,20 @@ mvcnet-cue-aligned-two-arm-full-lab10-r1",
         "seed0-outer8": {
           "arms": {
             "C": {
-              "E_auc": 100.0,
+              "E_auc": 99.88888888888889,
               "E_foot": 100.0,
-              "E_hand": 53.333333333333336,
+              "E_hand": 66.66666666666667,
               "T_foot": 92.0,
-              "T_hand": 86.0,
-              "clean": 84.375
+              "T_hand": 92.0,
+              "clean": 88.75
             },
             "P": {
-              "E_auc": 100.0,
+              "E_auc": 99.88888888888889,
               "E_foot": 100.0,
-              "E_hand": 46.666666666666664,
-              "T_foot": 94.0,
-              "T_hand": 82.0,
-              "clean": 82.5
+              "E_hand": 50.0,
+              "T_foot": 96.0,
+              "T_hand": 84.0,
+              "clean": 84.375
             },
             "S0": {
               "E_auc": 100.0,
@@ -563,20 +1758,20 @@ mvcnet-cue-aligned-two-arm-full-lab10-r1",
         "seed0-outer9": {
           "arms": {
             "C": {
-              "E_auc": 53.111111111111114,
-              "E_foot": 20.0,
-              "E_hand": 93.33333333333333,
-              "T_foot": 52.0,
-              "T_hand": 88.0,
-              "clean": 65.0
-            },
-            "P": {
-              "E_auc": 56.333333333333336,
-              "E_foot": 3.3333333333333335,
+              "E_auc": 61.55555555555556,
+              "E_foot": 6.666666666666667,
               "E_hand": 96.66666666666667,
               "T_foot": 50.0,
-              "T_hand": 90.0,
+              "T_hand": 88.0,
               "clean": 62.5
+            },
+            "P": {
+              "E_auc": 52.666666666666664,
+              "E_foot": 23.333333333333332,
+              "E_hand": 76.66666666666667,
+              "T_foot": 62.0,
+              "T_hand": 86.0,
+              "clean": 65.0
             },
             "S0": {
               "E_auc": 54.0,
@@ -591,20 +1786,20 @@ mvcnet-cue-aligned-two-arm-full-lab10-r1",
         "seed4-outer0": {
           "arms": {
             "C": {
-              "E_auc": 51.888888888888886,
-              "E_foot": 10.0,
+              "E_auc": 49.77777777777778,
+              "E_foot": 6.666666666666667,
               "E_hand": 96.66666666666667,
               "T_foot": 4.0,
-              "T_hand": 96.0,
+              "T_hand": 98.0,
               "clean": 51.25
             },
             "P": {
-              "E_auc": 48.77777777777778,
-              "E_foot": 0.0,
-              "E_hand": 96.66666666666667,
-              "T_foot": 0.0,
-              "T_hand": 98.0,
-              "clean": 48.75
+              "E_auc": 51.44444444444444,
+              "E_foot": 13.333333333333334,
+              "E_hand": 93.33333333333333,
+              "T_foot": 22.0,
+              "T_hand": 92.0,
+              "clean": 55.625
             },
             "S0": {
               "E_auc": 47.77777777777778,
@@ -619,48 +1814,48 @@ mvcnet-cue-aligned-two-arm-full-lab10-r1",
         "seed4-outer1": {
           "arms": {
             "C": {
-              "E_auc": 96.33333333333333,
-              "E_foot": 90.0,
-              "E_hand": 83.33333333333333,
-              "T_foot": 74.0,
-              "T_hand": 80.0,
-              "clean": 80.625
+              "E_auc": 90.33333333333333,
+              "E_foot": 60.0,
+              "E_hand": 93.33333333333333,
+              "T_foot": 66.0,
+              "T_hand": 94.0,
+              "clean": 78.75
             },
             "P": {
-              "E_auc": 93.77777777777777,
-              "E_foot": 86.66666666666667,
-              "E_hand": 86.66666666666667,
+              "E_auc": 92.22222222222223,
+              "E_foot": 76.66666666666667,
+              "E_hand": 90.0,
               "T_foot": 72.0,
-              "T_hand": 80.0,
-              "clean": 80.0
+              "T_hand": 86.0,
+              "clean": 80.625
             },
             "S0": {
-              "E_auc": 90.33333333333333,
+              "E_auc": 93.66666666666667,
               "E_foot": 70.0,
               "E_hand": 96.66666666666667,
-              "T_foot": 68.0,
-              "T_hand": 96.0,
-              "clean": 82.5
+              "T_foot": 70.0,
+              "T_hand": 92.0,
+              "clean": 81.875
             }
           }
         },
         "seed4-outer10": {
           "arms": {
             "C": {
-              "E_auc": 71.66666666666667,
-              "E_foot": 20.0,
-              "E_hand": 100.0,
-              "T_foot": 70.0,
-              "T_hand": 92.0,
-              "clean": 73.125
+              "E_auc": 82.77777777777777,
+              "E_foot": 56.666666666666664,
+              "E_hand": 96.66666666666667,
+              "T_foot": 84.0,
+              "T_hand": 84.0,
+              "clean": 81.25
             },
             "P": {
-              "E_auc": 69.88888888888889,
-              "E_foot": 13.333333333333334,
+              "E_auc": 81.0,
+              "E_foot": 46.666666666666664,
               "E_hand": 100.0,
-              "T_foot": 60.0,
-              "T_hand": 94.0,
-              "clean": 69.375
+              "T_foot": 84.0,
+              "T_hand": 84.0,
+              "clean": 80.0
             },
             "S0": {
               "E_auc": 81.44444444444444,
@@ -675,20 +1870,20 @@ mvcnet-cue-aligned-two-arm-full-lab10-r1",
         "seed4-outer11": {
           "arms": {
             "C": {
-              "E_auc": 76.66666666666667,
-              "E_foot": 83.33333333333333,
-              "E_hand": 50.0,
-              "T_foot": 90.0,
-              "T_hand": 36.0,
-              "clean": 64.375
+              "E_auc": 74.33333333333333,
+              "E_foot": 70.0,
+              "E_hand": 43.333333333333336,
+              "T_foot": 86.0,
+              "T_hand": 42.0,
+              "clean": 61.25
             },
             "P": {
-              "E_auc": 74.88888888888889,
-              "E_foot": 90.0,
-              "E_hand": 46.666666666666664,
-              "T_foot": 88.0,
-              "T_hand": 22.0,
-              "clean": 60.0
+              "E_auc": 79.22222222222223,
+              "E_foot": 80.0,
+              "E_hand": 56.666666666666664,
+              "T_foot": 84.0,
+              "T_hand": 38.0,
+              "clean": 63.75
             },
             "S0": {
               "E_auc": 63.22222222222222,
@@ -703,20 +1898,20 @@ mvcnet-cue-aligned-two-arm-full-lab10-r1",
         "seed4-outer12": {
           "arms": {
             "C": {
-              "E_auc": 63.888888888888886,
-              "E_foot": 86.66666666666667,
-              "E_hand": 23.333333333333332,
-              "T_foot": 66.0,
-              "T_hand": 48.0,
-              "clean": 56.25
+              "E_auc": 63.0,
+              "E_foot": 83.33333333333333,
+              "E_hand": 36.666666666666664,
+              "T_foot": 60.0,
+              "T_hand": 54.0,
+              "clean": 58.125
             },
             "P": {
-              "E_auc": 65.77777777777777,
-              "E_foot": 90.0,
-              "E_hand": 16.666666666666668,
-              "T_foot": 68.0,
-              "T_hand": 46.0,
-              "clean": 55.625
+              "E_auc": 63.111111111111114,
+              "E_foot": 86.66666666666667,
+              "E_hand": 26.666666666666668,
+              "T_foot": 70.0,
+              "T_hand": 48.0,
+              "clean": 58.125
             },
             "S0": {
               "E_auc": 63.77777777777778,
@@ -731,20 +1926,20 @@ mvcnet-cue-aligned-two-arm-full-lab10-r1",
         "seed4-outer13": {
           "arms": {
             "C": {
-              "E_auc": 47.333333333333336,
-              "E_foot": 3.3333333333333335,
-              "E_hand": 93.33333333333333,
-              "T_foot": 6.0,
-              "T_hand": 82.0,
+              "E_auc": 54.333333333333336,
+              "E_foot": 10.0,
+              "E_hand": 90.0,
+              "T_foot": 16.0,
+              "T_hand": 70.0,
               "clean": 45.625
             },
             "P": {
-              "E_auc": 54.111111111111114,
-              "E_foot": 0.0,
-              "E_hand": 100.0,
-              "T_foot": 2.0,
-              "T_hand": 94.0,
-              "clean": 48.75
+              "E_auc": 46.333333333333336,
+              "E_foot": 20.0,
+              "E_hand": 76.66666666666667,
+              "T_foot": 32.0,
+              "T_hand": 64.0,
+              "clean": 48.125
             },
             "S0": {
               "E_auc": 51.55555555555556,
@@ -759,20 +1954,20 @@ mvcnet-cue-aligned-two-arm-full-lab10-r1",
         "seed4-outer2": {
           "arms": {
             "C": {
-              "E_auc": 99.55555555555556,
-              "E_foot": 100.0,
-              "E_hand": 50.0,
-              "T_foot": 96.0,
-              "T_hand": 66.0,
-              "clean": 78.75
+              "E_auc": 98.33333333333333,
+              "E_foot": 96.66666666666667,
+              "E_hand": 70.0,
+              "T_foot": 90.0,
+              "T_hand": 74.0,
+              "clean": 82.5
             },
             "P": {
-              "E_auc": 97.11111111111111,
-              "E_foot": 96.66666666666667,
-              "E_hand": 63.333333333333336,
-              "T_foot": 92.0,
-              "T_hand": 70.0,
-              "clean": 80.625
+              "E_auc": 99.33333333333333,
+              "E_foot": 100.0,
+              "E_hand": 53.333333333333336,
+              "T_foot": 98.0,
+              "T_hand": 56.0,
+              "clean": 76.875
             },
             "S0": {
               "E_auc": 98.77777777777777,
@@ -787,20 +1982,20 @@ mvcnet-cue-aligned-two-arm-full-lab10-r1",
         "seed4-outer3": {
           "arms": {
             "C": {
-              "E_auc": 96.66666666666667,
-              "E_foot": 83.33333333333333,
-              "E_hand": 100.0,
-              "T_foot": 84.0,
-              "T_hand": 84.0,
-              "clean": 86.875
+              "E_auc": 99.55555555555556,
+              "E_foot": 96.66666666666667,
+              "E_hand": 93.33333333333333,
+              "T_foot": 98.0,
+              "T_hand": 82.0,
+              "clean": 91.875
             },
             "P": {
-              "E_auc": 96.22222222222223,
-              "E_foot": 80.0,
-              "E_hand": 96.66666666666667,
-              "T_foot": 80.0,
-              "T_hand": 82.0,
-              "clean": 83.75
+              "E_auc": 97.0,
+              "E_foot": 100.0,
+              "E_hand": 50.0,
+              "T_foot": 100.0,
+              "T_hand": 58.0,
+              "clean": 77.5
             },
             "S0": {
               "E_auc": 99.88888888888889,
@@ -815,19 +2010,19 @@ mvcnet-cue-aligned-two-arm-full-lab10-r1",
         "seed4-outer4": {
           "arms": {
             "C": {
-              "E_auc": 83.88888888888889,
+              "E_auc": 81.77777777777777,
               "E_foot": 86.66666666666667,
-              "E_hand": 53.333333333333336,
-              "T_foot": 96.0,
-              "T_hand": 26.0,
-              "clean": 64.375
+              "E_hand": 63.333333333333336,
+              "T_foot": 94.0,
+              "T_hand": 20.0,
+              "clean": 63.75
             },
             "P": {
-              "E_auc": 82.0,
-              "E_foot": 86.66666666666667,
-              "E_hand": 50.0,
-              "T_foot": 98.0,
-              "T_hand": 28.0,
+              "E_auc": 83.44444444444444,
+              "E_foot": 93.33333333333333,
+              "E_hand": 53.333333333333336,
+              "T_foot": 96.0,
+              "T_hand": 24.0,
               "clean": 65.0
             },
             "S0": {
@@ -843,20 +2038,20 @@ mvcnet-cue-aligned-two-arm-full-lab10-r1",
         "seed4-outer5": {
           "arms": {
             "C": {
-              "E_auc": 93.22222222222223,
-              "E_foot": 73.33333333333333,
-              "E_hand": 90.0,
-              "T_foot": 80.0,
-              "T_hand": 64.0,
-              "clean": 75.625
+              "E_auc": 90.44444444444444,
+              "E_foot": 76.66666666666667,
+              "E_hand": 86.66666666666667,
+              "T_foot": 82.0,
+              "T_hand": 46.0,
+              "clean": 70.625
             },
             "P": {
-              "E_auc": 92.66666666666667,
-              "E_foot": 93.33333333333333,
-              "E_hand": 73.33333333333333,
-              "T_foot": 90.0,
-              "T_hand": 40.0,
-              "clean": 71.875
+              "E_auc": 91.88888888888889,
+              "E_foot": 80.0,
+              "E_hand": 83.33333333333333,
+              "T_foot": 84.0,
+              "T_hand": 46.0,
+              "clean": 71.25
             },
             "S0": {
               "E_auc": 93.66666666666667,
@@ -871,20 +2066,20 @@ mvcnet-cue-aligned-two-arm-full-lab10-r1",
         "seed4-outer6": {
           "arms": {
             "C": {
-              "E_auc": 100.0,
+              "E_auc": 99.55555555555556,
               "E_foot": 100.0,
               "E_hand": 93.33333333333333,
-              "T_foot": 98.0,
+              "T_foot": 100.0,
               "T_hand": 70.0,
-              "clean": 88.75
+              "clean": 89.375
             },
             "P": {
-              "E_auc": 100.0,
+              "E_auc": 99.11111111111111,
               "E_foot": 100.0,
               "E_hand": 86.66666666666667,
               "T_foot": 100.0,
-              "T_hand": 74.0,
-              "clean": 89.375
+              "T_hand": 76.0,
+              "clean": 90.0
             },
             "S0": {
               "E_auc": 99.77777777777777,
@@ -899,19 +2094,19 @@ mvcnet-cue-aligned-two-arm-full-lab10-r1",
         "seed4-outer7": {
           "arms": {
             "C": {
-              "E_auc": 81.55555555555556,
-              "E_foot": 20.0,
-              "E_hand": 96.66666666666667,
-              "T_foot": 98.0,
-              "T_hand": 8.0,
-              "clean": 55.0
+              "E_auc": 77.66666666666667,
+              "E_foot": 50.0,
+              "E_hand": 80.0,
+              "T_foot": 100.0,
+              "T_hand": 2.0,
+              "clean": 56.25
             },
             "P": {
-              "E_auc": 89.11111111111111,
-              "E_foot": 26.666666666666668,
-              "E_hand": 96.66666666666667,
+              "E_auc": 82.44444444444444,
+              "E_foot": 43.333333333333336,
+              "E_hand": 93.33333333333333,
               "T_foot": 100.0,
-              "T_hand": 8.0,
+              "T_hand": 0.0,
               "clean": 56.875
             },
             "S0": {
@@ -927,20 +2122,20 @@ mvcnet-cue-aligned-two-arm-full-lab10-r1",
         "seed4-outer8": {
           "arms": {
             "C": {
-              "E_auc": 100.0,
-              "E_foot": 100.0,
-              "E_hand": 70.0,
-              "T_foot": 92.0,
-              "T_hand": 92.0,
-              "clean": 89.375
-            },
-            "P": {
-              "E_auc": 100.0,
+              "E_auc": 99.88888888888889,
               "E_foot": 100.0,
               "E_hand": 33.333333333333336,
               "T_foot": 94.0,
               "T_hand": 80.0,
               "clean": 79.375
+            },
+            "P": {
+              "E_auc": 99.88888888888889,
+              "E_foot": 100.0,
+              "E_hand": 33.333333333333336,
+              "T_foot": 94.0,
+              "T_hand": 82.0,
+              "clean": 80.0
             },
             "S0": {
               "E_auc": 100.0,
@@ -955,20 +2150,20 @@ mvcnet-cue-aligned-two-arm-full-lab10-r1",
         "seed4-outer9": {
           "arms": {
             "C": {
-              "E_auc": 48.44444444444444,
-              "E_foot": 0.0,
-              "E_hand": 100.0,
-              "T_foot": 44.0,
-              "T_hand": 96.0,
-              "clean": 62.5
+              "E_auc": 57.55555555555556,
+              "E_foot": 40.0,
+              "E_hand": 56.666666666666664,
+              "T_foot": 80.0,
+              "T_hand": 80.0,
+              "clean": 68.125
             },
             "P": {
-              "E_auc": 49.77777777777778,
-              "E_foot": 6.666666666666667,
-              "E_hand": 96.66666666666667,
-              "T_foot": 56.0,
-              "T_hand": 94.0,
-              "clean": 66.25
+              "E_auc": 54.0,
+              "E_foot": 0.0,
+              "E_hand": 100.0,
+              "T_foot": 26.0,
+              "T_hand": 100.0,
+              "clean": 58.125
             },
             "S0": {
               "E_auc": 50.333333333333336,
@@ -989,14 +2184,14 @@ mvcnet-cue-aligned-two-arm-full-lab10-r1",
         "P_S0_individual_harm": false
       },
       "intake_proof": {
-        "analysis_receipt_sha256": "103969e9afb289c5657b0e9877a378173ff42cb563b522e055be3a74fa54cdb2",
-        "artifact_manifest_sha256": "ebc5e2e2a2d1658ca4a1a0074c7779c382f4a239ee467d1cb05cc7e3d3d6c8f3",
-        "contract_sha256": "93b94c0a3eb0fa57164e3706c9e0a1ba889e7b901169b8806304cd327eed2597",
+        "analysis_receipt_sha256": "5a8f9cdec015b0abcf3355aabf3d8df6cdcd6613bcb093781c32c0cbabf455d2",
+        "artifact_manifest_sha256": "a243dcc3b6a6de894306fdaf5c256f06acaa4de40c1ac20c7249c7f0a5a5f536",
+        "contract_sha256": "09c02d4991d641632bae036359d68687cb2e89faf8d3f402aa66e6b199a35e26",
         "full_payload_local": false,
         "intake_scope": "analysis_v1",
-        "run_id": "2026-12-08_mvcnet_cross_band_conditional_readout_002_lab10-full-w1",
-        "transaction_id": "2026-12-08_mvcnet_cross_band_conditional_readout_002_lab10-tx",
-        "transfer_bytes": 2617557,
+        "run_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1",
+        "transaction_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-tx",
+        "transfer_bytes": 3427604,
         "verified": true
       },
       "metadata_sha256": "85931e8cc69f2d4864372fd051c89e552dfbfe755cda69b3c7386a467b8b9d1d",
@@ -1005,17 +2200,17 @@ mvcnet-cue-aligned-two-arm-full-lab10-r1",
         3
       ],
       "people_harmed_at_least_5pp": [
-        3
+        2,
+        3,
+        6
       ],
-      "round_id": "mvcnet-cross-band-conditional-readout-002-development-v1",
-      "run_id": "2026-12-08_mvcnet_cross_band_conditional_readout_002_lab10-full-w1",
+      "round_id": "mvcnet-raw-ce-radius-002-development-v1",
+      "run_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1",
       "split_indices_sha256": "f3048ebf5ab55093802acb2e007d53c13cdacfc55e1c21468460597c010a2353",
-      "transaction_id": "2026-12-08_mvcnet_cross_band_conditional_readout_002_lab10-tx"
+      "transaction_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-tx"
     },
-    "decision": "NO_SIGNAL",
-    "next_training_authorized": false,
     "reason": "FROZEN_GATES_NOT_PASSED",
-    "round_id": "mvcnet-cross-band-conditional-readout-002-development-v1",
+    "round_id": "mvcnet-raw-ce-radius-002-development-v1",
     "run_action": "STOP"
   },
   "last_remote_verified_analysis": {
@@ -1038,22 +2233,22 @@ mvcnet-cue-aligned-two-arm-full-lab10-r1",
     "verified_at": "2026-10-23T18:51:33.808954+00:00"
   },
   "last_round_evidence": {
-    "decision_record": "ai4s/programs/mvcnet/research/mvcnet-cross-band-conditional-readout-002-development-v1_decision.yaml",
-    "evidence_id": "AI4S-MVCNET-mvcnet-cross-band-conditional-readout-002-development-v1",
+    "decision_record": "ai4s/programs/mvcnet/research/mvcnet-raw-ce-radius-002-development-v1_decision.yaml",
+    "evidence_id": "AI4S-MVCNET-mvcnet-raw-ce-radius-002-development-v1",
     "role": "exact_negative_boundary"
   },
   "last_run_reconciliation": "ai4s/programs/mvcnet/research/acm-r1/factorial/CONTROLLER_RECONCILIATION_20261116.json",
   "last_verified_intake": {
-    "analysis_receipt_sha256": "103969e9afb289c5657b0e9877a378173ff42cb563b522e055be3a74fa54cdb2",
-    "artifact_manifest_sha256": "ebc5e2e2a2d1658ca4a1a0074c7779c382f4a239ee467d1cb05cc7e3d3d6c8f3",
-    "contract_sha256": "93b94c0a3eb0fa57164e3706c9e0a1ba889e7b901169b8806304cd327eed2597",
+    "analysis_receipt_sha256": "5a8f9cdec015b0abcf3355aabf3d8df6cdcd6613bcb093781c32c0cbabf455d2",
+    "artifact_manifest_sha256": "a243dcc3b6a6de894306fdaf5c256f06acaa4de40c1ac20c7249c7f0a5a5f536",
+    "contract_sha256": "09c02d4991d641632bae036359d68687cb2e89faf8d3f402aa66e6b199a35e26",
     "full_payload_local": false,
-    "intake_path": "results/logs/remote/2026-12-08_mvcnet_cross_band_conditional_readout_002_lab10-full-w1",
+    "intake_path": "results/logs/remote/2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1",
     "intake_scope": "analysis_v1",
-    "run_id": "2026-12-08_mvcnet_cross_band_conditional_readout_002_lab10-full-w1",
+    "run_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1",
     "run_status": "complete",
-    "transaction_id": "2026-12-08_mvcnet_cross_band_conditional_readout_002_lab10-tx",
-    "transfer_bytes": 2617557,
+    "transaction_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-tx",
+    "transfer_bytes": 3427604,
     "verified": true,
     "verified_at": null
   },
@@ -2298,10 +3493,10 @@ mvcnet-cue-aligned-two-arm-full-lab10-r1",
     "continue_after_positive": false,
     "max_rounds": 1,
     "monitor": "blocking",
-    "night_budget_hours": 14.0,
+    "night_budget_hours": 37.0,
     "queue_time_policy": "exclude_resource_wait",
     "round_index": 0,
-    "started_at": "2026-12-08T17:06:36.688909+00:00"
+    "started_at": "2026-12-14T18:31:42.494768+00:00"
   },
   "schema_version": "mieeg-ai4s-state-v1",
   "source_recovery_history": [
@@ -2660,12 +3855,12 @@ mvcnet-cue-aligned-two-arm-full-lab10-r1",
     }
   ],
   "status": "WAITING_REMOTE",
-  "updated_at": "2026-12-09T12:18:59.218781+00:00",
+  "updated_at": "2026-12-14T18:34:59.700177+00:00",
   "v3_follow_up": {
-    "decision_record": "ai4s/programs/mvcnet/research/mvcnet-cross-band-conditional-readout-002-development-v1_decision.yaml",
-    "evidence_id": "AI4S-MVCNET-mvcnet-cross-band-conditional-readout-002-development-v1",
+    "decision_record": "ai4s/programs/mvcnet/research/mvcnet-raw-ce-radius-002-development-v1_decision.yaml",
+    "evidence_id": "AI4S-MVCNET-mvcnet-raw-ce-radius-002-development-v1",
     "next_design": null,
-    "reason": "mvcnet_cross_band_conditional_readout_002_single_development_round"
+    "reason": "mvcnet_raw_ce_radius_002_single_development_round"
   },
   "vbr_r1_repair1_recovery": {
     "authorization_ref": "ai4s/programs/mvcnet/research/vbr-r1/execution/REPAIR1_AUTHORIZATION.json",

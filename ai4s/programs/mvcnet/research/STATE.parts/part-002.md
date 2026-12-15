@@ -2,86 +2,12 @@
 
 完整脱敏文件：`ai4s/programs/mvcnet/research/STATE.yaml`（[原文件](../STATE.yaml)）。
 
-完整公开文件 SHA-256：`204edb9cb530ad45281a3572d9dc706e58c6855973df835b416501cdbc63e475`。UTF-8 字节范围：[500000, 1000000) / 2124675。
+完整公开文件 SHA-256：`41dbff66331b14f8e7d321b150b59c9b546157f43ca552e54956428d46fdc2fc`。UTF-8 字节范围：[500000, 1000000) / 2187821。
 
 这是连续文本片段，可能从 JSON 字段中间开始；按分段顺序拼接代码块可恢复完整脱敏正文。不是单独有效的 State，也不授予执行权限。
 
 ```yaml
-[
-                          {
-                            "accuracy_change": 0.001388888888888884,
-                            "ce_improvement": -5.761319777919383e-07,
-                            "pseudo_subject": 6,
-                            "relative_to_pre_ce": -8.312154768131436e-07,
-                            "seed": 0,
-                            "snapshot": 8
-                          },
-                          {
-                            "accuracy_change": 0.001388888888888884,
-                            "ce_improvement": 1.4197245024050176e-07,
-                            "pseudo_subject": 6,
-                            "relative_to_pre_ce": 2.051448372914218e-07,
-                            "seed": 0,
-                            "snapshot": 32
-                          },
-                          {
-                            "accuracy_change": 0.0,
-                            "ce_improvement": -1.52605458492161e-07,
-                            "pseudo_subject": 6,
-                            "relative_to_pre_ce": -2.201595646983177e-07,
-                            "seed": 4,
-                            "snapshot": 8
-                          },
-                          {
-                            "accuracy_change": -0.001388888888888884,
-                            "ce_improvement": -2.2770337777533456e-06,
-                            "pseudo_subject": 6,
-                            "relative_to_pre_ce": -3.2877623477406143e-06,
-                            "seed": 4,
-                            "snapshot": 32
-                          }
-                        ]
-                      },
-                      "7": {
-                        "all_four_ce_directions_negative": false,
-                        "all_four_ce_directions_positive": false,
-                        "mean_accuracy_change": 0.00032894736842105365,
-                        "mean_ce_improvement": 4.5488765698653566e-08,
-                        "mean_relative_to_pre_ce": 6.543186330997584e-08,
-                        "per_seed_snapshot": [
-                          {
-                            "accuracy_change": 0.0,
-                            "ce_improvement": 2.424496564623624e-07,
-                            "pseudo_subject": 7,
-                            "relative_to_pre_ce": 3.497390592364524e-07,
-                            "seed": 0,
-                            "snapshot": 8
-                          },
-                          {
-                            "accuracy_change": 0.0,
-                            "ce_improvement": -6.2777288761806105e-06,
-                            "pseudo_subject": 7,
-                            "relative_to_pre_ce": -9.057677046878686e-06,
-                            "seed": 0,
-                            "snapshot": 32
-                          },
-                          {
-                            "accuracy_change": 0.0,
-                            "ce_improvement": 2.0272610345983821e-07,
-                            "pseudo_subject": 7,
-                            "relative_to_pre_ce": 2.924467536912821e-07,
-                            "seed": 4,
-                            "snapshot": 8
-                          },
-                          {
-                            "accuracy_change": 0.0013157894736842146,
-                            "ce_improvement": 6.014508179053024e-06,
-                            "pseudo_subject": 7,
-                            "relative_to_pre_ce": 8.677218687190855e-06,
-                            "seed": 4,
-                            "snapshot": 32
-                          }
-                        ]
+        ]
                       },
                       "8": {
                         "all_four_ce_directions_negative": false,
@@ -10191,17 +10117,941 @@
       },
       "closing_status": "COMPLETE_MAX_ROUNDS",
       "closure_reason": "User commissioned first eligible new MVCNet v4.4 development screen and Lab10 dispatch"
+    },
+    {
+      "campaign_id": "mvcnet-raw-ce-radius-002-20261209",
+      "closed_at": "2026-12-14T18:31:42.494252+00:00",
+      "closing_decision": {
+        "claim_status": "no_paper_claim",
+        "decision": "NO_SIGNAL",
+        "next_training_authorized": false,
+        "raw_ce_radius_analysis": {
+          "P_C_E_auc_gain_pp_descriptive": {
+            "by_seed": {
+              "0": -0.5555555555555556,
+              "4": 0.07936507936507936
+            },
+            "mean": -0.23809523809523808
+          },
+          "P_S0_individual_accuracy_pp": {
+            "0": 3.4375,
+            "1": 7.5,
+            "10": 5.9375,
+            "11": 2.1875,
+            "12": 0.9375,
+            "13": 2.8125,
+            "2": -9.0625,
+            "3": -11.25,
+            "4": -4.0625,
+            "5": -4.6875,
+            "6": -5.9375,
+            "7": -0.9375,
+            "8": 1.5625,
+            "9": 0.3125
+          },
+          "P_S0_phase_class_recall_gain_pp": {
+            "E_foot": {
+              "by_seed": {
+                "0": 4.0476190476190474,
+                "4": 6.190476190476191
+              },
+              "mean": 5.119047619047619
+            },
+            "E_hand": {
+              "by_seed": {
+                "0": -5.9523809523809526,
+                "4": -5.476190476190476
+              },
+              "mean": -5.714285714285714
+            },
+            "T_foot": {
+              "by_seed": {
+                "0": 3.7142857142857144,
+                "4": 6.285714285714286
+              },
+              "mean": 5.0
+            },
+            "T_hand": {
+              "by_seed": {
+                "0": -7.571428571428571,
+                "4": -6.857142857142857
+              },
+              "mean": -7.214285714285714
+            }
+          },
+          "P_accuracy_gain_pp": {
+            "C": {
+              "by_seed": {
+                "0": -3.169642857142857,
+                "4": -1.1607142857142858
+              },
+              "mean": -2.1651785714285716
+            },
+            "S0": {
+              "by_seed": {
+                "0": -1.5625,
+                "4": -0.044642857142857144
+              },
+              "mean": -0.8035714285714286
+            }
+          },
+          "arm_accuracy_pct": {
+            "C": 70.24553571428571,
+            "P": 68.08035714285714,
+            "S0": 68.88392857142857
+          },
+          "check_count": 84,
+          "contract_sha256": "09c02d4991d641632bae036359d68687cb2e89faf8d3f402aa66e6b199a35e26",
+          "fit_count": 84,
+          "fit_seal_sha256": "ccef4ab6157cbcbacaf7f776fafb2893d397a74e0ccb7b89da3a2a0c3d8746cd",
+          "fold_metrics": {
+            "seed0-outer0": {
+              "arms": {
+                "C": {
+                  "E_auc": 49.111111111111114,
+                  "E_foot": 10.0,
+                  "E_hand": 96.66666666666667,
+                  "T_foot": 10.0,
+                  "T_hand": 96.0,
+                  "clean": 53.125
+                },
+                "P": {
+                  "E_auc": 48.55555555555556,
+                  "E_foot": 0.0,
+                  "E_hand": 96.66666666666667,
+                  "T_foot": 0.0,
+                  "T_hand": 100.0,
+                  "clean": 49.375
+                },
+                "S0": {
+                  "E_auc": 54.44444444444444,
+                  "E_foot": 0.0,
+                  "E_hand": 96.66666666666667,
+                  "T_foot": 0.0,
+                  "T_hand": 98.0,
+                  "clean": 48.75
+                }
+              }
+            },
+            "seed0-outer1": {
+              "arms": {
+                "C": {
+                  "E_auc": 92.88888888888889,
+                  "E_foot": 70.0,
+                  "E_hand": 100.0,
+                  "T_foot": 72.0,
+                  "T_hand": 88.0,
+                  "clean": 81.875
+                },
+                "P": {
+                  "E_auc": 92.44444444444444,
+                  "E_foot": 63.333333333333336,
+                  "E_hand": 100.0,
+                  "T_foot": 68.0,
+                  "T_hand": 96.0,
+                  "clean": 81.875
+                },
+                "S0": {
+                  "E_auc": 61.111111111111114,
+                  "E_foot": 26.666666666666668,
+                  "E_hand": 96.66666666666667,
+                  "T_foot": 42.0,
+                  "T_hand": 94.0,
+                  "clean": 65.625
+                }
+              }
+            },
+            "seed0-outer10": {
+              "arms": {
+                "C": {
+                  "E_auc": 79.0,
+                  "E_foot": 20.0,
+                  "E_hand": 100.0,
+                  "T_foot": 70.0,
+                  "T_hand": 90.0,
+                  "clean": 72.5
+                },
+                "P": {
+                  "E_auc": 79.0,
+                  "E_foot": 30.0,
+                  "E_hand": 100.0,
+                  "T_foot": 82.0,
+                  "T_hand": 82.0,
+                  "clean": 75.625
+                },
+                "S0": {
+                  "E_auc": 79.22222222222223,
+                  "E_foot": 23.333333333333332,
+                  "E_hand": 100.0,
+                  "T_foot": 72.0,
+                  "T_hand": 92.0,
+                  "clean": 74.375
+                }
+              }
+            },
+            "seed0-outer11": {
+              "arms": {
+                "C": {
+                  "E_auc": 75.44444444444444,
+                  "E_foot": 63.333333333333336,
+                  "E_hand": 76.66666666666667,
+                  "T_foot": 60.0,
+                  "T_hand": 76.0,
+                  "clean": 68.75
+                },
+                "P": {
+                  "E_auc": 79.22222222222223,
+                  "E_foot": 80.0,
+                  "E_hand": 63.333333333333336,
+                  "T_foot": 82.0,
+                  "T_hand": 38.0,
+                  "clean": 64.375
+                },
+                "S0": {
+                  "E_auc": 72.33333333333333,
+                  "E_foot": 66.66666666666667,
+                  "E_hand": 66.66666666666667,
+                  "T_foot": 82.0,
+                  "T_hand": 46.0,
+                  "clean": 65.0
+                }
+              }
+            },
+            "seed0-outer12": {
+              "arms": {
+                "C": {
+                  "E_auc": 61.44444444444444,
+                  "E_foot": 60.0,
+                  "E_hand": 50.0,
+                  "T_foot": 54.0,
+                  "T_hand": 58.0,
+                  "clean": 55.625
+                },
+                "P": {
+                  "E_auc": 64.55555555555556,
+                  "E_foot": 80.0,
+                  "E_hand": 50.0,
+                  "T_foot": 54.0,
+                  "T_hand": 58.0,
+                  "clean": 59.375
+                },
+                "S0": {
+                  "E_auc": 61.0,
+                  "E_foot": 83.33333333333333,
+                  "E_hand": 33.333333333333336,
+                  "T_foot": 62.0,
+                  "T_hand": 50.0,
+                  "clean": 56.875
+                }
+              }
+            },
+            "seed0-outer13": {
+              "arms": {
+                "C": {
+                  "E_auc": 49.77777777777778,
+                  "E_foot": 13.333333333333334,
+                  "E_hand": 93.33333333333333,
+                  "T_foot": 16.0,
+                  "T_hand": 76.0,
+                  "clean": 48.75
+                },
+                "P": {
+                  "E_auc": 54.44444444444444,
+                  "E_foot": 16.666666666666668,
+                  "E_hand": 90.0,
+                  "T_foot": 24.0,
+                  "T_hand": 68.0,
+                  "clean": 48.75
+                },
+                "S0": {
+                  "E_auc": 50.111111111111114,
+                  "E_foot": 6.666666666666667,
+                  "E_hand": 90.0,
+                  "T_foot": 16.0,
+                  "T_hand": 70.0,
+                  "clean": 45.0
+                }
+              }
+            },
+            "seed0-outer2": {
+              "arms": {
+                "C": {
+                  "E_auc": 98.77777777777777,
+                  "E_foot": 96.66666666666667,
+                  "E_hand": 66.66666666666667,
+                  "T_foot": 94.0,
+                  "T_hand": 84.0,
+                  "clean": 86.25
+                },
+                "P": {
+                  "E_auc": 96.77777777777777,
+                  "E_foot": 96.66666666666667,
+                  "E_hand": 46.666666666666664,
+                  "T_foot": 90.0,
+                  "T_hand": 70.0,
+                  "clean": 76.875
+                },
+                "S0": {
+                  "E_auc": 99.11111111111111,
+                  "E_foot": 100.0,
+                  "E_hand": 83.33333333333333,
+                  "T_foot": 86.0,
+                  "T_hand": 88.0,
+                  "clean": 88.75
+                }
+              }
+            },
+            "seed0-outer3": {
+              "arms": {
+                "C": {
+                  "E_auc": 97.66666666666667,
+                  "E_foot": 76.66666666666667,
+                  "E_hand": 96.66666666666667,
+                  "T_foot": 92.0,
+                  "T_hand": 80.0,
+                  "clean": 86.25
+                },
+                "P": {
+                  "E_auc": 97.33333333333333,
+                  "E_foot": 66.66666666666667,
+                  "E_hand": 96.66666666666667,
+                  "T_foot": 62.0,
+                  "T_hand": 86.0,
+                  "clean": 76.875
+                },
+                "S0": {
+                  "E_auc": 97.11111111111111,
+                  "E_foot": 80.0,
+                  "E_hand": 96.66666666666667,
+                  "T_foot": 82.0,
+                  "T_hand": 88.0,
+                  "clean": 86.25
+                }
+              }
+            },
+            "seed0-outer4": {
+              "arms": {
+                "C": {
+                  "E_auc": 82.33333333333333,
+                  "E_foot": 86.66666666666667,
+                  "E_hand": 53.333333333333336,
+                  "T_foot": 96.0,
+                  "T_hand": 20.0,
+                  "clean": 62.5
+                },
+                "P": {
+                  "E_auc": 76.88888888888889,
+                  "E_foot": 93.33333333333333,
+                  "E_hand": 30.0,
+                  "T_foot": 98.0,
+                  "T_hand": 6.0,
+                  "clean": 55.625
+                },
+                "S0": {
+                  "E_auc": 84.22222222222223,
+                  "E_foot": 90.0,
+                  "E_hand": 53.333333333333336,
+                  "T_foot": 96.0,
+                  "T_hand": 22.0,
+                  "clean": 63.75
+                }
+              }
+            },
+            "seed0-outer5": {
+              "arms": {
+                "C": {
+                  "E_auc": 88.0,
+                  "E_foot": 76.66666666666667,
+                  "E_hand": 86.66666666666667,
+                  "T_foot": 70.0,
+                  "T_hand": 76.0,
+                  "clean": 76.25
+                },
+                "P": {
+                  "E_auc": 91.55555555555556,
+                  "E_foot": 83.33333333333333,
+                  "E_hand": 80.0,
+                  "T_foot": 86.0,
+                  "T_hand": 52.0,
+                  "clean": 73.75
+                },
+                "S0": {
+                  "E_auc": 92.77777777777777,
+                  "E_foot": 70.0,
+                  "E_hand": 96.66666666666667,
+                  "T_foot": 72.0,
+                  "T_hand": 76.0,
+                  "clean": 77.5
+                }
+              }
+            },
+            "seed0-outer6": {
+              "arms": {
+                "C": {
+                  "E_auc": 98.77777777777777,
+                  "E_foot": 96.66666666666667,
+                  "E_hand": 86.66666666666667,
+                  "T_foot": 100.0,
+                  "T_hand": 66.0,
+                  "clean": 86.25
+                },
+                "P": {
+                  "E_auc": 99.44444444444444,
+                  "E_foot": 100.0,
+                  "E_hand": 76.66666666666667,
+                  "T_foot": 100.0,
+                  "T_hand": 48.0,
+                  "clean": 79.375
+                },
+                "S0": {
+                  "E_auc": 99.66666666666667,
+                  "E_foot": 96.66666666666667,
+                  "E_hand": 96.66666666666667,
+                  "T_foot": 100.0,
+                  "T_hand": 78.0,
+                  "clean": 91.875
+                }
+              }
+            },
+            "seed0-outer7": {
+              "arms": {
+                "C": {
+                  "E_auc": 84.88888888888889,
+                  "E_foot": 60.0,
+                  "E_hand": 90.0,
+                  "T_foot": 100.0,
+                  "T_hand": 0.0,
+                  "clean": 59.375
+                },
+                "P": {
+                  "E_auc": 79.0,
+                  "E_foot": 16.666666666666668,
+                  "E_hand": 96.66666666666667,
+                  "T_foot": 100.0,
+                  "T_hand": 2.0,
+                  "clean": 53.125
+                },
+                "S0": {
+                  "E_auc": 77.55555555555556,
+                  "E_foot": 26.666666666666668,
+                  "E_hand": 96.66666666666667,
+                  "T_foot": 100.0,
+                  "T_hand": 0.0,
+                  "clean": 54.375
+                }
+              }
+            },
+            "seed0-outer8": {
+              "arms": {
+                "C": {
+                  "E_auc": 99.88888888888889,
+                  "E_foot": 100.0,
+                  "E_hand": 66.66666666666667,
+                  "T_foot": 92.0,
+                  "T_hand": 92.0,
+                  "clean": 88.75
+                },
+                "P": {
+                  "E_auc": 99.88888888888889,
+                  "E_foot": 100.0,
+                  "E_hand": 50.0,
+                  "T_foot": 96.0,
+                  "T_hand": 84.0,
+                  "clean": 84.375
+                },
+                "S0": {
+                  "E_auc": 100.0,
+                  "E_foot": 100.0,
+                  "E_hand": 53.333333333333336,
+                  "T_foot": 94.0,
+                  "T_hand": 92.0,
+                  "clean": 86.875
+                }
+              }
+            },
+            "seed0-outer9": {
+              "arms": {
+                "C": {
+                  "E_auc": 61.55555555555556,
+                  "E_foot": 6.666666666666667,
+                  "E_hand": 96.66666666666667,
+                  "T_foot": 50.0,
+                  "T_hand": 88.0,
+                  "clean": 62.5
+                },
+                "P": {
+                  "E_auc": 52.666666666666664,
+                  "E_foot": 23.333333333333332,
+                  "E_hand": 76.66666666666667,
+                  "T_foot": 62.0,
+                  "T_hand": 86.0,
+                  "clean": 65.0
+                },
+                "S0": {
+                  "E_auc": 54.0,
+                  "E_foot": 23.333333333333332,
+                  "E_hand": 76.66666666666667,
+                  "T_foot": 48.0,
+                  "T_hand": 88.0,
+                  "clean": 61.25
+                }
+              }
+            },
+            "seed4-outer0": {
+              "arms": {
+                "C": {
+                  "E_auc": 49.77777777777778,
+                  "E_foot": 6.666666666666667,
+                  "E_hand": 96.66666666666667,
+                  "T_foot": 4.0,
+                  "T_hand": 98.0,
+                  "clean": 51.25
+                },
+                "P": {
+                  "E_auc": 51.44444444444444,
+                  "E_foot": 13.333333333333334,
+                  "E_hand": 93.33333333333333,
+                  "T_foot": 22.0,
+                  "T_hand": 92.0,
+                  "clean": 55.625
+                },
+                "S0": {
+                  "E_auc": 47.77777777777778,
+                  "E_foot": 0.0,
+                  "E_hand": 96.66666666666667,
+                  "T_foot": 0.0,
+                  "T_hand": 100.0,
+                  "clean": 49.375
+                }
+              }
+            },
+            "seed4-outer1": {
+              "arms": {
+                "C": {
+                  "E_auc": 90.33333333333333,
+                  "E_foot": 60.0,
+                  "E_hand": 93.33333333333333,
+                  "T_foot": 66.0,
+                  "T_hand": 94.0,
+                  "clean": 78.75
+                },
+                "P": {
+                  "E_auc": 92.22222222222223,
+                  "E_foot": 76.66666666666667,
+                  "E_hand": 90.0,
+                  "T_foot": 72.0,
+                  "T_hand": 86.0,
+                  "clean": 80.625
+                },
+                "S0": {
+                  "E_auc": 93.66666666666667,
+                  "E_foot": 70.0,
+                  "E_hand": 96.66666666666667,
+                  "T_foot": 70.0,
+                  "T_hand": 92.0,
+                  "clean": 81.875
+                }
+              }
+            },
+            "seed4-outer10": {
+              "arms": {
+                "C": {
+                  "E_auc": 82.77777777777777,
+                  "E_foot": 56.666666666666664,
+                  "E_hand": 96.66666666666667,
+                  "T_foot": 84.0,
+                  "T_hand": 84.0,
+                  "clean": 81.25
+                },
+                "P": {
+                  "E_auc": 81.0,
+                  "E_foot": 46.666666666666664,
+                  "E_hand": 100.0,
+                  "T_foot": 84.0,
+                  "T_hand": 84.0,
+                  "clean": 80.0
+                },
+                "S0": {
+                  "E_auc": 81.44444444444444,
+                  "E_foot": 16.666666666666668,
+                  "E_hand": 100.0,
+                  "T_foot": 60.0,
+                  "T_hand": 92.0,
+                  "clean": 69.375
+                }
+              }
+            },
+            "seed4-outer11": {
+              "arms": {
+                "C": {
+                  "E_auc": 74.33333333333333,
+                  "E_foot": 70.0,
+                  "E_hand": 43.333333333333336,
+                  "T_foot": 86.0,
+                  "T_hand": 42.0,
+                  "clean": 61.25
+                },
+                "P": {
+                  "E_auc": 79.22222222222223,
+                  "E_foot": 80.0,
+                  "E_hand": 56.666666666666664,
+                  "T_foot": 84.0,
+                  "T_hand": 38.0,
+                  "clean": 63.75
+                },
+                "S0": {
+                  "E_auc": 63.22222222222222,
+                  "E_foot": 86.66666666666667,
+                  "E_hand": 26.666666666666668,
+                  "T_foot": 92.0,
+                  "T_hand": 28.0,
+                  "clean": 58.75
+                }
+              }
+            },
+            "seed4-outer12": {
+              "arms": {
+                "C": {
+                  "E_auc": 63.0,
+                  "E_foot": 83.33333333333333,
+                  "E_hand": 36.666666666666664,
+                  "T_foot": 60.0,
+                  "T_hand": 54.0,
+                  "clean": 58.125
+                },
+                "P": {
+                  "E_auc": 63.111111111111114,
+                  "E_foot": 86.66666666666667,
+                  "E_hand": 26.666666666666668,
+                  "T_foot": 70.0,
+                  "T_hand": 48.0,
+                  "clean": 58.125
+                },
+                "S0": {
+                  "E_auc": 63.77777777777778,
+                  "E_foot": 76.66666666666667,
+                  "E_hand": 33.333333333333336,
+                  "T_foot": 66.0,
+                  "T_hand": 56.0,
+                  "clean": 58.75
+                }
+              }
+            },
+            "seed4-outer13": {
+              "arms": {
+                "C": {
+                  "E_auc": 54.333333333333336,
+                  "E_foot": 10.0,
+                  "E_hand": 90.0,
+                  "T_foot": 16.0,
+                  "T_hand": 70.0,
+                  "clean": 45.625
+                },
+                "P": {
+                  "E_auc": 46.333333333333336,
+                  "E_foot": 20.0,
+                  "E_hand": 76.66666666666667,
+                  "T_foot": 32.0,
+                  "T_hand": 64.0,
+                  "clean": 48.125
+                },
+                "S0": {
+                  "E_auc": 51.55555555555556,
+                  "E_foot": 3.3333333333333335,
+                  "E_hand": 100.0,
+                  "T_foot": 6.0,
+                  "T_hand": 80.0,
+                  "clean": 46.25
+                }
+              }
+            },
+            "seed4-outer2": {
+              "arms": {
+                "C": {
+                  "E_auc": 98.33333333333333,
+                  "E_foot": 96.66666666666667,
+                  "E_hand": 70.0,
+                  "T_foot": 90.0,
+                  "T_hand": 74.0,
+                  "clean": 82.5
+                },
+                "P": {
+                  "E_auc": 99.33333333333333,
+                  "E_foot": 100.0,
+                  "E_hand": 53.333333333333336,
+                  "T_foot": 98.0,
+                  "T_hand": 56.0,
+                  "clean": 76.875
+                },
+                "S0": {
+                  "E_auc": 98.77777777777777,
+                  "E_foot": 96.66666666666667,
+                  "E_hand": 73.33333333333333,
+                  "T_foot": 94.0,
+                  "T_hand": 70.0,
+                  "clean": 83.125
+                }
+              }
+            },
+            "seed4-outer3": {
+              "arms": {
+                "C": {
+                  "E_auc": 99.55555555555556,
+                  "E_foot": 96.66666666666667,
+                  "E_hand": 93.33333333333333,
+                  "T_foot": 98.0,
+                  "T_hand": 82.0,
+                  "clean": 91.875
+                },
+                "P": {
+                  "E_auc": 97.0,
+                  "E_foot": 100.0,
+                  "E_hand": 50.0,
+                  "T_foot": 100.0,
+                  "T_hand": 58.0,
+                  "clean": 77.5
+                },
+                "S0": {
+                  "E_auc": 99.88888888888889,
+                  "E_foot": 96.66666666666667,
+                  "E_hand": 96.66666666666667,
+                  "T_foot": 88.0,
+                  "T_hand": 86.0,
+                  "clean": 90.625
+                }
+              }
+            },
+            "seed4-outer4": {
+              "arms": {
+                "C": {
+                  "E_auc": 81.77777777777777,
+                  "E_foot": 86.66666666666667,
+                  "E_hand": 63.333333333333336,
+                  "T_foot": 94.0,
+                  "T_hand": 20.0,
+                  "clean": 63.75
+                },
+                "P": {
+                  "E_auc": 83.44444444444444,
+                  "E_foot": 93.33333333333333,
+                  "E_hand": 53.333333333333336,
+                  "T_foot": 96.0,
+                  "T_hand": 24.0,
+                  "clean": 65.0
+                },
+                "S0": {
+                  "E_auc": 83.33333333333333,
+                  "E_foot": 80.0,
+                  "E_hand": 63.333333333333336,
+                  "T_foot": 96.0,
+                  "T_hand": 26.0,
+                  "clean": 65.0
+                }
+              }
+            },
+            "seed4-outer5": {
+              "arms": {
+                "C": {
+                  "E_auc": 90.44444444444444,
+                  "E_foot": 76.66666666666667,
+                  "E_hand": 86.66666666666667,
+                  "T_foot": 82.0,
+                  "T_hand": 46.0,
+                  "clean": 70.625
+                },
+                "P": {
+                  "E_auc": 91.88888888888889,
+                  "E_foot": 80.0,
+                  "E_hand": 83.33333333333333,
+                  "T_foot": 84.0,
+                  "T_hand": 46.0,
+                  "clean": 71.25
+                },
+                "S0": {
+                  "E_auc": 93.66666666666667,
+                  "E_foot": 73.33333333333333,
+                  "E_hand": 93.33333333333333,
+                  "T_foot": 76.0,
+                  "T_hand": 70.0,
+                  "clean": 76.875
+                }
+              }
+            },
+            "seed4-outer6": {
+              "arms": {
+                "C": {
+                  "E_auc": 99.55555555555556,
+                  "E_foot": 100.0,
+                  "E_hand": 93.33333333333333,
+                  "T_foot": 100.0,
+                  "T_hand": 70.0,
+                  "clean": 89.375
+                },
+                "P": {
+                  "E_auc": 99.11111111111111,
+                  "E_foot": 100.0,
+                  "E_hand": 86.66666666666667,
+                  "T_foot": 100.0,
+                  "T_hand": 76.0,
+                  "clean": 90.0
+                },
+                "S0": {
+                  "E_auc": 99.77777777777777,
+                  "E_foot": 100.0,
+                  "E_hand": 90.0,
+                  "T_foot": 94.0,
+                  "T_hand": 78.0,
+                  "clean": 89.375
+                }
+              }
+            },
+            "seed4-outer7": {
+              "arms": {
+                "C": {
+                  "E_auc": 77.66666666666667,
+                  "E_foot": 50.0,
+                  "E_hand": 80.0,
+                  "T_foot": 100.0,
+                  "T_hand": 2.0,
+                  "clean": 56.25
+                },
+                "P": {
+                  "E_auc": 82.44444444444444,
+                  "E_foot": 43.333333333333336,
+                  "E_hand": 93.33333333333333,
+                  "T_foot": 100.0,
+                  "T_hand": 0.0,
+                  "clean": 56.875
+                },
+                "S0": {
+                  "E_auc": 76.0,
+                  "E_foot": 53.333333333333336,
+                  "E_hand": 83.33333333333333,
+                  "T_foot": 100.0,
+                  "T_hand": 2.0,
+                  "clean": 57.5
+                }
+              }
+            },
+            "seed4-outer8": {
+              "arms": {
+                "C": {
+                  "E_auc": 99.88888888888889,
+                  "E_foot": 100.0,
+                  "E_hand": 33.333333333333336,
+                  "T_foot": 94.0,
+                  "T_hand": 80.0,
+                  "clean": 79.375
+                },
+                "P": {
+                  "E_auc": 99.88888888888889,
+                  "E_foot": 100.0,
+                  "E_hand": 33.333333333333336,
+                  "T_foot": 94.0,
+                  "T_hand": 82.0,
+                  "clean": 80.0
+                },
+                "S0": {
+                  "E_auc": 100.0,
+                  "E_foot": 100.0,
+                  "E_hand": 20.0,
+                  "T_foot": 94.0,
+                  "T_hand": 72.0,
+                  "clean": 74.375
+                }
+              }
+            },
+            "seed4-outer9": {
+              "arms": {
+                "C": {
+                  "E_auc": 57.55555555555556,
+                  "E_foot": 40.0,
+                  "E_hand": 56.666666666666664,
+                  "T_foot": 80.0,
+                  "T_hand": 80.0,
+                  "clean": 68.125
+                },
+                "P": {
+                  "E_auc": 54.0,
+                  "E_foot": 0.0,
+                  "E_hand": 100.0,
+                  "T_foot": 26.0,
+                  "T_hand": 100.0,
+                  "clean": 58.125
+                },
+                "S0": {
+                  "E_auc": 50.333333333333336,
+                  "E_foot": 0.0,
+                  "E_hand": 100.0,
+                  "T_foot": 38.0,
+                  "T_hand": 98.0,
+                  "clean": 61.25
+                }
+              }
+            }
+          },
+          "gates": {
+            "P_C_accuracy": false,
+            "P_C_each_seed_positive": false,
+            "P_S0_accuracy": false,
+            "P_S0_each_seed_positive": false,
+            "P_S0_individual_harm": false
+          },
+          "intake_proof": {
+            "analysis_receipt_sha256": "5a8f9cdec015b0abcf3355aabf3d8df6cdcd6613bcb093781c32c0cbabf455d2",
+            "artifact_manifest_sha256": "a243dcc3b6a6de894306fdaf5c256f06acaa4de40c1ac20c7249c7f0a5a5f536",
+            "contract_sha256": "09c02d4991d641632bae036359d68687cb2e89faf8d3f402aa66e6b199a35e26",
+            "full_payload_local": false,
+            "intake_scope": "analysis_v1",
+            "run_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1",
+            "transaction_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-tx",
+            "transfer_bytes": 3427604,
+            "verified": true
+          },
+          "metadata_sha256": "85931e8cc69f2d4864372fd051c89e552dfbfe755cda69b3c7386a467b8b9d1d",
+          "outcome": "NO_SIGNAL",
+          "people_harmed_at_least_10pp": [
+            3
+          ],
+          "people_harmed_at_least_5pp": [
+            2,
+            3,
+            6
+          ],
+          "round_id": "mvcnet-raw-ce-radius-002-development-v1",
+          "run_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1",
+          "split_indices_sha256": "f3048ebf5ab55093802acb2e007d53c13cdacfc55e1c21468460597c010a2353",
+          "transaction_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-tx"
+        },
+        "reason": "FROZEN_GATES_NOT_PASSED",
+        "round_id": "mvcnet-raw-ce-radius-002-development-v1",
+        "run_action": "STOP"
+      },
+      "closing_round": "mvcnet-raw-ce-radius-002-development-v1",
+      "closing_run": {
+        "analysis_receipt_sha256": "5a8f9cdec015b0abcf3355aabf3d8df6cdcd6613bcb093781c32c0cbabf455d2",
+        "artifact_manifest_sha256": "a243dcc3b6a6de894306fdaf5c256f06acaa4de40c1ac20c7249c7f0a5a5f536",
+        "contract_sha256": "09c02d4991d641632bae036359d68687cb2e89faf8d3f402aa66e6b199a35e26",
+        "full_payload_local": false,
+        "intake_path": "results/logs/remote/2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1",
+        "intake_scope": "analysis_v1",
+        "run_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1",
+        "run_status": "complete",
+        "transaction_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-tx",
+        "transfer_bytes": 3427604,
+        "verified": true,
+        "verified_at": null
+      },
+      "closing_status": "COMPLETE_MAX_ROUNDS",
+      "closure_reason": "Old radial P stopped. Test trialwise versus matched uniform raw backward allocation once under v4.7 on 002, starting with source qualification."
     }
   ],
   "campaign": {
     "allowed_transitions": [
       "SCREEN_NEW"
     ],
-    "authorization_reason": "User commissioned first eligible new MVCNet v4.4 development screen and Lab10 dispatch",
-    "budget_policy": {
-      "exclude_verified_stopped_seconds": true
-    },
-    "campaign_id": "mvcnet-raw-ce-radius-002-20261209",
+    "authorization_reason": "Old radial P stopped. Test trialwise versus matched uniform raw backward allocation once under v4.7 on 002, starting with source qualification.",
+    "campaign_id": "mvcnet-raw-gradient-allocation-20261215",
     "continuation_policy_version": "evidence_to_design_v1",
     "decision_policy": "stop_at_positive",
     "execution_authorization": {
@@ -10215,65 +11065,37 @@
       "allowed_transitions": [
         "SCREEN_NEW"
       ],
-      "authorization_ref": "ai4s/programs/mvcnet/research/raw_ce_radius_002_20261209/AUTHORITY.md",
-      "campaign_id": "mvcnet-raw-ce-radius-002-20261209",
+      "authorization_ref": "ai4s/programs/mvcnet/research/stopnorm_transfer_20261215/AUTHORITY.md",
+      "campaign_id": "mvcnet-raw-gradient-allocation-20261215",
       "executor_id": "lab10",
-      "recorded_at": "2026-12-08T17:06:42.663095+00:00",
+      "recorded_at": "2026-12-14T18:31:53.632733+00:00",
       "research_scope": {
         "allow_new_module": true,
         "allowed_module_ids": [
-          "src.models.ai4s.mvcnet.raw_ce_radius"
+          "src.models.ai4s.mvcnet.raw_gradient_allocation"
         ],
         "allowed_stages": [
           "full"
         ],
         "data_scope_id": "bnci2014002_loso_clean_raw_development",
-        "question_id": "mvcnet-raw-ce-radius-002"
+        "question_id": "mvcnet-raw-gradient-allocation-002"
       },
-      "source_sha256": "1bc96a54c5c699ea17de4a83c13f90bf3ae9444d7a8e3661c3a0eb162c02aaad"
+      "source_sha256": "9658221a4142d08e42559defbba6627ed7daa8208a052adaa854927132a2d8b4"
     },
-    "extensions": [
-      {
-        "additional_hours": 4.0,
-        "authorized_at": "2026-12-09T09:23:24.586933+00:00",
-        "budget_argument_semantics": "night_budget_hours is the new cumulative campaign total, not an increment",
-        "new_max_rounds": 1,
-        "new_night_budget_hours": 14.0,
-        "previous_max_rounds": 1,
-        "previous_night_budget_hours": 10.0,
-        "reason": "2026-12-09 user authorization: cumulative 14h excluding pure queue for original raw CE radius Run only; keep all qualification attempts and original outcome; science unchanged."
-      }
-    ],
-    "governance_chain_id": "mvcnet-transaction-v4.4",
+    "governance_chain_id": "mvcnet-transaction-v4.7",
     "invalid_behavior": "fail_closed_without_advancing",
     "positive_signal_behavior": "pause_for_human_review",
     "purpose": "user-authorized bounded AI4S campaign",
     "queue_accounting": {
-      "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1": {
-        "contract_sha256": "09c02d4991d641632bae036359d68687cb2e89faf8d3f402aa66e6b199a35e26",
-        "queue_seconds": 7415.4690454006195,
-        "run_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1",
-        "transaction_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-tx"
+      "2026-12-15_mvcnet_raw_gradient_allocation_002_lab10-full-w1": {
+        "contract_sha256": "7b5985f774e1ae5d03583827ff5b65b8e84f476d52b6aef7531e195333ec52a7",
+        "queue_seconds": 28.12347173690796,
+        "run_id": "2026-12-15_mvcnet_raw_gradient_allocation_002_lab10-full-w1",
+        "transaction_id": "2026-12-15_mvcnet_raw_gradient_allocation_002_lab10-tx"
       }
     },
     "round_decisions": [],
-    "started_at": "2026-12-08T17:06:36.688909+00:00",
-    "stopped_accounting": [
-      {
-        "authorization_ref": "ai4s/programs/mvcnet/research/raw_ce_radius_002_20261209/BUDGET14_RECOVERY.md",
-        "end": 1796808092.9684176,
-        "evidence_ref": "ai4s/programs/mvcnet/research/raw_ce_radius_002_20261209/BUDGET14_RECOVERY.md",
-        "source_run_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1",
-        "start": 1796750027.5344243
-      },
-      {
-        "authorization_ref": "ai4s/programs/mvcnet/research/raw_ce_radius_002_20261209/BUDGET14_RECOVERY.md",
-        "end": 1796808185.2798064,
-        "evidence_ref": "ai4s/programs/mvcnet/research/raw_ce_radius_002_20261209/BUDGET14_RECOVERY.md",
-        "source_run_id": "2026-12-09_mvcnet_raw_ce_radius_002_lab10-full-w1",
-        "start": 1796808103.5427163
-      }
-    ]
+    "started_at": "2026-12-14T18:31:42.494768+00:00"
   },
   "capacity_rollover_history": [
     {
@@ -12993,678 +13815,5 @@
             "mean_ce_gain": -0.021747564294052793,
             "seed_accuracy_gains_pp": [
               -1.7939814814814816,
-              -0.6751543209876544
-            ],
-            "subject_accuracy_gains_pp": [
-              -0.954861111111111,
-              -0.08680555555555558,
-              0.954861111111111,
-              -0.6944444444444444,
-              -0.5208333333333333,
-              -1.3020833333333333,
-              0.78125,
-              0.0,
-              -9.288194444444445
-            ]
-          },
-          "P0-N0": {
-            "bootstrap_accuracy_gain_pp_ci": [
-              -0.6847993827160493,
-              3.607253086419753
-            ],
-            "bootstrap_replicates": 20000,
-            "bootstrap_seed": 20260917,
-            "ce_gain_nonnegative": false,
-            "ci_level": 97.5,
-            "direction": "none",
-            "gates_passed": false,
-            "loo_accuracy_gains_pp": [
-              1.0308159722222223,
-              1.4539930555555556,
-              1.0633680555555556,
-              1.0308159722222223,
-              0.9765625,
-              1.2369791666666667,
-              1.1827256944444444,
-              1.2478298611111112,
-              0.06510416666666671
-            ],
-            "mean_accuracy_gain_pp": 1.0320216049382716,
-            "mean_ce_gain": -0.030486518824137967,
-            "seed_accuracy_gains_pp": [
-              1.6396604938271604,
-              0.42438271604938277
-            ],
-            "subject_accuracy_gains_pp": [
-              1.0416666666666667,
-              -2.34375,
-              0.78125,
-              1.0416666666666667,
-              1.4756944444444444,
-              -0.6076388888888888,
-              -0.17361111111111094,
-              -0.6944444444444444,
-              8.76736111111111
-            ]
-          },
-          "P0-S0": {
-            "bootstrap_accuracy_gain_pp_ci": [
-              -1.1670524691358024,
-              0.6944444444444445
-            ],
-            "bootstrap_replicates": 20000,
-            "bootstrap_seed": 20260917,
-            "ce_gain_nonnegative": false,
-            "ci_level": 97.5,
-            "direction": "none",
-            "gates_passed": false,
-            "harm_below_minus5pp_subjects": 0,
-            "loo_accuracy_gains_pp": [
-              -0.23871527777777773,
-              0.07595486111111113,
-              -0.4448784722222222,
-              -0.27126736111111105,
-              -0.3472222222222222,
-              0.010850694444444503,
-              -0.3038194444444444,
-              -0.14105902777777773,
-              -0.16276041666666663
-            ],
-            "mean_accuracy_gain_pp": -0.20254629629629625,
-            "mean_ce_gain": -0.052234083118190756,
-            "seed_accuracy_gains_pp": [
-              -0.15432098765432098,
-              -0.2507716049382716
-            ],
-            "subject_accuracy_gains_pp": [
-              0.08680555555555558,
-              -2.4305555555555554,
-              1.7361111111111112,
-              0.3472222222222223,
-              0.9548611111111112,
-              -1.9097222222222223,
-              0.6076388888888888,
-              -0.6944444444444444,
-              -0.5208333333333333
-            ]
-          }
-        },
-        "decision": "NO_SIGNAL",
-        "interpretation_boundary": "selection-used discovery only; no default protocol or paper claim",
-        "round_id": "mvcnet-cross-objective-collision-screen-lab10-r8"
-      },
-      "decision_record": "ai4s/programs/mvcnet/research/mvcnet-cross-objective-collision-screen-lab10-r8_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-cross-objective-collision-screen-lab10-r8",
-      "round_id": "mvcnet-cross-objective-collision-screen-lab10-r8",
-      "run": {
-        "bundle_id": "2026-09-17_mvcnet_coc_lab10_bundle_r8",
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "dispatch_units": 56,
-        "estimated_training_hours": 3.5,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 112,
-        "recorded_at": "2026-09-19T07:43:26.307662+00:00",
-        "recovery_of": "2026-09-17_mvcnet_coc_lab10_r7-full-w1",
-        "round_id": "mvcnet-cross-objective-collision-screen-lab10-r8",
-        "run_prefix": "2026-09-17_mvcnet_coc_lab10_r8",
-        "transaction_operations": [
-          {
-            "operation": "upload",
-            "recorded_at": "2026-09-19T07:44:32.295734+00:00",
-            "result": {
-              "action": "UPLOADED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-09-17_mvcnet_coc_lab10_r8-full-w1"
-            }
-          },
-          {
-            "operation": "launch",
-            "recorded_at": "2026-09-19T07:44:34.672438+00:00",
-            "result": {
-              "action": "SUBMISSION_SENT_NOT_VERIFIED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-09-17_mvcnet_coc_lab10_r8-full-w1"
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-19T07:45:01.856963+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "diagnostic",
-              "run_id": "2026-09-17_mvcnet_coc_lab10_r8-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "5814414916aed7d1066bcd30affb974494de5a78af788da0f70e08dafb564b2a",
-                "execution_seconds": 24.91859006881714,
-                "queue_seconds": 0.0,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-17_mvcnet_coc_lab10_r8-full-w1",
-                "transaction_id": "mvcnet-cross-objective-collision-tx-20260917-r8",
-                "waiting_for_resources": false,
-                "wall_seconds": 24.91859006881714
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-19T08:15:02.197883+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "diagnostic",
-              "run_id": "2026-09-17_mvcnet_coc_lab10_r8-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "5814414916aed7d1066bcd30affb974494de5a78af788da0f70e08dafb564b2a",
-                "execution_seconds": 1336.66539645195,
-                "queue_seconds": 488.6252529621124,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-17_mvcnet_coc_lab10_r8-full-w1",
-                "transaction_id": "mvcnet-cross-objective-collision-tx-20260917-r8",
-                "waiting_for_resources": false,
-                "wall_seconds": 1825.2906494140625
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-19T10:49:07.612905+00:00",
-            "result": {
-              "action": "WAIT_FOR_RESOURCES",
-              "node_id": "diagnostic",
-              "run_id": "2026-09-17_mvcnet_coc_lab10_r8-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "5814414916aed7d1066bcd30affb974494de5a78af788da0f70e08dafb564b2a",
-                "execution_seconds": 2896.700206756592,
-                "queue_seconds": 8172.53889298439,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-17_mvcnet_coc_lab10_r8-full-w1",
-                "transaction_id": "mvcnet-cross-objective-collision-tx-20260917-r8",
-                "waiting_for_resources": true,
-                "wall_seconds": 11069.239099740982
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-19T14:14:43.618841+00:00",
-            "result": {
-              "action": "WAIT_FOR_RESOURCES",
-              "node_id": "diagnostic",
-              "run_id": "2026-09-17_mvcnet_coc_lab10_r8-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "5814414916aed7d1066bcd30affb974494de5a78af788da0f70e08dafb564b2a",
-                "execution_seconds": 3067.3624591827393,
-                "queue_seconds": 20338.647734880447,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-17_mvcnet_coc_lab10_r8-full-w1",
-                "transaction_id": "mvcnet-cross-objective-collision-tx-20260917-r8",
-                "waiting_for_resources": true,
-                "wall_seconds": 23406.010194063187
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-19T15:44:52.499988+00:00",
-            "result": {
-              "action": "WAIT_FOR_RESOURCES",
-              "node_id": "diagnostic",
-              "run_id": "2026-09-17_mvcnet_coc_lab10_r8-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "5814414916aed7d1066bcd30affb974494de5a78af788da0f70e08dafb564b2a",
-                "execution_seconds": 3604.545350790024,
-                "queue_seconds": 25210.469210863113,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-17_mvcnet_coc_lab10_r8-full-w1",
-                "transaction_id": "mvcnet-cross-objective-collision-tx-20260917-r8",
-                "waiting_for_resources": true,
-                "wall_seconds": 28815.014561653137
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-19T16:51:23.053758+00:00",
-            "result": {
-              "action": "FETCH_VERIFY_INTAKE",
-              "run_id": "2026-09-17_mvcnet_coc_lab10_r8-full-w1",
-              "scientific_stop_boundary": "NEXT_SCIENTIFIC_DECISION",
-              "timing": {
-                "contract_sha256": "5814414916aed7d1066bcd30affb974494de5a78af788da0f70e08dafb564b2a",
-                "execution_seconds": 4864.8332986831665,
-                "queue_seconds": 25542.590287685394,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-17_mvcnet_coc_lab10_r8-full-w1",
-                "transaction_id": "mvcnet-cross-objective-collision-tx-20260917-r8",
-                "waiting_for_resources": false,
-                "wall_seconds": 30407.42358636856
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-19T17:45:54.269884+00:00",
-            "result": {
-              "action": "FETCH_VERIFY_INTAKE",
-              "run_id": "2026-09-17_mvcnet_coc_lab10_r8-full-w1",
-              "scientific_stop_boundary": "NEXT_SCIENTIFIC_DECISION",
-              "timing": {
-                "contract_sha256": "5814414916aed7d1066bcd30affb974494de5a78af788da0f70e08dafb564b2a",
-                "execution_seconds": 4864.8332986831665,
-                "queue_seconds": 25542.590287685394,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-17_mvcnet_coc_lab10_r8-full-w1",
-                "transaction_id": "mvcnet-cross-objective-collision-tx-20260917-r8",
-                "waiting_for_resources": false,
-                "wall_seconds": 30407.42358636856
-              }
-            }
-          },
-          {
-            "operation": "fetch",
-            "recorded_at": "2026-09-19T17:58:16.976417+00:00",
-            "result": {
-              "artifact_manifest_sha256": "09361ad755c752f77b130b07c0f9fb8c9cc495eed88b62939b44dabd9116e995",
-              "contract_sha256": "5814414916aed7d1066bcd30affb974494de5a78af788da0f70e08dafb564b2a",
-              "run_id": "2026-09-17_mvcnet_coc_lab10_r8-full-w1",
-              "transaction_id": "mvcnet-cross-objective-collision-tx-20260917-r8",
-              "verified": true
-            }
-          },
-          {
-            "operation": "fetch",
-            "recorded_at": "2026-09-19T17:59:21.790968+00:00",
-            "result": {
-              "artifact_manifest_sha256": "09361ad755c752f77b130b07c0f9fb8c9cc495eed88b62939b44dabd9116e995",
-              "contract_sha256": "5814414916aed7d1066bcd30affb974494de5a78af788da0f70e08dafb564b2a",
-              "run_id": "2026-09-17_mvcnet_coc_lab10_r8-full-w1",
-              "transaction_id": "mvcnet-cross-objective-collision-tx-20260917-r8",
-              "verified": true
-            }
-          }
-        ]
-      }
-    },
-    {
-      "decision": {
-        "aggregate": {
-          "C0-S0": {
-            "bootstrap_accuracy_gain_pp_ci": [
-              -0.8584104938271605,
-              1.707175925925926
-            ],
-            "bootstrap_replicates": 20000,
-            "bootstrap_seed": 20260920,
-            "ce_gain_nonnegative": true,
-            "ci_level": 97.5,
-            "direction": "descriptive",
-            "gates_passed": false,
-            "harm_below_minus5pp_subjects": 0,
-            "loo_accuracy_gains_pp": [
-              0.4231770833333333,
-              0.5750868055555556,
-              0.7703993055555556,
-              0.4123263888888889,
-              0.3146701388888889,
-              0.5099826388888888,
-              0.14105902777777773,
-              0.8138020833333334,
-              0.20616319444444442
-            ],
-            "mean_accuracy_gain_pp": 0.46296296296296297,
-            "mean_ce_gain": 0.011149484206088764,
-            "seed_accuracy_gains_pp": [
-              0.9645061728395061,
-              -0.03858024691358023
-            ],
-            "subject_accuracy_gains_pp": [
-              0.78125,
-              -0.43402777777777773,
-              -1.996527777777778,
-              0.8680555555555556,
-              1.6493055555555554,
-              0.08680555555555547,
-              3.0381944444444446,
-              -2.34375,
-              2.517361111111111
-            ]
-          },
-          "N0-C0": {
-            "bootstrap_accuracy_gain_pp_ci": [
-              -1.4564043209876543,
-              0.5883487654320987
-            ],
-            "bootstrap_replicates": 20000,
-            "bootstrap_seed": 20260920,
-            "ce_gain_nonnegative": false,
-            "ci_level": 97.5,
-            "direction": "descriptive",
-            "gates_passed": false,
-            "harm_below_minus5pp_subjects": 0,
-            "loo_accuracy_gains_pp": [
-              -0.4448784722222222,
-              -0.6510416666666666,
-              -0.4774305555555555,
-              -0.4774305555555555,
-              -0.010850694444444461,
-              -0.3797743055555555,
-              -0.2712673611111111,
-              -0.43402777777777773,
-              -0.23871527777777773
-            ],
-            "mean_accuracy_gain_pp": -0.3761574074074074,
-            "mean_ce_gain": -0.015178489716008757,
-            "seed_accuracy_gains_pp": [
-              -1.2924382716049383,
-              0.5401234567901234
-            ],
-            "subject_accuracy_gains_pp": [
-              0.1736111111111111,
-              1.8229166666666665,
-              0.4340277777777778,
-              0.4340277777777777,
-              -3.2986111111111107,
-              -0.3472222222222222,
-              -1.2152777777777777,
-              0.08680555555555552,
-              -1.4756944444444444
-            ]
-          },
-          "N0-S0": {
-            "bootstrap_accuracy_gain_pp_ci": [
-              -1.0321421682098766,
-              1.089891975308642
-            ],
-            "bootstrap_replicates": 20000,
-            "bootstrap_seed": 20260920,
-            "ce_gain_nonnegative": false,
-            "ci_level": 97.5,
-            "direction": "descriptive",
-            "gates_passed": false,
-            "harm_below_minus5pp_subjects": 0,
-            "loo_accuracy_gains_pp": [
-              -0.021701388888888964,
-              -0.07595486111111117,
-              0.29296874999999994,
-              -0.06510416666666673,
-              0.3038194444444444,
-              0.13020833333333326,
-              -0.13020833333333343,
-              0.3797743055555555,
-              -0.032552083333333384
-            ],
-            "mean_accuracy_gain_pp": 0.0868055555555555,
-            "mean_ce_gain": -0.004029005509919994,
-            "seed_accuracy_gains_pp": [
-              -0.32793209876543217,
-              0.5015432098765432
-            ],
-            "subject_accuracy_gains_pp": [
-              0.9548611111111112,
-              1.3888888888888888,
-              -1.5625,
-              1.3020833333333333,
-              -1.6493055555555558,
-              -0.26041666666666663,
-              1.8229166666666667,
-              -2.2569444444444446,
-              1.0416666666666665
-            ]
-          },
-          "P0-C0": {
-            "bootstrap_accuracy_gain_pp_ci": [
-              -1.9483024691358024,
-              1.7169415509259331
-            ],
-            "bootstrap_replicates": 20000,
-            "bootstrap_seed": 20260920,
-            "ce_gain_nonnegative": false,
-            "ci_level": 97.5,
-            "direction": "none",
-            "gates_passed": false,
-            "harm_below_minus5pp_subjects": 0,
-            "loo_accuracy_gains_pp": [
-              -0.05425347222222221,
-              -0.04340277777777776,
-              -0.7161458333333334,
-              -0.35807291666666663,
-              0.22786458333333337,
-              -0.4991319444444444,
-              0.18446180555555558,
-              -0.4448784722222222,
-              0.054253472222222265
-            ],
-            "mean_accuracy_gain_pp": -0.18325617283950615,
-            "mean_ce_gain": -0.04262437858586407,
-            "seed_accuracy_gains_pp": [
-              0.17361111111111108,
-              -0.5401234567901234
-            ],
-            "subject_accuracy_gains_pp": [
-              -1.2152777777777777,
-              -1.3020833333333333,
-              4.079861111111112,
-              1.2152777777777777,
-              -3.4722222222222223,
-              2.34375,
-              -3.125,
-              1.909722222222222,
-              -2.0833333333333335
-            ]
-          },
-          "P0-N0": {
-            "bootstrap_accuracy_gain_pp_ci": [
-              -1.3213734567901234,
-              1.7746913580246912
-            ],
-            "bootstrap_replicates": 20000,
-            "bootstrap_seed": 20260920,
-            "ce_gain_nonnegative": false,
-            "ci_level": 97.5,
-            "direction": "none",
-            "gates_passed": false,
-            "harm_below_minus5pp_subjects": 0,
-            "loo_accuracy_gains_pp": [
-              0.390625,
-              0.6076388888888888,
-              -0.23871527777777776,
-              0.11935763888888887,
-              0.23871527777777776,
-              -0.11935763888888892,
-              0.45572916666666663,
-              -0.010850694444444475,
-              0.29296875
-            ],
-            "mean_accuracy_gain_pp": 0.1929012345679012,
-            "mean_ce_gain": -0.027445888869855314,
-            "seed_accuracy_gains_pp": [
-              1.4660493827160495,
-              -1.0802469135802468
-            ],
-            "subject_accuracy_gains_pp": [
-              -1.3888888888888888,
-              -3.125,
-              3.645833333333333,
-              0.78125,
-              -0.17361111111111116,
-              2.6909722222222223,
-              -1.9097222222222223,
-              1.8229166666666667,
-              -0.6076388888888888
-            ]
-          },
-          "P0-S0": {
-            "bootstrap_accuracy_gain_pp_ci": [
-              -0.8294753086419753,
-              1.417824074074074
-            ],
-            "bootstrap_replicates": 20000,
-            "bootstrap_seed": 20260920,
-            "ce_gain_nonnegative": false,
-            "ci_level": 97.5,
-            "direction": "none",
-            "gates_passed": false,
-            "harm_below_minus5pp_subjects": 0,
-            "loo_accuracy_gains_pp": [
-              0.368923611111111,
-              0.5316840277777777,
-              0.05425347222222214,
-              0.05425347222222214,
-              0.5425347222222221,
-              0.01085069444444435,
-              0.3255208333333332,
-              0.368923611111111,
-              0.2604166666666666
-            ],
-            "mean_accuracy_gain_pp": 0.2797067901234567,
-            "mean_ce_gain": -0.03147489437977531,
-            "seed_accuracy_gains_pp": [
-              1.1381172839506173,
-              -0.5787037037037037
-            ],
-            "subject_accuracy_gains_pp": [
-              -0.4340277777777778,
-              -1.7361111111111112,
-              2.083333333333333,
-              2.083333333333333,
-              -1.8229166666666667,
-              2.4305555555555554,
-              -0.08680555555555558,
-              -0.4340277777777777,
-              0.4340277777777777
-            ]
-          }
-        },
-        "decision": "NO_SIGNAL",
-        "descriptive_contrasts": [
-          "N0-S0",
-          "C0-S0",
-          "N0-C0"
-        ],
-        "primary_contrasts": [
-          "P0-S0",
-          "P0-N0",
-          "P0-C0"
-        ],
-        "round_id": "mvcnet-dual-atom-screen-lab10-r4"
-      },
-      "decision_record": "ai4s/programs/mvcnet/research/mvcnet-dual-atom-screen-lab10-r4_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-dual-atom-screen-lab10-r4",
-      "round_id": "mvcnet-dual-atom-screen-lab10-r4",
-      "run": {
-        "bundle_id": "2026-09-24_mvcnet_mv03_lab10_bundle_r4",
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "dispatch_units": 1,
-        "estimated_training_hours": 0.062,
-        "execution_mode": "agent_managed",
-        "executor_id": "lab10",
-        "planned_units": 149,
-        "recorded_at": "2026-09-24T01:40:59.804767+00:00",
-        "retry_of": "2026-09-23_mvcnet_mv03_lab10_r3-full-w1",
-        "round_id": "mvcnet-dual-atom-screen-lab10-r4",
-        "run_prefix": "2026-09-24_mvcnet_mv03_lab10_r4",
-        "transaction_operations": [
-          {
-            "operation": "upload",
-            "recorded_at": "2026-09-24T01:41:19.642897+00:00",
-            "result": {
-              "action": "UPLOADED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-09-24_mvcnet_mv03_lab10_r4-full-w1"
-            }
-          },
-          {
-            "operation": "launch",
-            "recorded_at": "2026-09-24T01:41:20.743055+00:00",
-            "result": {
-              "action": "SUBMISSION_SENT_NOT_VERIFIED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-09-24_mvcnet_mv03_lab10_r4-full-w1"
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-24T01:41:33.191371+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "diagnostic",
-              "run_id": "2026-09-24_mvcnet_mv03_lab10_r4-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "00283c8161394537060b277a1abdc92d37884528fd80ec4bcb3d3617b3debe81",
-                "execution_seconds": 8.894522905349731,
-                "queue_seconds": 0.0,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-24_mvcnet_mv03_lab10_r4-full-w1",
-                "transaction_id": "mvcnet-dual-atom-tx-20260924-r4",
-                "waiting_for_resources": false,
-                "wall_seconds": 8.894522905349731
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-24T01:43:07.296272+00:00",
-            "result": {
-              "action": "FETCH_VERIFY_INTAKE",
-              "run_id": "2026-09-24_mvcnet_mv03_lab10_r4-full-w1",
-              "scientific_stop_boundary": "NEXT_SCIENTIFIC_DECISION",
-              "timing": {
-                "contract_sha256": "00283c8161394537060b277a1abdc92d37884528fd80ec4bcb3d3617b3debe81",
-                "execution_seconds": 45.561349868774414,
-                "queue_seconds": 9.631254196166992,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-24_mvcnet_mv03_lab10_r4-full-w1",
-                "transaction_id": "mvcnet-dual-atom-tx-20260924-r4",
-                "waiting_for_resources": false,
-                "wall_seconds": 55.192604064941406
-              }
-            }
-          },
-          {
-            "operation": "fetch",
-            "recorded_at": "2026-09-24T01:44:07.662370+00:00",
-            "result": {
-              "artifact_manifest_sha256": "417737db7572bb6279f224ef1cfe9aa442342c587b4c62536392d1034930fe8f",
-              "contract_sha256": "00283c8161394537060b277a1abdc92d37884528fd80ec4bcb3d3617b3debe81",
-              "run_id": "2026-09-24_mvcnet_mv03_lab10_r4-full-w1",
-              "transaction_id": "mvcnet-dual-atom-tx-20260924-r4",
-              "verified": true
-            }
-          }
-        ]
-      }
-    },
-    {
-      "decision": {
-        "aggregate": {
-          "N0-S0": {
-            "bootstrap_accuracy_gain_pp_ci": [
-              -0.81030574845679,
-              0.5304783950617284
-            ],
-            "bootstrap_replicates": 20000,
-            "bootstrap_seed": 20260924,
-            "ce_gain_nonnegative": true,
-            "ci_level": 97.5,
-            "direction": "descriptive",
-            "gates_passed": false,
-            "harm_below_minus5pp_subjects": 0,
-            "loo_accuracy_gains_pp": [
-              0.0217013888888889,
-              -0.10850694444444445,
-              -0.23871527777777776,
-              -0.13020833333333331,
-              -0.10850694444444445,
-              -0.16276041666666666,
-              -0.1736111111111111,
-              -0.2495659722222222,
-              -0.4123263888888889
-            ],
-   
+     
 ```
