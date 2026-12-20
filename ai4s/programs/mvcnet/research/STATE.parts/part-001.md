@@ -2,7 +2,7 @@
 
 完整脱敏文件：`ai4s/programs/mvcnet/research/STATE.yaml`（[原文件](../STATE.yaml)）。
 
-完整公开文件 SHA-256：`41dbff66331b14f8e7d321b150b59c9b546157f43ca552e54956428d46fdc2fc`。UTF-8 字节范围：[0, 500000) / 2187821。
+完整公开文件 SHA-256：`567315c34b6fe93c3b4be77c5627cef70c8e55b4c20b23121d492968cf469f9e`。UTF-8 字节范围：[0, 500000) / 6076341。
 
 这是连续文本片段，可能从 JSON 字段中间开始；按分段顺序拼接代码块可恢复完整脱敏正文。不是单独有效的 State，也不授予执行权限。
 
@@ -39,53 +39,73 @@
     "status": "CLOSED_NO_SIGNAL_EXACT_CONFIGURATION",
     "total_budget_hours": 42
   },
-  "active_round": "mvcnet-002-utility-raw-gradient-allocation-v1",
+  "active_round": "mvcnet-decision-supervision-001-v1",
   "active_run": {
-    "bundle_id": "2026-12-15_mvcnet_raw_gradient_allocation_002_lab10-bundle",
+    "bundle_id": "2026-12-20_mvcnet_decision_supervision_001_lab10-bundle",
     "dispatch_status": "REMOTE_ACCEPTED",
-    "estimated_training_hours": 33.0,
+    "estimated_training_hours": 18.0,
     "execution_mode": "user_managed",
     "executor_id": "lab10",
-    "planned_units": 171,
-    "recorded_at": "2026-12-14T18:32:51.389987+00:00",
-    "round_id": "mvcnet-002-utility-raw-gradient-allocation-v1",
-    "run_prefix": "2026-12-15_mvcnet_raw_gradient_allocation_002_lab10",
+    "planned_units": 148,
+    "recorded_at": "2026-12-20T07:16:49.312925+00:00",
+    "round_id": "mvcnet-decision-supervision-001-v1",
+    "run_prefix": "2026-12-20_mvcnet_decision_supervision_001_lab10",
     "transaction_operations": [
       {
         "operation": "upload",
-        "recorded_at": "2026-12-14T18:34:18.502817+00:00",
+        "recorded_at": "2026-12-20T07:18:26.278338+00:00",
         "result": {
           "action": "UPLOADED",
           "monitor_powershell": "[REDACTED_MACHINE]",
-          "run_id": "2026-12-15_mvcnet_raw_gradient_allocation_002_lab10-full-w1"
+          "run_id": "2026-12-20_mvcnet_decision_supervision_001_lab10-full-w1"
         }
       },
       {
         "operation": "launch",
-        "recorded_at": "2026-12-14T18:34:25.573593+00:00",
+        "recorded_at": "2026-12-20T07:18:39.952603+00:00",
         "result": {
           "action": "SUBMISSION_SENT_NOT_VERIFIED",
           "monitor_powershell": "[REDACTED_MACHINE]",
-          "run_id": "2026-12-15_mvcnet_raw_gradient_allocation_002_lab10-full-w1"
+          "run_id": "2026-12-20_mvcnet_decision_supervision_001_lab10-full-w1"
         }
       },
       {
         "operation": "probe",
-        "recorded_at": "2026-12-14T18:34:59.700177+00:00",
+        "recorded_at": "2026-12-20T07:19:10.437360+00:00",
         "result": {
-          "action": "WAIT_FOR_RESOURCES",
+          "action": "RECONCILE_SAME_NODE",
           "node_id": "qualification",
-          "run_id": "2026-12-15_mvcnet_raw_gradient_allocation_002_lab10-full-w1",
+          "run_id": "2026-12-20_mvcnet_decision_supervision_001_lab10-full-w1",
           "status": "RUNNING",
           "timing": {
-            "contract_sha256": "7b5985f774e1ae5d03583827ff5b65b8e84f476d52b6aef7531e195333ec52a7",
-            "execution_seconds": 3.476447105407715,
-            "queue_seconds": 28.12347173690796,
+            "contract_sha256": "add4cdb4507a7bdb78543ed510dd1d002ac90d30a4589f9dd1bb8088f861deaa",
+            "execution_seconds": 28.08231282234192,
+            "queue_seconds": 0.961904764175415,
             "queue_time_policy": "exclude_resource_wait",
-            "run_id": "2026-12-15_mvcnet_raw_gradient_allocation_002_lab10-full-w1",
-            "transaction_id": "2026-12-15_mvcnet_raw_gradient_allocation_002_lab10-tx",
-            "waiting_for_resources": true,
-            "wall_seconds": 31.599918842315674
+            "run_id": "2026-12-20_mvcnet_decision_supervision_001_lab10-full-w1",
+            "transaction_id": "2026-12-20_mvcnet_decision_supervision_001_lab10-tx",
+            "waiting_for_resources": false,
+            "wall_seconds": 29.044217586517334
+          }
+        }
+      },
+      {
+        "operation": "probe",
+        "recorded_at": "2026-12-20T07:19:47.843400+00:00",
+        "result": {
+          "action": "RECONCILE_SAME_NODE",
+          "node_id": "science",
+          "run_id": "2026-12-20_mvcnet_decision_supervision_001_lab10-full-w1",
+          "status": "RUNNING",
+          "timing": {
+            "contract_sha256": "add4cdb4507a7bdb78543ed510dd1d002ac90d30a4589f9dd1bb8088f861deaa",
+            "execution_seconds": 64.54618263244629,
+            "queue_seconds": 1.8975825309753418,
+            "queue_time_policy": "exclude_resource_wait",
+            "run_id": "2026-12-20_mvcnet_decision_supervision_001_lab10-full-w1",
+            "transaction_id": "2026-12-20_mvcnet_decision_supervision_001_lab10-tx",
+            "waiting_for_resources": false,
+            "wall_seconds": 66.44376516342163
           }
         }
       }
@@ -14083,23 +14103,5 @@
                             "pseudo_subject": 7,
                             "relative_to_pre_ce": -9.057677046878686e-06,
                             "seed": 0,
-                            "snapshot": 32
-                          },
-                          {
-                            "accuracy_change": 0.0,
-                            "ce_improvement": 2.0272610345983821e-07,
-                            "pseudo_subject": 7,
-                            "relative_to_pre_ce": 2.924467536912821e-07,
-                            "seed": 4,
-                            "snapshot": 8
-                          },
-                          {
-                            "accuracy_change": 0.0013157894736842146,
-                            "ce_improvement": 6.014508179053024e-06,
-                            "pseudo_subject": 7,
-                            "relative_to_pre_ce": 8.677218687190855e-06,
-                            "seed": 4,
-                            "snapshot": 32
-                          }
-                
+                            "snapshot":
 ```

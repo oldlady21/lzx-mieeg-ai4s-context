@@ -2,12 +2,30 @@
 
 完整脱敏文件：`ai4s/programs/mvcnet/research/STATE.yaml`（[原文件](../STATE.yaml)）。
 
-完整公开文件 SHA-256：`41dbff66331b14f8e7d321b150b59c9b546157f43ca552e54956428d46fdc2fc`。UTF-8 字节范围：[500000, 1000000) / 2187821。
+完整公开文件 SHA-256：`567315c34b6fe93c3b4be77c5627cef70c8e55b4c20b23121d492968cf469f9e`。UTF-8 字节范围：[500000, 1000000) / 6076341。
 
 这是连续文本片段，可能从 JSON 字段中间开始；按分段顺序拼接代码块可恢复完整脱敏正文。不是单独有效的 State，也不授予执行权限。
 
 ```yaml
-        ]
+ 32
+                          },
+                          {
+                            "accuracy_change": 0.0,
+                            "ce_improvement": 2.0272610345983821e-07,
+                            "pseudo_subject": 7,
+                            "relative_to_pre_ce": 2.924467536912821e-07,
+                            "seed": 4,
+                            "snapshot": 8
+                          },
+                          {
+                            "accuracy_change": 0.0013157894736842146,
+                            "ce_improvement": 6.014508179053024e-06,
+                            "pseudo_subject": 7,
+                            "relative_to_pre_ce": 8.677218687190855e-06,
+                            "seed": 4,
+                            "snapshot": 32
+                          }
+                        ]
                       },
                       "8": {
                         "all_four_ce_directions_negative": false,
@@ -11044,2776 +11062,2712 @@
       },
       "closing_status": "COMPLETE_MAX_ROUNDS",
       "closure_reason": "Old radial P stopped. Test trialwise versus matched uniform raw backward allocation once under v4.7 on 002, starting with source qualification."
-    }
-  ],
-  "campaign": {
-    "allowed_transitions": [
-      "SCREEN_NEW"
-    ],
-    "authorization_reason": "Old radial P stopped. Test trialwise versus matched uniform raw backward allocation once under v4.7 on 002, starting with source qualification.",
-    "campaign_id": "mvcnet-raw-gradient-allocation-20261215",
-    "continuation_policy_version": "evidence_to_design_v1",
-    "decision_policy": "stop_at_positive",
-    "execution_authorization": {
-      "allowed_operations": [
-        "upload",
-        "launch",
-        "probe",
-        "fetch",
-        "intake"
-      ],
-      "allowed_transitions": [
-        "SCREEN_NEW"
-      ],
-      "authorization_ref": "ai4s/programs/mvcnet/research/stopnorm_transfer_20261215/AUTHORITY.md",
+    },
+    {
       "campaign_id": "mvcnet-raw-gradient-allocation-20261215",
-      "executor_id": "lab10",
-      "recorded_at": "2026-12-14T18:31:53.632733+00:00",
-      "research_scope": {
-        "allow_new_module": true,
-        "allowed_module_ids": [
-          "src.models.ai4s.mvcnet.raw_gradient_allocation"
-        ],
-        "allowed_stages": [
-          "full"
-        ],
-        "data_scope_id": "bnci2014002_loso_clean_raw_development",
-        "question_id": "mvcnet-raw-gradient-allocation-002"
+      "closed_at": "2026-12-16T08:45:14.392254+00:00",
+      "closing_decision": {
+        "claim_status": "no_paper_claim",
+        "decision": "NO_SIGNAL",
+        "mvcnet_002_development_analysis": {
+          "arm_accuracy_pct": {
+            "C": 69.44196428571429,
+            "P": 70.24553571428571,
+            "S0": 69.48660714285714
+          },
+          "check_count": 84,
+          "contract_sha256": "7b5985f774e1ae5d03583827ff5b65b8e84f476d52b6aef7531e195333ec52a7",
+          "contrasts_pp": {
+            "C-S0": {
+              "by_person": {
+                "0": 1.25,
+                "1": 0.3125,
+                "10": 2.1875,
+                "11": -3.75,
+                "12": -2.8125,
+                "13": 2.1875,
+                "2": -6.875,
+                "3": -2.5,
+                "4": 0.9375,
+                "5": -3.75,
+                "6": -2.1875,
+                "7": 2.8125,
+                "8": 8.4375,
+                "9": 3.125
+              },
+              "by_seed": {
+                "0": -1.4285714285714286,
+                "4": 1.3392857142857142
+              },
+              "largest_gain_person": 8,
+              "mean": -0.044642857142857144,
+              "mean_excluding_largest_gain_person": -0.6971153846153846,
+              "new_correct": 230,
+              "new_wrong": 232
+            },
+            "P-C": {
+              "by_person": {
+                "0": 1.875,
+                "1": -2.1875,
+                "10": 2.8125,
+                "11": 6.875,
+                "12": 1.875,
+                "13": -0.625,
+                "2": 5.3125,
+                "3": 3.125,
+                "4": -2.1875,
+                "5": 0.0,
+                "6": -0.625,
+                "7": -0.9375,
+                "8": -5.0,
+                "9": 0.9375
+              },
+              "by_seed": {
+                "0": 1.875,
+                "4": -0.26785714285714285
+              },
+              "largest_gain_person": 11,
+              "mean": 0.8035714285714286,
+              "mean_excluding_largest_gain_person": 0.33653846153846156,
+              "new_correct": 257,
+              "new_wrong": 221
+            },
+            "P-S0": {
+              "by_person": {
+                "0": 3.125,
+                "1": -1.875,
+                "10": 5.0,
+                "11": 3.125,
+                "12": -0.9375,
+                "13": 1.5625,
+                "2": -1.5625,
+                "3": 0.625,
+                "4": -1.25,
+                "5": -3.75,
+                "6": -2.8125,
+                "7": 1.875,
+                "8": 3.4375,
+                "9": 4.0625
+              },
+              "by_seed": {
+                "0": 0.44642857142857145,
+                "4": 1.0714285714285714
+              },
+              "largest_gain_person": 10,
+              "mean": 0.7589285714285714,
+              "mean_excluding_largest_gain_person": 0.4326923076923077,
+              "new_correct": 242,
+              "new_wrong": 208
+            }
+          },
+          "fit_count": 84,
+          "fit_seal_sha256": "92b434dc3b73f05b0fb06c6473835860ba3eb4004ae011a1ba5a50c55173dd50",
+          "fold_metrics": {
+            "seed0-outer0": {
+              "C": {
+                "correct": 79,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 96.66666666666667,
+                  "E_1": 0.0,
+                  "T_0": 100.0,
+                  "T_1": 0.0
+                }
+              },
+              "P": {
+                "correct": 85,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 96.66666666666667,
+                  "E_1": 10.0,
+                  "T_0": 96.0,
+                  "T_1": 10.0
+                }
+              },
+              "S0": {
+                "correct": 78,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 96.66666666666667,
+                  "E_1": 0.0,
+                  "T_0": 98.0,
+                  "T_1": 0.0
+                }
+              }
+            },
+            "seed0-outer1": {
+              "C": {
+                "correct": 130,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 100.0,
+                  "E_1": 70.0,
+                  "T_0": 90.0,
+                  "T_1": 68.0
+                }
+              },
+              "P": {
+                "correct": 131,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 100.0,
+                  "E_1": 70.0,
+                  "T_0": 88.0,
+                  "T_1": 72.0
+                }
+              },
+              "S0": {
+                "correct": 131,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 100.0,
+                  "E_1": 63.333333333333336,
+                  "T_0": 96.0,
+                  "T_1": 68.0
+                }
+              }
+            },
+            "seed0-outer10": {
+              "C": {
+                "correct": 118,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 100.0,
+                  "E_1": 23.333333333333332,
+                  "T_0": 92.0,
+                  "T_1": 70.0
+                }
+              },
+              "P": {
+                "correct": 116,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 100.0,
+                  "E_1": 20.0,
+                  "T_0": 90.0,
+                  "T_1": 70.0
+                }
+              },
+              "S0": {
+                "correct": 119,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 100.0,
+                  "E_1": 23.333333333333332,
+                  "T_0": 92.0,
+                  "T_1": 72.0
+                }
+              }
+            },
+            "seed0-outer11": {
+              "C": {
+                "correct": 94,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 33.333333333333336,
+                  "E_1": 73.33333333333333,
+                  "T_0": 34.0,
+                  "T_1": 90.0
+                }
+              },
+              "P": {
+                "correct": 110,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 76.66666666666667,
+                  "E_1": 63.333333333333336,
+                  "T_0": 76.0,
+                  "T_1": 60.0
+                }
+              },
+              "S0": {
+                "correct": 104,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 66.66666666666667,
+                  "E_1": 66.66666666666667,
+                  "T_0": 46.0,
+                  "T_1": 82.0
+                }
+              }
+            },
+            "seed0-outer12": {
+              "C": {
+                "correct": 88,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 36.666666666666664,
+                  "E_1": 83.33333333333333,
+                  "T_0": 42.0,
+                  "T_1": 62.0
+                }
+              },
+              "P": {
+                "correct": 89,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 50.0,
+                  "E_1": 60.0,
+                  "T_0": 58.0,
+                  "T_1": 54.0
+                }
+              },
+              "S0": {
+                "correct": 91,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 33.333333333333336,
+                  "E_1": 83.33333333333333,
+                  "T_0": 50.0,
+                  "T_1": 62.0
+                }
+              }
+            },
+            "seed0-outer13": {
+              "C": {
+                "correct": 77,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 86.66666666666667,
+                  "E_1": 16.666666666666668,
+                  "T_0": 68.0,
+                  "T_1": 24.0
+                }
+              },
+              "P": {
+                "correct": 78,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 93.33333333333333,
+                  "E_1": 13.333333333333334,
+                  "T_0": 76.0,
+                  "T_1": 16.0
+                }
+              },
+              "S0": {
+                "correct": 72,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 90.0,
+                  "E_1": 6.666666666666667,
+                  "T_0": 70.0,
+                  "T_1": 16.0
+                }
+              }
+            },
+            "seed0-outer2": {
+              "C": {
+                "correct": 113,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 33.333333333333336,
+                  "E_1": 100.0,
+                  "T_0": 48.0,
+                  "T_1": 98.0
+                }
+              },
+              "P": {
+                "correct": 138,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 66.66666666666667,
+                  "E_1": 96.66666666666667,
+                  "T_0": 84.0,
+                  "T_1": 94.0
+                }
+              },
+              "S0": {
+                "correct": 142,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 83.33333333333333,
+                  "E_1": 100.0,
+                  "T_0": 88.0,
+                  "T_1": 86.0
+                }
+              }
+            },
+            "seed0-outer3": {
+              "C": {
+                "correct": 140,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 93.33333333333333,
+                  "E_1": 83.33333333333333,
+                  "T_0": 82.0,
+                  "T_1": 92.0
+                }
+              },
+              "P": {
+                "correct": 138,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 96.66666666666667,
+                  "E_1": 76.66666666666667,
+                  "T_0": 80.0,
+                  "T_1": 92.0
+                }
+              },
+              "S0": {
+                "correct": 138,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 96.66666666666667,
+                  "E_1": 80.0,
+                  "T_0": 88.0,
+                  "T_1": 82.0
+                }
+              }
+            },
+            "seed0-outer4": {
+              "C": {
+                "correct": 102,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 53.333333333333336,
+                  "E_1": 93.33333333333333,
+                  "T_0": 20.0,
+                  "T_1": 96.0
+                }
+              },
+              "P": {
+                "correct": 100,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 53.333333333333336,
+                  "E_1": 86.66666666666667,
+                  "T_0": 20.0,
+                  "T_1": 96.0
+                }
+              },
+              "S0": {
+                "correct": 102,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 53.333333333333336,
+                  "E_1": 90.0,
+                  "T_0": 22.0,
+                  "T_1": 96.0
+                }
+              }
+            },
+            "seed0-outer5": {
+              "C": {
+                "correct": 122,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 90.0,
+                  "E_1": 73.33333333333333,
+                  "T_0": 72.0,
+                  "T_1": 74.0
+                }
+              },
+              "P": {
+                "correct": 122,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 86.66666666666667,
+                  "E_1": 76.66666666666667,
+                  "T_0": 76.0,
+                  "T_1": 70.0
+                }
+              },
+              "S0": {
+                "correct": 124,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 96.66666666666667,
+                  "E_1": 70.0,
+                  "T_0": 76.0,
+                  "T_1": 72.0
+                }
+              }
+            },
+            "seed0-outer6": {
+              "C": {
+                "correct": 140,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 96.66666666666667,
+                  "E_1": 93.33333333333333,
+                  "T_0": 68.0,
+                  "T_1": 98.0
+                }
+              },
+              "P": {
+                "correct": 138,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 86.66666666666667,
+                  "E_1": 96.66666666666667,
+                  "T_0": 66.0,
+                  "T_1": 100.0
+                }
+              },
+              "S0": {
+                "correct": 147,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 96.66666666666667,
+                  "E_1": 96.66666666666667,
+                  "T_0": 78.0,
+                  "T_1": 100.0
+                }
+              }
+            },
+            "seed0-outer7": {
+              "C": {
+                "correct": 96,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 86.66666666666667,
+                  "E_1": 66.66666666666667,
+                  "T_0": 0.0,
+                  "T_1": 100.0
+                }
+              },
+              "P": {
+                "correct": 95,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 90.0,
+                  "E_1": 60.0,
+                  "T_0": 0.0,
+                  "T_1": 100.0
+                }
+              },
+              "S0": {
+                "correct": 87,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 96.66666666666667,
+                  "E_1": 26.666666666666668,
+                  "T_0": 0.0,
+                  "T_1": 100.0
+                }
+              }
+            },
+            "seed0-outer8": {
+              "C": {
+                "correct": 140,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 63.333333333333336,
+                  "E_1": 100.0,
+                  "T_0": 90.0,
+                  "T_1": 92.0
+                }
+              },
+              "P": {
+                "correct": 142,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 66.66666666666667,
+                  "E_1": 100.0,
+                  "T_0": 92.0,
+                  "T_1": 92.0
+                }
+              },
+              "S0": {
+                "correct": 139,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 53.333333333333336,
+                  "E_1": 100.0,
+                  "T_0": 92.0,
+                  "T_1": 94.0
+                }
+              }
+            },
+            "seed0-outer9": {
+              "C": {
+                "correct": 101,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 90.0,
+                  "E_1": 10.0,
+                  "T_0": 88.0,
+                  "T_1": 54.0
+                }
+              },
+              "P": {
+                "correct": 100,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 96.66666666666667,
+                  "E_1": 6.666666666666667,
+                  "T_0": 88.0,
+                  "T_1": 50.0
+                }
+              },
+              "S0": {
+                "correct": 98,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 76.66666666666667,
+                  "E_1": 23.333333333333332,
+                  "T_0": 88.0,
+                  "T_1": 48.0
+                }
+              }
+            },
+            "seed4-outer0": {
+              "C": {
+                "correct": 82,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 96.66666666666667,
+                  "E_1": 6.666666666666667,
+                  "T_0": 98.0,
+                  "T_1": 4.0
+                }
+              },
+              "P": {
+                "correct": 82,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 96.66666666666667,
+                  "E_1": 6.666666666666667,
+                  "T_0": 98.0,
+                  "T_1": 4.0
+                }
+              },
+              "S0": {
+                "correct": 79,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 96.66666666666667,
+                  "E_1": 0.0,
+                  "T_0": 100.0,
+                  "T_1": 0.0
+                }
+              }
+            },
+            "seed4-outer1": {
+              "C": {
+                "correct": 134,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 96.66666666666667,
+                  "E_1": 86.66666666666667,
+                  "T_0": 86.0,
+                  "T_1": 72.0
+                }
+              },
+              "P": {
+                "correct": 126,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 93.33333333333333,
+                  "E_1": 60.0,
+                  "T_0": 94.0,
+                  "T_1": 66.0
+                }
+              },
+              "S0": {
+                "correct": 132,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 96.66666666666667,
+                  "E_1": 70.0,
+                  "T_0": 96.0,
+                  "T_1": 68.0
+                }
+              }
+            },
+            "seed4-outer10": {
+              "C": {
+                "correct": 119,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 100.0,
+                  "E_1": 26.666666666666668,
+                  "T_0": 92.0,
+                  "T_1": 70.0
+                }
+              },
+              "P": {
+                "correct": 130,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 96.66666666666667,
+                  "E_1": 56.666666666666664,
+                  "T_0": 84.0,
+                  "T_1": 84.0
+                }
+              },
+              "S0": {
+                "correct": 111,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 100.0,
+                  "E_1": 16.666666666666668,
+                  "T_0": 92.0,
+                  "T_1": 60.0
+                }
+              }
+            },
+            "seed4-outer11": {
+              "C": {
+                "correct": 92,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 50.0,
+                  "E_1": 80.0,
+                  "T_0": 20.0,
+                  "T_1": 86.0
+                }
+              },
+              "P": {
+                "correct": 98,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 43.333333333333336,
+                  "E_1": 70.0,
+                  "T_0": 42.0,
+                  "T_1": 86.0
+                }
+              },
+              "S0": {
+                "correct": 94,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 26.666666666666668,
+                  "E_1": 86.66666666666667,
+                  "T_0": 28.0,
+                  "T_1": 92.0
+                }
+              }
+            },
+            "seed4-outer12": {
+              "C": {
+                "correct": 88,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 20.0,
+                  "E_1": 90.0,
+                  "T_0": 38.0,
+                  "T_1": 72.0
+                }
+              },
+              "P": {
+                "correct": 93,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 36.666666666666664,
+                  "E_1": 83.33333333333333,
+                  "T_0": 54.0,
+                  "T_1": 60.0
+                }
+              },
+              "S0": {
+                "correct": 94,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 33.333333333333336,
+                  "E_1": 76.66666666666667,
+                  "T_0": 56.0,
+                  "T_1": 66.0
+                }
+              }
+            },
+            "seed4-outer13": {
+              "C": {
+                "correct": 76,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 90.0,
+                  "E_1": 10.0,
+                  "T_0": 76.0,
+                  "T_1": 16.0
+                }
+              },
+              "P": {
+                "correct": 73,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 90.0,
+                  "E_1": 10.0,
+                  "T_0": 70.0,
+                  "T_1": 16.0
+                }
+              },
+              "S0": {
+                "correct": 74,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 100.0,
+                  "E_1": 3.3333333333333335,
+                  "T_0": 80.0,
+                  "T_1": 6.0
+                }
+              }
+            },
+            "seed4-outer2": {
+              "C": {
+                "correct": 140,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 80.0,
+                  "E_1": 100.0,
+                  "T_0": 84.0,
+                  "T_1": 88.0
+                }
+              },
+              "P": {
+                "correct": 132,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 70.0,
+                  "E_1": 96.66666666666667,
+                  "T_0": 74.0,
+                  "T_1": 90.0
+                }
+              },
+              "S0": {
+                "correct": 133,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 73.33333333333333,
+                  "E_1": 96.66666666666667,
+                  "T_0": 70.0,
+                  "T_1": 94.0
+                }
+              }
+            },
+            "seed4-outer3": {
+              "C": {
+                "correct": 135,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 73.33333333333333,
+                  "E_1": 93.33333333333333,
+                  "T_0": 70.0,
+                  "T_1": 100.0
+                }
+              },
+              "P": {
+                "correct": 147,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 93.33333333333333,
+                  "E_1": 96.66666666666667,
+                  "T_0": 82.0,
+                  "T_1": 98.0
+                }
+              },
+              "S0": {
+                "correct": 145,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 96.66666666666667,
+                  "E_1": 96.66666666666667,
+                  "T_0": 86.0,
+                  "T_1": 88.0
+                }
+              }
+            },
+            "seed4-outer4": {
+              "C": {
+                "correct": 107,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 66.66666666666667,
+                  "E_1": 86.66666666666667,
+                  "T_0": 26.0,
+                  "T_1": 96.0
+                }
+              },
+              "P": {
+                "correct": 102,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 63.333333333333336,
+                  "E_1": 86.66666666666667,
+                  "T_0": 20.0,
+                  "T_1": 94.0
+                }
+              },
+              "S0": {
+                "correct": 104,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 63.333333333333336,
+                  "E_1": 80.0,
+                  "T_0": 26.0,
+                  "T_1": 96.0
+                }
+              }
+            },
+            "seed4-outer5": {
+              "C": {
+                "correct": 113,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 76.66666666666667,
+                  "E_1": 86.66666666666667,
+                  "T_0": 42.0,
+                  "T_1": 86.0
+                }
+              },
+              "P": {
+                "correct": 113,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 86.66666666666667,
+                  "E_1": 76.66666666666667,
+                  "T_0": 46.0,
+                  "T_1": 82.0
+                }
+              },
+              "S0": {
+                "correct": 123,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 93.33333333333333,
+                  "E_1": 73.33333333333333,
+                  "T_0": 70.0,
+                  "T_1": 76.0
+                }
+              }
+            },
+            "seed4-outer6": {
+              "C": {
+                "correct": 143,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 96.66666666666667,
+                  "E_1": 96.66666666666667,
+                  "T_0": 72.0,
+                  "T_1": 98.0
+                }
+              },
+              "P": {
+                "correct": 143,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 93.33333333333333,
+                  "E_1": 100.0,
+                  "T_0": 70.0,
+                  "T_1": 100.0
+                }
+              },
+              "S0": {
+                "correct": 143,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 90.0,
+                  "E_1": 100.0,
+                  "T_0": 78.0,
+                  "T_1": 94.0
+                }
+              }
+            },
+            "seed4-outer7": {
+              "C": {
+                "correct": 92,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 93.33333333333333,
+                  "E_1": 43.333333333333336,
+                  "T_0": 2.0,
+                  "T_1": 100.0
+                }
+              },
+              "P": {
+                "correct": 90,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 80.0,
+                  "E_1": 50.0,
+                  "T_0": 2.0,
+                  "T_1": 100.0
+                }
+              },
+              "S0": {
+                "correct": 92,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 83.33333333333333,
+                  "E_1": 53.333333333333336,
+                  "T_0": 2.0,
+                  "T_1": 100.0
+                }
+              }
+            },
+            "seed4-outer8": {
+              "C": {
+                "correct": 145,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 76.66666666666667,
+                  "E_1": 100.0,
+                  "T_0": 94.0,
+                  "T_1": 90.0
+                }
+              },
+              "P": {
+                "correct": 127,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 33.333333333333336,
+                  "E_1": 100.0,
+                  "T_0": 80.0,
+                  "T_1": 94.0
+                }
+              },
+              "S0": {
+                "correct": 119,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 20.0,
+                  "E_1": 100.0,
+                  "T_0": 72.0,
+                  "T_1": 94.0
+                }
+              }
+            },
+            "seed4-outer9": {
+              "C": {
+                "correct": 105,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 100.0,
+                  "E_1": 3.3333333333333335,
+                  "T_0": 88.0,
+                  "T_1": 60.0
+                }
+              },
+              "P": {
+                "correct": 109,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 56.666666666666664,
+                  "E_1": 40.0,
+                  "T_0": 80.0,
+                  "T_1": 80.0
+                }
+              },
+              "S0": {
+                "correct": 98,
+                "denominator": 160,
+                "phase_class_recall_pct": {
+                  "E_0": 100.0,
+                  "E_1": 0.0,
+                  "T_0": 98.0,
+                  "T_1": 38.0
+                }
+              }
+            }
+          },
+          "gates": {
+            "P_C_accuracy": true,
+            "P_C_each_seed_positive": false,
+            "P_S0_accuracy": true,
+            "P_S0_each_seed_positive": true,
+            "P_S0_individual_harm": true
+          },
+          "intake_proof": {
+            "analysis_receipt_sha256": "007bfc44a79dddfe71e0c4dd396fc13de98f68367edb23a690a77a9a529ba11b",
+            "artifact_manifest_sha256": "96c1b25f0b030595ffb03bfa1499989e0a0ced8f10a786b1a139a7079201ba7e",
+            "contract_sha256": "7b5985f774e1ae5d03583827ff5b65b8e84f476d52b6aef7531e195333ec52a7",
+            "full_payload_local": false,
+            "intake_scope": "analysis_v1",
+            "run_id": "2026-12-15_mvcnet_raw_gradient_allocation_002_lab10-full-w1",
+            "transaction_id": "2026-12-15_mvcnet_raw_gradient_allocation_002_lab10-tx",
+            "transfer_bytes": 22266995,
+            "verified": true
+          },
+          "metadata_sha256": "85931e8cc69f2d4864372fd051c89e552dfbfe755cda69b3c7386a467b8b9d1d",
+          "outcome": "NO_SIGNAL",
+          "people_harmed_at_least_10pp": [],
+          "people_harmed_at_least_5pp": [],
+          "purpose": "mechanism",
+          "round_id": "mvcnet-002-utility-raw-gradient-allocation-v1",
+          "run_id": "2026-12-15_mvcnet_raw_gradient_allocation_002_lab10-full-w1",
+          "source_only_weighted_ce_selection_changes": [
+            {
+              "arm": "P",
+              "outer": 12,
+              "primary_acc_ties": 2,
+              "primary_ce_tiebreaks": 1,
+              "primary_epoch": 35,
+              "seed": 0,
+              "source_only_shadow_epoch": 45,
+              "task_id": "fit-P-BNCI2014002-seed0-outer12"
+            },
+            {
+              "arm": "S0",
+              "outer": 2,
+              "primary_acc_ties": 2,
+              "primary_ce_tiebreaks": 1,
+              "primary_epoch": 46,
+              "seed": 4,
+              "source_only_shadow_epoch": 56,
+              "task_id": "fit-S0-BNCI2014002-seed4-outer2"
+            }
+          ],
+          "split_indices_sha256": "f3048ebf5ab55093802acb2e007d53c13cdacfc55e1c21468460597c010a2353",
+          "transaction_id": "2026-12-15_mvcnet_raw_gradient_allocation_002_lab10-tx"
+        },
+        "next_training_authorized": false,
+        "prediction_review_status": "NO_EXACT_ALERT",
+        "reason": "FROZEN_GATES_NOT_PASSED",
+        "round_id": "mvcnet-002-utility-raw-gradient-allocation-v1",
+        "run_action": "STOP"
       },
-      "source_sha256": "9658221a4142d08e42559defbba6627ed7daa8208a052adaa854927132a2d8b4"
-    },
-    "governance_chain_id": "mvcnet-transaction-v4.7",
-    "invalid_behavior": "fail_closed_without_advancing",
-    "positive_signal_behavior": "pause_for_human_review",
-    "purpose": "user-authorized bounded AI4S campaign",
-    "queue_accounting": {
-      "2026-12-15_mvcnet_raw_gradient_allocation_002_lab10-full-w1": {
+      "closing_round": "mvcnet-002-utility-raw-gradient-allocation-v1",
+      "closing_run": {
+        "analysis_receipt_sha256": "007bfc44a79dddfe71e0c4dd396fc13de98f68367edb23a690a77a9a529ba11b",
+        "artifact_manifest_sha256": "96c1b25f0b030595ffb03bfa1499989e0a0ced8f10a786b1a139a7079201ba7e",
         "contract_sha256": "7b5985f774e1ae5d03583827ff5b65b8e84f476d52b6aef7531e195333ec52a7",
-        "queue_seconds": 28.12347173690796,
+        "full_payload_local": false,
+        "intake_path": "results/logs/remote/2026-12-15_mvcnet_raw_gradient_allocation_002_lab10-full-w1",
+        "intake_scope": "analysis_v1",
         "run_id": "2026-12-15_mvcnet_raw_gradient_allocation_002_lab10-full-w1",
-        "transaction_id": "2026-12-15_mvcnet_raw_gradient_allocation_002_lab10-tx"
-      }
-    },
-    "round_decisions": [],
-    "started_at": "2026-12-14T18:31:42.494768+00:00"
-  },
-  "capacity_rollover_history": [
-    {
-      "budget_settlement_sha256": "37e031bed599a289971c210a481e1df6cbe70fdcf31d4df91619b3f61c218a73",
-      "check_dispatch_count": 270,
-      "kind": "verified_gpu10_operational_rollover",
-      "parent_proof_path": "_work\\s8_loso_extension_20261118\\gpu10\\parent_drain.json",
-      "parent_proof_sha256": "d17ed03163af590acfba53d81042b8078ec6c291ac9ed86ce754ea4875e4475a",
-      "parent_round_id": "mvcnet-acm-s8-loso-extension",
-      "parent_run": {
-        "bundle_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-bundle",
-        "dispatch_status": "PENDING_UPLOAD",
-        "estimated_training_hours": 38.0,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 540,
-        "recorded_at": "2026-11-18T01:40:06.100887+00:00",
-        "round_id": "mvcnet-acm-s8-loso-extension",
-        "run_prefix": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10",
-        "transaction_operations": [
-          {
-            "operation": "upload",
-            "recorded_at": "2026-11-18T01:40:22.754995+00:00",
-            "result": {
-              "action": "UPLOADED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-full-w1"
-            }
-          },
-          {
-            "operation": "launch",
-            "recorded_at": "2026-11-18T01:40:25.399837+00:00",
-            "result": {
-              "action": "SUBMISSION_SENT_NOT_VERIFIED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-full-w1"
-            }
-          }
-        ]
+        "run_status": "complete",
+        "transaction_id": "2026-12-15_mvcnet_raw_gradient_allocation_002_lab10-tx",
+        "transfer_bytes": 22266995,
+        "verified": true,
+        "verified_at": null
       },
-      "parent_run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-full-w1",
-      "recorded_at": "2026-11-18T02:34:31.123085+00:00",
-      "reused_fit_count": 22,
-      "terminal_ledger_sha256": "a6eec4b365437c7364e1382d67c551379c722368b40e2a8e757eddc91a83e1ec",
-      "unstarted_fit_count": 248
+      "closing_status": "COMPLETE_MAX_ROUNDS",
+      "closure_reason": "User requested fixed candidate on 001 plus Zhou2016 only. Defer 004. One VCN-P1 matched controlled development screen, no reinterpretation of 002. See allocation_transfer_20261216/AUTHORITY.md."
     },
     {
-      "budget_settlement_sha256": "04cfa06dc08ee24d32507e85f6f2999a4be38a6932d1199c44f548d82bd1ba80",
-      "check_dispatch_count": 270,
-      "kind": "verified_gpu10_operational_rollover",
-      "parent_proof_path": "_work\\s8_loso_extension_20261118\\gpu10\\parent_drain.json",
-      "parent_proof_sha256": "d17ed03163af590acfba53d81042b8078ec6c291ac9ed86ce754ea4875e4475a",
-      "parent_round_id": "mvcnet-acm-s8-loso-extension-gpu10",
-      "parent_run": {
-        "bundle_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-bundle",
-        "capacity_rollover_of": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-full-w1",
-        "dispatch_status": "PENDING_UPLOAD",
-        "dispatch_units": 518,
-        "estimated_training_hours": 37.582,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 540,
-        "recorded_at": "2026-11-18T02:34:31.123085+00:00",
-        "round_id": "mvcnet-acm-s8-loso-extension-gpu10",
-        "run_prefix": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10",
-        "transaction_operations": [
-          {
-            "operation": "upload",
-            "recorded_at": "2026-11-18T02:34:41.114743+00:00",
-            "result": {
-              "action": "UPLOADED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-full-w1"
-            }
-          },
-          {
-            "operation": "launch",
-            "recorded_at": "2026-11-18T02:34:44.473669+00:00",
-            "result": {
-              "action": "SUBMISSION_SENT_NOT_VERIFIED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-full-w1"
-            }
-          }
-        ]
-      },
-      "parent_run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-full-w1",
-      "recorded_at": "2026-11-18T02:40:48.348463+00:00",
-      "reused_fit_count": 22,
-      "terminal_ledger_sha256": "a6eec4b365437c7364e1382d67c551379c722368b40e2a8e757eddc91a83e1ec",
-      "unstarted_fit_count": 248
-    },
-    {
-      "check_dispatch_count": 270,
-      "kind": "verified_s8_gpu10_pack_rollover",
-      "max_active_tasks": 10,
-      "parent_run": {
-        "bundle_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-importfix1-bundle",
-        "capacity_rollover_of": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-full-w1",
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "dispatch_units": 518,
-        "estimated_training_hours": 37.582,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 540,
-        "recorded_at": "2026-11-18T02:40:48.348463+00:00",
-        "round_id": "mvcnet-acm-s8-loso-extension-gpu10-importfix1",
-        "run_prefix": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-importfix1",
-        "transaction_operations": [
-          {
-            "operation": "upload",
-            "recorded_at": "2026-11-18T02:40:53.174657+00:00",
-            "result": {
-              "action": "UPLOADED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-importfix1-full-w1"
-            }
-          },
-          {
-            "operation": "launch",
-            "recorded_at": "2026-11-18T02:40:55.871849+00:00",
-            "result": {
-              "action": "SUBMISSION_SENT_NOT_VERIFIED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-importfix1-full-w1"
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-11-18T02:42:03.293670+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "science",
-              "run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-importfix1-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "95c0195f1c6acf7ff000e9ca5384ea610b9ad5931a6e5da3a7733655b935f424",
-                "execution_seconds": 64.52348971366882,
-                "queue_seconds": 1.4207758903503418,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-importfix1-full-w1",
-                "transaction_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-importfix1-tx",
-                "waiting_for_resources": false,
-                "wall_seconds": 65.94426560401917
-              }
-            }
-          }
-        ]
-      },
-      "parent_run_ids": [
-        "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-full-w1",
-        "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-importfix1-full-w1"
-      ],
-      "recorded_at": "2026-11-18T05:08:39.702448+00:00",
-      "reused_fit_count": 89,
-      "settlement_path": "ai4s/_work/s8_loso_extension_20261118/gpu10/pack1/budget_settlement.json",
-      "settlement_sha256": "d82bcd707f2e8d0d2f7dfc337114338f63402b881f6eb32ddd922eff15cda84b",
-      "sources": [
-        {
-          "contract_path": "ai4s/programs/mvcnet/research/mvcnet-acm-s8-loso-extension.yaml",
-          "ledger_path": "ai4s/_work/s8_loso_extension_20261118/gpu10/transaction_status.json",
-          "ledger_sha256": "a6eec4b365437c7364e1382d67c551379c722368b40e2a8e757eddc91a83e1ec",
-          "proof_path": "ai4s/_work/s8_loso_extension_20261118/gpu10/parent_drain.json",
-          "proof_sha256": "d17ed03163af590acfba53d81042b8078ec6c291ac9ed86ce754ea4875e4475a",
-          "queue_clock_path": "ai4s/_work/s8_loso_extension_20261118/gpu10/science.queue_clock.json",
-          "queue_clock_sha256": "963ab9bfd7bb776ea1d7d5106490691f94afec1ea651d50f78c5e3a938039358",
-          "scheduler_path": "ai4s/_work/s8_loso_extension_20261118/gpu10/parent_drain_scheduler.json",
-          "scheduler_sha256": "50e6fec754d46cb1ccb37281cd91dfa98ca1e220609278849ed9096d24f02611"
-        },
-        {
-          "contract_path": "ai4s/programs/mvcnet/research/mvcnet-acm-s8-loso-extension-gpu10-importfix1.yaml",
-          "ledger_path": "ai4s/_work/s8_loso_extension_20261118/gpu10/pack1/transaction_status.json",
-          "ledger_sha256": "21a778e1a7a56cf7e9befd830b53775ab6361f5dc08c381f25b25cdc95af8349",
-          "proof_path": "ai4s/_work/s8_loso_extension_20261118/gpu10/pack1/parent_drain.json",
-          "proof_sha256": "1bd5df1edce2e446492493d1405b555a092c86ad453d2c7c159fda50da4b10cb",
-          "queue_clock_path": "ai4s/_work/s8_loso_extension_20261118/gpu10/pack1/science.queue_clock.json",
-          "queue_clock_sha256": "7d1dc01817313b23e75774e4bccea87c1234099247a2efea1f5dc28d3a23bb1b",
-          "scheduler_path": "ai4s/_work/s8_loso_extension_20261118/gpu10/pack1/parent_drain_scheduler.json",
-          "scheduler_sha256": "e931d842f8124561559606a73096f5607ee1bb54990905151bd1d84dc663a852"
-        }
-      ],
-      "unstarted_fit_count": 181
-    },
-    {
-      "check_dispatch_count": 270,
-      "checkfinish": {
-        "check_dispatch_count": 270,
-        "fit_dispatch_count": 0,
-        "fit_scheduler_metrics_path": "ai4s/_work/s8_loso_extension_20261118/gpu10/pack1/checkfix1/scheduler_metrics.json",
-        "fit_scheduler_metrics_sha256": "c817c4c36ae83019bf0579f31ed2b55963673a3ead89b28bea7db4d2c458eb22",
-        "fit_seal_path": "ai4s/_work/s8_loso_extension_20261118/gpu10/pack1/checkfix1/fit_seal.json",
-        "fit_seal_sha256": "0ef765a2fa3c9ee523c8dfcfe8085338f2d7a32138736152877188cee5f2b77e",
-        "parent_bundle_root": "[REDACTED_MACHINE]",
-        "parent_check_dispatch_count": 0,
-        "parent_contract_path": "ai4s/programs/mvcnet/research/mvcnet-acm-s8-loso-extension-gpu10-pack1.yaml",
-        "parent_contract_sha256": "a42a2d04baa175076ff3a36209d198136c7e1076a7b7ee0469ffb461dc249cbe",
-        "parent_failure_log_path": "ai4s/_work/s8_loso_extension_20261118/gpu10/pack1/checkfix1/science.log",
-        "parent_failure_log_sha256": "75135e2ddb36643dc4e18580c5a0169c3677b290976fe49694af94a7543d606e",
-        "parent_ledger_path": "ai4s/_work/s8_loso_extension_20261118/gpu10/pack1/checkfix1/transaction_status.json",
-        "parent_ledger_sha256": "340a6a176336e375c379ec78cfe726410acbd626c18c4b5617577f417424bd77",
-        "parent_run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-pack1-full-w1",
-        "settlement_path": "ai4s/_work/s8_loso_extension_20261118/gpu10/pack1/checkfix1/budget_settlement.json",
-        "settlement_sha256": "32d19127d61c8529c2938b3bcea876d0383091808caaa8f38edb93ccc33be392"
-      },
-      "fit_dispatch_count": 0,
-      "kind": "verified_s8_checks_only_repair",
-      "parent_run": {
-        "bundle_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-pack1-bundle",
-        "capacity_rollover_of": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-importfix1-full-w1",
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "dispatch_units": 451,
-        "estimated_training_hours": 35.178,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 540,
-        "recorded_at": "2026-11-18T05:08:39.702448+00:00",
-        "round_id": "mvcnet-acm-s8-loso-extension-gpu10-pack1",
-        "run_prefix": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-pack1",
-        "transaction_operations": [
-          {
-            "operation": "upload",
-            "recorded_at": "2026-11-18T05:08:54.246392+00:00",
-            "result": {
-              "action": "UPLOADED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-pack1-full-w1"
-            }
-          },
-          {
-            "operation": "launch",
-            "recorded_at": "2026-11-18T05:09:36.276303+00:00",
-            "result": {
-              "action": "SUBMISSION_SENT_NOT_VERIFIED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-pack1-full-w1"
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-11-18T05:11:56.146394+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "science",
-              "run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-pack1-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "a42a2d04baa175076ff3a36209d198136c7e1076a7b7ee0469ffb461dc249cbe",
-                "execution_seconds": 138.22561049461365,
-                "queue_seconds": 0.0,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-pack1-full-w1",
-                "transaction_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-pack1-tx",
-                "waiting_for_resources": false,
-                "wall_seconds": 138.22561049461365
-              }
-            }
-          }
-        ]
-      },
-      "parent_run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-pack1-full-w1",
-      "recorded_at": "2026-11-18T08:39:07.605625+00:00",
-      "reused_fit_count": 270
-    }
-  ],
-  "completed_rounds": [
-    {
-      "decision": {
+      "campaign_id": "mvcnet-allocation-transfer-20261216",
+      "closed_at": "2026-12-16T17:32:25.170513+00:00",
+      "closing_decision": {
+        "claim_status": "no_paper_claim",
         "decision": "SCREEN_POSITIVE",
-        "reason": "complete frozen screen passed all stability gates",
-        "round_id": "mvcnet-r01-vcn-p1-new-seed-stability-v0.1"
-      },
-      "decision_record": "ai4s/archive/programs/mvcnet/research/mvcnet-r01-vcn-p1-new-seed-stability-v0.1_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-r01-vcn-p1-new-seed-stability-v0.1",
-      "round_id": "mvcnet-r01-vcn-p1-new-seed-stability-v0.1",
-      "run": {
-        "bundle_id": "2026-08-30_ai4s_mvcnet_r01_seed56_b0p1_bundle_r1b",
-        "estimated_training_hours": 7.407,
-        "planned_units": 36,
-        "recorded_at": "2026-08-30T05:40:20.694905+00:00",
-        "retry_of": "2026-08-30_ai4s_mvcnet_r01_seed56_b0p1-check",
-        "round_id": "mvcnet-r01-vcn-p1-new-seed-stability-v0.1",
-        "run_prefix": "2026-08-30_ai4s_mvcnet_r01_seed56_b0p1b"
-      }
-    },
-    {
-      "decision": {
-        "decision": "SCREEN_POSITIVE",
-        "reason": "complete frozen screen passed all stability gates",
-        "round_id": "mvcnet-lab10-l1-seed78-fixed1024-v1.0"
-      },
-      "decision_record": "ai4s/archive/programs/mvcnet/research/mvcnet-lab10-l1-seed78-fixed1024-v1.0_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-lab10-l1-seed78-fixed1024-v1.0",
-      "round_id": "mvcnet-lab10-l1-seed78-fixed1024-v1.0",
-      "run": {
-        "bundle_id": "2026-08-31_ai4s_mvcnet_lab10_l1_seed78_bundle_fixed1024_r1b",
-        "estimated_training_hours": 7.407,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 36,
-        "recorded_at": "2026-08-31T17:18:35.803010+00:00",
-        "retry_of": "2026-08-31_ai4s_mvcnet_lab10_l1_seed78_fixed1024-full-w1",
-        "round_id": "mvcnet-lab10-l1-seed78-fixed1024-v1.0",
-        "run_prefix": "2026-08-31_ai4s_mvcnet_lab10_l1_seed78_fixed1024_r1b"
-      }
-    },
-    {
-      "decision": {
-        "decision": "SCREEN_POSITIVE",
-        "reason": "complete frozen screen passed all stability gates",
-        "round_id": "mvcnet-lab10-l2-seed910-fixed1024-v1.0"
-      },
-      "decision_record": "ai4s/archive/programs/mvcnet/research/mvcnet-lab10-l2-seed910-fixed1024-v1.0_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-lab10-l2-seed910-fixed1024-v1.0",
-      "round_id": "mvcnet-lab10-l2-seed910-fixed1024-v1.0",
-      "run": {
-        "bundle_id": "2026-09-01_ai4s_mvcnet_lab10_l2_seed910_bundle_fixed1024_r1",
-        "dispatch_receipt": {
-          "observed_at": "2026-09-01T04:25:58.876917+00:00",
-          "path": "ai4s/archive/programs/mvcnet/research/dispatch_receipts/2026-09-01_ai4s_mvcnet_lab10_l2_seed910_fixed1024_r1-full-w1/run_status.json",
-          "remote_status": "running"
-        },
-        "dispatch_reconciled_at": "2026-09-01T04:17:58.835128+00:00",
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 7.407,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 36,
-        "recorded_at": "2026-09-01T03:28:33.011537+00:00",
-        "round_id": "mvcnet-lab10-l2-seed910-fixed1024-v1.0",
-        "run_prefix": "2026-09-01_ai4s_mvcnet_lab10_l2_seed910_fixed1024_r1"
-      }
-    },
-    {
-      "decision": {
-        "decision": "SCREEN_POSITIVE",
-        "reason": "complete frozen screen passed all stability gates",
-        "round_id": "mvcnet-lab10-l3-seed1112-fixed1024-v1.0"
-      },
-      "decision_record": "ai4s/archive/programs/mvcnet/research/mvcnet-lab10-l3-seed1112-fixed1024-v1.0_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-lab10-l3-seed1112-fixed1024-v1.0",
-      "round_id": "mvcnet-lab10-l3-seed1112-fixed1024-v1.0",
-      "run": {
-        "bundle_id": "2026-09-01_ai4s_mvcnet_lab10_l3_seed1112_bundle_fixed1024_r1",
-        "dispatch_receipt": {
-          "observed_at": "2026-09-01T12:14:35.300277+00:00",
-          "path": "ai4s/archive/programs/mvcnet/research/dispatch_receipts/2026-09-01_ai4s_mvcnet_lab10_l3_seed1112_fixed1024_r1-full-w1/run_status.json",
-          "remote_status": "running"
-        },
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 7.407,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 36,
-        "recorded_at": "2026-09-01T12:13:26.525251+00:00",
-        "round_id": "mvcnet-lab10-l3-seed1112-fixed1024-v1.0",
-        "run_prefix": "2026-09-01_ai4s_mvcnet_lab10_l3_seed1112_fixed1024_r1"
-      }
-    },
-    {
-      "decision": {
-        "decision": "SCREEN_POSITIVE",
-        "reason": "complete frozen screen passed all stability gates",
-        "round_id": "mvcnet-lab10-l4-seed1314-fixed1024-v1.0"
-      },
-      "decision_record": "ai4s/archive/programs/mvcnet/research/mvcnet-lab10-l4-seed1314-fixed1024-v1.0_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-lab10-l4-seed1314-fixed1024-v1.0",
-      "round_id": "mvcnet-lab10-l4-seed1314-fixed1024-v1.0",
-      "run": {
-        "bundle_id": "2026-09-01_ai4s_mvcnet_lab10_l4_seed1314_bundle_fixed1024_r1",
-        "dispatch_receipt": {
-          "observed_at": "2026-09-01T16:10:06.848920+00:00",
-          "path": "ai4s/archive/programs/mvcnet/research/dispatch_receipts/2026-09-01_ai4s_mvcnet_lab10_l4_seed1314_fixed1024_r1-full-w1/run_status.json",
-          "remote_status": "running"
-        },
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 7.407,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 36,
-        "recorded_at": "2026-09-01T16:09:04.732950+00:00",
-        "round_id": "mvcnet-lab10-l4-seed1314-fixed1024-v1.0",
-        "run_prefix": "2026-09-01_ai4s_mvcnet_lab10_l4_seed1314_fixed1024_r1"
-      }
-    },
-    {
-      "decision": {
-        "decision": "SCREEN_POSITIVE",
-        "reason": "complete frozen screen passed all stability gates",
-        "round_id": "mvcnet-lab10-l5-seed1516-fixed1024-v1.0"
-      },
-      "decision_record": "ai4s/archive/programs/mvcnet/research/mvcnet-lab10-l5-seed1516-fixed1024-v1.0_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-lab10-l5-seed1516-fixed1024-v1.0",
-      "round_id": "mvcnet-lab10-l5-seed1516-fixed1024-v1.0",
-      "run": {
-        "bundle_id": "2026-09-01_ai4s_mvcnet_lab10_l5_seed1516_bundle_fixed1024_r1",
-        "dispatch_receipt": {
-          "observed_at": "2026-09-02T00:14:07.139536+00:00",
-          "path": "ai4s/archive/programs/mvcnet/research/dispatch_receipts/2026-09-01_ai4s_mvcnet_lab10_l5_seed1516_fixed1024_r1-full-w1/run_status.json",
-          "remote_status": "running"
-        },
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 7.407,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 36,
-        "recorded_at": "2026-09-01T22:11:00.611170+00:00",
-        "round_id": "mvcnet-lab10-l5-seed1516-fixed1024-v1.0",
-        "run_prefix": "2026-09-01_ai4s_mvcnet_lab10_l5_seed1516_fixed1024_r1"
-      }
-    },
-    {
-      "decision": {
-        "decision": "SCREEN_POSITIVE",
-        "reason": "complete frozen screen passed all stability gates",
-        "round_id": "mvcnet-lab10-l6-seed1718-fixed1024-v1.0"
-      },
-      "decision_record": "ai4s/archive/programs/mvcnet/research/mvcnet-lab10-l6-seed1718-fixed1024-v1.0_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-lab10-l6-seed1718-fixed1024-v1.0",
-      "round_id": "mvcnet-lab10-l6-seed1718-fixed1024-v1.0",
-      "run": {
-        "bundle_id": "2026-09-02_ai4s_mvcnet_lab10_l6_seed1718_bundle_fixed1024_r1",
-        "dispatch_receipt": {
-          "observed_at": "2026-09-02T04:17:09.881936+00:00",
-          "path": "ai4s/archive/programs/mvcnet/research/dispatch_receipts/2026-09-02_ai4s_mvcnet_lab10_l6_seed1718_fixed1024_r1-full-w1/run_status.json",
-          "remote_status": "running"
-        },
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 7.407,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 36,
-        "recorded_at": "2026-09-02T04:16:01.581269+00:00",
-        "round_id": "mvcnet-lab10-l6-seed1718-fixed1024-v1.0",
-        "run_prefix": "2026-09-02_ai4s_mvcnet_lab10_l6_seed1718_fixed1024_r1"
-      }
-    },
-    {
-      "decision": {
-        "decision": "SCREEN_POSITIVE",
-        "reason": "complete frozen screen passed all stability gates",
-        "round_id": "mvcnet-lab10-l7-seed1920-fixed1024-v1.0"
-      },
-      "decision_record": "ai4s/archive/programs/mvcnet/research/mvcnet-lab10-l7-seed1920-fixed1024-v1.0_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-lab10-l7-seed1920-fixed1024-v1.0",
-      "round_id": "mvcnet-lab10-l7-seed1920-fixed1024-v1.0",
-      "run": {
-        "bundle_id": "2026-09-02_ai4s_mvcnet_lab10_l7_seed1920_bundle_fixed1024_r1",
-        "dispatch_receipt": {
-          "observed_at": "2026-09-02T08:16:55.428470+00:00",
-          "path": "ai4s/archive/programs/mvcnet/research/dispatch_receipts/2026-09-02_ai4s_mvcnet_lab10_l7_seed1920_fixed1024_r1-full-w1/run_status.json",
-          "remote_status": "running"
-        },
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 7.407,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 36,
-        "recorded_at": "2026-09-02T08:15:38.984875+00:00",
-        "round_id": "mvcnet-lab10-l7-seed1920-fixed1024-v1.0",
-        "run_prefix": "2026-09-02_ai4s_mvcnet_lab10_l7_seed1920_fixed1024_r1"
-      }
-    },
-    {
-      "decision": {
-        "decision": "INVALID",
-        "reason": "matrix is incomplete",
-        "round_id": "mvcnet-scva-cvc-s0p0-screen-lab10-v0.1"
-      },
-      "decision_record": "ai4s/archive/programs/mvcnet/research/mvcnet-scva-cvc-s0p0-screen-lab10-v0.1_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-scva-cvc-s0p0-screen-lab10-v0.1",
-      "round_id": "mvcnet-scva-cvc-s0p0-screen-lab10-v0.1",
-      "run": {
-        "bundle_id": "2026-09-03_ai4s_mvcnet_scva_s0p0_bundle_lab10_r1",
-        "dispatch_receipt": {
-          "observed_at": "2026-09-02T20:16:38.898524+00:00",
-          "path": "ai4s/archive/programs/mvcnet/research/dispatch_receipts/2026-09-03_ai4s_mvcnet_scva_s0p0_lab10_r1-full-w1/run_status.json",
-          "remote_status": "running"
-        },
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 7.407,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 36,
-        "recorded_at": "2026-09-02T20:10:46.694057+00:00",
-        "round_id": "mvcnet-scva-cvc-s0p0-screen-lab10-v0.1",
-        "run_prefix": "2026-09-03_ai4s_mvcnet_scva_s0p0_lab10_r1"
-      }
-    },
-    {
-      "decision": {
-        "decision": "NO_SIGNAL",
-        "reason": "overall paired delta is below the frozen minimum meaningful effect",
-        "round_id": "mvcnet-scva-cvc-s0p0-screen-lab10-v0.2"
-      },
-      "decision_record": "ai4s/archive/programs/mvcnet/research/mvcnet-scva-cvc-s0p0-screen-lab10-v0.2_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-scva-cvc-s0p0-screen-lab10-v0.2",
-      "round_id": "mvcnet-scva-cvc-s0p0-screen-lab10-v0.2",
-      "run": {
-        "bundle_id": "2026-09-03_ai4s_mvcnet_scva_s0p0_bundle_lab10_r2",
-        "dispatch_receipt": {
-          "observed_at": "2026-09-03T01:13:15.239712+00:00",
-          "path": "ai4s/archive/programs/mvcnet/research/dispatch_receipts/2026-09-03_ai4s_mvcnet_scva_s0p0_lab10_r2-full-w1/run_status.json",
-          "remote_status": "running"
-        },
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 7.407,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 36,
-        "recorded_at": "2026-09-03T01:08:21.537253+00:00",
-        "round_id": "mvcnet-scva-cvc-s0p0-screen-lab10-v0.2",
-        "run_prefix": "2026-09-03_ai4s_mvcnet_scva_s0p0_lab10_r2"
-      }
-    },
-    {
-      "decision": {
-        "decision": "PROMISING_INCOMPLETE",
-        "reason": "positive average exists but complete formal stability/control gates do not all pass",
-        "round_id": "mvcnet-tapr-v0.1-screen-lab10-r1"
-      },
-      "decision_record": "ai4s/programs/mvcnet/research/mvcnet-tapr-v0.1-screen-lab10-r1_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-tapr-v0.1-screen-lab10-r1",
-      "round_id": "mvcnet-tapr-v0.1-screen-lab10-r1",
-      "run": {
-        "bundle_id": "2026-09-07_mvcnet_tapr_lab10_bundle_r5",
-        "dispatch_receipt": {
-          "observed_at": "2026-09-07T03:04:07.182786+00:00",
-          "path": "ai4s\\_work\\tapr_20260906\\remote_r5_launch\\transaction_status.json",
-          "sha256": "77fe797e8493d9d1940b2899860e1b7fb2138e082993b4b573b692171f61444e",
-          "type": "transaction_ledger"
-        },
-        "dispatch_status": "REMOTE_COMPLETE_FETCHED_VERIFIED",
-        "estimated_training_hours": 4.0,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 9,
-        "queue_time_policy": "exclude_resource_wait",
-        "recorded_at": "2026-09-06T10:27:20.342317+00:00",
-        "recovery_analysis": {
-          "analysis_sha256": "ffd39280c1487f61cfa33a77bf352045039abc7dc9e2a33817ede1885a6c11ee",
-          "device_association_review": "UNRESOLVED",
-          "formal_decision_registered": false,
-          "frozen_rule_result": "NO_SIGNAL",
-          "independent_review": "BACKEND_UNAVAILABLE",
-          "path": "ai4s/programs/mvcnet/research/tapr_r4_r5_analysis/REPORT.md",
-          "r5_manifest_verified": true,
-          "retained_r4_task_hashes_verified": true,
-          "task_count": 45
-        },
-        "repair_record": "ai4s/programs/mvcnet/research/TAPR_COMPAT_REPAIR_20260906.md",
-        "retained_task_units": 37,
-        "retry_of": "2026-09-07_mvcnet_tapr_lab10_r4-full-w1",
-        "round_id": "mvcnet-tapr-v0.1-screen-lab10-r1",
-        "run_prefix": "2026-09-07_mvcnet_tapr_lab10_r5",
-        "ssh_alias": "[REDACTED_MACHINE]",
-        "transaction_timeout_seconds": 14400,
-        "transport_authorization": "用户：直接从本机通过新增的ssh [REDACTED_MACHINE]-via-ccmu链路推送实验"
-      }
-    },
-    {
-      "decision": {
-        "decision": "NO_SIGNAL",
-        "reason": "overall paired delta is below the frozen minimum meaningful effect",
-        "round_id": "mvcnet-tcrd-v0.1-screen-lab10-r1"
-      },
-      "decision_record": "ai4s/programs/mvcnet/research/mvcnet-tcrd-v0.1-screen-lab10-r1_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-tcrd-v0.1-screen-lab10-r1",
-      "round_id": "mvcnet-tcrd-v0.1-screen-lab10-r1",
-      "run": {
-        "bundle_id": "2026-09-07_mvcnet_tcrd_lab10_bundle_r1",
-        "dispatch_receipt": {
-          "observed_at": "2026-09-07T06:12:49.975982+00:00",
-          "path": "ai4s/_work/tcrd_20260907/remote_launch/transaction_status.json",
-          "sha256": "f5c9b4d9ad3f275cfef5cd975cf89fc6b4a0d415744db05b8c2a4ad75a120ec2",
-          "type": "transaction_ledger"
-        },
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 9.877,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 48,
-        "recorded_at": "2026-09-07T06:10:55.172653+00:00",
-        "round_id": "mvcnet-tcrd-v0.1-screen-lab10-r1",
-        "run_prefix": "2026-09-07_mvcnet_tcrd_lab10_r1",
-        "ssh_alias": "[REDACTED_MACHINE]"
-      }
-    },
-    {
-      "decision": {
-        "decision": "INSUFFICIENT_DIAGNOSTIC_SUPPORT",
-        "reason": "source-only diagnostic observation; no performance screen or paper claim",
-        "round_id": "mvcnet-vogr-d0-diagnostic-lab10-r1"
-      },
-      "decision_record": "ai4s/programs/mvcnet/research/mvcnet-vogr-d0-diagnostic-lab10-r1_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-vogr-d0-diagnostic-lab10-r1",
-      "round_id": "mvcnet-vogr-d0-diagnostic-lab10-r1",
-      "run": {
-        "bundle_id": "2026-09-07_mvcnet_vogr_lab10_bundle_r3",
-        "dispatch_receipt": {
-          "observed_at": "2026-09-07T14:00:29.987326+00:00",
-          "path": "ai4s\\_work\\vogr_20260907\\remote_r3_launch\\transaction_status.json",
-          "sha256": "e86120d72e756178a16cb94ac92515895d12a405d6329ab42cae14db49d422c4",
-          "type": "transaction_ledger"
-        },
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 4.0,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 8,
-        "recorded_at": "2026-09-07T11:13:47.375902+00:00",
-        "retained_task_units": 11,
-        "retry_of": "2026-09-07_mvcnet_vogr_lab10_r2-full-w1",
-        "round_id": "mvcnet-vogr-d0-diagnostic-lab10-r1",
-        "run_prefix": "2026-09-07_mvcnet_vogr_lab10_r3",
-        "ssh_alias": "[REDACTED_MACHINE]",
-        "transaction_timeout_seconds": 14400,
-        "transport_authorization": "VOGR_AUTHORIZATION.md: user confirmed one-stage 10h GPU0-9 execution"
-      }
-    },
-    {
-      "decision": {
-        "decision": "NO_SIGNAL",
-        "reason": "overall paired delta is below the frozen minimum meaningful effect",
-        "round_id": "mvcnet-ocst-v0.1-screen-lab10-r1-repair2"
-      },
-      "decision_record": "ai4s/programs/mvcnet/research/mvcnet-ocst-v0.1-screen-lab10-r1-repair2_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-ocst-v0.1-screen-lab10-r1-repair2",
-      "round_id": "mvcnet-ocst-v0.1-screen-lab10-r1-repair2",
-      "run": {
-        "bundle_id": "2026-09-08_mvcnet_ocst_lab10_bundle_r3",
-        "dispatch_receipt": {
-          "observed_at": "2026-09-08T04:50:22.231840+00:00",
-          "path": "ai4s/_work/ocst_20260908/r3_launch/transaction_status.json",
-          "sha256": "2f137b78b8310f2e45fd3b3807170f468dc4cf959eeb9321b8e2ac18b6168872"
-        },
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 12.5,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "new_fit_units": 61,
-        "planned_units": 95,
-        "recorded_at": "2026-09-08T04:46:53.855070+00:00",
-        "retry_of": "2026-09-08_mvcnet_ocst_lab10_r2-full-w1",
-        "reused_scientific_units": 34,
-        "round_id": "mvcnet-ocst-v0.1-screen-lab10-r1-repair2",
-        "run_prefix": "2026-09-08_mvcnet_ocst_lab10_r3",
-        "ssh_alias": "[REDACTED_MACHINE]",
-        "transaction_operations": [
-          {
-            "operation": "upload",
-            "recorded_at": "2026-09-08T04:50:22.231840+00:00",
-            "result": {
-              "action": "UPLOADED_VERIFIED",
-              "receipt": "ai4s/programs/mvcnet/research/OCST_R3_UPLOAD_RECEIPT_20260908.json"
-            }
-          },
-          {
-            "operation": "launch",
-            "recorded_at": "2026-09-08T04:50:22.231840+00:00",
-            "result": {
-              "action": "REMOTE_ACCEPTED",
-              "pid": "[REDACTED_MACHINE]"
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-08T04:51:20.344270+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "screen",
-              "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "bee4cac0704cd8c4ea7bd1873f482b70b8ce32db3fa94d7750853dadb84ee342",
-                "execution_seconds": 105.12116718292236,
-                "queue_seconds": 0.0,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-                "transaction_id": "mvcnet-ocst-tx-20260908-r3",
-                "waiting_for_resources": false,
-                "wall_seconds": 105.12116718292236
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-08T13:37:16.569957+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "screen",
-              "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "bee4cac0704cd8c4ea7bd1873f482b70b8ce32db3fa94d7750853dadb84ee342",
-                "execution_seconds": 21410.546359539032,
-                "queue_seconds": 10248.405418634415,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-                "transaction_id": "mvcnet-ocst-tx-20260908-r3",
-                "waiting_for_resources": false,
-                "wall_seconds": 31658.951778173447
-              }
-            },
-            "transport_host": "[REDACTED_MACHINE]"
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-08T14:19:59.685481+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "screen",
-              "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "bee4cac0704cd8c4ea7bd1873f482b70b8ce32db3fa94d7750853dadb84ee342",
-                "execution_seconds": 23974.25834965706,
-                "queue_seconds": 10248.405418634415,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-                "transaction_id": "mvcnet-ocst-tx-20260908-r3",
-                "waiting_for_resources": false,
-                "wall_seconds": 34222.66376829147
-              }
-            },
-            "transport_host": "[REDACTED_MACHINE]"
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-08T16:02:43.425536+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "screen",
-              "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "bee4cac0704cd8c4ea7bd1873f482b70b8ce32db3fa94d7750853dadb84ee342",
-                "execution_seconds": 30138.163298606873,
-                "queue_seconds": 10248.405418634415,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-                "transaction_id": "mvcnet-ocst-tx-20260908-r3",
-                "waiting_for_resources": false,
-                "wall_seconds": 40386.56871724129
-              }
-            },
-            "transport_host": "[REDACTED_MACHINE]"
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-08T16:45:24.809343+00:00",
-            "result": {
-              "action": "WAIT_FOR_RESOURCES",
-              "node_id": "screen",
-              "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "bee4cac0704cd8c4ea7bd1873f482b70b8ce32db3fa94d7750853dadb84ee342",
-                "execution_seconds": 32586.01293683052,
-                "queue_seconds": 10361.357925653458,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-                "transaction_id": "mvcnet-ocst-tx-20260908-r3",
-                "waiting_for_resources": true,
-                "wall_seconds": 42947.37086248398
-              }
-            },
-            "transport_host": "[REDACTED_MACHINE]"
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-08T17:00:00.891825+00:00",
-            "result": {
-              "action": "WAIT_FOR_RESOURCES",
-              "node_id": "screen",
-              "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "bee4cac0704cd8c4ea7bd1873f482b70b8ce32db3fa94d7750853dadb84ee342",
-                "execution_seconds": 32586.013247966766,
-                "queue_seconds": 11238.1125934124,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-                "transaction_id": "mvcnet-ocst-tx-20260908-r3",
-                "waiting_for_resources": true,
-                "wall_seconds": 43824.125841379166
-              }
-            },
-            "transport_host": "[REDACTED_MACHINE]"
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-08T17:10:21.413919+00:00",
-            "result": {
-              "action": "WAIT_FOR_RESOURCES",
-              "node_id": "screen",
-              "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "bee4cac0704cd8c4ea7bd1873f482b70b8ce32db3fa94d7750853dadb84ee342",
-                "execution_seconds": 32586.01286959648,
-                "queue_seconds": 11858.016333341599,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-                "transaction_id": "mvcnet-ocst-tx-20260908-r3",
-                "waiting_for_resources": true,
-                "wall_seconds": 44444.02920293808
-              }
-            },
-            "transport_host": "[REDACTED_MACHINE]"
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-08T17:19:34.123862+00:00",
-            "result": {
-              "action": "WAIT_FOR_RESOURCES",
-              "node_id": "screen",
-              "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "bee4cac0704cd8c4ea7bd1873f482b70b8ce32db3fa94d7750853dadb84ee342",
-                "execution_seconds": 32586.0128633976,
-                "queue_seconds": 12410.658194303513,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-                "transaction_id": "mvcnet-ocst-tx-20260908-r3",
-                "waiting_for_resources": true,
-                "wall_seconds": 44996.67105770111
-              }
-            },
-            "transport_host": "[REDACTED_MACHINE]"
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-08T18:40:23.153590+00:00",
-            "result": {
-              "action": "WAIT_FOR_RESOURCES",
-              "node_id": "screen",
-              "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "bee4cac0704cd8c4ea7bd1873f482b70b8ce32db3fa94d7750853dadb84ee342",
-                "execution_seconds": 32595.588133573532,
-                "queue_seconds": 17250.404087543488,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-                "transaction_id": "mvcnet-ocst-tx-20260908-r3",
-                "waiting_for_resources": true,
-                "wall_seconds": 49845.99222111702
-              }
-            },
-            "transport_host": "[REDACTED_MACHINE]"
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-08T19:31:12.068529+00:00",
-            "result": {
-              "action": "WAIT_FOR_RESOURCES",
-              "node_id": "screen",
-              "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "bee4cac0704cd8c4ea7bd1873f482b70b8ce32db3fa94d7750853dadb84ee342",
-                "execution_seconds": 32597.57228255272,
-                "queue_seconds": 20297.505122184753,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-                "transaction_id": "mvcnet-ocst-tx-20260908-r3",
-                "waiting_for_resources": true,
-                "wall_seconds": 52895.07740473747
-              }
-            },
-            "transport_host": "[REDACTED_MACHINE]"
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-08T20:27:45.907260+00:00",
-            "result": {
-              "action": "WAIT_FOR_RESOURCES",
-              "node_id": "screen",
-              "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "bee4cac0704cd8c4ea7bd1873f482b70b8ce32db3fa94d7750853dadb84ee342",
-                "execution_seconds": 32795.941015958786,
-                "queue_seconds": 23493.72462296486,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-                "transaction_id": "mvcnet-ocst-tx-20260908-r3",
-                "waiting_for_resources": true,
-                "wall_seconds": 56289.665638923645
-              }
-            },
-            "transport_host": "[REDACTED_MACHINE]"
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-09T02:21:44.363570+00:00",
-            "result": {
-              "action": "FETCH_VERIFY_INTAKE",
-              "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-              "scientific_stop_boundary": "NEXT_SCIENTIFIC_DECISION",
-              "timing": {
-                "contract_sha256": "bee4cac0704cd8c4ea7bd1873f482b70b8ce32db3fa94d7750853dadb84ee342",
-                "execution_seconds": 34795.36248779297,
-                "queue_seconds": 40996.55089712143,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-                "transaction_id": "mvcnet-ocst-tx-20260908-r3",
-                "waiting_for_resources": false,
-                "wall_seconds": 75791.9133849144
-              }
-            },
-            "transport_host": "[REDACTED_MACHINE]"
-          }
-        ]
-      }
-    },
-    {
-      "decision": {
-        "decision": "INSUFFICIENT_DIAGNOSTIC_SUPPORT",
-        "reason": "source-only readout diagnosis; no performance screen or paper claim",
-        "round_id": "mvcnet-wcr-d0-diagnostic-lab10-r1"
-      },
-      "decision_record": "ai4s/programs/mvcnet/research/mvcnet-wcr-d0-diagnostic-lab10-r1_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-wcr-d0-diagnostic-lab10-r1",
-      "round_id": "mvcnet-wcr-d0-diagnostic-lab10-r1",
-      "run": {
-        "bundle_id": "2026-09-09_mvcnet_wcr_d0_lab10_bundle_r1",
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 1.583,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 19,
-        "recorded_at": "2026-09-09T06:46:02.361025+00:00",
-        "round_id": "mvcnet-wcr-d0-diagnostic-lab10-r1",
-        "run_prefix": "2026-09-09_mvcnet_wcr_d0_lab10_r1",
-        "transaction_operations": [
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-09T06:58:14.138556+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "screen",
-              "run_id": "2026-09-09_mvcnet_wcr_d0_lab10_r1-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "ca069ca67ab77643722a7b2af2d9bb8305b56cd48fb285a7b6afe093d8d20ca6",
-                "execution_seconds": 153.77106404304504,
-                "queue_seconds": 0.0,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-09_mvcnet_wcr_d0_lab10_r1-full-w1",
-                "transaction_id": "mvcnet-wcr-d0-tx-20260909-r1",
-                "waiting_for_resources": false,
-                "wall_seconds": 153.77106404304504
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-09T09:33:06.035236+00:00",
-            "result": {
-              "action": "FETCH_VERIFY_INTAKE",
-              "run_id": "2026-09-09_mvcnet_wcr_d0_lab10_r1-full-w1",
-              "scientific_stop_boundary": "NEXT_SCIENTIFIC_DECISION",
-              "timing": {
-                "contract_sha256": "ca069ca67ab77643722a7b2af2d9bb8305b56cd48fb285a7b6afe093d8d20ca6",
-                "execution_seconds": 8467.830948114395,
-                "queue_seconds": 0.0,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-09_mvcnet_wcr_d0_lab10_r1-full-w1",
-                "transaction_id": "mvcnet-wcr-d0-tx-20260909-r1",
-                "waiting_for_resources": false,
-                "wall_seconds": 8467.830948114395
-              }
-            }
-          },
-          {
-            "operation": "fetch",
-            "recorded_at": "2026-09-09T09:35:13.485775+00:00",
-            "result": {
-              "artifact_manifest_sha256": "0250b3d6566a2c42b85447a6ac7e2aca76fa0737aa48ad18a46aed9ba922ea9a",
-              "contract_sha256": "ca069ca67ab77643722a7b2af2d9bb8305b56cd48fb285a7b6afe093d8d20ca6",
-              "run_id": "2026-09-09_mvcnet_wcr_d0_lab10_r1-full-w1",
-              "transaction_id": "mvcnet-wcr-d0-tx-20260909-r1",
-              "verified": true
-            }
-          }
-        ]
-      }
-    },
-    {
-      "decision": {
-        "decision": "DIAGNOSTIC_SUPPORT",
-        "reason": "source-only readout transfer diagnosis; no outer-target evaluation or paper claim",
-        "round_id": "mvcnet-srtd-d0-diagnostic-lab10-r1"
-      },
-      "decision_record": "ai4s/programs/mvcnet/research/mvcnet-srtd-d0-diagnostic-lab10-r1_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-srtd-d0-diagnostic-lab10-r1",
-      "round_id": "mvcnet-srtd-d0-diagnostic-lab10-r1",
-      "run": {
-        "bundle_id": "2026-09-09_mvcnet_srtd_d0_lab10_bundle_r1",
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 1.583,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 19,
-        "recorded_at": "2026-09-09T10:24:06.754991+00:00",
-        "round_id": "mvcnet-srtd-d0-diagnostic-lab10-r1",
-        "run_prefix": "2026-09-09_mvcnet_srtd_d0_lab10_r1",
-        "transaction_operations": [
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-09T10:29:09.739314+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "screen",
-              "run_id": "2026-09-09_mvcnet_srtd_d0_lab10_r1-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "fda94a78401b1bfb2b9c2c0738569ce51d2762ddd987728d1cf2589482c63014",
-                "execution_seconds": 42.35027050971985,
-                "queue_seconds": 0.0,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-09_mvcnet_srtd_d0_lab10_r1-full-w1",
-                "transaction_id": "mvcnet-srtd-d0-tx-20260909-r1",
-                "waiting_for_resources": false,
-                "wall_seconds": 42.35027050971985
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-09T12:56:55.507240+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "screen",
-              "run_id": "2026-09-09_mvcnet_srtd_d0_lab10_r1-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "fda94a78401b1bfb2b9c2c0738569ce51d2762ddd987728d1cf2589482c63014",
-                "execution_seconds": 8907.362440347672,
-                "queue_seconds": 0.0,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-09_mvcnet_srtd_d0_lab10_r1-full-w1",
-                "transaction_id": "mvcnet-srtd-d0-tx-20260909-r1",
-                "waiting_for_resources": false,
-                "wall_seconds": 8907.362440347672
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-09T15:19:52.958539+00:00",
-            "result": {
-              "action": "FETCH_VERIFY_INTAKE",
-              "run_id": "2026-09-09_mvcnet_srtd_d0_lab10_r1-full-w1",
-              "scientific_stop_boundary": "NEXT_SCIENTIFIC_DECISION",
-              "timing": {
-                "contract_sha256": "fda94a78401b1bfb2b9c2c0738569ce51d2762ddd987728d1cf2589482c63014",
-                "execution_seconds": 14847.843437671661,
-                "queue_seconds": 0.0,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-09_mvcnet_srtd_d0_lab10_r1-full-w1",
-                "transaction_id": "mvcnet-srtd-d0-tx-20260909-r1",
-                "waiting_for_resources": false,
-                "wall_seconds": 14847.843437671661
-              }
-            }
-          },
-          {
-            "operation": "fetch",
-            "recorded_at": "2026-09-09T15:20:03.969838+00:00",
-            "result": {
-              "artifact_manifest_sha256": "dd60d9ebd8ec772ce292f914e051cb5105424470dd05cc7e8fe6185e10daec97",
-              "contract_sha256": "fda94a78401b1bfb2b9c2c0738569ce51d2762ddd987728d1cf2589482c63014",
-              "run_id": "2026-09-09_mvcnet_srtd_d0_lab10_r1-full-w1",
-              "transaction_id": "mvcnet-srtd-d0-tx-20260909-r1",
-              "verified": true
-            }
-          }
-        ]
-      }
-    },
-    {
-      "decision": {
-        "decision": "INSUFFICIENT_DIAGNOSTIC_SUPPORT",
-        "reason": "frozen calibration transfer diagnosis; target evaluation only, no backbone training or paper claim",
-        "round_id": "mvcnet-srtd-t1-diagnostic-lab10-r2"
-      },
-      "decision_record": "ai4s/programs/mvcnet/research/mvcnet-srtd-t1-diagnostic-lab10-r2_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-srtd-t1-diagnostic-lab10-r2",
-      "round_id": "mvcnet-srtd-t1-diagnostic-lab10-r2",
-      "run": {
-        "bundle_id": "2026-09-10_mvcnet_srtd_t1_lab10_bundle_r2",
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 1.583,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 19,
-        "recorded_at": "2026-09-09T16:31:15.320402+00:00",
-        "round_id": "mvcnet-srtd-t1-diagnostic-lab10-r2",
-        "run_prefix": "2026-09-10_mvcnet_srtd_t1_lab10_r2",
-        "transaction_operations": [
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-09T16:32:47.080602+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "smoke",
-              "run_id": "2026-09-10_mvcnet_srtd_t1_lab10_r2-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "83df4a6ee95a9e2089e93a22b4e80f9e1d24fa88db5823d2dd7dfc20e3594915",
-                "execution_seconds": 44.15142750740051,
-                "queue_seconds": 0.0,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-10_mvcnet_srtd_t1_lab10_r2-full-w1",
-                "transaction_id": "mvcnet-srtd-t1-tx-20260910-r2",
-                "waiting_for_resources": false,
-                "wall_seconds": 44.15142750740051
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-09T16:33:33.244523+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "screen",
-              "run_id": "2026-09-10_mvcnet_srtd_t1_lab10_r2-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "83df4a6ee95a9e2089e93a22b4e80f9e1d24fa88db5823d2dd7dfc20e3594915",
-                "execution_seconds": 90.32332062721252,
-                "queue_seconds": 0.0,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-10_mvcnet_srtd_t1_lab10_r2-full-w1",
-                "transaction_id": "mvcnet-srtd-t1-tx-20260910-r2",
-                "waiting_for_resources": false,
-                "wall_seconds": 90.32332062721252
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-09T17:10:28.891610+00:00",
-            "result": {
-              "action": "FETCH_VERIFY_INTAKE",
-              "run_id": "2026-09-10_mvcnet_srtd_t1_lab10_r2-full-w1",
-              "scientific_stop_boundary": "NEXT_SCIENTIFIC_DECISION",
-              "timing": {
-                "contract_sha256": "83df4a6ee95a9e2089e93a22b4e80f9e1d24fa88db5823d2dd7dfc20e3594915",
-                "execution_seconds": 1377.7600412368774,
-                "queue_seconds": 0.0,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-10_mvcnet_srtd_t1_lab10_r2-full-w1",
-                "transaction_id": "mvcnet-srtd-t1-tx-20260910-r2",
-                "waiting_for_resources": false,
-                "wall_seconds": 1377.7600412368774
-              }
-            }
-          },
-          {
-            "operation": "fetch",
-            "recorded_at": "2026-09-09T17:10:57.138986+00:00",
-            "result": {
-              "artifact_manifest_sha256": "965850cd247cd4fcbc773e23c1e7c8af2b93fd4eb82ea7c21b7bac48939be516",
-              "contract_sha256": "83df4a6ee95a9e2089e93a22b4e80f9e1d24fa88db5823d2dd7dfc20e3594915",
-              "run_id": "2026-09-10_mvcnet_srtd_t1_lab10_r2-full-w1",
-              "transaction_id": "mvcnet-srtd-t1-tx-20260910-r2",
-              "verified": true
-            }
-          }
-        ]
-      }
-    },
-    {
-      "decision": {
-        "decision": "INSUFFICIENT_DIAGNOSTIC_SUPPORT",
-        "reason": "source-only conditional readout diagnosis; no backbone training or paper claim",
-        "round_id": "mvcnet-srtd-c1-diagnostic-lab10-r1"
-      },
-      "decision_record": "ai4s/programs/mvcnet/research/mvcnet-srtd-c1-diagnostic-lab10-r1_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-srtd-c1-diagnostic-lab10-r1",
-      "round_id": "mvcnet-srtd-c1-diagnostic-lab10-r1",
-      "run": {
-        "bundle_id": "2026-09-10_mvcnet_srtd_c1_lab10_bundle_r1",
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 1.583,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 19,
-        "recorded_at": "2026-09-09T18:46:30.767717+00:00",
-        "round_id": "mvcnet-srtd-c1-diagnostic-lab10-r1",
-        "run_prefix": "2026-09-10_mvcnet_srtd_c1_lab10_r1",
-        "transaction_operations": [
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-09T18:47:24.960853+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "smoke",
-              "run_id": "2026-09-10_mvcnet_srtd_c1_lab10_r1-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "ae511d3a9a1a64a73aa5f26ae758bc45821dc292b42621e692cf1cfb9d0cf865",
-                "execution_seconds": 9.782309532165527,
-                "queue_seconds": 0.0,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-10_mvcnet_srtd_c1_lab10_r1-full-w1",
-                "transaction_id": "mvcnet-srtd-c1-tx-20260910-r1",
-                "waiting_for_resources": false,
-                "wall_seconds": 9.782309532165527
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-09T18:48:32.775335+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "screen",
-              "run_id": "2026-09-10_mvcnet_srtd_c1_lab10_r1-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "ae511d3a9a1a64a73aa5f26ae758bc45821dc292b42621e692cf1cfb9d0cf865",
-                "execution_seconds": 77.58704662322998,
-                "queue_seconds": 0.0,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-10_mvcnet_srtd_c1_lab10_r1-full-w1",
-                "transaction_id": "mvcnet-srtd-c1-tx-20260910-r1",
-                "waiting_for_resources": false,
-                "wall_seconds": 77.58704662322998
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-10T04:12:32.849376+00:00",
-            "result": {
-              "action": "FETCH_VERIFY_INTAKE",
-              "run_id": "2026-09-10_mvcnet_srtd_c1_lab10_r1-full-w1",
-              "scientific_stop_boundary": "NEXT_SCIENTIFIC_DECISION",
-              "timing": {
-                "contract_sha256": "ae511d3a9a1a64a73aa5f26ae758bc45821dc292b42621e692cf1cfb9d0cf865",
-                "execution_seconds": 376.78810119628906,
-                "queue_seconds": 0.0,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-10_mvcnet_srtd_c1_lab10_r1-full-w1",
-                "transaction_id": "mvcnet-srtd-c1-tx-20260910-r1",
-                "waiting_for_resources": false,
-                "wall_seconds": 376.78810119628906
-              }
-            }
-          },
-          {
-            "operation": "fetch",
-            "recorded_at": "2026-09-10T04:12:51.193665+00:00",
-            "result": {
-              "artifact_manifest_sha256": "ca8c4d1f6b9fc62d0a19d15673d9e69b8806fd256427389d76f7d9034abfae4b",
-              "contract_sha256": "ae511d3a9a1a64a73aa5f26ae758bc45821dc292b42621e692cf1cfb9d0cf865",
-              "run_id": "2026-09-10_mvcnet_srtd_c1_lab10_r1-full-w1",
-              "transaction_id": "mvcnet-srtd-c1-tx-20260910-r1",
-              "verified": true
-            }
-          }
-        ]
-      }
-    },
-    {
-      "decision": {
-        "decision": "NO_SIGNAL",
-        "reason": "frozen S0/P0/N0 screen did not pass all paired gates; no_paper_claim",
-        "round_id": "mvcnet-source-factorized-head-screen-lab10-r2"
-      },
-      "decision_record": "ai4s/programs/mvcnet/research/mvcnet-source-factorized-head-screen-lab10-r2_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-source-factorized-head-screen-lab10-r2",
-      "round_id": "mvcnet-source-factorized-head-screen-lab10-r2",
-      "run": {
-        "bundle_id": "2026-09-10_mvcnet_sfh_lab10_bundle_r2",
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 4.75,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 57,
-        "recorded_at": "2026-09-10T07:34:27.292111+00:00",
-        "recovery_of": "2026-09-10_mvcnet_sfh_lab10_r1-full-w1",
-        "round_id": "mvcnet-source-factorized-head-screen-lab10-r2",
-        "run_prefix": "2026-09-10_mvcnet_sfh_lab10_r2",
-        "transaction_operations": [
-          {
-            "operation": "launch",
-            "recorded_at": "2026-09-10T07:45:41.281413+00:00",
-            "result": {
-              "action": "SUBMISSION_SENT_NOT_VERIFIED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-09-10_mvcnet_sfh_lab10_r2-full-w1"
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-10T07:46:33.115174+00:00",
-            "result": {
-              "action": "WAIT_FOR_RESOURCES",
-              "node_id": "smoke",
-              "run_id": "2026-09-10_mvcnet_sfh_lab10_r2-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "706d2021dd66ebb9477b144b39aa09ccddf4788f878bf6921110da72428ee556",
-                "execution_seconds": 11.236568212509155,
-                "queue_seconds": 38.85790419578552,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-10_mvcnet_sfh_lab10_r2-full-w1",
-                "transaction_id": "mvcnet-sfh-tx-20260910-r2",
-                "waiting_for_resources": true,
-                "wall_seconds": 50.09447240829468
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-10T13:06:50.148921+00:00",
-            "result": {
-              "action": "FETCH_VERIFY_INTAKE",
-              "run_id": "2026-09-10_mvcnet_sfh_lab10_r2-full-w1",
-              "scientific_stop_boundary": "NEXT_SCIENTIFIC_DECISION",
-              "timing": {
-                "contract_sha256": "706d2021dd66ebb9477b144b39aa09ccddf4788f878bf6921110da72428ee556",
-                "execution_seconds": 8992.07553267479,
-                "queue_seconds": 75.22376537322998,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-10_mvcnet_sfh_lab10_r2-full-w1",
-                "transaction_id": "mvcnet-sfh-tx-20260910-r2",
-                "waiting_for_resources": false,
-                "wall_seconds": 9067.29929804802
-              }
-            }
-          },
-          {
-            "operation": "fetch",
-            "recorded_at": "2026-09-10T13:07:42.194223+00:00",
-            "result": {
-              "artifact_manifest_sha256": "70c09f03f9ac9fce4900727b176e5dbe61016fbed2900d7107ba7bb64e507973",
-              "contract_sha256": "706d2021dd66ebb9477b144b39aa09ccddf4788f878bf6921110da72428ee556",
-              "run_id": "2026-09-10_mvcnet_sfh_lab10_r2-full-w1",
-              "transaction_id": "mvcnet-sfh-tx-20260910-r2",
-              "verified": true
-            }
-          }
-        ]
-      }
-    },
-    {
-      "decision": {
-        "decision": "NO_SIGNAL",
-        "reason": "frozen S0/C0/P0 screen did not pass all main gates; C0-S0 cannot promote; no_paper_claim",
-        "round_id": "mvcnet-energy-complementarity-screen-lab10-r3"
-      },
-      "decision_record": "ai4s/programs/mvcnet/research/mvcnet-energy-complementarity-screen-lab10-r3_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-energy-complementarity-screen-lab10-r3",
-      "round_id": "mvcnet-energy-complementarity-screen-lab10-r3",
-      "run": {
-        "bundle_id": "2026-09-11_mvcnet_energy_lab10_bundle_r3",
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "dispatch_units": 10,
-        "estimated_training_hours": 0.833,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 57,
-        "recorded_at": "2026-09-11T09:10:36.901187+00:00",
-        "recovery_of": "2026-09-11_mvcnet_energy_lab10_r2-full-w1",
-        "round_id": "mvcnet-energy-complementarity-screen-lab10-r3",
-        "run_prefix": "2026-09-11_mvcnet_energy_lab10_r3",
-        "transaction_operations": [
-          {
-            "operation": "upload",
-            "recorded_at": "2026-09-11T09:12:23.211665+00:00",
-            "result": {
-              "action": "UPLOADED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-09-11_mvcnet_energy_lab10_r3-full-w1"
-            }
-          },
-          {
-            "operation": "launch",
-            "recorded_at": "2026-09-11T09:13:35.753891+00:00",
-            "result": {
-              "action": "SUBMISSION_SENT_NOT_VERIFIED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-09-11_mvcnet_energy_lab10_r3-full-w1"
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-11T09:14:01.471254+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "smoke",
-              "run_id": "2026-09-11_mvcnet_energy_lab10_r3-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "8e682f3e2cb6e6beea2a4436cb3e04fe425ce05984c8cc28908d09334f2b7d57",
-                "execution_seconds": 22.393019914627075,
-                "queue_seconds": 0.0,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-11_mvcnet_energy_lab10_r3-full-w1",
-                "transaction_id": "mvcnet-energy-tx-20260911-r3",
-                "waiting_for_resources": false,
-                "wall_seconds": 22.393019914627075
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-11T09:15:25.222193+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "screen",
-              "run_id": "2026-09-11_mvcnet_energy_lab10_r3-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "8e682f3e2cb6e6beea2a4436cb3e04fe425ce05984c8cc28908d09334f2b7d57",
-                "execution_seconds": 106.14168882369995,
-                "queue_seconds": 0.0,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-11_mvcnet_energy_lab10_r3-full-w1",
-                "transaction_id": "mvcnet-energy-tx-20260911-r3",
-                "waiting_for_resources": false,
-                "wall_seconds": 106.14168882369995
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-11T11:11:04.583373+00:00",
-            "result": {
-              "action": "FETCH_VERIFY_INTAKE",
-              "run_id": "2026-09-11_mvcnet_energy_lab10_r3-full-w1",
-              "scientific_stop_boundary": "NEXT_SCIENTIFIC_DECISION",
-              "timing": {
-                "contract_sha256": "8e682f3e2cb6e6beea2a4436cb3e04fe425ce05984c8cc28908d09334f2b7d57",
-                "execution_seconds": 3284.867282152176,
-                "queue_seconds": 0.0,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-11_mvcnet_energy_lab10_r3-full-w1",
-                "transaction_id": "mvcnet-energy-tx-20260911-r3",
-                "waiting_for_resources": false,
-                "wall_seconds": 3284.867282152176
-              }
-            }
-          },
-          {
-            "operation": "fetch",
-            "recorded_at": "2026-09-11T11:11:54.846236+00:00",
-            "result": {
-              "artifact_manifest_sha256": "0e012778c1cf7b518239b69820aab3020a928f039835ed37232852713c1a2547",
-              "contract_sha256": "8e682f3e2cb6e6beea2a4436cb3e04fe425ce05984c8cc28908d09334f2b7d57",
-              "run_id": "2026-09-11_mvcnet_energy_lab10_r3-full-w1",
-              "transaction_id": "mvcnet-energy-tx-20260911-r3",
-              "verified": true
-            }
-          }
-        ]
-      }
-    },
-    {
-      "decision": {
-        "aggregate": {
-          "endpoint": {
-            "gates_passed": false,
-            "loo_accuracy_gains_pp": [
-              -2.8564453125,
-              -2.63671875,
-              -2.8483072916666665,
-              -2.5553385416666665,
-              -2.6204427083333335,
-              -2.7506510416666665,
-              -1.7496744791666667,
-              -2.8483072916666665,
-              -2.5065104166666665
-            ],
-            "minimum_direction_seed_gain_pp": -14.84375,
-            "overall_accuracy_gain_pp": -2.5969328703703702,
-            "overall_ce_gain": 0.031767697118924555,
-            "per_subject_seed": [
-              {
-                "accuracy_gain_pp": -2.4739583333333335,
-                "ce_gain": -0.0566773529876311,
-                "seed": 35,
-                "subject": 0
+        "mvcnet_allocation_transfer_analysis": {
+          "both_allocation": false,
+          "both_utility": false,
+          "check_count": 78,
+          "contract_sha256": "09ca749b888b2873ee8fa2126a6bf7ce66f59d42eee871ba0d532f07a22edc36",
+          "datasets": {
+            "BNCI2014001": {
+              "allocation_supported": false,
+              "arm_accuracy_pct": {
+                "C": 58.59375,
+                "P": 59.326774691358025,
+                "S0": 58.46836419753087
               },
-              {
-                "accuracy_gain_pp": 1.4322916666666667,
-                "ce_gain": -0.051770274722436005,
-                "seed": 36,
-                "subject": 0
+              "contrasts_pp": {
+                "C-S0": {
+                  "by_person": {
+                    "0": -1.2152777777777777,
+                    "1": -2.8645833333333335,
+                    "2": 2.6041666666666665,
+                    "3": -0.1736111111111111,
+                    "4": 2.170138888888889,
+                    "5": -0.5208333333333334,
+                    "6": 0.2604166666666667,
+                    "7": 1.3888888888888888,
+                    "8": -0.5208333333333334
+                  },
+                  "by_seed": {
+                    "0": 0.038580246913580245,
+                    "4": 0.21219135802469136
+                  },
+                  "largest_gain_person": 2,
+                  "mean": 0.1253858024691358,
+                  "mean_excluding_largest_gain_person": -0.18446180555555555,
+                  "new_correct": 505,
+                  "new_wrong": 492
+                },
+                "P-C": {
+                  "by_person": {
+                    "0": 4.253472222222222,
+                    "1": 1.6493055555555556,
+                    "2": -0.5208333333333334,
+                    "3": -1.3888888888888888,
+                    "4": 1.1284722222222223,
+                    "5": 0.78125,
+                    "6": -1.2152777777777777,
+                    "7": 1.5625,
+                    "8": 0.3472222222222222
+                  },
+                  "by_seed": {
+                    "0": 1.4660493827160495,
+                    "4": 0.0
+                  },
+                  "largest_gain_person": 0,
+                  "mean": 0.7330246913580247,
+                  "mean_excluding_largest_gain_person": 0.29296875,
+                  "new_correct": 519,
+                  "new_wrong": 443
+                },
+                "P-S0": {
+                  "by_person": {
+                    "0": 3.0381944444444446,
+                    "1": -1.2152777777777777,
+                    "2": 2.0833333333333335,
+                    "3": -1.5625,
+                    "4": 3.298611111111111,
+                    "5": 0.2604166666666667,
+                    "6": -0.9548611111111112,
+                    "7": 2.951388888888889,
+                    "8": -0.1736111111111111
+                  },
+                  "by_seed": {
+                    "0": 1.5046296296296295,
+                    "4": 0.21219135802469136
+                  },
+                  "largest_gain_person": 4,
+                  "mean": 0.8584104938271605,
+                  "mean_excluding_largest_gain_person": 0.5533854166666666,
+                  "new_correct": 510,
+                  "new_wrong": 421
+                }
               },
-              {
-                "accuracy_gain_pp": -1.8229166666666667,
-                "ce_gain": -0.01549290209133436,
-                "seed": 35,
-                "subject": 1
-              },
-              {
-                "accuracy_gain_pp": -2.734375,
-                "ce_gain": -0.018711175718011175,
-                "seed": 36,
-                "subject": 1
-              },
-              {
-                "accuracy_gain_pp": 2.0833333333333335,
-                "ce_gain": 0.0062713582933244805,
-                "seed": 35,
-                "subject": 2
-              },
-              {
-                "accuracy_gain_pp": -3.2552083333333335,
-                "ce_gain": -0.04760968196452925,
-                "seed": 36,
-                "subject": 2
-              },
-              {
-                "accuracy_gain_pp": -2.34375,
-                "ce_gain": -0.061895373116734875,
-                "seed": 35,
-                "subject": 3
-              },
-              {
-                "accuracy_gain_pp": -3.515625,
-                "ce_gain": -0.08657977209028889,
-                "seed": 36,
-                "subject": 3
-              },
-              {
-                "accuracy_gain_pp": -1.5625,
-                "ce_gain": 0.08233542751600209,
-                "seed": 35,
-                "subject": 4
-              },
-              {
-                "accuracy_gain_pp": -3.255208333333333,
-                "ce_gain": 0.15575661280014652,
-                "seed": 36,
-                "subject": 4
-              },
-              {
-                "accuracy_gain_pp": -0.26041666666666663,
-                "ce_gain": 0.19841027621884,
-                "seed": 35,
-                "subject": 5
-              },
-              {
-                "accuracy_gain_pp": -2.4739583333333335,
-                "ce_gain": 0.6814662109295778,
-                "seed": 36,
-                "subject": 5
-              },
-              {
-                "accuracy_gain_pp": -8.59375,
-                "ce_gain": -0.11005384412237029,
-                "seed": 35,
-                "subject": 6
-              },
-              {
-                "accuracy_gain_pp": -10.15625,
-                "ce_gain": -0.1287578805091555,
-                "seed": 36,
-                "subject": 6
-              },
-              {
-                "accuracy_gain_pp": -1.5625,
-                "ce_gain": -0.047869942814525335,
-                "seed": 35,
-                "subject": 7
-              },
-              {
-                "accuracy_gain_pp": 0.390625,
-                "ce_gain": -0.0008152742957301395,
-                "seed": 36,
-                "subject": 7
-              },
-              {
-                "accuracy_gain_pp": -5.989583333333334,
-                "ce_gain": 0.06703536613211669,
-                "seed": 35,
-                "subject": 8
-              },
-              {
-                "accuracy_gain_pp": -0.6510416666666666,
-                "ce_gain": 0.006776770683381339,
-                "seed": 36,
-                "subject": 8
-              }
-            ],
-            "seed_accuracy_gains_pp": [
-              -2.5028935185185186,
-              -2.6909722222222223
-            ],
-            "subject_accuracy_gains_pp": [
-              -0.5208333333333334,
-              -2.2786458333333335,
-              -0.5859375,
-              -2.9296875,
-              -2.4088541666666665,
-              -1.3671875,
-              -9.375,
-              -0.5859375,
-              -3.3203125000000004
-            ]
-          },
-          "independent_subjects": 9,
-          "main": {
-            "gates_passed": false,
-            "loo_accuracy_gains_pp": [
-              -2.490234375,
-              -2.5390625,
-              -2.44140625,
-              -2.1321614583333335,
-              -2.0589192708333335,
-              -2.2542317708333335,
-              -1.2858072916666665,
-              -2.5309244791666665,
-              -2.189127604166667
-            ],
-            "minimum_direction_seed_gain_pp": -15.364583333333334,
-            "overall_accuracy_gain_pp": -2.2135416666666665,
-            "overall_ce_gain": 0.027291237006719364,
-            "per_subject_seed": [
-              {
-                "accuracy_gain_pp": -0.3906249999999998,
-                "ce_gain": -0.05784724225998211,
-                "seed": 35,
-                "subject": 0
-              },
-              {
-                "accuracy_gain_pp": 0.390625,
-                "ce_gain": -0.0744819784500308,
-                "seed": 36,
-                "subject": 0
-              },
-              {
-                "accuracy_gain_pp": 2.213541666666667,
-                "ce_gain": 0.02560500809365429,
-                "seed": 35,
-                "subject": 1
-              },
-              {
-                "accuracy_gain_pp": -1.4322916666666665,
-                "ce_gain": -0.008694865536459817,
-                "seed": 36,
-                "subject": 1
-              },
-              {
-                "accuracy_gain_pp": 4.036458333333334,
-                "ce_gain": 0.03445243622826405,
-                "seed": 35,
-                "subject": 2
-              },
-              {
-                "accuracy_gain_pp": -4.817708333333333,
-                "ce_gain": -0.058271770671954604,
-                "seed": 36,
-                "subject": 2
-              },
-              {
-                "accuracy_gain_pp": -2.213541666666667,
-                "ce_gain": -0.06575526526334619,
-                "seed": 35,
-                "subject": 3
-              },
-              {
-                "accuracy_gain_pp": -3.515625,
-                "ce_gain": -0.07629402657446471,
-                "seed": 36,
-                "subject": 3
-              },
-              {
-                "accuracy_gain_pp": -4.947916666666667,
-                "ce_gain": 0.020132503937581925,
-                "seed": 35,
-                "subject": 4
-              },
-              {
-                "accuracy_gain_pp": -1.953125,
-                "ce_gain": 0.0822841426944112,
-                "seed": 36,
-                "subject": 4
-              },
-              {
-                "accuracy_gain_pp": -2.2135416666666665,
-                "ce_gain": 0.20098646829851807,
-                "seed": 35,
-                "subject": 5
-              },
-              {
-                "accuracy_gain_pp": -1.5625,
-                "ce_gain": 0.6605150736566773,
-                "seed": 36,
-                "subject": 5
-              },
-              {
-                "accuracy_gain_pp": -8.854166666666668,
-                "ce_gain": -0.11617185294917892,
-                "seed": 35,
-                "subject": 6
-              },
-              {
-                "accuracy_gain_pp": -10.416666666666668,
-                "ce_gain": -0.13661241910160143,
-                "seed": 36,
-                "subject": 6
-              },
-              {
-                "accuracy_gain_pp": -0.5208333333333333,
-                "ce_gain": -0.03819831634220677,
-                "seed": 35,
-                "subject": 7
-              },
-              {
-                "accuracy_gain_pp": 1.171875,
-                "ce_gain": 0.0033758646611127263,
-                "seed": 36,
-                "subject": 7
-              },
-              {
-                "accuracy_gain_pp": -4.817708333333333,
-                "ce_gain": 0.09116168057992502,
-                "seed": 35,
-                "subject": 8
-              },
-              {
-                "accuracy_gain_pp": 0.0,
-                "ce_gain": 0.005056825120029362,
-                "seed": 36,
-                "subject": 8
-              }
-            ],
-            "seed_accuracy_gains_pp": [
-              -1.9675925925925926,
-              -2.459490740740741
-            ],
-            "subject_accuracy_gains_pp": [
-              1.1102230246251565e-16,
-              0.3906250000000002,
-              -0.39062499999999956,
-              -2.8645833333333335,
-              -3.4505208333333335,
-              -1.8880208333333333,
-              -9.635416666666668,
-              0.32552083333333337,
-              -2.4088541666666665
-            ]
-          },
-          "seen_vs_last100": {
-            "gates_passed": false,
-            "loo_accuracy_gains_pp": [
-              -0.36621093749999994,
-              -0.09765625000000001,
-              -0.40690104166666663,
-              -0.4231770833333333,
-              -0.5615234375,
-              -0.4964192708333333,
-              -0.4638671875,
-              -0.31738281249999994,
-              -0.31738281249999994
-            ],
-            "minimum_direction_seed_gain_pp": -5.46875,
-            "overall_accuracy_gain_pp": -0.38339120370370366,
-            "overall_ce_gain": 0.004476460112205193,
-            "per_subject_seed": [
-              {
-                "accuracy_gain_pp": -2.0833333333333335,
-                "ce_gain": 0.0011698892723510101,
-                "seed": 35,
-                "subject": 0
-              },
-              {
-                "accuracy_gain_pp": 1.0416666666666667,
-                "ce_gain": 0.02271170372759479,
-                "seed": 36,
-                "subject": 0
-              },
-              {
-                "accuracy_gain_pp": -4.036458333333333,
-                "ce_gain": -0.04109791018498865,
-                "seed": 35,
-                "subject": 1
-              },
-              {
-                "accuracy_gain_pp": -1.3020833333333333,
-                "ce_gain": -0.010016310181551358,
-                "seed": 36,
-                "subject": 1
-              },
-              {
-                "accuracy_gain_pp": -1.953125,
-                "ce_gain": -0.02818107793493957,
-                "seed": 35,
-                "subject": 2
-              },
-              {
-                "accuracy_gain_pp": 1.5625,
-                "ce_gain": 0.010662088707425355,
-                "seed": 36,
-                "subject": 2
-              },
-              {
-                "accuracy_gain_pp": -0.13020833333333334,
-                "ce_gain": 0.00385989214661131,
-                "seed": 35,
-                "subject": 3
-              },
-              {
-                "accuracy_gain_pp": 0.0,
-                "ce_gain": -0.010285745515824174,
-                "seed": 36,
-                "subject": 3
-              },
-              {
-                "accuracy_gain_pp": 3.385416666666667,
-                "ce_gain": 0.062202923578420166,
-                "seed": 35,
-                "subject": 4
-              },
-              {
-                "accuracy_gain_pp": -1.3020833333333335,
-                "ce_gain": 0.07347247010573532,
-                "seed": 36,
-                "subject": 4
-              },
-              {
-                "accuracy_gain_pp": 1.953125,
-                "ce_gain": -0.0025761920796780746,
-                "seed": 35,
-                "subject": 5
-              },
-              {
-                "accuracy_gain_pp": -0.9114583333333334,
-                "ce_gain": 0.020951137272900544,
-                "seed": 36,
-                "subject": 5
-              },
-              {
-                "accuracy_gain_pp": 0.26041666666666674,
-                "ce_gain": 0.00611800882680863,
-                "seed": 35,
-                "subject": 6
-              },
-              {
-                "accuracy_gain_pp": 0.26041666666666663,
-                "ce_gain": 0.007854538592445948,
-                "seed": 36,
-                "subject": 6
-              },
-              {
-                "accuracy_gain_pp": -1.0416666666666667,
-                "ce_gain": -0.009671626472318562,
-                "seed": 35,
-                "subject": 7
-              },
-              {
-                "accuracy_gain_pp": -0.78125,
-                "ce_gain": -0.004191138956842866,
-                "seed": 36,
-                "subject": 7
-              },
-              {
-                "accuracy_gain_pp": -1.171875,
-                "ce_gain": -0.024126314447808328,
-                "seed": 35,
-                "subject": 8
-              },
-              {
-                "accuracy_gain_pp": -0.6510416666666667,
-                "ce_gain": 0.0017199455633519767,
-                "seed": 36,
-                "subject": 8
-              }
-            ],
-            "seed_accuracy_gains_pp": [
-              -0.5353009259259259,
-              -0.2314814814814815
-            ],
-            "subject_accuracy_gains_pp": [
-              -0.5208333333333334,
-              -2.669270833333333,
-              -0.1953125,
-              -0.06510416666666667,
-              1.0416666666666667,
-              0.5208333333333333,
-              0.2604166666666667,
-              -0.9114583333333334,
-              -0.9114583333333334
-            ]
-          }
-        },
-        "decision": "INSUFFICIENT_DIAGNOSTIC_SUPPORT",
-        "reason": "complete frozen six-source selection-transfer diagnostic did not pass the fixed main gate",
-        "round_id": "mvcnet-source-selection-transfer-d0-lab10-r8"
-      },
-      "decision_record": "ai4s/programs/mvcnet/research/mvcnet-source-selection-transfer-d0-lab10-r8_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-source-selection-transfer-d0-lab10-r8",
-      "round_id": "mvcnet-source-selection-transfer-d0-lab10-r8",
-      "run": {
-        "bundle_id": "2026-09-14_mvcnet_sstd0_lab10_bundle_r8",
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "dispatch_units": 18,
-        "estimated_training_hours": 1.5,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 38,
-        "recorded_at": "2026-09-14T15:28:04.530324+00:00",
-        "retry_of": "2026-09-14_mvcnet_sstd0_lab10_r7-full-w1",
-        "round_id": "mvcnet-source-selection-transfer-d0-lab10-r8",
-        "run_prefix": "2026-09-14_mvcnet_sstd0_lab10_r8",
-        "transaction_operations": [
-          {
-            "operation": "upload",
-            "recorded_at": "2026-09-14T15:28:30.523978+00:00",
-            "result": {
-              "action": "UPLOADED_VERIFIED",
-              "archive_sha256": "9d56849d0509e2cb10090f3f18a6b858c5cab6b9f6f65034085a475bf8fffdd2",
-              "files": 111,
-              "run_id": "2026-09-14_mvcnet_sstd0_lab10_r8-full-w1"
-            }
-          },
-          {
-            "operation": "launch",
-            "recorded_at": "2026-09-14T15:28:42.695209+00:00",
-            "result": {
-              "action": "SUBMISSION_SENT_NOT_VERIFIED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-09-14_mvcnet_sstd0_lab10_r8-full-w1"
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-14T15:28:58.664248+00:00",
-            "result": {
-              "action": "WAIT_FOR_RESOURCES",
-              "node_id": "diagnostic",
-              "run_id": "2026-09-14_mvcnet_sstd0_lab10_r8-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "ed8a7c71def64770486b2027a1af12d08b74f1c9fe3cf48d4d5911f16fdff21e",
-                "execution_seconds": 12.328562498092651,
-                "queue_seconds": 1.2366766929626465,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-14_mvcnet_sstd0_lab10_r8-full-w1",
-                "transaction_id": "mvcnet-sstd0-tx-20260914-r8",
-                "waiting_for_resources": true,
-                "wall_seconds": 13.565239191055298
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-14T15:39:14.040736+00:00",
-            "result": {
-              "action": "FETCH_VERIFY_INTAKE",
-              "run_id": "2026-09-14_mvcnet_sstd0_lab10_r8-full-w1",
-              "scientific_stop_boundary": "NEXT_SCIENTIFIC_DECISION",
-              "timing": {
-                "contract_sha256": "ed8a7c71def64770486b2027a1af12d08b74f1c9fe3cf48d4d5911f16fdff21e",
-                "execution_seconds": 211.79992842674255,
-                "queue_seconds": 62.43610668182373,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-14_mvcnet_sstd0_lab10_r8-full-w1",
-                "transaction_id": "mvcnet-sstd0-tx-20260914-r8",
-                "waiting_for_resources": false,
-                "wall_seconds": 274.2360351085663
-              }
-            }
-          },
-          {
-            "operation": "fetch",
-            "recorded_at": "2026-09-14T15:41:12.974670+00:00",
-            "result": {
-              "artifact_manifest_sha256": "80e5ed7587fd7bca995fe3d3153af73ca56bcc47debe85d712abb5383a18cee9",
-              "contract_sha256": "ed8a7c71def64770486b2027a1af12d08b74f1c9fe3cf48d4d5911f16fdff21e",
-              "run_id": "2026-09-14_mvcnet_sstd0_lab10_r8-full-w1",
-              "transaction_id": "mvcnet-sstd0-tx-20260914-r8",
-              "verified": true
-            }
-          }
-        ]
-      }
-    },
-    {
-      "decision": {
-        "aggregate": {
-          "N0-S0": {
-            "gates_passed": false,
-            "loo_gains_pp": [
-              0.6944444444444444,
-              0.7269965277777778,
-              0.4014756944444444,
-              0.5967881944444444,
-              0.3255208333333333,
-              0.7052951388888888,
-              0.6510416666666666,
-              0.11935763888888891,
-              1.1610243055555556
-            ],
-            "mean_accuracy_gain_pp": 0.5979938271604939,
-            "mean_ce_gain": 0.03157671338227008,
-            "minimum_pair_gain_pp": -8.159722222222221,
-            "seed_gains_pp": [
-              0.0,
-              1.1959876543209877
-            ],
-            "subject_gains_pp": [
-              -0.17361111111111116,
-              -0.4340277777777779,
-              2.170138888888889,
-              0.607638888888889,
-              2.7777777777777777,
-              -0.2604166666666665,
-              0.17361111111111094,
-              4.427083333333333,
-              -3.9062499999999996
-            ]
-          },
-          "P0-N0": {
-            "gates_passed": false,
-            "loo_gains_pp": [
-              -1.07421875,
-              -1.0416666666666665,
-              -0.9982638888888888,
-              -0.9982638888888888,
-              -0.9006076388888888,
-              -1.1935763888888888,
-              -1.1610243055555556,
-              -0.6293402777777777,
-              -1.3780381944444444
-            ],
-            "mean_accuracy_gain_pp": -1.0416666666666667,
-            "mean_ce_gain": -0.0011569742718150046,
-            "minimum_pair_gain_pp": -5.381944444444445,
-            "seed_gains_pp": [
-              -0.7523148148148149,
-              -1.3310185185185186
-            ],
-            "subject_gains_pp": [
-              -0.7812499999999999,
-              -1.0416666666666667,
-              -1.3888888888888888,
-              -1.3888888888888888,
-              -2.170138888888889,
-              0.17361111111111105,
-              -0.08680555555555558,
-              -4.340277777777778,
-              1.6493055555555558
-            ]
-          },
-          "P0-S0": {
-            "gates_passed": false,
-            "loo_gains_pp": [
-              -0.3797743055555556,
-              -0.31467013888888895,
-              -0.5967881944444444,
-              -0.4014756944444445,
-              -0.5750868055555556,
-              -0.48828125000000006,
-              -0.509982638888889,
-              -0.509982638888889,
-              -0.2170138888888889
-            ],
-            "mean_accuracy_gain_pp": -0.44367283950617287,
-            "mean_ce_gain": 0.030419739110455077,
-            "minimum_pair_gain_pp": -5.902777777777778,
-            "seed_gains_pp": [
-              -0.7523148148148149,
-              -0.13503086419753085
-            ],
-            "subject_gains_pp": [
-              -0.9548611111111112,
-              -1.4756944444444444,
-              0.78125,
-              -0.7812500000000001,
-              0.6076388888888888,
-              -0.08680555555555547,
-              0.08680555555555558,
-              0.08680555555555558,
-              -2.2569444444444446
-            ]
-          }
-        },
-        "decision": "NO_SIGNAL",
-        "round_id": "mvcnet-shared-subnetwork-screen-lab10-r3"
-      },
-      "decision_record": "ai4s/programs/mvcnet/research/mvcnet-shared-subnetwork-screen-lab10-r3_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-shared-subnetwork-screen-lab10-r3",
-      "round_id": "mvcnet-shared-subnetwork-screen-lab10-r3",
-      "run": {
-        "bundle_id": "2026-09-15_mvcnet_ssn_lab10_bundle_r3",
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "dispatch_units": 97,
-        "estimated_training_hours": 8.083,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 112,
-        "recorded_at": "2026-09-15T07:06:13.012664+00:00",
-        "recovery_of": "2026-09-15_mvcnet_ssn_lab10_r2-full-w1",
-        "round_id": "mvcnet-shared-subnetwork-screen-lab10-r3",
-        "run_prefix": "2026-09-15_mvcnet_ssn_lab10_r3",
-        "transaction_operations": [
-          {
-            "operation": "upload",
-            "recorded_at": "2026-09-15T07:06:31.311452+00:00",
-            "result": {
-              "action": "UPLOADED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-09-15_mvcnet_ssn_lab10_r3-full-w1"
-            }
-          },
-          {
-            "operation": "launch",
-            "recorded_at": "2026-09-15T07:07:33.669773+00:00",
-            "result": {
-              "action": "SUBMISSION_SENT_NOT_VERIFIED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-09-15_mvcnet_ssn_lab10_r3-full-w1"
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-15T07:07:46.953169+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "diagnostic",
-              "run_id": "2026-09-15_mvcnet_ssn_lab10_r3-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "4a390b9306d39bf8aa5021cfa4e0f812ec866a2f05bb3e96f96f13d19d79d303",
-                "execution_seconds": 10.972963809967041,
-                "queue_seconds": 0.8107006549835205,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-15_mvcnet_ssn_lab10_r3-full-w1",
-                "transaction_id": "mvcnet-shared-subnetwork-tx-20260915-r3",
-                "waiting_for_resources": false,
-                "wall_seconds": 11.783664464950562
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-15T11:27:14.476911+00:00",
-            "result": {
-              "action": "FETCH_VERIFY_INTAKE",
-              "run_id": "2026-09-15_mvcnet_ssn_lab10_r3-full-w1",
-              "scientific_stop_boundary": "NEXT_SCIENTIFIC_DECISION",
-              "timing": {
-                "contract_sha256": "4a390b9306d39bf8aa5021cfa4e0f812ec866a2f05bb3e96f96f13d19d79d303",
-                "execution_seconds": 7079.972918987274,
-                "queue_seconds": 1.6073341369628906,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-15_mvcnet_ssn_lab10_r3-full-w1",
-                "transaction_id": "mvcnet-shared-subnetwork-tx-20260915-r3",
-                "waiting_for_resources": false,
-                "wall_seconds": 7081.580253124237
-              }
-            }
-          },
-          {
-            "operation": "fetch",
-            "recorded_at": "2026-09-15T11:28:10.801255+00:00",
-            "result": {
-              "artifact_manifest_sha256": "58c08e4b6ec5f40ee3f4aff8dd1745467282bb675ea62b730a123892c51cd8d2",
-              "contract_sha256": "4a390b9306d39bf8aa5021cfa4e0f812ec866a2f05bb3e96f96f13d19d79d303",
-              "run_id": "2026-09-15_mvcnet_ssn_lab10_r3-full-w1",
-              "transaction_id": "mvcnet-shared-subnetwork-tx-20260915-r3",
-              "verified": true
-            }
-          }
-        ]
-      }
-    },
-    {
-      "decision": {
-        "aggregate": {
-          "D01-D00": {
-            "bootstrap_accuracy_gain_pp_ci": [
-              -0.7426697530864198,
-              0.7040895061728395
-            ],
-            "bootstrap_ce_gain_ci": [
-              -0.017615773511917152,
-              0.094077370563808
-            ],
-            "bootstrap_replicates": 20000,
-            "ce_tradeoff": true,
-            "ci_level": 95.0,
-            "direction": "none",
-            "gates_passed": false,
-            "loo_accuracy_gains_pp": [
-              0.02170138888888886,
-              -0.17361111111111113,
-              0.0759548611111111,
-              -3.469446951953614e-17,
-              -0.17361111111111113,
-              -0.3363715277777778,
-              -0.09765625000000003,
-              0.043402777777777755,
-              0.11935763888888887
-            ],
-            "material_stable": false,
-            "mean_accuracy_gain_pp": -0.05787037037037039,
-            "mean_ce_gain": 0.026108075162186925,
-            "minimum_pair_gain_pp": -1.7361111111111112,
-            "seed_accuracy_gains_pp": [
-              -0.5594135802469136,
-              0.4436728395061728
-            ],
-            "subject_accuracy_gains_pp": [
-              -0.6944444444444444,
-              0.8680555555555555,
-              -1.1284722222222223,
-              -0.5208333333333333,
-              0.8680555555555555,
-              2.170138888888889,
-              0.2604166666666667,
-              -0.8680555555555556,
-              -1.4756944444444444
-            ]
-          },
-          "D10-D00": {
-            "bootstrap_accuracy_gain_pp_ci": [
-              -0.935570987654321,
-              0.6462191358024693
-            ],
-            "bootstrap_ce_gain_ci": [
-              -0.03842189869068714,
-              0.015229840241639519
-            ],
-            "bootstrap_replicates": 20000,
-            "ce_tradeoff": false,
-            "ci_level": 95.0,
-            "direction": "none",
-            "gates_passed": false,
-            "loo_accuracy_gains_pp": [
-              -0.2061631944444444,
-              -0.16276041666666663,
-              -0.21701388888888884,
-              -0.5642361111111112,
-              -0.3255208333333333,
-              -0.21701388888888884,
-              5.204170427930421e-17,
-              -0.07595486111111108,
-              -0.14105902777777773
-            ],
-            "material_stable": false,
-            "mean_accuracy_gain_pp": -0.21219135802469133,
-            "mean_ce_gain": -0.010222560427125334,
-            "minimum_pair_gain_pp": -3.8194444444444446,
-            "seed_accuracy_gains_pp": [
-              -0.1350308641975308,
-              -0.28935185185185186
-            ],
-            "subject_accuracy_gains_pp": [
-              -0.2604166666666667,
-              -0.6076388888888888,
-              -0.17361111111111116,
-              2.604166666666667,
-              0.6944444444444445,
-              -0.17361111111111113,
-              -1.9097222222222223,
-              -1.3020833333333333,
-              -0.78125
-            ]
-          },
-          "D11-D00": {
-            "bootstrap_accuracy_gain_pp_ci": [
-              -1.1091820987654322,
-              1.4371141975308641
-            ],
-            "bootstrap_ce_gain_ci": [
-              -0.07475953884083085,
-              0.0677195831730413
-            ],
-            "bootstrap_replicates": 20000,
-            "ce_tradeoff": false,
-            "ci_level": 98.33333333333333,
-            "direction": "none",
-            "gates_passed": false,
-            "loo_accuracy_gains_pp": [
-              0.10850694444444448,
-              0.0759548611111111,
-              0.6076388888888888,
-              0.1736111111111111,
-              0.24956597222222224,
-              0.09765625,
-              0.4014756944444444,
-              0.1736111111111111,
-              0.6293402777777778
-            ],
-            "material_stable": false,
-            "mean_accuracy_gain_pp": 0.2797067901234568,
-            "mean_ce_gain": 0.00027058503454198873,
-            "minimum_pair_gain_pp": -6.25,
-            "seed_accuracy_gains_pp": [
-              0.38580246913580246,
-              0.17361111111111116
-            ],
-            "subject_accuracy_gains_pp": [
-              1.6493055555555554,
-              1.9097222222222223,
-              -2.34375,
-              1.1284722222222223,
-              0.5208333333333333,
-              1.7361111111111112,
-              -0.6944444444444444,
-              1.1284722222222223,
-              -2.517361111111111
-            ]
-          },
-          "D11-D01": {
-            "bootstrap_accuracy_gain_pp_ci": [
-              -0.6688046553497943,
-              1.4018293467078236
-            ],
-            "bootstrap_ce_gain_ci": [
-              -0.08021215276526114,
-              0.017450475300456826
-            ],
-            "bootstrap_replicates": 20000,
-            "ce_tradeoff": true,
-            "ci_level": 98.33333333333333,
-            "direction": "none",
-            "gates_passed": false,
-            "loo_accuracy_gains_pp": [
-              0.08680555555555551,
-              0.2495659722222222,
-              0.5316840277777777,
-              0.1736111111111111,
-              0.42317708333333326,
-              0.43402777777777773,
-              0.4991319444444444,
-              0.13020833333333331,
-              0.5099826388888888
-            ],
-            "material_stable": false,
-            "mean_accuracy_gain_pp": 0.33757716049382713,
-            "mean_ce_gain": -0.025837490127644937,
-            "minimum_pair_gain_pp": -4.861111111111111,
-            "seed_accuracy_gains_pp": [
-              0.945216049382716,
-              -0.2700617283950617
-            ],
-            "subject_accuracy_gains_pp": [
-              2.34375,
-              1.0416666666666665,
-              -1.2152777777777777,
-              1.6493055555555554,
-              -0.3472222222222221,
-              -0.4340277777777778,
-              -0.9548611111111112,
-              1.9965277777777777,
-              -1.0416666666666667
-            ]
-          },
-          "D11-D10": {
-            "bootstrap_accuracy_gain_pp_ci": [
-              -0.954861111111111,
-              1.7939814814814816
-            ],
-            "bootstrap_ce_gain_ci": [
-              -0.035860211079001586,
-              0.05702133568372893
-            ],
-            "bootstrap_replicates": 20000,
-            "ce_tradeoff": false,
-            "ci_level": 98.33333333333333,
-            "direction": "none",
-            "gates_passed": false,
-            "loo_accuracy_gains_pp": [
-              0.31467013888888895,
-              0.23871527777777785,
-              0.8246527777777779,
-              0.7378472222222223,
-              0.5750868055555556,
-              0.31467013888888895,
-              0.40147569444444453,
-              0.24956597222222232,
-              0.7703993055555556
-            ],
-            "material_stable": false,
-            "mean_accuracy_gain_pp": 0.4918981481481482,
-            "mean_ce_gain": 0.010493145461667321,
-            "minimum_pair_gain_pp": -5.208333333333333,
-            "seed_accuracy_gains_pp": [
-              0.5208333333333334,
-              0.462962962962963
-            ],
-            "subject_accuracy_gains_pp": [
-              1.9097222222222223,
-              2.517361111111111,
-              -2.170138888888889,
-              -1.4756944444444442,
-              -0.17361111111111094,
-              1.9097222222222223,
-              1.215277777777778,
-              2.4305555555555554,
-              -1.7361111111111112
-            ]
-          },
-          "interaction": {
-            "bootstrap_accuracy_gain_pp_ci": [
-              -0.42438271604938266,
-              1.6010802469135803
-            ],
-            "bootstrap_ce_gain_ci": [
-              -0.05828274247145702,
-              0.0210623603943979
-            ],
-            "bootstrap_replicates": 20000,
-            "ce_tradeoff": true,
-            "ci_level": 95.0,
-            "direction": "none",
-            "gates_passed": false,
-            "loo_accuracy_gains_pp": [
-              0.29296875,
-              0.4123263888888889,
-              0.7486979166666666,
-              0.7378472222222222,
-              0.7486979166666666,
-              0.6510416666666666,
-              0.4991319444444444,
-              0.20616319444444442,
-              0.6510416666666666
-            ],
-            "material_stable": false,
-            "mean_accuracy_gain_pp": 0.5497685185185185,
-            "mean_ce_gain": -0.01561492970051961,
-            "minimum_pair_gain_pp": -5.034722222222222,
-            "seed_accuracy_gains_pp": [
-              1.0802469135802468,
-              0.01929012345679014
-            ],
-            "subject_accuracy_gains_pp": [
-              2.6041666666666665,
-              1.6493055555555554,
-              -1.0416666666666665,
-              -0.9548611111111109,
-              -1.0416666666666667,
-              -0.2604166666666667,
-              0.9548611111111112,
-              3.298611111111111,
-              -0.2604166666666667
-            ]
-          }
-        },
-        "contribution_map": {
-          "D01-D00": "none",
-          "D10-D00": "none",
-          "D11-D00": "none",
-          "D11-D01": "none",
-          "D11-D10": "none",
-          "interaction": "none"
-        },
-        "decision": "INSUFFICIENT_DIAGNOSTIC_SUPPORT",
-        "round_id": "mvcnet-contrastive-factorial-diagnostic-lab10-r3"
-      },
-      "decision_record": "ai4s/programs/mvcnet/research/mvcnet-contrastive-factorial-diagnostic-lab10-r3_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-contrastive-factorial-diagnostic-lab10-r3",
-      "round_id": "mvcnet-contrastive-factorial-diagnostic-lab10-r3",
-      "run": {
-        "bundle_id": "2026-09-15_mvcnet_ccf_lab10_bundle_r3",
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "dispatch_units": 136,
-        "estimated_training_hours": 8.5,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 149,
-        "recorded_at": "2026-09-16T04:01:08.957913+00:00",
-        "recovery_of": "2026-09-15_mvcnet_ccf_lab10_r2a-full-w1",
-        "round_id": "mvcnet-contrastive-factorial-diagnostic-lab10-r3",
-        "run_prefix": "2026-09-15_mvcnet_ccf_lab10_r3",
-        "transaction_operations": [
-          {
-            "operation": "upload",
-            "recorded_at": "2026-09-16T04:01:19.061054+00:00",
-            "result": {
-              "action": "UPLOADED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-09-15_mvcnet_ccf_lab10_r3-full-w1"
-            }
-          },
-          {
-            "operation": "launch",
-            "recorded_at": "2026-09-16T04:07:17.173026+00:00",
-            "result": {
-              "action": "SUBMISSION_SENT_NOT_VERIFIED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-09-15_mvcnet_ccf_lab10_r3-full-w1"
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-16T04:07:25.059214+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "smoke",
-              "run_id": "2026-09-15_mvcnet_ccf_lab10_r3-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "632ffeef9f8853ebfe35542cc645f6e990262d8cb9e2aef4a80fbd5157582483",
-                "execution_seconds": 4.572739362716675,
-                "queue_seconds": 0.0,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-15_mvcnet_ccf_lab10_r3-full-w1",
-                "transaction_id": "mvcnet-contrastive-factorial-tx-20260915-r3",
-                "waiting_for_resources": false,
-                "wall_seconds": 4.572739362716675
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-16T06:04:06.645753+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "diagnostic",
-              "run_id": "2026-09-15_mvcnet_ccf_lab10_r3-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "632ffeef9f8853ebfe35542cc645f6e990262d8cb9e2aef4a80fbd5157582483",
-                "execution_seconds": 4720.632656574249,
-                "queue_seconds": 2285.6753590106964,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-15_mvcnet_ccf_lab10_r3-full-w1",
-                "transaction_id": "mvcnet-contrastive-factorial-tx-20260915-r3",
-                "waiting_for_resources": false,
-                "wall_seconds": 7006.308015584946
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-16T10:45:53.471731+00:00",
-            "result": {
-              "action": "WAIT_FOR_RESOURCES",
-              "node_id": "diagnostic",
-              "run_id": "2026-09-15_mvcnet_ccf_lab10_r3-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "632ffeef9f8853ebfe35542cc645f6e990262d8cb9e2aef4a80fbd5157582483",
-                "execution_seconds": 18302.470905303955,
-                "queue_seconds": 5608.437703132629,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-15_mvcnet_ccf_lab10_r3-full-w1",
-                "transaction_id": "mvcnet-contrastive-factorial-tx-20260915-r3",
-                "waiting_for_resources": true,
-                "wall_seconds": 23910.908608436584
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-16T10:48:34.144352+00:00",
-            "result": {
-              "action": "WAIT_FOR_RESOURCES",
-              "node_id": "diagnostic",
-              "run_id": "2026-09-15_mvcnet_ccf_lab10_r3-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "632ffeef9f8853ebfe35542cc645f6e990262d8cb9e2aef4a80fbd5157582483",
-                "execution_seconds": 18302.47124838829,
-                "queue_seconds": 5769.123576402664,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-15_mvcnet_ccf_lab10_r3-full-w1",
-                "transaction_id": "mvcnet-contrastive-factorial-tx-20260915-r3",
-                "waiting_for_resources": true,
-                "wall_seconds": 24071.594824790955
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-16T11:56:54.000394+00:00",
-            "result": {
-              "action": "WAIT_FOR_RESOURCES",
-              "node_id": "diagnostic",
-              "run_id": "2026-09-15_mvcnet_ccf_lab10_r3-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "632ffeef9f8853ebfe35542cc645f6e990262d8cb9e2aef4a80fbd5157582483",
-                "execution_seconds": 18302.47284221649,
-                "queue_seconds": 9869.011158943176,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-15_mvcnet_ccf_lab10_r3-full-w1",
-                "transaction_id": "mvcnet-contrastive-factorial-tx-20260915-r3",
-                "waiting_for_resources": true,
-                "wall_seconds": 28171.484001159668
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-16T15:00:08.517358+00:00",
-            "result": {
-              "action": "WAIT_FOR_RESOURCES",
-              "node_id": "diagnostic",
-              "run_id": "2026-09-15_mvcnet_ccf_lab10_r3-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "632ffeef9f8853ebfe35542cc645f6e990262d8cb9e2aef4a80fbd5157582483",
-                "execution_seconds": 18302.472361326218,
-                "queue_seconds": 20863.918405056,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-15_mvcnet_ccf_lab10_r3-full-w1",
-                "transaction_id": "mvcnet-contrastive-factorial-tx-20260915-r3",
-                "waiting_for_resources": true,
-                "wall_seconds": 39166.39076638222
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-16T16:36:56.898000+00:00",
-            "result": {
-              "action": "WAIT_FOR_RESOURCES",
-              "node_id": "diagnostic",
-              "run_id": "2026-09-15_mvcnet_ccf_lab10_r3-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "632ffeef9f8853ebfe35542cc645f6e990262d8cb9e2aef4a80fbd5157582483",
-                "execution_seconds": 18302.471775770187,
-                "queue_seconds": 26669.953315734863,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-15_mvcnet_ccf_lab10_r3-full-w1",
-                "transaction_id": "mvcnet-contrastive-factorial-tx-20260915-r3",
-                "waiting_for_resources": true,
-                "wall_seconds": 44972.42509150505
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-16T18:02:35.136098+00:00",
-            "result": {
-              "action": "WAIT_FOR_RESOURCES",
-              "node_id": "diagnostic",
-              "run_id": "2026-09-15_mvcnet_ccf_lab10_r3-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "632ffeef9f8853ebfe35542cc645f6e990262d8cb9e2aef4a80fbd5157582483",
-                "execution_seconds": 18302.4728243351,
-                "queue_seconds": 31808.312581539154,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-15_mvcnet_ccf_lab10_r3-full-w1",
-                "transaction_id": "mvcnet-contrastive-factorial-tx-20260915-r3",
-                "waiting_for_resources": true,
-                "wall_seconds": 50110.78540587425
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-17T03:37:59.160938+00:00",
-            "result": {
-              "action": "FETCH_VERIFY_INTAKE",
-              "run_id": "2026-09-15_mvcnet_ccf_lab10_r3-full-w1",
-              "scientific_stop_boundary": "NEXT_SCIENTIFIC_DECISION",
-              "timing": {
-                "contract_sha256": "632ffeef9f8853ebfe35542cc645f6e990262d8cb9e2aef4a80fbd5157582483",
-                "execution_seconds": 22236.9811770916,
-                "queue_seconds": 32686.180792331696,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-15_mvcnet_ccf_lab10_r3-full-w1",
-                "transaction_id": "mvcnet-contrastive-factorial-tx-20260915-r3",
-                "waiting_for_resources": false,
-                "wall_seconds": 54923.161969423294
-              }
-            }
-          },
-          {
-            "operation": "fetch",
-            "recorded_at": "2026-09-17T03:45:15.995606+00:00",
-            "result": {
-              "artifact_manifest_sha256": "eca0c136bdea92106a1ec58189c561fb429e1da27e85a79dad32588d34cf4126",
-              "contract_sha256": "632ffeef9f8853ebfe35542cc645f6e990262d8cb9e2aef4a80fbd5157582483",
-              "run_id": "2026-09-15_mvcnet_ccf_lab10_r3-full-w1",
-              "transaction_id": "mvcnet-contrastive-factorial-tx-20260915-r3",
-              "verified": true
-            }
-          }
-        ]
-      }
-    },
-    {
-      "decision": {
-        "aggregate": {
-          "N0-S0": {
-            "bootstrap_accuracy_gain_pp_ci": [
-              -3.423996913580247,
-              0.14467592592592593
-            ],
-            "bootstrap_replicates": 20000,
-            "bootstrap_seed": 20260917,
-            "ce_gain_nonnegative": false,
-            "ci_level": 95.0,
-            "direction": "descriptive",
-            "gates_passed": false,
-            "loo_accuracy_gains_pp": [
-              -1.26953125,
-              -1.3780381944444444,
-              -1.5082465277777777,
-              -1.3020833333333333,
-              -1.3237847222222223,
-              -1.2261284722222223,
-              -1.4865451388888888,
-              -1.3888888888888888,
-              -0.22786458333333331
-            ],
-            "mean_accuracy_gain_pp": -1.2345679012345678,
-            "mean_ce_gain": -0.021747564294052793,
-            "seed_accuracy_gains_pp": [
-              -1.7939814814814816,
-     
+              "dataset": "BNCI2014001",
+              "development_review": {
+                "flags": [],
+                "scope": "CURRENT_ONLY",
+                "single_class": [],
+                "status": "NO_EXACT_ALERT",
+                "training_health": {
+                  "fit-C-BNCI2014001-seed0-outer0": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 9.311627006530761,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.4780163043478261,
+                        "train_loss": 5.789482328809541,
+                        "val_acc": 0.5258620689655172,
+                        "val_ce_original": 1.1703326447804767,
+                        "val_ce_sample_weighted": 1.17416170835495
+                      },
+                      "11-20": {
+                        "gradient_l2": 12.464464378356933,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5910054347826087,
+                        "train_loss": 5.016416811120922,
+                        "val_acc": 0.6420258620689656,
+                        "val_ce_original": 0.9694612264633179,
+                        "val_ce_sample_weighted": 0.9740117802702146
+                      },
+                      "21-30": {
+                        "gradient_l2": 14.659056854248046,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6305978260869565,
+                        "train_loss": 4.6951544025848655,
+                        "val_acc": 0.6762931034482759,
+                        "val_ce_original": 0.8802731815973918,
+                        "val_ce_sample_weighted": 0.8843634605407715
+                      },
+                      "81-90": {
+                        "gradient_l2": 15.786685752868653,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.70375,
+                        "train_loss": 4.064924688996941,
+                        "val_acc": 0.7169181034482759,
+                        "val_ce_original": 0.7333022101720175,
+                        "val_ce_sample_weighted": 0.7393326547639123
+                      },
+                      "91-100": {
+                        "gradient_l2": 16.230324935913085,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7058423913043479,
+                        "train_loss": 4.036025631016697,
+                        "val_acc": 0.7182112068965518,
+                        "val_ce_original": 0.7221676617860794,
+                        "val_ce_sample_weighted": 0.7283352888863662
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 27.226417541503906,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7008152173913044,
+                      "train_loss": 4.066634696105431,
+                      "val_acc": 0.7306034482758621,
+                      "val_ce_original": 0.7248450716336569,
+                      "val_ce_sample_weighted": 0.7317154818567736
+                    },
+                    "selected_epoch": 93,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-C-BNCI2014001-seed0-outer1": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 9.771644926071167,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5050815217391305,
+                        "train_loss": 5.6261774260422275,
+                        "val_acc": 0.5581896551724139,
+                        "val_ce_original": 1.1200109668572744,
+                        "val_ce_sample_weighted": 1.122005148386133
+                      },
+                      "11-20": {
+                        "gradient_l2": 12.801819229125977,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6201902173913044,
+                        "train_loss": 4.813349751768441,
+                        "val_acc": 0.6754310344827585,
+                        "val_ce_original": 0.9005998015403746,
+                        "val_ce_sample_weighted": 0.9019193768501281
+                      },
+                      "21-30": {
+                        "gradient_l2": 16.84468173980713,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6553804347826088,
+                        "train_loss": 4.505573898348315,
+                        "val_acc": 0.7085129310344828,
+                        "val_ce_original": 0.8105489802360534,
+                        "val_ce_sample_weighted": 0.8118316866200544
+                      },
+                      "81-90": {
+                        "gradient_l2": 15.852507781982421,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7317119565217391,
+                        "train_loss": 3.8081601780036394,
+                        "val_acc": 0.7630387931034482,
+                        "val_ce_original": 0.6358420715729396,
+                        "val_ce_sample_weighted": 0.6396802338032888
+                      },
+                      "91-100": {
+                        "gradient_l2": 17.496322250366212,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7348369565217392,
+                        "train_loss": 3.7765802305320215,
+                        "val_acc": 0.7690732758620691,
+                        "val_ce_original": 0.6367476741472881,
+                        "val_ce_sample_weighted": 0.6409202286909366
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 22.67679214477539,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7361413043478261,
+                      "train_loss": 3.787830615865773,
+                      "val_acc": 0.78125,
+                      "val_ce_original": 0.6216430425643921,
+                      "val_ce_sample_weighted": 0.6251720847754643
+                    },
+                    "selected_epoch": 93,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-C-BNCI2014001-seed0-outer2": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 9.271737194061279,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.4645652173913043,
+                        "train_loss": 5.819632139699213,
+                        "val_acc": 0.5089439655172414,
+                        "val_ce_original": 1.18418301264445,
+                        "val_ce_sample_weighted": 1.1878432645879944
+                      },
+                      "11-20": {
+                        "gradient_l2": 12.429642677307129,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5705163043478261,
+                        "train_loss": 5.107599307750833,
+                        "val_acc": 0.6269396551724138,
+                        "val_ce_original": 0.9958050672213237,
+                        "val_ce_sample_weighted": 1.0006837869512624
+                      },
+                      "21-30": {
+                        "gradient_l2": 14.11851625442505,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6133152173913043,
+                        "train_loss": 4.806192162119109,
+                        "val_acc": 0.6613146551724138,
+                        "val_ce_original": 0.911685507297516,
+                        "val_ce_sample_weighted": 0.9167512762135474
+                      },
+                      "81-90": {
+                        "gradient_l2": 16.421056842803956,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6878260869565217,
+                        "train_loss": 4.151872574871984,
+                        "val_acc": 0.7204741379310345,
+                        "val_ce_original": 0.7451902216672898,
+                        "val_ce_sample_weighted": 0.7522944853223603
+                      },
+                      "91-100": {
+                        "gradient_l2": 16.123439598083497,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6901086956521739,
+                        "train_loss": 4.1131336351920815,
+                        "val_acc": 0.7210129310344827,
+                        "val_ce_original": 0.7380865943431854,
+                        "val_ce_sample_weighted": 0.7455324272657263
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 19.41151237487793,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.6964673913043479,
+                      "train_loss": 4.122939714070024,
+                      "val_acc": 0.7359913793103449,
+                      "val_ce_original": 0.7216999590396881,
+                      "val_ce_sample_weighted": 0.7286202558155718
+                    },
+                    "selected_epoch": 93,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-C-BNCI2014001-seed0-outer3": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 10.130752277374267,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.49067934782608696,
+                        "train_loss": 5.710383449751755,
+                        "val_acc": 0.5417025862068965,
+                        "val_ce_original": 1.141557016770045,
+                        "val_ce_sample_weighted": 1.144243987880904
+                      },
+                      "11-20": {
+                        "gradient_l2": 13.381854820251466,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.613179347826087,
+                        "train_loss": 4.893456288863872,
+                        "val_acc": 0.6600215517241379,
+                        "val_ce_original": 0.9225223863124846,
+                        "val_ce_sample_weighted": 0.9259734398332136
+                      },
+                      "21-30": {
+                        "gradient_l2": 15.225248718261719,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6519836956521738,
+                        "train_loss": 4.554707587587422,
+                        "val_acc": 0.6969827586206897,
+                        "val_ce_original": 0.8377150535583494,
+                        "val_ce_sample_weighted": 0.8413651657515558
+                      },
+                      "81-90": {
+                        "gradient_l2": 17.67545442581177,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7158695652173913,
+                        "train_loss": 3.915768308886167,
+                        "val_acc": 0.7417025862068966,
+                        "val_ce_original": 0.6976892290512721,
+                        "val_ce_sample_weighted": 0.7037161234123953
+                      },
+                      "91-100": {
+                        "gradient_l2": 17.86474723815918,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7205978260869564,
+                        "train_loss": 3.8706753418363378,
+                        "val_acc": 0.7425646551724139,
+                        "val_ce_original": 0.6966588983933131,
+                        "val_ce_sample_weighted": 0.7024108428379585
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 17.508140563964844,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7244565217391304,
+                      "train_loss": 3.897786658385704,
+                      "val_acc": 0.7543103448275862,
+                      "val_ce_original": 0.6956988056500752,
+                      "val_ce_sample_weighted": 0.7020338403767553
+                    },
+                    "selected_epoch": 89,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-C-BNCI2014001-seed0-outer4": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 10.242730188369752,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5021467391304348,
+                        "train_loss": 5.636452381364231,
+                        "val_acc": 0.5448275862068965,
+                        "val_ce_original": 1.131719037691752,
+                        "val_ce_sample_weighted": 1.1338957237786258
+                      },
+                      "11-20": {
+                        "gradient_l2": 12.829235076904297,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6035869565217391,
+                        "train_loss": 4.884726686313234,
+                        "val_acc": 0.6498922413793105,
+                        "val_ce_original": 0.9405399270852406,
+                        "val_ce_sample_weighted": 0.9434566084680887
+                      },
+                      "21-30": {
+                        "gradient_l2": 13.60327844619751,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6436413043478261,
+                        "train_loss": 4.559229857757173,
+                        "val_acc": 0.6838362068965517,
+                        "val_ce_original": 0.8577605845530828,
+                        "val_ce_sample_weighted": 0.8603969941879142
+                      },
+                      "81-90": {
+                        "gradient_l2": 15.573846435546875,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7189130434782609,
+                        "train_loss": 3.8840837980138843,
+                        "val_acc": 0.739978448275862,
+                        "val_ce_original": 0.70414701461792,
+                        "val_ce_sample_weighted": 0.7078976809978486
+                      },
+                      "91-100": {
+                        "gradient_l2": 16.27907476425171,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.72375,
+                        "train_loss": 3.8413342952728273,
+                        "val_acc": 0.7393318965517242,
+                        "val_ce_original": 0.7044168597459792,
+                        "val_ce_sample_weighted": 0.7083580286338412
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 19.560348510742188,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7279891304347826,
+                      "train_loss": 3.8044360834976723,
+                      "val_acc": 0.7510775862068966,
+                      "val_ce_original": 0.6899829268455505,
+                      "val_ce_sample_weighted": 0.6928965654866449
+                    },
+                    "selected_epoch": 100,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-C-BNCI2014001-seed0-outer5": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 10.025701236724853,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.49557065217391305,
+                        "train_loss": 5.66466002628721,
+                        "val_acc": 0.5494612068965518,
+                        "val_ce_original": 1.1389055820306142,
+                        "val_ce_sample_weighted": 1.1417568153348463
+                      },
+                      "11-20": {
+                        "gradient_l2": 14.636176681518554,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6148641304347826,
+                        "train_loss": 4.83360356791266,
+                        "val_acc": 0.66875,
+                        "val_ce_original": 0.9231871024767558,
+                        "val_ce_sample_weighted": 0.9273311427954969
+                      },
+                      "21-30": {
+                        "gradient_l2": 18.992994499206542,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6557608695652173,
+                        "train_loss": 4.50462740988567,
+                        "val_acc": 0.7073275862068966,
+                        "val_ce_original": 0.8314034793774286,
+                        "val_ce_sample_weighted": 0.8360054299749177
+                      },
+                      "81-90": {
+                        "gradient_l2": 19.745260620117186,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7263858695652174,
+                        "train_loss": 3.8431535544066593,
+                        "val_acc": 0.7466594827586207,
+                        "val_ce_original": 0.6870098648468652,
+                        "val_ce_sample_weighted": 0.6939973191968325
+                      },
+                      "91-100": {
+                        "gradient_l2": 18.824361515045165,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7348641304347826,
+                        "train_loss": 3.7885718312756773,
+                        "val_acc": 0.7477370689655173,
+                        "val_ce_original": 0.6826794497172037,
+                        "val_ce_sample_weighted": 0.6898725287667636
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 13.187360763549805,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7342391304347826,
+                      "train_loss": 3.8006209463908753,
+                      "val_acc": 0.7575431034482759,
+                      "val_ce_original": 0.6777886728445689,
+                      "val_ce_sample_weighted": 0.6839920015170656
+                    },
+                    "selected_epoch": 93,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-C-BNCI2014001-seed0-outer6": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 9.77100682258606,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.4949184782608696,
+                        "train_loss": 5.671159628341938,
+                        "val_acc": 0.5288793103448276,
+                        "val_ce_original": 1.1465615828831992,
+                        "val_ce_sample_weighted": 1.1487752203283637
+                      },
+                      "11-20": {
+                        "gradient_l2": 12.155719661712647,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5954076086956521,
+                        "train_loss": 4.9605179926444745,
+                        "val_acc": 0.6353448275862069,
+                        "val_ce_original": 0.9668146904309591,
+                        "val_ce_sample_weighted": 0.9703044124718371
+                      },
+                      "21-30": {
+                        "gradient_l2": 15.235781478881837,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.632445652173913,
+                        "train_loss": 4.651968539172206,
+                        "val_acc": 0.6709051724137931,
+                        "val_ce_original": 0.8872095702091853,
+                        "val_ce_sample_weighted": 0.891031722775821
+                      },
+                      "81-90": {
+                        "gradient_l2": 17.17245407104492,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7031521739130435,
+                        "train_loss": 4.028375517499859,
+                        "val_acc": 0.7295258620689655,
+                        "val_ce_original": 0.7276426951090496,
+                        "val_ce_sample_weighted": 0.7343250944696623
+                      },
+                      "91-100": {
+                        "gradient_l2": 18.43660087585449,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7059239130434782,
+                        "train_loss": 3.984518508664493,
+                        "val_acc": 0.7307112068965518,
+                        "val_ce_original": 0.7207147924105327,
+                        "val_ce_sample_weighted": 0.727714470953777
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 14.343084335327148,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.6945652173913044,
+                      "train_loss": 4.003853839019249,
+                      "val_acc": 0.7424568965517241,
+                      "val_ce_original": 0.7017595926920573,
+                      "val_ce_sample_weighted": 0.7089637374055797
+                    },
+                    "selected_epoch": 98,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-C-BNCI2014001-seed0-outer7": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 9.56938033103943,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.4710326086956521,
+                        "train_loss": 5.836402263312504,
+                        "val_acc": 0.5259698275862069,
+                        "val_ce_original": 1.1739465860525766,
+                        "val_ce_sample_weighted": 1.1765069053090853
+                      },
+                      "11-20": {
+                        "gradient_l2": 11.98966188430786,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5723369565217391,
+                        "train_loss": 5.153292563865926,
+                        "val_acc": 0.6182112068965517,
+                        "val_ce_original": 0.9996789026260375,
+                        "val_ce_sample_weighted": 1.0037226557731629
+                      },
+                      "21-30": {
+                        "gradient_l2": 16.14632797241211,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6116576086956522,
+                        "train_loss": 4.82743413777187,
+                        "val_acc": 0.6558189655172415,
+                        "val_ce_original": 0.9133441551526389,
+                        "val_ce_sample_weighted": 0.9176384192088556
+                      },
+                      "81-90": {
+                        "gradient_l2": 16.09690113067627,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6939945652173912,
+                        "train_loss": 4.140689081981264,
+                        "val_acc": 0.7144396551724138,
+                        "val_ce_original": 0.7397389447689056,
+                        "val_ce_sample_weighted": 0.7457320827862313
+                      },
+                      "91-100": {
+                        "gradient_l2": 18.165845584869384,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6967934782608696,
+                        "train_loss": 4.108316756939066,
+                        "val_acc": 0.715948275862069,
+                        "val_ce_original": 0.7339553232987723,
+                        "val_ce_sample_weighted": 0.7402796297237791
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 19.01958465576172,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.6964673913043479,
+                      "train_loss": 4.150244943026839,
+                      "val_acc": 0.7316810344827587,
+                      "val_ce_original": 0.7342544416586558,
+                      "val_ce_sample_weighted": 0.7401611414448969
+                    },
+                    "selected_epoch": 81,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-C-BNCI2014001-seed0-outer8": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 9.571405982971191,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.4797554347826087,
+                        "train_loss": 5.777480252035733,
+                        "val_acc": 0.5231681034482759,
+                        "val_ce_original": 1.1646040495236714,
+                        "val_ce_sample_weighted": 1.1720955419129337
+                      },
+                      "11-20": {
+                        "gradient_l2": 13.504147148132324,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5787228260869565,
+                        "train_loss": 5.061370100646184,
+                        "val_acc": 0.6393318965517241,
+                        "val_ce_original": 0.9748013814290364,
+                        "val_ce_sample_weighted": 0.9864500800083424
+                      },
+                      "21-30": {
+                        "gradient_l2": 12.526871299743652,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6219836956521739,
+                        "train_loss": 4.743494028058545,
+                        "val_acc": 0.674676724137931,
+                        "val_ce_original": 0.8970612156391142,
+                        "val_ce_sample_weighted": 0.9090474673386278
+                      },
+                      "81-90": {
+                        "gradient_l2": 15.93738613128662,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6939945652173913,
+                        "train_loss": 4.052021368207603,
+                        "val_acc": 0.7176724137931034,
+                        "val_ce_original": 0.7470396035909653,
+                        "val_ce_sample_weighted": 0.7599348672505082
+                      },
+                      "91-100": {
+                        "gradient_l2": 17.178249740600585,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6997282608695652,
+                        "train_loss": 4.017060534296364,
+                        "val_acc": 0.7258620689655173,
+                        "val_ce_original": 0.7331229873498282,
+                        "val_ce_sample_weighted": 0.7455816830026691
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 20.81892204284668,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.6875,
+                      "train_loss": 4.118084611563847,
+                      "val_acc": 0.7359913793103449,
+                      "val_ce_original": 0.7478504538536072,
+                      "val_ce_sample_weighted": 0.7598508164800447
+                    },
+                    "selected_epoch": 67,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-C-BNCI2014001-seed4-outer0": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 9.522054958343507,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.482391304347826,
+                        "train_loss": 5.761922831370913,
+                        "val_acc": 0.5396551724137931,
+                        "val_ce_original": 1.1598349936803183,
+                        "val_ce_sample_weighted": 1.1635698780931276
+                      },
+                      "11-20": {
+                        "gradient_l2": 14.6321626663208,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5972826086956522,
+                        "train_loss": 4.992252514691188,
+                        "val_acc": 0.6393318965517242,
+                        "val_ce_original": 0.9640555850664775,
+                        "val_ce_sample_weighted": 0.9688701245291478
+                      },
+                      "21-30": {
+                        "gradient_l2": 15.207978534698487,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6274728260869565,
+                        "train_loss": 4.732866678566768,
+                        "val_acc": 0.6589439655172413,
+                        "val_ce_original": 0.8959837158521017,
+                        "val_ce_sample_weighted": 0.9003604317533558
+                      },
+                      "81-90": {
+                        "gradient_l2": 15.481097984313966,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7034782608695652,
+                        "train_loss": 4.088684283453842,
+                        "val_acc": 0.7233836206896552,
+                        "val_ce_original": 0.7450992739200591,
+                        "val_ce_sample_weighted": 0.7491743751640977
+                      },
+                      "91-100": {
+                        "gradient_l2": 17.421286487579344,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7051902173913043,
+                        "train_loss": 4.070271256463282,
+                        "val_acc": 0.7241379310344828,
+                        "val_ce_original": 0.7439874225854874,
+                        "val_ce_sample_weighted": 0.7484416441670779
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 16.204486846923828,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.6959239130434782,
+                      "train_loss": 4.115941380632335,
+                      "val_acc": 0.7435344827586207,
+                      "val_ce_original": 0.7373031377792358,
+                      "val_ce_sample_weighted": 0.7406815516537634
+                    },
+                    "selected_epoch": 95,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-C-BNCI2014001-seed4-outer1": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 10.111686182022094,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5094836956521739,
+                        "train_loss": 5.592172726269426,
+                        "val_acc": 0.571228448275862,
+                        "val_ce_original": 1.11093377272288,
+                        "val_ce_sample_weighted": 1.1135323674514377
+                      },
+                      "11-20": {
+                        "gradient_l2": 14.28061122894287,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6279076086956522,
+                        "train_loss": 4.78767218918636,
+                        "val_acc": 0.6627155172413792,
+                        "val_ce_original": 0.9156306052207948,
+                        "val_ce_sample_weighted": 0.9182329087421811
+                      },
+                      "21-30": {
+                        "gradient_l2": 15.875699234008788,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6592119565217391,
+                        "train_loss": 4.488748676201393,
+                        "val_acc": 0.6921336206896551,
+                        "val_ce_original": 0.8362479339043298,
+                        "val_ce_sample_weighted": 0.8377194998593167
+                      },
+                      "81-90": {
+                        "gradient_l2": 16.11368408203125,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7351630434782609,
+                        "train_loss": 3.8127702684238045,
+                        "val_acc": 0.7499999999999999,
+                        "val_ce_original": 0.6825965211788813,
+                        "val_ce_sample_weighted": 0.6852706715978425
+                      },
+                      "91-100": {
+                        "gradient_l2": 18.740221118927003,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7390489130434783,
+                        "train_loss": 3.7812797571050702,
+                        "val_acc": 0.7517241379310345,
+                        "val_ce_original": 0.6695877079168955,
+                        "val_ce_sample_weighted": 0.6726572367651709
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 18.899864196777344,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7467391304347826,
+                      "train_loss": 3.799146664553675,
+                      "val_acc": 0.7650862068965517,
+                      "val_ce_original": 0.6713340103626251,
+                      "val_ce_sample_weighted": 0.6736904773218878
+                    },
+                    "selected_epoch": 83,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-C-BNCI2014001-seed4-outer2": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 9.986386013031005,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.4669836956521739,
+                        "train_loss": 5.805964125435928,
+                        "val_acc": 0.5283405172413793,
+                        "val_ce_original": 1.1699135903517406,
+                        "val_ce_sample_weighted": 1.17378168414379
+                      },
+                      "11-20": {
+                        "gradient_l2": 13.187327575683593,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5769565217391305,
+                        "train_loss": 5.080040246042712,
+                        "val_acc": 0.6202586206896552,
+                        "val_ce_original": 0.9897937293847402,
+                        "val_ce_sample_weighted": 0.9949841978221103
+                      },
+                      "21-30": {
+                        "gradient_l2": 16.146749019622803,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6137771739130434,
+                        "train_loss": 4.777471012082592,
+                        "val_acc": 0.6566810344827586,
+                        "val_ce_original": 0.9136064736048383,
+                        "val_ce_sample_weighted": 0.9179197967052458
+                      },
+                      "81-90": {
+                        "gradient_l2": 16.531761741638185,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6953260869565216,
+                        "train_loss": 4.117462742328644,
+                        "val_acc": 0.7084051724137931,
+                        "val_ce_original": 0.761608523329099,
+                        "val_ce_sample_weighted": 0.7674688883896532
+                      },
+                      "91-100": {
+                        "gradient_l2": 17.98293972015381,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6977989130434782,
+                        "train_loss": 4.094891759033861,
+                        "val_acc": 0.710021551724138,
+                        "val_ce_original": 0.7602487035592397,
+                        "val_ce_sample_weighted": 0.7661244750022889
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 20.351333618164062,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.69375,
+                      "train_loss": 4.103688050960672,
+                      "val_acc": 0.7219827586206896,
+                      "val_ce_original": 0.7553041776021322,
+                      "val_ce_sample_weighted": 0.7603433789878056
+                    },
+                    "selected_epoch": 95,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-C-BNCI2014001-seed4-outer3": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 10.354328727722168,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.4981793478260871,
+                        "train_loss": 5.658929383343664,
+                        "val_acc": 0.5740301724137931,
+                        "val_ce_original": 1.1265287391344705,
+                        "val_ce_sample_weighted": 1.130022330119692
+                      },
+                      "11-20": {
+                        "gradient_l2": 14.348337650299072,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6158695652173913,
+                        "train_loss": 4.877566724810107,
+                        "val_acc": 0.6615301724137931,
+                        "val_ce_original": 0.9322505287329357,
+                        "val_ce_sample_weighted": 0.9354185622313927
+                      },
+                      "21-30": {
+                        "gradient_l2": 17.595079517364503,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6502445652173913,
+                        "train_loss": 4.5792891691470965,
+                        "val_acc": 0.6948275862068966,
+                        "val_ce_original": 0.8445576838652291,
+                        "val_ce_sample_weighted": 0.8461967975928866
+                      },
+                      "81-90": {
+                        "gradient_l2": 16.44697141647339,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7204891304347825,
+                        "train_loss": 3.925885073480935,
+                        "val_acc": 0.740625,
+                        "val_ce_original": 0.6919219001134237,
+                        "val_ce_sample_weighted": 0.6951545240550205
+                      },
+                      "91-100": {
+                        "gradient_l2": 19.470675468444824,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7234510869565216,
+                        "train_loss": 3.901245312855161,
+                        "val_acc": 0.7405172413793104,
+                        "val_ce_original": 0.6851313094298046,
+                        "val_ce_sample_weighted": 0.6884498211844214
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 13.844002723693848,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.71875,
+                      "train_loss": 3.9543125834958306,
+                      "val_acc": 0.7553879310344828,
+                      "val_ce_original": 0.6844341854254404,
+                      "val_ce_sample_weighted": 0.6878368895629356
+                    },
+                    "selected_epoch": 88,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-C-BNCI2014001-seed4-outer4": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 9.562553215026856,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.4947826086956522,
+                        "train_loss": 5.650847767139304,
+                        "val_acc": 0.5523706896551724,
+                        "val_ce_original": 1.126454948981603,
+                        "val_ce_sample_weighted": 1.129565372343721
+                      },
+                      "11-20": {
+                        "gradient_l2": 13.415604209899902,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6119836956521739,
+                        "train_loss": 4.876341484332906,
+                        "val_acc": 0.6387931034482759,
+                        "val_ce_original": 0.9360135515530903,
+                        "val_ce_sample_weighted": 0.9394323346943689
+                      },
+                      "21-30": {
+                        "gradient_l2": 17.88998155593872,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6423913043478261,
+                        "train_loss": 4.574741380790185,
+                        "val_acc": 0.6661637931034483,
+                        "val_ce_original": 0.8548189083735147,
+                        "val_ce_sample_weighted": 0.8573796999865564
+                      },
+                      "81-90": {
+                        "gradient_l2": 16.790267562866212,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7184782608695651,
+                        "train_loss": 3.888352387115873,
+                        "val_acc": 0.721551724137931,
+                        "val_ce_original": 0.7278601640462876,
+                        "val_ce_sample_weighted": 0.7320972284366346
+                      },
+                      "91-100": {
+                        "gradient_l2": 18.416565036773683,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7264673913043479,
+                        "train_loss": 3.848990877743425,
+                        "val_acc": 0.7308189655172413,
+                        "val_ce_original": 0.7036027306318283,
+                        "val_ce_sample_weighted": 0.7078124905454701
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 14.426575660705566,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7269021739130435,
+                      "train_loss": 3.8452490732587616,
+                      "val_acc": 0.7392241379310345,
+                      "val_ce_original": 0.6898856242497762,
+                      "val_ce_sample_weighted": 0.6940846525389572
+                    },
+                    "selected_epoch": 93,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-C-BNCI2014001-seed4-outer5": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 10.173693370819091,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5054619565217391,
+                        "train_loss": 5.618728569458272,
+                        "val_acc": 0.5728448275862069,
+                        "val_ce_original": 1.1163586445649465,
+                        "val_ce_sample_weighted": 1.1192715262544566
+                      },
+                      "11-20": {
+                        "gradient_l2": 14.86458511352539,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.619211956521739,
+                        "train_loss": 4.832031087628726,
+                        "val_acc": 0.6629310344827586,
+                        "val_ce_original": 0.9156428337097168,
+                        "val_ce_sample_weighted": 0.919423784469736
+                      },
+                      "21-30": {
+                        "gradient_l2": 17.185522174835206,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6522282608695651,
+                        "train_loss": 4.528164872629889,
+                        "val_acc": 0.7012931034482758,
+                        "val_ce_original": 0.8313027016321819,
+                        "val_ce_sample_weighted": 0.8340271160520357
+                      },
+                      "81-90": {
+                        "gradient_l2": 19.517048168182374,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7243478260869565,
+                        "train_loss": 3.8718890790281626,
+                        "val_acc": 0.7517241379310347,
+                        "val_ce_original": 0.6909868089358012,
+                        "val_ce_sample_weighted": 0.6933087844273139
+                      },
+                      "91-100": {
+                        "gradient_l2": 23.574704360961913,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.730570652173913,
+                        "train_loss": 3.8333649832626877,
+                        "val_acc": 0.7542025862068965,
+                        "val_ce_original": 0.6738298028707504,
+                        "val_ce_sample_weighted": 0.6762121498584748
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 24.580150604248047,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7279891304347826,
+                      "train_loss": 3.8278860141491067,
+                      "val_acc": 0.771551724137931,
+                      "val_ce_original": 0.6603660702705383,
+                      "val_ce_sample_weighted": 0.6626302517693619
+                    },
+                    "selected_epoch": 98,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-C-BNCI2014001-seed4-outer6": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 9.776405620574952,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.49475543478260875,
+                        "train_loss": 5.6488456504098306,
+                        "val_acc": 0.5455818965517241,
+                        "val_ce_original": 1.1356830334663393,
+                        "val_ce_sample_weighted": 1.1388026634166981
+                      },
+                      "11-20": {
+                        "gradient_l2": 14.892663764953614,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.597554347826087,
+                        "train_loss": 4.945150299729972,
+                        "val_acc": 0.6330818965517241,
+                        "val_ce_original": 0.9623808924357096,
+                        "val_ce_sample_weighted": 0.9661669840072763
+                      },
+                      "21-30": {
+                        "gradient_l2": 16.182633686065675,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6272282608695653,
+                        "train_loss": 4.691703328181957,
+                        "val_acc": 0.6618534482758621,
+                        "val_ce_original": 0.8977164312203726,
+                        "val_ce_sample_weighted": 0.9008264321705391
+                      },
+                      "81-90": {
+                        "gradient_l2": 17.277530670166016,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7003260869565218,
+                        "train_loss": 4.021338258940598,
+                        "val_acc": 0.7171336206896552,
+                        "val_ce_original": 0.754715963602066,
+                        "val_ce_sample_weighted": 0.7575800554505709
+                      },
+                      "91-100": {
+                        "gradient_l2": 18.941428565979002,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7053804347826087,
+                        "train_loss": 3.999451730580166,
+                        "val_acc": 0.7210129310344828,
+                        "val_ce_original": 0.7413384099801382,
+                        "val_ce_sample_weighted": 0.7440754641746652
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 22.316526412963867,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7135869565217391,
+                      "train_loss": 4.003561472070628,
+                      "val_acc": 0.7349137931034483,
+                      "val_ce_original": 0.7380508979161581,
+                      "val_ce_sample_weighted": 0.7401326154840404
+                    },
+                    "selected_epoch": 94,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-C-BNCI2014001-seed4-outer7": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 9.298115777969361,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.4726358695652174,
+                        "train_loss": 5.7894781392196135,
+                        "val_acc": 0.5268318965517242,
+                        "val_ce_original": 1.1721353133519492,
+                        "val_ce_sample_weighted": 1.1759874323318744
+                      },
+                      "11-20": {
+                        "gradient_l2": 12.904597282409668,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5833967391304348,
+                        "train_loss": 5.101452047249365,
+                        "val_acc": 0.6247844827586208,
+                        "val_ce_original": 1.0021294045448303,
+                        "val_ce_sample_weighted": 1.007233519800778
+                      },
+                      "21-30": {
+                        "gradient_l2": 14.724431324005128,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6162771739130435,
+                        "train_loss": 4.804458390433213,
+                        "val_acc": 0.6557112068965518,
+                        "val_ce_original": 0.9216339580217996,
+                        "val_ce_sample_weighted": 0.9267128747085046
+                      },
+                      "81-90": {
+                        "gradient_l2": 16.921570110321046,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6901902173913044,
+                        "train_loss": 4.133283609768441,
+                        "val_acc": 0.7206896551724139,
+                        "val_ce_original": 0.7644123204549154,
+                        "val_ce_sample_weighted": 0.7712014829290325
+                      },
+                      "91-100": {
+                        "gradient_l2": 18.643624019622802,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6983423913043478,
+                        "train_loss": 4.120630126574943,
+                        "val_acc": 0.7134698275862068,
+                        "val_ce_original": 0.7624960374832154,
+                        "val_ce_sample_weighted": 0.7691462179710126
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 11.99666690826416,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.6972826086956522,
+                      "train_loss": 4.111715246891153,
+                      "val_acc": 0.7295258620689655,
+                      "val_ce_original": 0.7463387688000996,
+                      "val_ce_sample_weighted": 0.7533075090112358
+                    },
+                    "selected_epoch": 88,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-C-BNCI2014001-seed4-outer8": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 9.362018013000489,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.48687500000000006,
+                        "train_loss": 5.711223177252145,
+                        "val_acc": 0.5415948275862069,
+                        "val_ce_original": 1.1525974579652152,
+                        "val_ce_sample_weighted": 1.1595408277264958
+                      },
+                      "11-20": {
+                        "gradient_l2": 13.925851535797118,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5898641304347827,
+                        "train_loss": 4.993701093772363,
+                        "val_acc": 0.6306034482758621,
+                        "val_ce_original": 0.979489116271337,
+                        "val_ce_sample_weighted": 0.9894844776597516
+                      },
+                      "21-30": {
+                        "gradient_l2": 15.243508529663085,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6236141304347825,
+                        "train_loss": 4.701248896533045,
+                        "val_acc": 0.6613146551724138,
+                        "val_ce_original": 0.9109202059110005,
+                        "val_ce_sample_weighted": 0.9215237140655518
+                      },
+                      "81-90": {
+                        "gradient_l2": 16.933687210083008,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6991032608695653,
+                        "train_loss": 4.021770842321987,
+                        "val_acc": 0.7155172413793103,
+                        "val_ce_original": 0.7660044525067011,
+                        "val_ce_sample_weighted": 0.7759909003973007
+                      },
+                      "91-100": {
+                        "gradient_l2": 16.528158760070802,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7033967391304348,
+                        "train_loss": 3.9973680241354588,
+                        "val_acc": 0.7167025862068964,
+                        "val_ce_original": 0.7568691754341126,
+                        "val_ce_sample_weighted": 0.7665167516675488
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 17.573471069335938,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7024456521739131,
+                      "train_loss": 4.011078579672452,
+                      "val_acc": 0.7262931034482759,
+                      "val_ce_original": 0.7728342572848003,
+                      "val_ce_sample_weighted": 0.783384265570805
+                    },
+                    "selected_epoch": 86,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-P-BNCI2014001-seed0-outer0": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 9.201349925994872,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.48559782608695656,
+                        "train_loss": 5.7690998110277905,
+                        "val_acc": 0.5364224137931035,
+                        "val_ce_original": 1.1609614078203836,
+                        "val_ce_sample_weighted": 1.1640871187736248
+                      },
+                      "11-20": {
+                        "gradient_l2": 11.64724645614624,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5945108695652174,
+                        "train_loss": 5.0014497592531395,
+                        "val_acc": 0.647844827586207,
+                        "val_ce_original": 0.9606494053204855,
+                        "val_ce_sample_weighted": 0.9638628476652606
+                      },
+                      "21-30": {
+                        "gradient_l2": 14.143813037872315,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6346195652173914,
+                        "train_loss": 4.673215404050103,
+                        "val_acc": 0.680926724137931,
+                        "val_ce_original": 0.8711715332667034,
+                        "val_ce_sample_weighted": 0.8738334127541247
+                      },
+                      "81-90": {
+                        "gradient_l2": 15.537889003753662,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7039673913043478,
+                        "train_loss": 4.045358639749987,
+                        "val_acc": 0.7154094827586207,
+                        "val_ce_original": 0.7413680841525395,
+                        "val_ce_sample_weighted": 0.7444550068214022
+                      },
+                      "91-100": {
+                        "gradient_l2": 15.379201316833496,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7079076086956522,
+                        "train_loss": 4.002965314634915,
+                        "val_acc": 0.7137931034482758,
+                        "val_ce_original": 0.7333452832698821,
+                        "val_ce_sample_weighted": 0.7365050067161691
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 10.548197746276855,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7057065217391304,
+                      "train_loss": 4.075081479960475,
+                      "val_acc": 0.7327586206896551,
+                      "val_ce_original": 0.7193679869174957,
+                      "val_ce_sample_weighted": 0.7209246117493202
+                    },
+                    "selected_epoch": 85,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-P-BNCI2014001-seed0-outer1": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 9.458255100250245,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5083423913043479,
+                        "train_loss": 5.608467216327273,
+                        "val_acc": 0.565948275862069,
+                        "val_ce_original": 1.1162777972221374,
+                        "val_ce_sample_weighted": 1.117944037092143
+                      },
+                      "11-20": {
+                        "gradient_l2": 12.218380451202393,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6209510869565218,
+                        "train_loss": 4.8009581352102355,
+                        "val_acc": 0.6864224137931034,
+                        "val_ce_original": 0.8940903913974761,
+                        "val_ce_sample_weighted": 0.8943082406603056
+                      },
+                      "21-30": {
+                        "gradient_l2": 15.734373664855957,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6600271739130436,
+                        "train_loss": 4.485100390171183,
+                        "val_acc": 0.7135775862068966,
+                        "val_ce_original": 0.8095620389779409,
+                        "val_ce_sample_weighted": 0.8097715827925451
+                      },
+                      "81-90": {
+                        "gradient_l2": 14.805795764923095,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7341847826086956,
+                        "train_loss": 3.784319691000314,
+                        "val_acc": 0.7663793103448275,
+                        "val_ce_original": 0.6346187363068263,
+                        "val_ce_sample_weighted": 0.6361335102854103
+                      },
+                      "91-100": {
+                        "gradient_l2": 16.765641307830812,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7381793478260869,
+                        "train_loss": 3.7389190270982935,
+                        "val_acc": 0.7732758620689656,
+                        "val_ce_original": 0.6262429020802178,
+                        "val_ce_sample_weighted": 0.6283216406559122
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 18.469953536987305,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7391304347826086,
+                      "train_loss": 3.764595023516951,
+                      "val_acc": 0.7920258620689655,
+                      "val_ce_original": 0.6098490993181864,
+                      "val_ce_sample_weighted": 0.6115638346507631
+                    },
+                    "selected_epoch": 96,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-P-BNCI2014001-seed0-outer2": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 8.970902585983277,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.46288043478260876,
+                        "train_loss": 5.824862211326073,
+                        "val_acc": 0.5094827586206897,
+                        "val_ce_original": 1.188260728518168,
+                        "val_ce_sample_weighted": 1.1912308341470257
+                      },
+                      "11-20": {
+                        "gradient_l2": 11.160490560531617,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5736141304347827,
+                        "train_loss": 5.1012437006522875,
+                        "val_acc": 0.627801724137931,
+                        "val_ce_original": 0.9965046211083731,
+                        "val_ce_sample_weighted": 0.9994909596854242
+                      },
+                      "21-30": {
+                        "gradient_l2": 13.337746047973633,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6127989130434782,
+                        "train_loss": 4.799872907687877,
+                        "val_acc": 0.659375,
+                        "val_ce_original": 0.9194167292118072,
+                        "val_ce_sample_weighted": 0.922377840609386
+                      },
+                      "81-90": {
+                        "gradient_l2": 15.276747703552246,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6876086956521739,
+                        "train_loss": 4.126025793059119,
+                        "val_acc": 0.7077586206896551,
+                        "val_ce_original": 0.7524257679780324,
+                        "val_ce_sample_weighted": 0.7586968082806159
+                      },
+                      "91-100": {
+                        "gradient_l2": 14.004411983489991,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6949184782608696,
+                        "train_loss": 4.090211150975063,
+                        "val_acc": 0.7137931034482758,
+                        "val_ce_original": 0.7420775634050369,
+                        "val_ce_sample_weighted": 0.7484104244873441
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 19.127933502197266,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.6902173913043478,
+                      "train_loss": 4.070723089678534,
+                      "val_acc": 0.7306034482758621,
+                      "val_ce_original": 0.7166038393974304,
+                      "val_ce_sample_weighted": 0.7212921319336727
+                    },
+                    "selected_epoch": 100,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-P-BNCI2014001-seed0-outer3": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 9.433957624435426,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.49347826086956526,
+                        "train_loss": 5.687648894046916,
+                        "val_acc": 0.5426724137931034,
+                        "val_ce_original": 1.1406232269605001,
+                        "val_ce_sample_weighted": 1.1429151485706197
+                      },
+                      "11-20": {
+                        "gradient_l2": 12.523209571838379,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6122554347826086,
+                        "train_loss": 4.874681864935776,
+                        "val_acc": 0.6622844827586207,
+                        "val_ce_original": 0.9222760542233784,
+                        "val_ce_sample_weighted": 0.9246677051330435
+                      },
+                      "21-30": {
+                        "gradient_l2": 14.608590030670166,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6555978260869566,
+                        "train_loss": 4.526049536261064,
+                        "val_acc": 0.6948275862068966,
+                        "val_ce_original": 0.8391900730133056,
+                        "val_ce_sample_weighted": 0.8413189941439135
+                      },
+                      "81-90": {
+                        "gradient_l2": 16.51258268356323,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7163315217391305,
+                        "train_loss": 3.8991954943229414,
+                        "val_acc": 0.7453663793103449,
+                        "val_ce_original": 0.6837706655263902,
+                        "val_ce_sample_weighted": 0.6878148843502176
+                      },
+                      "91-100": {
+                        "gradient_l2": 14.84613208770752,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7244836956521741,
+                        "train_loss": 3.8385536058195706,
+                        "val_acc": 0.7498922413793104,
+                        "val_ce_original": 0.679846320549647,
+                        "val_ce_sample_weighted": 0.6839508849999
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 13.944503784179688,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7230978260869565,
+                      "train_loss": 3.862142258676989,
+                      "val_acc": 0.7607758620689655,
+                      "val_ce_original": 0.670285568634669,
+                      "val_ce_sample_weighted": 0.6738163130036716
+                    },
+                    "selected_epoch": 95,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-P-BNCI2014001-seed0-outer4": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 9.777872610092164,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5010869565217391,
+                        "train_loss": 5.625286797819466,
+                        "val_acc": 0.5420258620689655,
+                        "val_ce_original": 1.1319492022196453,
+                        "val_ce_sample_weighted": 1.1337154343210418
+                      },
+                      "11-20": {
+                        "gradient_l2": 12.64853343963623,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6038586956521739,
+                        "train_loss": 4.876296932943936,
+                        "val_acc": 0.6465517241379312,
+                        "val_ce_original": 0.9449567194779714,
+                        "val_ce_sample_weighted": 0.9462496588970053
+                      },
+                      "21-30": {
+                        "gradient_l2": 13.941936588287353,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6472554347826087,
+                        "train_loss": 4.548683022630625,
+                        "val_acc": 0.6769396551724138,
+                        "val_ce_original": 0.8622701927026112,
+                        "val_ce_sample_weighted": 0.863224448212262
+                      },
+                      "81-90": {
+                        "gradient_l2": 15.380822277069091,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7191032608695652,
+                        "train_loss": 3.8548153301765176,
+                        "val_acc": 0.742456896551724,
+                        "val_ce_original": 0.6890614559253058,
+                        "val_ce_sample_weighted": 0.6911242793346274
+                      },
+                      "91-100": {
+                        "gradient_l2": 15.800099086761474,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.728233695652174,
+                        "train_loss": 3.8083864565553336,
+                        "val_acc": 0.7428879310344827,
+                        "val_ce_original": 0.6845065573851267,
+                        "val_ce_sample_weighted": 0.6864019176055646
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 18.378440856933594,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7266304347826087,
+                      "train_loss": 3.8209655901481367,
+                      "val_acc": 0.7640086206896551,
+                      "val_ce_original": 0.6773566325505574,
+                      "val_ce_sample_weighted": 0.6799537005095646
+                    },
+                    "selected_epoch": 95,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-P-BNCI2014001-seed0-outer5": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 9.714674377441407,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.4973369565217391,
+                        "train_loss": 5.665091447172493,
+                        "val_acc": 0.5467672413793103,
+                        "val_ce_original": 1.139992097218831,
+                        "val_ce_sample_weighted": 1.1426794724217777
+                      },
+                      "11-20": {
+                        "gradient_l2": 13.364130973815918,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6127989130434783,
+                        "train_loss": 4.844443909875278,
+                        "val_acc": 0.6702586206896551,
+                        "val_ce_original": 0.9266179867585501,
+                        "val_ce_sample_weighted": 0.9299489977030918
+                      },
+                      "21-30": {
+                        "gradient_l2": 16.602776718139648,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6575271739130435,
+                        "train_loss": 4.4890088451319725,
+                        "val_acc": 0.7015086206896551,
+                        "val_ce_original": 0.8364122039079668,
+                        "val_ce_sample_weighted": 0.8397379445618597
+                      },
+                      "81-90": {
+                        "gradient_l2": 16.72176675796509,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7290760869565217,
+                        "train_loss": 3.801687887208215,
+                        "val_acc": 0.7449353448275863,
+                        "val_ce_original": 0.6937669585148494,
+                        "val_ce_sample_weighted": 0.6979580455812915
+                      },
+                      "91-100": {
+                        "gradient_l2": 16.635484600067137,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7360597826086956,
+                        "train_loss": 3.7444016567591967,
+                        "val_acc": 0.7505387931034482,
+                        "val_ce_original": 0.6831373490889867,
+                        "val_ce_sample_weighted": 0.6872384525578598
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 18.697307586669922,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7347826086956522,
+                      "train_loss": 3.7275306233044327,
+                      "val_acc": 0.7640086206896551,
+                      "val_ce_original": 0.6429599742094676,
+                      "val_ce_sample_weighted": 0.6465773746885103
+                    },
+                    "selected_epoch": 95,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-P-BNCI2014001-seed0-outer6": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 9.204667377471925,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.49423913043478257,
+                        "train_loss": 5.67175171210848,
+                        "val_acc": 0.5296336206896551,
+                        "val_ce_original": 1.1471990307172142,
+                        "val_ce_sample_weighted": 1.1493605835684415
+                      },
+                      "11-20": {
+                        "gradient_l2": 11.658363723754883,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5933423913043478,
+                        "train_loss": 4.964382242334301,
+                        "val_acc": 0.6314655172413793,
+                        "val_ce_original": 0.9693972404797873,
+                        "val_ce_sample_weighted": 0.9718758021963053
+                      },
+                      "21-30": {
+                        "gradient_l2": 14.021666049957275,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6310326086956521,
+                        "train_loss": 4.654819378770631,
+                        "val_acc": 0.6688577586206896,
+                        "val_ce_original": 0.8894990785916648,
+                        "val_ce_sample_weighted": 0.8920803945640039
+                      },
+            
 ```
