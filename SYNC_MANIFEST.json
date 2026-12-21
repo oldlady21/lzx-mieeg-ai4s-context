@@ -6,7 +6,7 @@
     "不自动递归补齐引用；未公开引用见每库SYNC_MANIFEST.json。",
     "不上传凭据、SSH配置、数据集、checkpoint、原始预测、机器日志或完整实验目录。"
   ],
-  "exported_at": "2026-12-20T09:30:35.969414+00:00",
+  "exported_at": "2026-12-21T12:36:45.087371+00:00",
   "files": [
     {
       "bytes": 12158,
@@ -337,97 +337,97 @@
       "source_sha256": "8835b27d84df860eafbe5e51b6f3588d39e5eb1bc36b2f79bd22f4c4f8501b46"
     },
     {
-      "bytes": 56585,
+      "bytes": 59017,
       "path": "ai4s/programs/dsainet/research/CURRENT_UNDERSTANDING.md",
-      "public_git_blob_sha1": "0becc01473b0606997ec6c522182dcbad31c03ab",
-      "public_sha256": "b12b4e571fe9d0c00968257d8ae14cb9435becca18bdebbf36535ddcc2a0101a",
+      "public_git_blob_sha1": "77c895ced86b22b08401efd57b0d3d7898d6a928",
+      "public_sha256": "0feeb42929f224663a802b90bce42478fa4fd8626c493654eee106316f49d304",
       "redactions": {},
-      "source_sha256": "b12b4e571fe9d0c00968257d8ae14cb9435becca18bdebbf36535ddcc2a0101a"
+      "source_sha256": "0feeb42929f224663a802b90bce42478fa4fd8626c493654eee106316f49d304"
     },
     {
-      "bytes": 1003353,
+      "bytes": 1004264,
       "path": "ai4s/programs/dsainet/research/EVIDENCE_INDEX.yaml",
-      "public_git_blob_sha1": "3a132e97c3798dd7f93256cdc8acce7a86582522",
-      "public_sha256": "2b07c63bb4ca5b0462656ddb13ed9285f866287238be9cc0c329bc07061af3e6",
+      "public_git_blob_sha1": "22eb950fa441f8e0efe7f1067101b2393f7654ba",
+      "public_sha256": "c092e1e0f07893ef6f2ffa944371a3e55237f9267bea346a3663de33cc708f77",
       "redactions": {
         "machine_field": 19,
         "unix_home_path": 8,
         "workspace_prefix": 7
       },
-      "source_sha256": "7327f2a16f2d8b96accc42c54453ebca95b2f6f3b33dd6db6f46fa19f28c982e"
+      "source_sha256": "312cc9996474827fbd75fe50ba8193587f10e56819ade9fa6501b1538c73da98"
     },
     {
       "bytes": 500465,
       "derivative": "public_state_text_part",
       "path": "ai4s/programs/dsainet/research/STATE.parts/part-001.md",
-      "public_git_blob_sha1": "cca746c1d5b25815d6d551fd0b413b0f39c1d924",
-      "public_sha256": "bde0ab41d05ebe5c4132e8a2f06ecc0c27b44968d128346838e0e4c4ac810797",
+      "public_git_blob_sha1": "1669c172d2000241dda45f94e8f59916aba33566",
+      "public_sha256": "e0b987d4320a64f808089581f65a60ba37884455a3538cf41f9753369de00375",
       "redactions": {},
       "source_byte_range": [
         0,
         500000
       ],
       "source_path": "ai4s/programs/dsainet/research/STATE.yaml",
-      "source_public_sha256": "79fe3c74c7032f1befdb6e52389889ac13225e8b42dc039964b23e9abac973a7",
-      "source_sha256": "c2eb806ae91469dcb3216df6324fba2d6342d68f84c88edf9a73c2954471446b"
+      "source_public_sha256": "ab09eb15d4b5bddcfcfcb850db4367c1c70eae7da6a42479200784092168c1fd",
+      "source_sha256": "33535049d98934698f410c5c04737cd8f13765946e6a2a188fc7cee10c9bf832"
     },
     {
       "bytes": 500471,
       "derivative": "public_state_text_part",
       "path": "ai4s/programs/dsainet/research/STATE.parts/part-002.md",
-      "public_git_blob_sha1": "3360cff4cbdf76eaf375e284e0ebaf3a07aee4ac",
-      "public_sha256": "576922949849a922aa97af35109f464ec59536d1412e1bcf676f86d93d225232",
+      "public_git_blob_sha1": "3ec8b942756516a7e371e60702146fb728f38cd7",
+      "public_sha256": "705ba6fdbb8497b24ce89fdb83c5f6edddf5b2c01841ad3a5a7cefabbb7292b6",
       "redactions": {},
       "source_byte_range": [
         500000,
         1000000
       ],
       "source_path": "ai4s/programs/dsainet/research/STATE.yaml",
-      "source_public_sha256": "79fe3c74c7032f1befdb6e52389889ac13225e8b42dc039964b23e9abac973a7",
-      "source_sha256": "c2eb806ae91469dcb3216df6324fba2d6342d68f84c88edf9a73c2954471446b"
+      "source_public_sha256": "ab09eb15d4b5bddcfcfcb850db4367c1c70eae7da6a42479200784092168c1fd",
+      "source_sha256": "33535049d98934698f410c5c04737cd8f13765946e6a2a188fc7cee10c9bf832"
     },
     {
       "bytes": 500472,
       "derivative": "public_state_text_part",
       "path": "ai4s/programs/dsainet/research/STATE.parts/part-003.md",
-      "public_git_blob_sha1": "8b721799a64c9ea7f68a8a70d1863896e5b75476",
-      "public_sha256": "98d77872d333c8f7985f72613f2d3b8e030da4e6b7f4b0c121a899bd53bf1889",
+      "public_git_blob_sha1": "e30b728a8fd6a523b7e9553739428726c6a16c5e",
+      "public_sha256": "591d61530f78ab2f04e2048fe181bb34e36581591b29e437e32c475740a2a5d1",
       "redactions": {},
       "source_byte_range": [
         1000000,
         1500000
       ],
       "source_path": "ai4s/programs/dsainet/research/STATE.yaml",
-      "source_public_sha256": "79fe3c74c7032f1befdb6e52389889ac13225e8b42dc039964b23e9abac973a7",
-      "source_sha256": "c2eb806ae91469dcb3216df6324fba2d6342d68f84c88edf9a73c2954471446b"
+      "source_public_sha256": "ab09eb15d4b5bddcfcfcb850db4367c1c70eae7da6a42479200784092168c1fd",
+      "source_sha256": "33535049d98934698f410c5c04737cd8f13765946e6a2a188fc7cee10c9bf832"
     },
     {
-      "bytes": 105776,
+      "bytes": 141942,
       "derivative": "public_state_text_part",
       "path": "ai4s/programs/dsainet/research/STATE.parts/part-004.md",
-      "public_git_blob_sha1": "4734ee120655aec62bbce6ee8ce8fc79b6d729fd",
-      "public_sha256": "1cb4b57cde8185616f69c2d67d6606070bbd117007df7d7366b4f526e4acbbf1",
+      "public_git_blob_sha1": "32ef9f6f8aa45b9bbb3c616410818b215e42c4ee",
+      "public_sha256": "84ef0ca4f0a7fc772c70e279a23327d4e8af701e3b50577f7f0921f8334bb28f",
       "redactions": {},
       "source_byte_range": [
         1500000,
-        1605304
+        1641470
       ],
       "source_path": "ai4s/programs/dsainet/research/STATE.yaml",
-      "source_public_sha256": "79fe3c74c7032f1befdb6e52389889ac13225e8b42dc039964b23e9abac973a7",
-      "source_sha256": "c2eb806ae91469dcb3216df6324fba2d6342d68f84c88edf9a73c2954471446b"
+      "source_public_sha256": "ab09eb15d4b5bddcfcfcb850db4367c1c70eae7da6a42479200784092168c1fd",
+      "source_sha256": "33535049d98934698f410c5c04737cd8f13765946e6a2a188fc7cee10c9bf832"
     },
     {
-      "bytes": 1605304,
+      "bytes": 1641470,
       "path": "ai4s/programs/dsainet/research/STATE.yaml",
-      "public_git_blob_sha1": "32d565fc636d68b05c2e8d813f536d60bc3ea04f",
-      "public_sha256": "79fe3c74c7032f1befdb6e52389889ac13225e8b42dc039964b23e9abac973a7",
+      "public_git_blob_sha1": "4ba83547aee01d1b8b55dd1a3639f28df547c683",
+      "public_sha256": "ab09eb15d4b5bddcfcfcb850db4367c1c70eae7da6a42479200784092168c1fd",
       "redactions": {
         "host_alias": 7,
-        "machine_field": 360,
+        "machine_field": 362,
         "unix_home_path": 9,
         "workspace_prefix": 7
       },
-      "source_sha256": "c2eb806ae91469dcb3216df6324fba2d6342d68f84c88edf9a73c2954471446b"
+      "source_sha256": "33535049d98934698f410c5c04737cd8f13765946e6a2a188fc7cee10c9bf832"
     },
     {
       "bytes": 10572,
@@ -546,230 +546,350 @@
       "source_sha256": "9c248a09c9db4fc8fb9b1fe210a66f94bff67e6c5102aacf3f6174b04e459e84"
     },
     {
-      "bytes": 29055,
+      "bytes": 30417,
       "path": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
-      "public_git_blob_sha1": "cb4f86f6fc9147244f28bebb5b46a23254a684a4",
-      "public_sha256": "6e204620ac84ffb0c416ce4572573e6930832d675dcfeb1a15d57297ebe6b568",
+      "public_git_blob_sha1": "62dd5cfc60b29c0fec49a844455f8c93dda8f653",
+      "public_sha256": "76b30a4c247392b857b4320d7f9a8d069418c5d20dd2af44c031baf692cef829",
       "redactions": {},
-      "source_sha256": "6e204620ac84ffb0c416ce4572573e6930832d675dcfeb1a15d57297ebe6b568"
+      "source_sha256": "76b30a4c247392b857b4320d7f9a8d069418c5d20dd2af44c031baf692cef829"
     },
     {
-      "bytes": 409165,
+      "bytes": 410852,
       "path": "ai4s/programs/mvcnet/research/EVIDENCE_INDEX.yaml",
-      "public_git_blob_sha1": "400d8856b22ce99c9bf613baad202d50edfa9123",
-      "public_sha256": "5728806cea4aaa29e1ca2c127f0217f8a43e03cc1e851e5d6c03f5d14debea53",
+      "public_git_blob_sha1": "946bcee9adad7de8f0b47b6483ee9e3ce91d4be8",
+      "public_sha256": "ffb915c21209a8798691d865f45e888090da3f63680d09a4754b7e0fa0181836",
       "redactions": {
         "machine_field": 26
       },
-      "source_sha256": "5c974ab23a910f0a27de95c6bb2756110c96a62ff13c9edec343f74aed6b681c"
+      "source_sha256": "ff5c550a0efd12022acce09464d9c4a3911d89499ef5cecccfdcc16516dc9932"
     },
     {
-      "bytes": 500464,
+      "bytes": 500465,
       "derivative": "public_state_text_part",
       "path": "ai4s/programs/mvcnet/research/STATE.parts/part-001.md",
-      "public_git_blob_sha1": "081e91cc4c2481545c4cf49e6c1699b5d1978a15",
-      "public_sha256": "ad4702efc28d5f20fdf550958a7a168f871480d59f36c9ce63709851b196685c",
+      "public_git_blob_sha1": "c3305c4d586c82253ab00e4f6f55706877f050c3",
+      "public_sha256": "261af12b1e803e54ae77855d77563b4dbb7b440ea919a7ae70f5281f89150b07",
       "redactions": {},
       "source_byte_range": [
         0,
         500000
       ],
       "source_path": "ai4s/programs/mvcnet/research/STATE.yaml",
-      "source_public_sha256": "567315c34b6fe93c3b4be77c5627cef70c8e55b4c20b23121d492968cf469f9e",
-      "source_sha256": "ad9b6f7e5faf6ca57a380c33c9ed6cb11d57e914c4b2f50831e83f3ce09dddff"
+      "source_public_sha256": "db06f961c138cac972cdef49821067028e8effd3c70401266be1e9b9ebbc04ee",
+      "source_sha256": "ac1a5327bd265de0c4bacb6d56a952c20db3b88258ea64b7a6d6a6a9535f246b"
     },
     {
-      "bytes": 500470,
+      "bytes": 500471,
       "derivative": "public_state_text_part",
       "path": "ai4s/programs/mvcnet/research/STATE.parts/part-002.md",
-      "public_git_blob_sha1": "0ae2e9d4ecf3e94fa31649d6932ca2fa7f86bc1e",
-      "public_sha256": "4bae3db599e480c34fdabbe9b0d3e7959ef784015590ce2c5140ce46933754fb",
+      "public_git_blob_sha1": "f483253fbd997e25b6844be1da59bfe9a955d184",
+      "public_sha256": "82be69addc814ab0aacab49b72a703e73ed24b7687f81ffcbdb4232bf92a37d3",
       "redactions": {},
       "source_byte_range": [
         500000,
         1000000
       ],
       "source_path": "ai4s/programs/mvcnet/research/STATE.yaml",
-      "source_public_sha256": "567315c34b6fe93c3b4be77c5627cef70c8e55b4c20b23121d492968cf469f9e",
-      "source_sha256": "ad9b6f7e5faf6ca57a380c33c9ed6cb11d57e914c4b2f50831e83f3ce09dddff"
+      "source_public_sha256": "db06f961c138cac972cdef49821067028e8effd3c70401266be1e9b9ebbc04ee",
+      "source_sha256": "ac1a5327bd265de0c4bacb6d56a952c20db3b88258ea64b7a6d6a6a9535f246b"
     },
     {
-      "bytes": 500471,
+      "bytes": 500472,
       "derivative": "public_state_text_part",
       "path": "ai4s/programs/mvcnet/research/STATE.parts/part-003.md",
-      "public_git_blob_sha1": "40e41d0876c973f666d9c5f649b5f518346cdfde",
-      "public_sha256": "6060c10f0bf9b6df924e86ad1aa1138cfe869cfc724b71389b5dcd639b719b8b",
+      "public_git_blob_sha1": "e60c3ebf3228feecccff798a0e0bdbfd72df7b76",
+      "public_sha256": "07685a95d12dbff11d81b4930d0bcc75aaa73835d3b6b30574d66f09fc7d6656",
       "redactions": {},
       "source_byte_range": [
         1000000,
         1500000
       ],
       "source_path": "ai4s/programs/mvcnet/research/STATE.yaml",
-      "source_public_sha256": "567315c34b6fe93c3b4be77c5627cef70c8e55b4c20b23121d492968cf469f9e",
-      "source_sha256": "ad9b6f7e5faf6ca57a380c33c9ed6cb11d57e914c4b2f50831e83f3ce09dddff"
+      "source_public_sha256": "db06f961c138cac972cdef49821067028e8effd3c70401266be1e9b9ebbc04ee",
+      "source_sha256": "ac1a5327bd265de0c4bacb6d56a952c20db3b88258ea64b7a6d6a6a9535f246b"
     },
     {
-      "bytes": 500471,
+      "bytes": 500472,
       "derivative": "public_state_text_part",
       "path": "ai4s/programs/mvcnet/research/STATE.parts/part-004.md",
-      "public_git_blob_sha1": "efd26e24854ad9ef95993a32521f14e683d080e0",
-      "public_sha256": "b8b47d3695b9213017c3ef5448b6116c5e74d494553ceb4bd7ead8e06712e7ea",
+      "public_git_blob_sha1": "f66e889a62a7cfd87d875d39e7569058e1edd11b",
+      "public_sha256": "1f12655f39f718295664e2c06f535e60d2b0576ab2878c58428c34fdd36f1f26",
       "redactions": {},
       "source_byte_range": [
         1500000,
         2000000
       ],
       "source_path": "ai4s/programs/mvcnet/research/STATE.yaml",
-      "source_public_sha256": "567315c34b6fe93c3b4be77c5627cef70c8e55b4c20b23121d492968cf469f9e",
-      "source_sha256": "ad9b6f7e5faf6ca57a380c33c9ed6cb11d57e914c4b2f50831e83f3ce09dddff"
+      "source_public_sha256": "db06f961c138cac972cdef49821067028e8effd3c70401266be1e9b9ebbc04ee",
+      "source_sha256": "ac1a5327bd265de0c4bacb6d56a952c20db3b88258ea64b7a6d6a6a9535f246b"
     },
     {
-      "bytes": 500471,
+      "bytes": 500472,
       "derivative": "public_state_text_part",
       "path": "ai4s/programs/mvcnet/research/STATE.parts/part-005.md",
-      "public_git_blob_sha1": "e98deec18e4896226205d4b2d0e12935ac6f6c10",
-      "public_sha256": "358f6e2832cb2f719fa7d8dd9365027553ba225b5d45da2006f53fef2fa7291c",
+      "public_git_blob_sha1": "c9cff63986a78199456c2818652157070781b17b",
+      "public_sha256": "1c8b6ba5e44d01b6aee33e5e265cda64c284f4c4986e8ebd5b348c8906f337a1",
       "redactions": {},
       "source_byte_range": [
         2000000,
         2500000
       ],
       "source_path": "ai4s/programs/mvcnet/research/STATE.yaml",
-      "source_public_sha256": "567315c34b6fe93c3b4be77c5627cef70c8e55b4c20b23121d492968cf469f9e",
-      "source_sha256": "ad9b6f7e5faf6ca57a380c33c9ed6cb11d57e914c4b2f50831e83f3ce09dddff"
+      "source_public_sha256": "db06f961c138cac972cdef49821067028e8effd3c70401266be1e9b9ebbc04ee",
+      "source_sha256": "ac1a5327bd265de0c4bacb6d56a952c20db3b88258ea64b7a6d6a6a9535f246b"
     },
     {
-      "bytes": 500471,
+      "bytes": 500472,
       "derivative": "public_state_text_part",
       "path": "ai4s/programs/mvcnet/research/STATE.parts/part-006.md",
-      "public_git_blob_sha1": "4d1044c430b59973e5912c088d2f9266046200d0",
-      "public_sha256": "fca5795f07f4f215067b6a6d929315b13d7392c94866f35efbd1f30acfc83ef3",
+      "public_git_blob_sha1": "6d39ba0a894657504ff2eea3059078ef8231659e",
+      "public_sha256": "8156c152c60971bc55a05846f76620533333e6ae024e6e439da6661f8456de7d",
       "redactions": {},
       "source_byte_range": [
         2500000,
         3000000
       ],
       "source_path": "ai4s/programs/mvcnet/research/STATE.yaml",
-      "source_public_sha256": "567315c34b6fe93c3b4be77c5627cef70c8e55b4c20b23121d492968cf469f9e",
-      "source_sha256": "ad9b6f7e5faf6ca57a380c33c9ed6cb11d57e914c4b2f50831e83f3ce09dddff"
+      "source_public_sha256": "db06f961c138cac972cdef49821067028e8effd3c70401266be1e9b9ebbc04ee",
+      "source_sha256": "ac1a5327bd265de0c4bacb6d56a952c20db3b88258ea64b7a6d6a6a9535f246b"
     },
     {
-      "bytes": 500471,
+      "bytes": 500472,
       "derivative": "public_state_text_part",
       "path": "ai4s/programs/mvcnet/research/STATE.parts/part-007.md",
-      "public_git_blob_sha1": "0a8c5cc3be21d2125214a4adc9c84d9405a8f6f4",
-      "public_sha256": "c857b33d9ebaed5d7b62efeb6a300d475aef372ff5a8d67ae75cb5811d9330e3",
+      "public_git_blob_sha1": "4eaf304233dc2bab2fcb7cb619ecb7b53b1dbed8",
+      "public_sha256": "321771db28522ecbc9c74c790a917000fd3dbb09aaadf6e523f51c827e9c7ddc",
       "redactions": {},
       "source_byte_range": [
         3000000,
         3500000
       ],
       "source_path": "ai4s/programs/mvcnet/research/STATE.yaml",
-      "source_public_sha256": "567315c34b6fe93c3b4be77c5627cef70c8e55b4c20b23121d492968cf469f9e",
-      "source_sha256": "ad9b6f7e5faf6ca57a380c33c9ed6cb11d57e914c4b2f50831e83f3ce09dddff"
+      "source_public_sha256": "db06f961c138cac972cdef49821067028e8effd3c70401266be1e9b9ebbc04ee",
+      "source_sha256": "ac1a5327bd265de0c4bacb6d56a952c20db3b88258ea64b7a6d6a6a9535f246b"
     },
     {
-      "bytes": 500471,
+      "bytes": 500472,
       "derivative": "public_state_text_part",
       "path": "ai4s/programs/mvcnet/research/STATE.parts/part-008.md",
-      "public_git_blob_sha1": "aae0ab270db241fbb6c8a19161cb11aed9076c8e",
-      "public_sha256": "4ad64881229ea6fbace5ad9fba20bd6d0beea3c89aae51e85a8b253cb5a8e1cf",
+      "public_git_blob_sha1": "40d3e0c732bb0bc6ae06b0809d5584df4d1cf0a3",
+      "public_sha256": "9d499e4422d1269d41f8cad7517ce940bb7e18b13c604673f5af2c4d22b620d0",
       "redactions": {},
       "source_byte_range": [
         3500000,
         4000000
       ],
       "source_path": "ai4s/programs/mvcnet/research/STATE.yaml",
-      "source_public_sha256": "567315c34b6fe93c3b4be77c5627cef70c8e55b4c20b23121d492968cf469f9e",
-      "source_sha256": "ad9b6f7e5faf6ca57a380c33c9ed6cb11d57e914c4b2f50831e83f3ce09dddff"
+      "source_public_sha256": "db06f961c138cac972cdef49821067028e8effd3c70401266be1e9b9ebbc04ee",
+      "source_sha256": "ac1a5327bd265de0c4bacb6d56a952c20db3b88258ea64b7a6d6a6a9535f246b"
     },
     {
-      "bytes": 500471,
+      "bytes": 500472,
       "derivative": "public_state_text_part",
       "path": "ai4s/programs/mvcnet/research/STATE.parts/part-009.md",
-      "public_git_blob_sha1": "ef638f51c37b4c19303bad8b3327026f1aaaeed8",
-      "public_sha256": "74f07874c07e495061e280e4f68fdc2258a8d98067f0c700e5f97174166c64f1",
+      "public_git_blob_sha1": "5b3b79332a041eeb70cbc0b040600ec945da196f",
+      "public_sha256": "66aeecb1e86a0a159bbec7413baefd7f67e97bf7cce743b1c1ea769983060f20",
       "redactions": {},
       "source_byte_range": [
         4000000,
         4500000
       ],
       "source_path": "ai4s/programs/mvcnet/research/STATE.yaml",
-      "source_public_sha256": "567315c34b6fe93c3b4be77c5627cef70c8e55b4c20b23121d492968cf469f9e",
-      "source_sha256": "ad9b6f7e5faf6ca57a380c33c9ed6cb11d57e914c4b2f50831e83f3ce09dddff"
+      "source_public_sha256": "db06f961c138cac972cdef49821067028e8effd3c70401266be1e9b9ebbc04ee",
+      "source_sha256": "ac1a5327bd265de0c4bacb6d56a952c20db3b88258ea64b7a6d6a6a9535f246b"
     },
     {
-      "bytes": 500472,
+      "bytes": 500473,
       "derivative": "public_state_text_part",
       "path": "ai4s/programs/mvcnet/research/STATE.parts/part-010.md",
-      "public_git_blob_sha1": "ac31e1ff32dc574d133d9cf4893f6c3d5e5a1ff1",
-      "public_sha256": "f2911b22e0ee558a6abfe75ca158ff8e0067d4516aae1c29ffa1f2ef336971ef",
+      "public_git_blob_sha1": "cb6dfd5a7643eeed6fa8a6f8f3f6c8d0de174da6",
+      "public_sha256": "ee87d51aa95e51494287d616c7be89ac0465eb39699b62714893ccbd296ff7dc",
       "redactions": {},
       "source_byte_range": [
         4500000,
         5000000
       ],
       "source_path": "ai4s/programs/mvcnet/research/STATE.yaml",
-      "source_public_sha256": "567315c34b6fe93c3b4be77c5627cef70c8e55b4c20b23121d492968cf469f9e",
-      "source_sha256": "ad9b6f7e5faf6ca57a380c33c9ed6cb11d57e914c4b2f50831e83f3ce09dddff"
+      "source_public_sha256": "db06f961c138cac972cdef49821067028e8effd3c70401266be1e9b9ebbc04ee",
+      "source_sha256": "ac1a5327bd265de0c4bacb6d56a952c20db3b88258ea64b7a6d6a6a9535f246b"
     },
     {
-      "bytes": 500472,
+      "bytes": 500473,
       "derivative": "public_state_text_part",
       "path": "ai4s/programs/mvcnet/research/STATE.parts/part-011.md",
-      "public_git_blob_sha1": "6441e7cfffe31d131fc8b47a732a0c2ec3f78f2d",
-      "public_sha256": "c275c9a8e298c07669be497ca7649b5925b60f5b80cf32a6fa3362575322ad7b",
+      "public_git_blob_sha1": "f290c029f401fe9a693291d4535633dcce155b09",
+      "public_sha256": "5724fd39446c235eeb7b78c1aafb3ec971788f5fcee7dc433cded7f8318b59e0",
       "redactions": {},
       "source_byte_range": [
         5000000,
         5500000
       ],
       "source_path": "ai4s/programs/mvcnet/research/STATE.yaml",
-      "source_public_sha256": "567315c34b6fe93c3b4be77c5627cef70c8e55b4c20b23121d492968cf469f9e",
-      "source_sha256": "ad9b6f7e5faf6ca57a380c33c9ed6cb11d57e914c4b2f50831e83f3ce09dddff"
+      "source_public_sha256": "db06f961c138cac972cdef49821067028e8effd3c70401266be1e9b9ebbc04ee",
+      "source_sha256": "ac1a5327bd265de0c4bacb6d56a952c20db3b88258ea64b7a6d6a6a9535f246b"
     },
     {
-      "bytes": 500472,
+      "bytes": 500473,
       "derivative": "public_state_text_part",
       "path": "ai4s/programs/mvcnet/research/STATE.parts/part-012.md",
-      "public_git_blob_sha1": "d19383b25c63a8e1f20b90e04b6efda40042ba4d",
-      "public_sha256": "9822b714d6ce3d6348b7e6311d1abb71b3771684112c3fcc0b061da5198bd51c",
+      "public_git_blob_sha1": "256d11705ddda7ad1391e1d2f3909cdfbac81e24",
+      "public_sha256": "84e99a45532854460598428dc5685611e4fefcc1bf993f1dfa90abd0251e7548",
       "redactions": {},
       "source_byte_range": [
         5500000,
         6000000
       ],
       "source_path": "ai4s/programs/mvcnet/research/STATE.yaml",
-      "source_public_sha256": "567315c34b6fe93c3b4be77c5627cef70c8e55b4c20b23121d492968cf469f9e",
-      "source_sha256": "ad9b6f7e5faf6ca57a380c33c9ed6cb11d57e914c4b2f50831e83f3ce09dddff"
+      "source_public_sha256": "db06f961c138cac972cdef49821067028e8effd3c70401266be1e9b9ebbc04ee",
+      "source_sha256": "ac1a5327bd265de0c4bacb6d56a952c20db3b88258ea64b7a6d6a6a9535f246b"
     },
     {
-      "bytes": 76813,
+      "bytes": 500473,
       "derivative": "public_state_text_part",
       "path": "ai4s/programs/mvcnet/research/STATE.parts/part-013.md",
-      "public_git_blob_sha1": "6804f75065e7d161cebd0b8795278c1ab8d0efc2",
-      "public_sha256": "68075ca7104d9f654188a81efc0f028a5a84337d5123702ca19d531f62e274f9",
+      "public_git_blob_sha1": "9a015c03da3e59534bb2967c12b12fc2b89f67b3",
+      "public_sha256": "cc112f55466d0d3e9e0841246a7616904c4393cdd7aadf30e52e337d909fa94d",
       "redactions": {},
       "source_byte_range": [
         6000000,
-        6076341
+        6500000
       ],
       "source_path": "ai4s/programs/mvcnet/research/STATE.yaml",
-      "source_public_sha256": "567315c34b6fe93c3b4be77c5627cef70c8e55b4c20b23121d492968cf469f9e",
-      "source_sha256": "ad9b6f7e5faf6ca57a380c33c9ed6cb11d57e914c4b2f50831e83f3ce09dddff"
+      "source_public_sha256": "db06f961c138cac972cdef49821067028e8effd3c70401266be1e9b9ebbc04ee",
+      "source_sha256": "ac1a5327bd265de0c4bacb6d56a952c20db3b88258ea64b7a6d6a6a9535f246b"
     },
     {
-      "bytes": 6076341,
+      "bytes": 500473,
+      "derivative": "public_state_text_part",
+      "path": "ai4s/programs/mvcnet/research/STATE.parts/part-014.md",
+      "public_git_blob_sha1": "c27c94b91ecf8074007bca67acb6bfb74cc46879",
+      "public_sha256": "4a7e0538eae1e967a234bfdccc914329bdd0bdff9bbfc4d0254c12854fafe87f",
+      "redactions": {},
+      "source_byte_range": [
+        6500000,
+        7000000
+      ],
+      "source_path": "ai4s/programs/mvcnet/research/STATE.yaml",
+      "source_public_sha256": "db06f961c138cac972cdef49821067028e8effd3c70401266be1e9b9ebbc04ee",
+      "source_sha256": "ac1a5327bd265de0c4bacb6d56a952c20db3b88258ea64b7a6d6a6a9535f246b"
+    },
+    {
+      "bytes": 500473,
+      "derivative": "public_state_text_part",
+      "path": "ai4s/programs/mvcnet/research/STATE.parts/part-015.md",
+      "public_git_blob_sha1": "b273393bacf1e6fead449bbf38f1b9418d01d843",
+      "public_sha256": "a2606cef8acfa9073591a200109ef1aec676421b0de2b330c274263591f974c7",
+      "redactions": {},
+      "source_byte_range": [
+        7000000,
+        7500000
+      ],
+      "source_path": "ai4s/programs/mvcnet/research/STATE.yaml",
+      "source_public_sha256": "db06f961c138cac972cdef49821067028e8effd3c70401266be1e9b9ebbc04ee",
+      "source_sha256": "ac1a5327bd265de0c4bacb6d56a952c20db3b88258ea64b7a6d6a6a9535f246b"
+    },
+    {
+      "bytes": 500473,
+      "derivative": "public_state_text_part",
+      "path": "ai4s/programs/mvcnet/research/STATE.parts/part-016.md",
+      "public_git_blob_sha1": "9a4a155880ae99cb55a6387037e55134fcb2b8de",
+      "public_sha256": "6e519a4953af1dd1e3db647dcd6e9d786f30bce4db50196fc593468a80784e5a",
+      "redactions": {},
+      "source_byte_range": [
+        7500000,
+        8000000
+      ],
+      "source_path": "ai4s/programs/mvcnet/research/STATE.yaml",
+      "source_public_sha256": "db06f961c138cac972cdef49821067028e8effd3c70401266be1e9b9ebbc04ee",
+      "source_sha256": "ac1a5327bd265de0c4bacb6d56a952c20db3b88258ea64b7a6d6a6a9535f246b"
+    },
+    {
+      "bytes": 500473,
+      "derivative": "public_state_text_part",
+      "path": "ai4s/programs/mvcnet/research/STATE.parts/part-017.md",
+      "public_git_blob_sha1": "31205164a873bb771984b982e3f88a0279b52370",
+      "public_sha256": "adc193aa0b087e7d3a778ea136178276c44c32af34f8a06768ed80cc01c7121f",
+      "redactions": {},
+      "source_byte_range": [
+        8000000,
+        8500000
+      ],
+      "source_path": "ai4s/programs/mvcnet/research/STATE.yaml",
+      "source_public_sha256": "db06f961c138cac972cdef49821067028e8effd3c70401266be1e9b9ebbc04ee",
+      "source_sha256": "ac1a5327bd265de0c4bacb6d56a952c20db3b88258ea64b7a6d6a6a9535f246b"
+    },
+    {
+      "bytes": 500473,
+      "derivative": "public_state_text_part",
+      "path": "ai4s/programs/mvcnet/research/STATE.parts/part-018.md",
+      "public_git_blob_sha1": "e1a05b4f2264a7426a2f5c53251922c37ca1c149",
+      "public_sha256": "d55f0b9e05b3b0ea9bfa389a08732850683c33c19e0b37a6eae73b40a01d0a03",
+      "redactions": {},
+      "source_byte_range": [
+        8500000,
+        9000000
+      ],
+      "source_path": "ai4s/programs/mvcnet/research/STATE.yaml",
+      "source_public_sha256": "db06f961c138cac972cdef49821067028e8effd3c70401266be1e9b9ebbc04ee",
+      "source_sha256": "ac1a5327bd265de0c4bacb6d56a952c20db3b88258ea64b7a6d6a6a9535f246b"
+    },
+    {
+      "bytes": 500473,
+      "derivative": "public_state_text_part",
+      "path": "ai4s/programs/mvcnet/research/STATE.parts/part-019.md",
+      "public_git_blob_sha1": "a3e0b060fc57bb2dd99ec310a3aeb47c51028106",
+      "public_sha256": "15145fcbc649fb4539a3942c90795d4398ef299bf1bfea9689fbe257080a3307",
+      "redactions": {},
+      "source_byte_range": [
+        9000000,
+        9500000
+      ],
+      "source_path": "ai4s/programs/mvcnet/research/STATE.yaml",
+      "source_public_sha256": "db06f961c138cac972cdef49821067028e8effd3c70401266be1e9b9ebbc04ee",
+      "source_sha256": "ac1a5327bd265de0c4bacb6d56a952c20db3b88258ea64b7a6d6a6a9535f246b"
+    },
+    {
+      "bytes": 500474,
+      "derivative": "public_state_text_part",
+      "path": "ai4s/programs/mvcnet/research/STATE.parts/part-020.md",
+      "public_git_blob_sha1": "67495feb8740a94fe8dafd85e971c9bac1ca78b4",
+      "public_sha256": "c157bdc17f16e5c50d4fcc580abf25fc88f1816091d70a1619fc7dc97598dd7c",
+      "redactions": {},
+      "source_byte_range": [
+        9500000,
+        10000000
+      ],
+      "source_path": "ai4s/programs/mvcnet/research/STATE.yaml",
+      "source_public_sha256": "db06f961c138cac972cdef49821067028e8effd3c70401266be1e9b9ebbc04ee",
+      "source_sha256": "ac1a5327bd265de0c4bacb6d56a952c20db3b88258ea64b7a6d6a6a9535f246b"
+    },
+    {
+      "bytes": 102047,
+      "derivative": "public_state_text_part",
+      "path": "ai4s/programs/mvcnet/research/STATE.parts/part-021.md",
+      "public_git_blob_sha1": "5bc4ed5e95660281aba93dd9145ee563d0b6efd0",
+      "public_sha256": "cb6b9263df4196a94058ae60d90758ee059c192fe844ecc5af4785b2fee17157",
+      "redactions": {},
+      "source_byte_range": [
+        10000000,
+        10101572
+      ],
+      "source_path": "ai4s/programs/mvcnet/research/STATE.yaml",
+      "source_public_sha256": "db06f961c138cac972cdef49821067028e8effd3c70401266be1e9b9ebbc04ee",
+      "source_sha256": "ac1a5327bd265de0c4bacb6d56a952c20db3b88258ea64b7a6d6a6a9535f246b"
+    },
+    {
+      "bytes": 10101572,
       "path": "ai4s/programs/mvcnet/research/STATE.yaml",
-      "public_git_blob_sha1": "75a70d5c8927f0996c61bfa7d38108f03c951d75",
-      "public_sha256": "567315c34b6fe93c3b4be77c5627cef70c8e55b4c20b23121d492968cf469f9e",
+      "public_git_blob_sha1": "ebf7e729db84600a2ee638f0b983be5685039c17",
+      "public_sha256": "db06f961c138cac972cdef49821067028e8effd3c70401266be1e9b9ebbc04ee",
       "redactions": {
         "host_alias": 18,
-        "machine_field": 148,
+        "machine_field": 152,
         "unix_home_path": 2,
         "workspace_prefix": 2
       },
-      "source_sha256": "ad9b6f7e5faf6ca57a380c33c9ed6cb11d57e914c4b2f50831e83f3ce09dddff"
+      "source_sha256": "ac1a5327bd265de0c4bacb6d56a952c20db3b88258ea64b7a6d6a6a9535f246b"
     },
     {
       "bytes": 2623,
@@ -1288,7 +1408,7 @@
       "active_operation": null,
       "active_run": {
         "dispatch_status": "REMOTE_ACCEPTED",
-        "round_id": "dsainet-wave-axis-tokenizer-r1"
+        "round_id": "dsainet-spatial-response-split-r1"
       },
       "paused": false,
       "source_in_this_repository": true,
@@ -1300,15 +1420,15 @@
         "https://github.com/oldlady21/lzx-mieeg-ai4s-context/blob/main/ai4s/programs/dsainet/research/STATE.parts/part-004.md"
       ],
       "source_public_url": "https://github.com/oldlady21/lzx-mieeg-ai4s-context/blob/main/ai4s/programs/dsainet/research/STATE.yaml",
-      "source_sha256": "c2eb806ae91469dcb3216df6324fba2d6342d68f84c88edf9a73c2954471446b",
-      "source_updated_at": "2026-12-20T09:29:18.738716+00:00",
+      "source_sha256": "33535049d98934698f410c5c04737cd8f13765946e6a2a188fc7cee10c9bf832",
+      "source_updated_at": "2026-12-21T12:25:17.225919+00:00",
       "status": "ANALYZING"
     },
     "mvcnet": {
       "active_operation": null,
       "active_run": {
         "dispatch_status": "REMOTE_ACCEPTED",
-        "round_id": "mvcnet-decision-supervision-001-v1"
+        "round_id": "mvcnet-factorial-supervision-001-v1"
       },
       "paused": false,
       "source_in_this_repository": true,
@@ -1326,11 +1446,19 @@
         "https://github.com/oldlady21/lzx-mieeg-ai4s-context/blob/main/ai4s/programs/mvcnet/research/STATE.parts/part-010.md",
         "https://github.com/oldlady21/lzx-mieeg-ai4s-context/blob/main/ai4s/programs/mvcnet/research/STATE.parts/part-011.md",
         "https://github.com/oldlady21/lzx-mieeg-ai4s-context/blob/main/ai4s/programs/mvcnet/research/STATE.parts/part-012.md",
-        "https://github.com/oldlady21/lzx-mieeg-ai4s-context/blob/main/ai4s/programs/mvcnet/research/STATE.parts/part-013.md"
+        "https://github.com/oldlady21/lzx-mieeg-ai4s-context/blob/main/ai4s/programs/mvcnet/research/STATE.parts/part-013.md",
+        "https://github.com/oldlady21/lzx-mieeg-ai4s-context/blob/main/ai4s/programs/mvcnet/research/STATE.parts/part-014.md",
+        "https://github.com/oldlady21/lzx-mieeg-ai4s-context/blob/main/ai4s/programs/mvcnet/research/STATE.parts/part-015.md",
+        "https://github.com/oldlady21/lzx-mieeg-ai4s-context/blob/main/ai4s/programs/mvcnet/research/STATE.parts/part-016.md",
+        "https://github.com/oldlady21/lzx-mieeg-ai4s-context/blob/main/ai4s/programs/mvcnet/research/STATE.parts/part-017.md",
+        "https://github.com/oldlady21/lzx-mieeg-ai4s-context/blob/main/ai4s/programs/mvcnet/research/STATE.parts/part-018.md",
+        "https://github.com/oldlady21/lzx-mieeg-ai4s-context/blob/main/ai4s/programs/mvcnet/research/STATE.parts/part-019.md",
+        "https://github.com/oldlady21/lzx-mieeg-ai4s-context/blob/main/ai4s/programs/mvcnet/research/STATE.parts/part-020.md",
+        "https://github.com/oldlady21/lzx-mieeg-ai4s-context/blob/main/ai4s/programs/mvcnet/research/STATE.parts/part-021.md"
       ],
       "source_public_url": "https://github.com/oldlady21/lzx-mieeg-ai4s-context/blob/main/ai4s/programs/mvcnet/research/STATE.yaml",
-      "source_sha256": "ad9b6f7e5faf6ca57a380c33c9ed6cb11d57e914c4b2f50831e83f3ce09dddff",
-      "source_updated_at": "2026-12-20T07:19:47.843400+00:00",
+      "source_sha256": "ac1a5327bd265de0c4bacb6d56a952c20db3b88258ea64b7a6d6a6a9535f246b",
+      "source_updated_at": "2026-12-21T10:39:24.870534+00:00",
       "status": "WAITING_REMOTE"
     },
     "ota": {
@@ -1388,7 +1516,7 @@
     "ai4s/prompts/LEVEL2_EXECUTION_v4.0.md",
     "ai4s/prompts/LEVEL2_EXECUTION_v4.2.md"
   ],
-  "snapshot_id": "d14eccc80ecd44b2e8bbc6537df08eebb57149decbf30fcf5b1821a6215e8599",
+  "snapshot_id": "742960bb6dc442d298cce225d3ddc8623de2cadc3a5e113ebaffc07158741350",
   "unpublished_references": [
     {
       "from": "AGENTS.md",
@@ -4248,6 +4376,10 @@
     },
     {
       "from": "ai4s/programs/dsainet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/programs/dsainet/research/dsainet-wave-axis-tokenizer-r1_decision.yaml"
+    },
+    {
+      "from": "ai4s/programs/dsainet/research/CURRENT_UNDERSTANDING.md",
       "not_in_snapshot": "ai4s/programs/dsainet/research/duration_alignment_20261217/DISPOSITION.md"
     },
     {
@@ -4468,6 +4600,18 @@
     },
     {
       "from": "ai4s/programs/dsainet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/programs/dsainet/research/relative_modes_review_20261220/DISPOSITION.md"
+    },
+    {
+      "from": "ai4s/programs/dsainet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/programs/dsainet/research/relative_modes_review_20261220/GAIN_RESULT.md"
+    },
+    {
+      "from": "ai4s/programs/dsainet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/programs/dsainet/research/relative_modes_review_20261220/RESULT.md"
+    },
+    {
+      "from": "ai4s/programs/dsainet/research/CURRENT_UNDERSTANDING.md",
       "not_in_snapshot": "ai4s/programs/dsainet/research/remote_context_memory_20261217/RESULT_ANALYSIS.md"
     },
     {
@@ -4588,6 +4732,10 @@
     },
     {
       "from": "ai4s/programs/dsainet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/programs/dsainet/research/spatial_response_split_20261220/research_brief.md"
+    },
+    {
+      "from": "ai4s/programs/dsainet/research/CURRENT_UNDERSTANDING.md",
       "not_in_snapshot": "ai4s/programs/dsainet/research/spatiotemporal_access_20261220/ADVISORY.md"
     },
     {
@@ -4644,6 +4792,18 @@
     },
     {
       "from": "ai4s/programs/dsainet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/programs/dsainet/research/trial_clock_review_20261220/DISPOSITION.md"
+    },
+    {
+      "from": "ai4s/programs/dsainet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/programs/dsainet/research/trial_clock_review_20261220/PRECISION.md"
+    },
+    {
+      "from": "ai4s/programs/dsainet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/programs/dsainet/research/trial_clock_review_20261220/RANK.md"
+    },
+    {
+      "from": "ai4s/programs/dsainet/research/CURRENT_UNDERSTANDING.md",
       "not_in_snapshot": "ai4s/programs/dsainet/research/trial_distribution_split_20261217/BIAS_OBSERVATIONS.json"
     },
     {
@@ -4653,6 +4813,10 @@
     {
       "from": "ai4s/programs/dsainet/research/CURRENT_UNDERSTANDING.md",
       "not_in_snapshot": "ai4s/programs/dsainet/research/trial_spatial_canceller_20261212/research_brief.md"
+    },
+    {
+      "from": "ai4s/programs/dsainet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/programs/dsainet/research/wave_axis_tokenizer_20261220/RESULT_ANALYSIS.md"
     },
     {
       "from": "ai4s/programs/dsainet/research/CURRENT_UNDERSTANDING.md",
@@ -4768,6 +4932,10 @@
     },
     {
       "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/_work/mvcnet_qw_review_20261221/REPORT.md"
+    },
+    {
+      "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
       "not_in_snapshot": "ai4s/_work/mvcnet_reliability_20261213/REPORT.md"
     },
     {
@@ -4844,6 +5012,10 @@
     },
     {
       "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/programs/mvcnet/research/decision_supervision_001_20261220/CLOSEOUT.md"
+    },
+    {
+      "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
       "not_in_snapshot": "ai4s/programs/mvcnet/research/development_v43_20261204/P8_SOURCE_CLOSEOUT.md"
     },
     {
@@ -4861,6 +5033,10 @@
     {
       "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
       "not_in_snapshot": "ai4s/programs/mvcnet/research/joint_band_csp_002_20261205/CLOSEOUT.md"
+    },
+    {
+      "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
+      "not_in_snapshot": "ai4s/programs/mvcnet/research/mixture_supervision_001_20261220/CLOSEOUT.md"
     },
     {
       "from": "ai4s/programs/mvcnet/research/CURRENT_UNDERSTANDING.md",
