@@ -2,12 +2,26 @@
 
 完整脱敏文件：`ai4s/programs/mvcnet/research/STATE.yaml`（[原文件](../STATE.yaml)）。
 
-完整公开文件 SHA-256：`db06f961c138cac972cdef49821067028e8effd3c70401266be1e9b9ebbc04ee`。UTF-8 字节范围：[4000000, 4500000) / 10101572。
+完整公开文件 SHA-256：`7c315624b8cf0f601da66494188d66d33a5c1417602eb73a787431970652b0e1`。UTF-8 字节范围：[4000000, 4500000) / 15999915。
 
 这是连续文本片段，可能从 JSON 字段中间开始；按分段顺序拼接代码块可恢复完整脱敏正文。不是单独有效的 State，也不授予执行权限。
 
 ```yaml
-                  }
+    "train_acc": 0.6951902173913044,
+                        "train_loss": 3.3488883010272326,
+                        "val_acc": 0.695366379310345,
+                        "val_ce_original": 0.786003238360087,
+                        "val_ce_sample_weighted": 0.7987158573906997
+                      },
+                      "91-100": {
+                        "gradient_l2": 14.292702293395996,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6993749999999999,
+                        "train_loss": 3.296059312080515,
+                        "val_acc": 0.703448275862069,
+                        "val_ce_original": 0.7758705546458562,
+                        "val_ce_sample_weighted": 0.7876851258606746
+                      }
                     },
                     "selected": {
                       "gradient_l2": 13.96126937866211,
@@ -10211,2186 +10225,2368 @@
       },
       "closing_status": "COMPLETE_MAX_ROUNDS",
       "closure_reason": "User authorized one 001 M4 P W C Cw factorial experiment, 9-fold LOSO seeds 8/9 and agreed gates. 66h cumulative excluding pure queue including remote cap 60h. Lab10 upload, launch, verify and bounded repair. See ai4s/programs/mvcnet/research/factorial_supervision_001_20261221/AUTHORITY.md"
-    }
-  ],
-  "campaign": {
-    "allowed_transitions": [
-      "SCREEN_NEW"
-    ],
-    "authorization_reason": "User authorized one 001 M4 P W C Cw factorial experiment, 9-fold LOSO seeds 8/9 and agreed gates. 66h cumulative excluding pure queue including remote cap 60h. Lab10 upload, launch, verify and bounded repair. See ai4s/programs/mvcnet/research/factorial_supervision_001_20261221/AUTHORITY.md",
-    "campaign_id": "mvcnet-factorial-supervision-20261221",
-    "continuation_policy_version": "evidence_to_design_v1",
-    "decision_policy": "stop_at_positive",
-    "execution_authorization": {
-      "allowed_operations": [
-        "upload",
-        "launch",
-        "probe",
-        "fetch",
-        "intake"
-      ],
-      "allowed_transitions": [
-        "SCREEN_NEW"
-      ],
-      "authorization_ref": "ai4s/programs/mvcnet/research/factorial_supervision_001_20261221/AUTHORITY.md",
+    },
+    {
       "campaign_id": "mvcnet-factorial-supervision-20261221",
-      "executor_id": "lab10",
-      "recorded_at": "2026-12-21T10:36:30.462382+00:00",
-      "research_scope": {
-        "allow_new_module": true,
-        "allowed_module_ids": [
-          "src.models.ai4s.mvcnet.factorial_supervision_001"
-        ],
-        "allowed_stages": [
-          "full"
-        ],
-        "data_scope_id": "bnci2014001_fsup001_loso_clean_raw_development",
-        "question_id": "mvcnet-factorial-supervision-001"
-      },
-      "source_sha256": "90e54cab3d8a8bb36cc53fbef5f6a6302df84917b04e6fd8583a87fd19deb059"
-    },
-    "governance_chain_id": "mvcnet-transaction-v4.7",
-    "invalid_behavior": "fail_closed_without_advancing",
-    "positive_signal_behavior": "pause_for_human_review",
-    "purpose": "user-authorized bounded AI4S campaign",
-    "queue_accounting": {
-      "2026-12-21_mvcnet_factorial_supervision_001_lab10-full-w1": {
-        "contract_sha256": "0ed5a269ffbd23153e16072b428c6b0c7d45f77800571bc253613d9d04be5606",
-        "queue_seconds": 12.55201506614685,
-        "run_id": "2026-12-21_mvcnet_factorial_supervision_001_lab10-full-w1",
-        "transaction_id": "2026-12-21_mvcnet_factorial_supervision_001_lab10-tx"
-      }
-    },
-    "round_decisions": [],
-    "started_at": "2026-12-21T10:36:15.260425+00:00"
-  },
-  "capacity_rollover_history": [
-    {
-      "budget_settlement_sha256": "37e031bed599a289971c210a481e1df6cbe70fdcf31d4df91619b3f61c218a73",
-      "check_dispatch_count": 270,
-      "kind": "verified_gpu10_operational_rollover",
-      "parent_proof_path": "_work\\s8_loso_extension_20261118\\gpu10\\parent_drain.json",
-      "parent_proof_sha256": "d17ed03163af590acfba53d81042b8078ec6c291ac9ed86ce754ea4875e4475a",
-      "parent_round_id": "mvcnet-acm-s8-loso-extension",
-      "parent_run": {
-        "bundle_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-bundle",
-        "dispatch_status": "PENDING_UPLOAD",
-        "estimated_training_hours": 38.0,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 540,
-        "recorded_at": "2026-11-18T01:40:06.100887+00:00",
-        "round_id": "mvcnet-acm-s8-loso-extension",
-        "run_prefix": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10",
-        "transaction_operations": [
-          {
-            "operation": "upload",
-            "recorded_at": "2026-11-18T01:40:22.754995+00:00",
-            "result": {
-              "action": "UPLOADED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-full-w1"
-            }
-          },
-          {
-            "operation": "launch",
-            "recorded_at": "2026-11-18T01:40:25.399837+00:00",
-            "result": {
-              "action": "SUBMISSION_SENT_NOT_VERIFIED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-full-w1"
-            }
-          }
-        ]
-      },
-      "parent_run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-full-w1",
-      "recorded_at": "2026-11-18T02:34:31.123085+00:00",
-      "reused_fit_count": 22,
-      "terminal_ledger_sha256": "a6eec4b365437c7364e1382d67c551379c722368b40e2a8e757eddc91a83e1ec",
-      "unstarted_fit_count": 248
-    },
-    {
-      "budget_settlement_sha256": "04cfa06dc08ee24d32507e85f6f2999a4be38a6932d1199c44f548d82bd1ba80",
-      "check_dispatch_count": 270,
-      "kind": "verified_gpu10_operational_rollover",
-      "parent_proof_path": "_work\\s8_loso_extension_20261118\\gpu10\\parent_drain.json",
-      "parent_proof_sha256": "d17ed03163af590acfba53d81042b8078ec6c291ac9ed86ce754ea4875e4475a",
-      "parent_round_id": "mvcnet-acm-s8-loso-extension-gpu10",
-      "parent_run": {
-        "bundle_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-bundle",
-        "capacity_rollover_of": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-full-w1",
-        "dispatch_status": "PENDING_UPLOAD",
-        "dispatch_units": 518,
-        "estimated_training_hours": 37.582,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 540,
-        "recorded_at": "2026-11-18T02:34:31.123085+00:00",
-        "round_id": "mvcnet-acm-s8-loso-extension-gpu10",
-        "run_prefix": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10",
-        "transaction_operations": [
-          {
-            "operation": "upload",
-            "recorded_at": "2026-11-18T02:34:41.114743+00:00",
-            "result": {
-              "action": "UPLOADED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-full-w1"
-            }
-          },
-          {
-            "operation": "launch",
-            "recorded_at": "2026-11-18T02:34:44.473669+00:00",
-            "result": {
-              "action": "SUBMISSION_SENT_NOT_VERIFIED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-full-w1"
-            }
-          }
-        ]
-      },
-      "parent_run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-full-w1",
-      "recorded_at": "2026-11-18T02:40:48.348463+00:00",
-      "reused_fit_count": 22,
-      "terminal_ledger_sha256": "a6eec4b365437c7364e1382d67c551379c722368b40e2a8e757eddc91a83e1ec",
-      "unstarted_fit_count": 248
-    },
-    {
-      "check_dispatch_count": 270,
-      "kind": "verified_s8_gpu10_pack_rollover",
-      "max_active_tasks": 10,
-      "parent_run": {
-        "bundle_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-importfix1-bundle",
-        "capacity_rollover_of": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-full-w1",
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "dispatch_units": 518,
-        "estimated_training_hours": 37.582,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 540,
-        "recorded_at": "2026-11-18T02:40:48.348463+00:00",
-        "round_id": "mvcnet-acm-s8-loso-extension-gpu10-importfix1",
-        "run_prefix": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-importfix1",
-        "transaction_operations": [
-          {
-            "operation": "upload",
-            "recorded_at": "2026-11-18T02:40:53.174657+00:00",
-            "result": {
-              "action": "UPLOADED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-importfix1-full-w1"
-            }
-          },
-          {
-            "operation": "launch",
-            "recorded_at": "2026-11-18T02:40:55.871849+00:00",
-            "result": {
-              "action": "SUBMISSION_SENT_NOT_VERIFIED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-importfix1-full-w1"
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-11-18T02:42:03.293670+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "science",
-              "run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-importfix1-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "95c0195f1c6acf7ff000e9ca5384ea610b9ad5931a6e5da3a7733655b935f424",
-                "execution_seconds": 64.52348971366882,
-                "queue_seconds": 1.4207758903503418,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-importfix1-full-w1",
-                "transaction_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-importfix1-tx",
-                "waiting_for_resources": false,
-                "wall_seconds": 65.94426560401917
-              }
-            }
-          }
-        ]
-      },
-      "parent_run_ids": [
-        "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-full-w1",
-        "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-importfix1-full-w1"
-      ],
-      "recorded_at": "2026-11-18T05:08:39.702448+00:00",
-      "reused_fit_count": 89,
-      "settlement_path": "ai4s/_work/s8_loso_extension_20261118/gpu10/pack1/budget_settlement.json",
-      "settlement_sha256": "d82bcd707f2e8d0d2f7dfc337114338f63402b881f6eb32ddd922eff15cda84b",
-      "sources": [
-        {
-          "contract_path": "ai4s/programs/mvcnet/research/mvcnet-acm-s8-loso-extension.yaml",
-          "ledger_path": "ai4s/_work/s8_loso_extension_20261118/gpu10/transaction_status.json",
-          "ledger_sha256": "a6eec4b365437c7364e1382d67c551379c722368b40e2a8e757eddc91a83e1ec",
-          "proof_path": "ai4s/_work/s8_loso_extension_20261118/gpu10/parent_drain.json",
-          "proof_sha256": "d17ed03163af590acfba53d81042b8078ec6c291ac9ed86ce754ea4875e4475a",
-          "queue_clock_path": "ai4s/_work/s8_loso_extension_20261118/gpu10/science.queue_clock.json",
-          "queue_clock_sha256": "963ab9bfd7bb776ea1d7d5106490691f94afec1ea651d50f78c5e3a938039358",
-          "scheduler_path": "ai4s/_work/s8_loso_extension_20261118/gpu10/parent_drain_scheduler.json",
-          "scheduler_sha256": "50e6fec754d46cb1ccb37281cd91dfa98ca1e220609278849ed9096d24f02611"
-        },
-        {
-          "contract_path": "ai4s/programs/mvcnet/research/mvcnet-acm-s8-loso-extension-gpu10-importfix1.yaml",
-          "ledger_path": "ai4s/_work/s8_loso_extension_20261118/gpu10/pack1/transaction_status.json",
-          "ledger_sha256": "21a778e1a7a56cf7e9befd830b53775ab6361f5dc08c381f25b25cdc95af8349",
-          "proof_path": "ai4s/_work/s8_loso_extension_20261118/gpu10/pack1/parent_drain.json",
-          "proof_sha256": "1bd5df1edce2e446492493d1405b555a092c86ad453d2c7c159fda50da4b10cb",
-          "queue_clock_path": "ai4s/_work/s8_loso_extension_20261118/gpu10/pack1/science.queue_clock.json",
-          "queue_clock_sha256": "7d1dc01817313b23e75774e4bccea87c1234099247a2efea1f5dc28d3a23bb1b",
-          "scheduler_path": "ai4s/_work/s8_loso_extension_20261118/gpu10/pack1/parent_drain_scheduler.json",
-          "scheduler_sha256": "e931d842f8124561559606a73096f5607ee1bb54990905151bd1d84dc663a852"
-        }
-      ],
-      "unstarted_fit_count": 181
-    },
-    {
-      "check_dispatch_count": 270,
-      "checkfinish": {
-        "check_dispatch_count": 270,
-        "fit_dispatch_count": 0,
-        "fit_scheduler_metrics_path": "ai4s/_work/s8_loso_extension_20261118/gpu10/pack1/checkfix1/scheduler_metrics.json",
-        "fit_scheduler_metrics_sha256": "c817c4c36ae83019bf0579f31ed2b55963673a3ead89b28bea7db4d2c458eb22",
-        "fit_seal_path": "ai4s/_work/s8_loso_extension_20261118/gpu10/pack1/checkfix1/fit_seal.json",
-        "fit_seal_sha256": "0ef765a2fa3c9ee523c8dfcfe8085338f2d7a32138736152877188cee5f2b77e",
-        "parent_bundle_root": "[REDACTED_MACHINE]",
-        "parent_check_dispatch_count": 0,
-        "parent_contract_path": "ai4s/programs/mvcnet/research/mvcnet-acm-s8-loso-extension-gpu10-pack1.yaml",
-        "parent_contract_sha256": "a42a2d04baa175076ff3a36209d198136c7e1076a7b7ee0469ffb461dc249cbe",
-        "parent_failure_log_path": "ai4s/_work/s8_loso_extension_20261118/gpu10/pack1/checkfix1/science.log",
-        "parent_failure_log_sha256": "75135e2ddb36643dc4e18580c5a0169c3677b290976fe49694af94a7543d606e",
-        "parent_ledger_path": "ai4s/_work/s8_loso_extension_20261118/gpu10/pack1/checkfix1/transaction_status.json",
-        "parent_ledger_sha256": "340a6a176336e375c379ec78cfe726410acbd626c18c4b5617577f417424bd77",
-        "parent_run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-pack1-full-w1",
-        "settlement_path": "ai4s/_work/s8_loso_extension_20261118/gpu10/pack1/checkfix1/budget_settlement.json",
-        "settlement_sha256": "32d19127d61c8529c2938b3bcea876d0383091808caaa8f38edb93ccc33be392"
-      },
-      "fit_dispatch_count": 0,
-      "kind": "verified_s8_checks_only_repair",
-      "parent_run": {
-        "bundle_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-pack1-bundle",
-        "capacity_rollover_of": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-importfix1-full-w1",
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "dispatch_units": 451,
-        "estimated_training_hours": 35.178,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 540,
-        "recorded_at": "2026-11-18T05:08:39.702448+00:00",
-        "round_id": "mvcnet-acm-s8-loso-extension-gpu10-pack1",
-        "run_prefix": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-pack1",
-        "transaction_operations": [
-          {
-            "operation": "upload",
-            "recorded_at": "2026-11-18T05:08:54.246392+00:00",
-            "result": {
-              "action": "UPLOADED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-pack1-full-w1"
-            }
-          },
-          {
-            "operation": "launch",
-            "recorded_at": "2026-11-18T05:09:36.276303+00:00",
-            "result": {
-              "action": "SUBMISSION_SENT_NOT_VERIFIED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-pack1-full-w1"
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-11-18T05:11:56.146394+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "science",
-              "run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-pack1-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "a42a2d04baa175076ff3a36209d198136c7e1076a7b7ee0469ffb461dc249cbe",
-                "execution_seconds": 138.22561049461365,
-                "queue_seconds": 0.0,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-pack1-full-w1",
-                "transaction_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-pack1-tx",
-                "waiting_for_resources": false,
-                "wall_seconds": 138.22561049461365
-              }
-            }
-          }
-        ]
-      },
-      "parent_run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-pack1-full-w1",
-      "recorded_at": "2026-11-18T08:39:07.605625+00:00",
-      "reused_fit_count": 270
-    }
-  ],
-  "completed_rounds": [
-    {
-      "decision": {
-        "decision": "SCREEN_POSITIVE",
-        "reason": "complete frozen screen passed all stability gates",
-        "round_id": "mvcnet-r01-vcn-p1-new-seed-stability-v0.1"
-      },
-      "decision_record": "ai4s/archive/programs/mvcnet/research/mvcnet-r01-vcn-p1-new-seed-stability-v0.1_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-r01-vcn-p1-new-seed-stability-v0.1",
-      "round_id": "mvcnet-r01-vcn-p1-new-seed-stability-v0.1",
-      "run": {
-        "bundle_id": "2026-08-30_ai4s_mvcnet_r01_seed56_b0p1_bundle_r1b",
-        "estimated_training_hours": 7.407,
-        "planned_units": 36,
-        "recorded_at": "2026-08-30T05:40:20.694905+00:00",
-        "retry_of": "2026-08-30_ai4s_mvcnet_r01_seed56_b0p1-check",
-        "round_id": "mvcnet-r01-vcn-p1-new-seed-stability-v0.1",
-        "run_prefix": "2026-08-30_ai4s_mvcnet_r01_seed56_b0p1b"
-      }
-    },
-    {
-      "decision": {
-        "decision": "SCREEN_POSITIVE",
-        "reason": "complete frozen screen passed all stability gates",
-        "round_id": "mvcnet-lab10-l1-seed78-fixed1024-v1.0"
-      },
-      "decision_record": "ai4s/archive/programs/mvcnet/research/mvcnet-lab10-l1-seed78-fixed1024-v1.0_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-lab10-l1-seed78-fixed1024-v1.0",
-      "round_id": "mvcnet-lab10-l1-seed78-fixed1024-v1.0",
-      "run": {
-        "bundle_id": "2026-08-31_ai4s_mvcnet_lab10_l1_seed78_bundle_fixed1024_r1b",
-        "estimated_training_hours": 7.407,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 36,
-        "recorded_at": "2026-08-31T17:18:35.803010+00:00",
-        "retry_of": "2026-08-31_ai4s_mvcnet_lab10_l1_seed78_fixed1024-full-w1",
-        "round_id": "mvcnet-lab10-l1-seed78-fixed1024-v1.0",
-        "run_prefix": "2026-08-31_ai4s_mvcnet_lab10_l1_seed78_fixed1024_r1b"
-      }
-    },
-    {
-      "decision": {
-        "decision": "SCREEN_POSITIVE",
-        "reason": "complete frozen screen passed all stability gates",
-        "round_id": "mvcnet-lab10-l2-seed910-fixed1024-v1.0"
-      },
-      "decision_record": "ai4s/archive/programs/mvcnet/research/mvcnet-lab10-l2-seed910-fixed1024-v1.0_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-lab10-l2-seed910-fixed1024-v1.0",
-      "round_id": "mvcnet-lab10-l2-seed910-fixed1024-v1.0",
-      "run": {
-        "bundle_id": "2026-09-01_ai4s_mvcnet_lab10_l2_seed910_bundle_fixed1024_r1",
-        "dispatch_receipt": {
-          "observed_at": "2026-09-01T04:25:58.876917+00:00",
-          "path": "ai4s/archive/programs/mvcnet/research/dispatch_receipts/2026-09-01_ai4s_mvcnet_lab10_l2_seed910_fixed1024_r1-full-w1/run_status.json",
-          "remote_status": "running"
-        },
-        "dispatch_reconciled_at": "2026-09-01T04:17:58.835128+00:00",
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 7.407,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 36,
-        "recorded_at": "2026-09-01T03:28:33.011537+00:00",
-        "round_id": "mvcnet-lab10-l2-seed910-fixed1024-v1.0",
-        "run_prefix": "2026-09-01_ai4s_mvcnet_lab10_l2_seed910_fixed1024_r1"
-      }
-    },
-    {
-      "decision": {
-        "decision": "SCREEN_POSITIVE",
-        "reason": "complete frozen screen passed all stability gates",
-        "round_id": "mvcnet-lab10-l3-seed1112-fixed1024-v1.0"
-      },
-      "decision_record": "ai4s/archive/programs/mvcnet/research/mvcnet-lab10-l3-seed1112-fixed1024-v1.0_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-lab10-l3-seed1112-fixed1024-v1.0",
-      "round_id": "mvcnet-lab10-l3-seed1112-fixed1024-v1.0",
-      "run": {
-        "bundle_id": "2026-09-01_ai4s_mvcnet_lab10_l3_seed1112_bundle_fixed1024_r1",
-        "dispatch_receipt": {
-          "observed_at": "2026-09-01T12:14:35.300277+00:00",
-          "path": "ai4s/archive/programs/mvcnet/research/dispatch_receipts/2026-09-01_ai4s_mvcnet_lab10_l3_seed1112_fixed1024_r1-full-w1/run_status.json",
-          "remote_status": "running"
-        },
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 7.407,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 36,
-        "recorded_at": "2026-09-01T12:13:26.525251+00:00",
-        "round_id": "mvcnet-lab10-l3-seed1112-fixed1024-v1.0",
-        "run_prefix": "2026-09-01_ai4s_mvcnet_lab10_l3_seed1112_fixed1024_r1"
-      }
-    },
-    {
-      "decision": {
-        "decision": "SCREEN_POSITIVE",
-        "reason": "complete frozen screen passed all stability gates",
-        "round_id": "mvcnet-lab10-l4-seed1314-fixed1024-v1.0"
-      },
-      "decision_record": "ai4s/archive/programs/mvcnet/research/mvcnet-lab10-l4-seed1314-fixed1024-v1.0_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-lab10-l4-seed1314-fixed1024-v1.0",
-      "round_id": "mvcnet-lab10-l4-seed1314-fixed1024-v1.0",
-      "run": {
-        "bundle_id": "2026-09-01_ai4s_mvcnet_lab10_l4_seed1314_bundle_fixed1024_r1",
-        "dispatch_receipt": {
-          "observed_at": "2026-09-01T16:10:06.848920+00:00",
-          "path": "ai4s/archive/programs/mvcnet/research/dispatch_receipts/2026-09-01_ai4s_mvcnet_lab10_l4_seed1314_fixed1024_r1-full-w1/run_status.json",
-          "remote_status": "running"
-        },
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 7.407,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 36,
-        "recorded_at": "2026-09-01T16:09:04.732950+00:00",
-        "round_id": "mvcnet-lab10-l4-seed1314-fixed1024-v1.0",
-        "run_prefix": "2026-09-01_ai4s_mvcnet_lab10_l4_seed1314_fixed1024_r1"
-      }
-    },
-    {
-      "decision": {
-        "decision": "SCREEN_POSITIVE",
-        "reason": "complete frozen screen passed all stability gates",
-        "round_id": "mvcnet-lab10-l5-seed1516-fixed1024-v1.0"
-      },
-      "decision_record": "ai4s/archive/programs/mvcnet/research/mvcnet-lab10-l5-seed1516-fixed1024-v1.0_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-lab10-l5-seed1516-fixed1024-v1.0",
-      "round_id": "mvcnet-lab10-l5-seed1516-fixed1024-v1.0",
-      "run": {
-        "bundle_id": "2026-09-01_ai4s_mvcnet_lab10_l5_seed1516_bundle_fixed1024_r1",
-        "dispatch_receipt": {
-          "observed_at": "2026-09-02T00:14:07.139536+00:00",
-          "path": "ai4s/archive/programs/mvcnet/research/dispatch_receipts/2026-09-01_ai4s_mvcnet_lab10_l5_seed1516_fixed1024_r1-full-w1/run_status.json",
-          "remote_status": "running"
-        },
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 7.407,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 36,
-        "recorded_at": "2026-09-01T22:11:00.611170+00:00",
-        "round_id": "mvcnet-lab10-l5-seed1516-fixed1024-v1.0",
-        "run_prefix": "2026-09-01_ai4s_mvcnet_lab10_l5_seed1516_fixed1024_r1"
-      }
-    },
-    {
-      "decision": {
-        "decision": "SCREEN_POSITIVE",
-        "reason": "complete frozen screen passed all stability gates",
-        "round_id": "mvcnet-lab10-l6-seed1718-fixed1024-v1.0"
-      },
-      "decision_record": "ai4s/archive/programs/mvcnet/research/mvcnet-lab10-l6-seed1718-fixed1024-v1.0_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-lab10-l6-seed1718-fixed1024-v1.0",
-      "round_id": "mvcnet-lab10-l6-seed1718-fixed1024-v1.0",
-      "run": {
-        "bundle_id": "2026-09-02_ai4s_mvcnet_lab10_l6_seed1718_bundle_fixed1024_r1",
-        "dispatch_receipt": {
-          "observed_at": "2026-09-02T04:17:09.881936+00:00",
-          "path": "ai4s/archive/programs/mvcnet/research/dispatch_receipts/2026-09-02_ai4s_mvcnet_lab10_l6_seed1718_fixed1024_r1-full-w1/run_status.json",
-          "remote_status": "running"
-        },
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 7.407,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 36,
-        "recorded_at": "2026-09-02T04:16:01.581269+00:00",
-        "round_id": "mvcnet-lab10-l6-seed1718-fixed1024-v1.0",
-        "run_prefix": "2026-09-02_ai4s_mvcnet_lab10_l6_seed1718_fixed1024_r1"
-      }
-    },
-    {
-      "decision": {
-        "decision": "SCREEN_POSITIVE",
-        "reason": "complete frozen screen passed all stability gates",
-        "round_id": "mvcnet-lab10-l7-seed1920-fixed1024-v1.0"
-      },
-      "decision_record": "ai4s/archive/programs/mvcnet/research/mvcnet-lab10-l7-seed1920-fixed1024-v1.0_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-lab10-l7-seed1920-fixed1024-v1.0",
-      "round_id": "mvcnet-lab10-l7-seed1920-fixed1024-v1.0",
-      "run": {
-        "bundle_id": "2026-09-02_ai4s_mvcnet_lab10_l7_seed1920_bundle_fixed1024_r1",
-        "dispatch_receipt": {
-          "observed_at": "2026-09-02T08:16:55.428470+00:00",
-          "path": "ai4s/archive/programs/mvcnet/research/dispatch_receipts/2026-09-02_ai4s_mvcnet_lab10_l7_seed1920_fixed1024_r1-full-w1/run_status.json",
-          "remote_status": "running"
-        },
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 7.407,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 36,
-        "recorded_at": "2026-09-02T08:15:38.984875+00:00",
-        "round_id": "mvcnet-lab10-l7-seed1920-fixed1024-v1.0",
-        "run_prefix": "2026-09-02_ai4s_mvcnet_lab10_l7_seed1920_fixed1024_r1"
-      }
-    },
-    {
-      "decision": {
-        "decision": "INVALID",
-        "reason": "matrix is incomplete",
-        "round_id": "mvcnet-scva-cvc-s0p0-screen-lab10-v0.1"
-      },
-      "decision_record": "ai4s/archive/programs/mvcnet/research/mvcnet-scva-cvc-s0p0-screen-lab10-v0.1_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-scva-cvc-s0p0-screen-lab10-v0.1",
-      "round_id": "mvcnet-scva-cvc-s0p0-screen-lab10-v0.1",
-      "run": {
-        "bundle_id": "2026-09-03_ai4s_mvcnet_scva_s0p0_bundle_lab10_r1",
-        "dispatch_receipt": {
-          "observed_at": "2026-09-02T20:16:38.898524+00:00",
-          "path": "ai4s/archive/programs/mvcnet/research/dispatch_receipts/2026-09-03_ai4s_mvcnet_scva_s0p0_lab10_r1-full-w1/run_status.json",
-          "remote_status": "running"
-        },
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 7.407,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 36,
-        "recorded_at": "2026-09-02T20:10:46.694057+00:00",
-        "round_id": "mvcnet-scva-cvc-s0p0-screen-lab10-v0.1",
-        "run_prefix": "2026-09-03_ai4s_mvcnet_scva_s0p0_lab10_r1"
-      }
-    },
-    {
-      "decision": {
+      "closed_at": "2026-12-21T15:20:17.325579+00:00",
+      "closing_decision": {
+        "claim_status": "no_paper_claim",
         "decision": "NO_SIGNAL",
-        "reason": "overall paired delta is below the frozen minimum meaningful effect",
-        "round_id": "mvcnet-scva-cvc-s0p0-screen-lab10-v0.2"
-      },
-      "decision_record": "ai4s/archive/programs/mvcnet/research/mvcnet-scva-cvc-s0p0-screen-lab10-v0.2_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-scva-cvc-s0p0-screen-lab10-v0.2",
-      "round_id": "mvcnet-scva-cvc-s0p0-screen-lab10-v0.2",
-      "run": {
-        "bundle_id": "2026-09-03_ai4s_mvcnet_scva_s0p0_bundle_lab10_r2",
-        "dispatch_receipt": {
-          "observed_at": "2026-09-03T01:13:15.239712+00:00",
-          "path": "ai4s/archive/programs/mvcnet/research/dispatch_receipts/2026-09-03_ai4s_mvcnet_scva_s0p0_lab10_r2-full-w1/run_status.json",
-          "remote_status": "running"
-        },
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 7.407,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 36,
-        "recorded_at": "2026-09-03T01:08:21.537253+00:00",
-        "round_id": "mvcnet-scva-cvc-s0p0-screen-lab10-v0.2",
-        "run_prefix": "2026-09-03_ai4s_mvcnet_scva_s0p0_lab10_r2"
-      }
-    },
-    {
-      "decision": {
-        "decision": "PROMISING_INCOMPLETE",
-        "reason": "positive average exists but complete formal stability/control gates do not all pass",
-        "round_id": "mvcnet-tapr-v0.1-screen-lab10-r1"
-      },
-      "decision_record": "ai4s/programs/mvcnet/research/mvcnet-tapr-v0.1-screen-lab10-r1_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-tapr-v0.1-screen-lab10-r1",
-      "round_id": "mvcnet-tapr-v0.1-screen-lab10-r1",
-      "run": {
-        "bundle_id": "2026-09-07_mvcnet_tapr_lab10_bundle_r5",
-        "dispatch_receipt": {
-          "observed_at": "2026-09-07T03:04:07.182786+00:00",
-          "path": "ai4s\\_work\\tapr_20260906\\remote_r5_launch\\transaction_status.json",
-          "sha256": "77fe797e8493d9d1940b2899860e1b7fb2138e082993b4b573b692171f61444e",
-          "type": "transaction_ledger"
-        },
-        "dispatch_status": "REMOTE_COMPLETE_FETCHED_VERIFIED",
-        "estimated_training_hours": 4.0,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 9,
-        "queue_time_policy": "exclude_resource_wait",
-        "recorded_at": "2026-09-06T10:27:20.342317+00:00",
-        "recovery_analysis": {
-          "analysis_sha256": "ffd39280c1487f61cfa33a77bf352045039abc7dc9e2a33817ede1885a6c11ee",
-          "device_association_review": "UNRESOLVED",
-          "formal_decision_registered": false,
-          "frozen_rule_result": "NO_SIGNAL",
-          "independent_review": "BACKEND_UNAVAILABLE",
-          "path": "ai4s/programs/mvcnet/research/tapr_r4_r5_analysis/REPORT.md",
-          "r5_manifest_verified": true,
-          "retained_r4_task_hashes_verified": true,
-          "task_count": 45
-        },
-        "repair_record": "ai4s/programs/mvcnet/research/TAPR_COMPAT_REPAIR_20260906.md",
-        "retained_task_units": 37,
-        "retry_of": "2026-09-07_mvcnet_tapr_lab10_r4-full-w1",
-        "round_id": "mvcnet-tapr-v0.1-screen-lab10-r1",
-        "run_prefix": "2026-09-07_mvcnet_tapr_lab10_r5",
-        "ssh_alias": "[REDACTED_MACHINE]",
-        "transaction_timeout_seconds": 14400,
-        "transport_authorization": "用户：直接从本机通过新增的ssh [REDACTED_MACHINE]-via-ccmu链路推送实验"
-      }
-    },
-    {
-      "decision": {
-        "decision": "NO_SIGNAL",
-        "reason": "overall paired delta is below the frozen minimum meaningful effect",
-        "round_id": "mvcnet-tcrd-v0.1-screen-lab10-r1"
-      },
-      "decision_record": "ai4s/programs/mvcnet/research/mvcnet-tcrd-v0.1-screen-lab10-r1_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-tcrd-v0.1-screen-lab10-r1",
-      "round_id": "mvcnet-tcrd-v0.1-screen-lab10-r1",
-      "run": {
-        "bundle_id": "2026-09-07_mvcnet_tcrd_lab10_bundle_r1",
-        "dispatch_receipt": {
-          "observed_at": "2026-09-07T06:12:49.975982+00:00",
-          "path": "ai4s/_work/tcrd_20260907/remote_launch/transaction_status.json",
-          "sha256": "f5c9b4d9ad3f275cfef5cd975cf89fc6b4a0d415744db05b8c2a4ad75a120ec2",
-          "type": "transaction_ledger"
-        },
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 9.877,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 48,
-        "recorded_at": "2026-09-07T06:10:55.172653+00:00",
-        "round_id": "mvcnet-tcrd-v0.1-screen-lab10-r1",
-        "run_prefix": "2026-09-07_mvcnet_tcrd_lab10_r1",
-        "ssh_alias": "[REDACTED_MACHINE]"
-      }
-    },
-    {
-      "decision": {
-        "decision": "INSUFFICIENT_DIAGNOSTIC_SUPPORT",
-        "reason": "source-only diagnostic observation; no performance screen or paper claim",
-        "round_id": "mvcnet-vogr-d0-diagnostic-lab10-r1"
-      },
-      "decision_record": "ai4s/programs/mvcnet/research/mvcnet-vogr-d0-diagnostic-lab10-r1_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-vogr-d0-diagnostic-lab10-r1",
-      "round_id": "mvcnet-vogr-d0-diagnostic-lab10-r1",
-      "run": {
-        "bundle_id": "2026-09-07_mvcnet_vogr_lab10_bundle_r3",
-        "dispatch_receipt": {
-          "observed_at": "2026-09-07T14:00:29.987326+00:00",
-          "path": "ai4s\\_work\\vogr_20260907\\remote_r3_launch\\transaction_status.json",
-          "sha256": "e86120d72e756178a16cb94ac92515895d12a405d6329ab42cae14db49d422c4",
-          "type": "transaction_ledger"
-        },
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 4.0,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 8,
-        "recorded_at": "2026-09-07T11:13:47.375902+00:00",
-        "retained_task_units": 11,
-        "retry_of": "2026-09-07_mvcnet_vogr_lab10_r2-full-w1",
-        "round_id": "mvcnet-vogr-d0-diagnostic-lab10-r1",
-        "run_prefix": "2026-09-07_mvcnet_vogr_lab10_r3",
-        "ssh_alias": "[REDACTED_MACHINE]",
-        "transaction_timeout_seconds": 14400,
-        "transport_authorization": "VOGR_AUTHORIZATION.md: user confirmed one-stage 10h GPU0-9 execution"
-      }
-    },
-    {
-      "decision": {
-        "decision": "NO_SIGNAL",
-        "reason": "overall paired delta is below the frozen minimum meaningful effect",
-        "round_id": "mvcnet-ocst-v0.1-screen-lab10-r1-repair2"
-      },
-      "decision_record": "ai4s/programs/mvcnet/research/mvcnet-ocst-v0.1-screen-lab10-r1-repair2_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-ocst-v0.1-screen-lab10-r1-repair2",
-      "round_id": "mvcnet-ocst-v0.1-screen-lab10-r1-repair2",
-      "run": {
-        "bundle_id": "2026-09-08_mvcnet_ocst_lab10_bundle_r3",
-        "dispatch_receipt": {
-          "observed_at": "2026-09-08T04:50:22.231840+00:00",
-          "path": "ai4s/_work/ocst_20260908/r3_launch/transaction_status.json",
-          "sha256": "2f137b78b8310f2e45fd3b3807170f468dc4cf959eeb9321b8e2ac18b6168872"
-        },
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 12.5,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "new_fit_units": 61,
-        "planned_units": 95,
-        "recorded_at": "2026-09-08T04:46:53.855070+00:00",
-        "retry_of": "2026-09-08_mvcnet_ocst_lab10_r2-full-w1",
-        "reused_scientific_units": 34,
-        "round_id": "mvcnet-ocst-v0.1-screen-lab10-r1-repair2",
-        "run_prefix": "2026-09-08_mvcnet_ocst_lab10_r3",
-        "ssh_alias": "[REDACTED_MACHINE]",
-        "transaction_operations": [
-          {
-            "operation": "upload",
-            "recorded_at": "2026-09-08T04:50:22.231840+00:00",
-            "result": {
-              "action": "UPLOADED_VERIFIED",
-              "receipt": "ai4s/programs/mvcnet/research/OCST_R3_UPLOAD_RECEIPT_20260908.json"
-            }
+        "mvcnet_factorial_supervision_analysis": {
+          "arm_pass": {
+            "W": false
           },
-          {
-            "operation": "launch",
-            "recorded_at": "2026-09-08T04:50:22.231840+00:00",
-            "result": {
-              "action": "REMOTE_ACCEPTED",
-              "pid": "[REDACTED_MACHINE]"
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-08T04:51:20.344270+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "screen",
-              "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "bee4cac0704cd8c4ea7bd1873f482b70b8ce32db3fa94d7750853dadb84ee342",
-                "execution_seconds": 105.12116718292236,
-                "queue_seconds": 0.0,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-                "transaction_id": "mvcnet-ocst-tx-20260908-r3",
-                "waiting_for_resources": false,
-                "wall_seconds": 105.12116718292236
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-08T13:37:16.569957+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "screen",
-              "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "bee4cac0704cd8c4ea7bd1873f482b70b8ce32db3fa94d7750853dadb84ee342",
-                "execution_seconds": 21410.546359539032,
-                "queue_seconds": 10248.405418634415,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-                "transaction_id": "mvcnet-ocst-tx-20260908-r3",
-                "waiting_for_resources": false,
-                "wall_seconds": 31658.951778173447
-              }
-            },
-            "transport_host": "[REDACTED_MACHINE]"
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-08T14:19:59.685481+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "screen",
-              "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "bee4cac0704cd8c4ea7bd1873f482b70b8ce32db3fa94d7750853dadb84ee342",
-                "execution_seconds": 23974.25834965706,
-                "queue_seconds": 10248.405418634415,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-                "transaction_id": "mvcnet-ocst-tx-20260908-r3",
-                "waiting_for_resources": false,
-                "wall_seconds": 34222.66376829147
-              }
-            },
-            "transport_host": "[REDACTED_MACHINE]"
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-08T16:02:43.425536+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "screen",
-              "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "bee4cac0704cd8c4ea7bd1873f482b70b8ce32db3fa94d7750853dadb84ee342",
-                "execution_seconds": 30138.163298606873,
-                "queue_seconds": 10248.405418634415,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-                "transaction_id": "mvcnet-ocst-tx-20260908-r3",
-                "waiting_for_resources": false,
-                "wall_seconds": 40386.56871724129
-              }
-            },
-            "transport_host": "[REDACTED_MACHINE]"
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-08T16:45:24.809343+00:00",
-            "result": {
-              "action": "WAIT_FOR_RESOURCES",
-              "node_id": "screen",
-              "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "bee4cac0704cd8c4ea7bd1873f482b70b8ce32db3fa94d7750853dadb84ee342",
-                "execution_seconds": 32586.01293683052,
-                "queue_seconds": 10361.357925653458,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-                "transaction_id": "mvcnet-ocst-tx-20260908-r3",
-                "waiting_for_resources": true,
-                "wall_seconds": 42947.37086248398
-              }
-            },
-            "transport_host": "[REDACTED_MACHINE]"
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-08T17:00:00.891825+00:00",
-            "result": {
-              "action": "WAIT_FOR_RESOURCES",
-              "node_id": "screen",
-              "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "bee4cac0704cd8c4ea7bd1873f482b70b8ce32db3fa94d7750853dadb84ee342",
-                "execution_seconds": 32586.013247966766,
-                "queue_seconds": 11238.1125934124,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-                "transaction_id": "mvcnet-ocst-tx-20260908-r3",
-                "waiting_for_resources": true,
-                "wall_seconds": 43824.125841379166
-              }
-            },
-            "transport_host": "[REDACTED_MACHINE]"
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-08T17:10:21.413919+00:00",
-            "result": {
-              "action": "WAIT_FOR_RESOURCES",
-              "node_id": "screen",
-              "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "bee4cac0704cd8c4ea7bd1873f482b70b8ce32db3fa94d7750853dadb84ee342",
-                "execution_seconds": 32586.01286959648,
-                "queue_seconds": 11858.016333341599,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-                "transaction_id": "mvcnet-ocst-tx-20260908-r3",
-                "waiting_for_resources": true,
-                "wall_seconds": 44444.02920293808
-              }
-            },
-            "transport_host": "[REDACTED_MACHINE]"
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-08T17:19:34.123862+00:00",
-            "result": {
-              "action": "WAIT_FOR_RESOURCES",
-              "node_id": "screen",
-              "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "bee4cac0704cd8c4ea7bd1873f482b70b8ce32db3fa94d7750853dadb84ee342",
-                "execution_seconds": 32586.0128633976,
-                "queue_seconds": 12410.658194303513,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-                "transaction_id": "mvcnet-ocst-tx-20260908-r3",
-                "waiting_for_resources": true,
-                "wall_seconds": 44996.67105770111
-              }
-            },
-            "transport_host": "[REDACTED_MACHINE]"
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-08T18:40:23.153590+00:00",
-            "result": {
-              "action": "WAIT_FOR_RESOURCES",
-              "node_id": "screen",
-              "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "bee4cac0704cd8c4ea7bd1873f482b70b8ce32db3fa94d7750853dadb84ee342",
-                "execution_seconds": 32595.588133573532,
-                "queue_seconds": 17250.404087543488,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-                "transaction_id": "mvcnet-ocst-tx-20260908-r3",
-                "waiting_for_resources": true,
-                "wall_seconds": 49845.99222111702
-              }
-            },
-            "transport_host": "[REDACTED_MACHINE]"
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-08T19:31:12.068529+00:00",
-            "result": {
-              "action": "WAIT_FOR_RESOURCES",
-              "node_id": "screen",
-              "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "bee4cac0704cd8c4ea7bd1873f482b70b8ce32db3fa94d7750853dadb84ee342",
-                "execution_seconds": 32597.57228255272,
-                "queue_seconds": 20297.505122184753,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-                "transaction_id": "mvcnet-ocst-tx-20260908-r3",
-                "waiting_for_resources": true,
-                "wall_seconds": 52895.07740473747
-              }
-            },
-            "transport_host": "[REDACTED_MACHINE]"
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-08T20:27:45.907260+00:00",
-            "result": {
-              "action": "WAIT_FOR_RESOURCES",
-              "node_id": "screen",
-              "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "bee4cac0704cd8c4ea7bd1873f482b70b8ce32db3fa94d7750853dadb84ee342",
-                "execution_seconds": 32795.941015958786,
-                "queue_seconds": 23493.72462296486,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-                "transaction_id": "mvcnet-ocst-tx-20260908-r3",
-                "waiting_for_resources": true,
-                "wall_seconds": 56289.665638923645
-              }
-            },
-            "transport_host": "[REDACTED_MACHINE]"
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-09T02:21:44.363570+00:00",
-            "result": {
-              "action": "FETCH_VERIFY_INTAKE",
-              "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-              "scientific_stop_boundary": "NEXT_SCIENTIFIC_DECISION",
-              "timing": {
-                "contract_sha256": "bee4cac0704cd8c4ea7bd1873f482b70b8ce32db3fa94d7750853dadb84ee342",
-                "execution_seconds": 34795.36248779297,
-                "queue_seconds": 40996.55089712143,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-                "transaction_id": "mvcnet-ocst-tx-20260908-r3",
-                "waiting_for_resources": false,
-                "wall_seconds": 75791.9133849144
-              }
-            },
-            "transport_host": "[REDACTED_MACHINE]"
-          }
-        ]
-      }
-    },
-    {
-      "decision": {
-        "decision": "INSUFFICIENT_DIAGNOSTIC_SUPPORT",
-        "reason": "source-only readout diagnosis; no performance screen or paper claim",
-        "round_id": "mvcnet-wcr-d0-diagnostic-lab10-r1"
-      },
-      "decision_record": "ai4s/programs/mvcnet/research/mvcnet-wcr-d0-diagnostic-lab10-r1_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-wcr-d0-diagnostic-lab10-r1",
-      "round_id": "mvcnet-wcr-d0-diagnostic-lab10-r1",
-      "run": {
-        "bundle_id": "2026-09-09_mvcnet_wcr_d0_lab10_bundle_r1",
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 1.583,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 19,
-        "recorded_at": "2026-09-09T06:46:02.361025+00:00",
-        "round_id": "mvcnet-wcr-d0-diagnostic-lab10-r1",
-        "run_prefix": "2026-09-09_mvcnet_wcr_d0_lab10_r1",
-        "transaction_operations": [
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-09T06:58:14.138556+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "screen",
-              "run_id": "2026-09-09_mvcnet_wcr_d0_lab10_r1-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "ca069ca67ab77643722a7b2af2d9bb8305b56cd48fb285a7b6afe093d8d20ca6",
-                "execution_seconds": 153.77106404304504,
-                "queue_seconds": 0.0,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-09_mvcnet_wcr_d0_lab10_r1-full-w1",
-                "transaction_id": "mvcnet-wcr-d0-tx-20260909-r1",
-                "waiting_for_resources": false,
-                "wall_seconds": 153.77106404304504
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-09T09:33:06.035236+00:00",
-            "result": {
-              "action": "FETCH_VERIFY_INTAKE",
-              "run_id": "2026-09-09_mvcnet_wcr_d0_lab10_r1-full-w1",
-              "scientific_stop_boundary": "NEXT_SCIENTIFIC_DECISION",
-              "timing": {
-                "contract_sha256": "ca069ca67ab77643722a7b2af2d9bb8305b56cd48fb285a7b6afe093d8d20ca6",
-                "execution_seconds": 8467.830948114395,
-                "queue_seconds": 0.0,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-09_mvcnet_wcr_d0_lab10_r1-full-w1",
-                "transaction_id": "mvcnet-wcr-d0-tx-20260909-r1",
-                "waiting_for_resources": false,
-                "wall_seconds": 8467.830948114395
-              }
-            }
-          },
-          {
-            "operation": "fetch",
-            "recorded_at": "2026-09-09T09:35:13.485775+00:00",
-            "result": {
-              "artifact_manifest_sha256": "0250b3d6566a2c42b85447a6ac7e2aca76fa0737aa48ad18a46aed9ba922ea9a",
-              "contract_sha256": "ca069ca67ab77643722a7b2af2d9bb8305b56cd48fb285a7b6afe093d8d20ca6",
-              "run_id": "2026-09-09_mvcnet_wcr_d0_lab10_r1-full-w1",
-              "transaction_id": "mvcnet-wcr-d0-tx-20260909-r1",
-              "verified": true
-            }
-          }
-        ]
-      }
-    },
-    {
-      "decision": {
-        "decision": "DIAGNOSTIC_SUPPORT",
-        "reason": "source-only readout transfer diagnosis; no outer-target evaluation or paper claim",
-        "round_id": "mvcnet-srtd-d0-diagnostic-lab10-r1"
-      },
-      "decision_record": "ai4s/programs/mvcnet/research/mvcnet-srtd-d0-diagnostic-lab10-r1_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-srtd-d0-diagnostic-lab10-r1",
-      "round_id": "mvcnet-srtd-d0-diagnostic-lab10-r1",
-      "run": {
-        "bundle_id": "2026-09-09_mvcnet_srtd_d0_lab10_bundle_r1",
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 1.583,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 19,
-        "recorded_at": "2026-09-09T10:24:06.754991+00:00",
-        "round_id": "mvcnet-srtd-d0-diagnostic-lab10-r1",
-        "run_prefix": "2026-09-09_mvcnet_srtd_d0_lab10_r1",
-        "transaction_operations": [
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-09T10:29:09.739314+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "screen",
-              "run_id": "2026-09-09_mvcnet_srtd_d0_lab10_r1-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "fda94a78401b1bfb2b9c2c0738569ce51d2762ddd987728d1cf2589482c63014",
-                "execution_seconds": 42.35027050971985,
-                "queue_seconds": 0.0,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-09_mvcnet_srtd_d0_lab10_r1-full-w1",
-                "transaction_id": "mvcnet-srtd-d0-tx-20260909-r1",
-                "waiting_for_resources": false,
-                "wall_seconds": 42.35027050971985
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-09T12:56:55.507240+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "screen",
-              "run_id": "2026-09-09_mvcnet_srtd_d0_lab10_r1-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "fda94a78401b1bfb2b9c2c0738569ce51d2762ddd987728d1cf2589482c63014",
-                "execution_seconds": 8907.362440347672,
-                "queue_seconds": 0.0,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-09_mvcnet_srtd_d0_lab10_r1-full-w1",
-                "transaction_id": "mvcnet-srtd-d0-tx-20260909-r1",
-                "waiting_for_resources": false,
-                "wall_seconds": 8907.362440347672
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-09T15:19:52.958539+00:00",
-            "result": {
-              "action": "FETCH_VERIFY_INTAKE",
-              "run_id": "2026-09-09_mvcnet_srtd_d0_lab10_r1-full-w1",
-              "scientific_stop_boundary": "NEXT_SCIENTIFIC_DECISION",
-              "timing": {
-                "contract_sha256": "fda94a78401b1bfb2b9c2c0738569ce51d2762ddd987728d1cf2589482c63014",
-                "execution_seconds": 14847.843437671661,
-                "queue_seconds": 0.0,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-09_mvcnet_srtd_d0_lab10_r1-full-w1",
-                "transaction_id": "mvcnet-srtd-d0-tx-20260909-r1",
-                "waiting_for_resources": false,
-                "wall_seconds": 14847.843437671661
-              }
-            }
-          },
-          {
-            "operation": "fetch",
-            "recorded_at": "2026-09-09T15:20:03.969838+00:00",
-            "result": {
-              "artifact_manifest_sha256": "dd60d9ebd8ec772ce292f914e051cb5105424470dd05cc7e8fe6185e10daec97",
-              "contract_sha256": "fda94a78401b1bfb2b9c2c0738569ce51d2762ddd987728d1cf2589482c63014",
-              "run_id": "2026-09-09_mvcnet_srtd_d0_lab10_r1-full-w1",
-              "transaction_id": "mvcnet-srtd-d0-tx-20260909-r1",
-              "verified": true
-            }
-          }
-        ]
-      }
-    },
-    {
-      "decision": {
-        "decision": "INSUFFICIENT_DIAGNOSTIC_SUPPORT",
-        "reason": "frozen calibration transfer diagnosis; target evaluation only, no backbone training or paper claim",
-        "round_id": "mvcnet-srtd-t1-diagnostic-lab10-r2"
-      },
-      "decision_record": "ai4s/programs/mvcnet/research/mvcnet-srtd-t1-diagnostic-lab10-r2_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-srtd-t1-diagnostic-lab10-r2",
-      "round_id": "mvcnet-srtd-t1-diagnostic-lab10-r2",
-      "run": {
-        "bundle_id": "2026-09-10_mvcnet_srtd_t1_lab10_bundle_r2",
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 1.583,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 19,
-        "recorded_at": "2026-09-09T16:31:15.320402+00:00",
-        "round_id": "mvcnet-srtd-t1-diagnostic-lab10-r2",
-        "run_prefix": "2026-09-10_mvcnet_srtd_t1_lab10_r2",
-        "transaction_operations": [
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-09T16:32:47.080602+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "smoke",
-              "run_id": "2026-09-10_mvcnet_srtd_t1_lab10_r2-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "83df4a6ee95a9e2089e93a22b4e80f9e1d24fa88db5823d2dd7dfc20e3594915",
-                "execution_seconds": 44.15142750740051,
-                "queue_seconds": 0.0,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-10_mvcnet_srtd_t1_lab10_r2-full-w1",
-                "transaction_id": "mvcnet-srtd-t1-tx-20260910-r2",
-                "waiting_for_resources": false,
-                "wall_seconds": 44.15142750740051
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-09T16:33:33.244523+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "screen",
-              "run_id": "2026-09-10_mvcnet_srtd_t1_lab10_r2-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "83df4a6ee95a9e2089e93a22b4e80f9e1d24fa88db5823d2dd7dfc20e3594915",
-                "execution_seconds": 90.32332062721252,
-                "queue_seconds": 0.0,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-10_mvcnet_srtd_t1_lab10_r2-full-w1",
-                "transaction_id": "mvcnet-srtd-t1-tx-20260910-r2",
-                "waiting_for_resources": false,
-                "wall_seconds": 90.32332062721252
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-09T17:10:28.891610+00:00",
-            "result": {
-              "action": "FETCH_VERIFY_INTAKE",
-              "run_id": "2026-09-10_mvcnet_srtd_t1_lab10_r2-full-w1",
-              "scientific_stop_boundary": "NEXT_SCIENTIFIC_DECISION",
-              "timing": {
-                "contract_sha256": "83df4a6ee95a9e2089e93a22b4e80f9e1d24fa88db5823d2dd7dfc20e3594915",
-                "execution_seconds": 1377.7600412368774,
-                "queue_seconds": 0.0,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-10_mvcnet_srtd_t1_lab10_r2-full-w1",
-                "transaction_id": "mvcnet-srtd-t1-tx-20260910-r2",
-                "waiting_for_resources": false,
-                "wall_seconds": 1377.7600412368774
-              }
-            }
-          },
-          {
-            "operation": "fetch",
-            "recorded_at": "2026-09-09T17:10:57.138986+00:00",
-            "result": {
-              "artifact_manifest_sha256": "965850cd247cd4fcbc773e23c1e7c8af2b93fd4eb82ea7c21b7bac48939be516",
-              "contract_sha256": "83df4a6ee95a9e2089e93a22b4e80f9e1d24fa88db5823d2dd7dfc20e3594915",
-              "run_id": "2026-09-10_mvcnet_srtd_t1_lab10_r2-full-w1",
-              "transaction_id": "mvcnet-srtd-t1-tx-20260910-r2",
-              "verified": true
-            }
-          }
-        ]
-      }
-    },
-    {
-      "decision": {
-        "decision": "INSUFFICIENT_DIAGNOSTIC_SUPPORT",
-        "reason": "source-only conditional readout diagnosis; no backbone training or paper claim",
-        "round_id": "mvcnet-srtd-c1-diagnostic-lab10-r1"
-      },
-      "decision_record": "ai4s/programs/mvcnet/research/mvcnet-srtd-c1-diagnostic-lab10-r1_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-srtd-c1-diagnostic-lab10-r1",
-      "round_id": "mvcnet-srtd-c1-diagnostic-lab10-r1",
-      "run": {
-        "bundle_id": "2026-09-10_mvcnet_srtd_c1_lab10_bundle_r1",
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 1.583,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 19,
-        "recorded_at": "2026-09-09T18:46:30.767717+00:00",
-        "round_id": "mvcnet-srtd-c1-diagnostic-lab10-r1",
-        "run_prefix": "2026-09-10_mvcnet_srtd_c1_lab10_r1",
-        "transaction_operations": [
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-09T18:47:24.960853+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "smoke",
-              "run_id": "2026-09-10_mvcnet_srtd_c1_lab10_r1-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "ae511d3a9a1a64a73aa5f26ae758bc45821dc292b42621e692cf1cfb9d0cf865",
-                "execution_seconds": 9.782309532165527,
-                "queue_seconds": 0.0,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-10_mvcnet_srtd_c1_lab10_r1-full-w1",
-                "transaction_id": "mvcnet-srtd-c1-tx-20260910-r1",
-                "waiting_for_resources": false,
-                "wall_seconds": 9.782309532165527
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-09T18:48:32.775335+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "screen",
-              "run_id": "2026-09-10_mvcnet_srtd_c1_lab10_r1-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "ae511d3a9a1a64a73aa5f26ae758bc45821dc292b42621e692cf1cfb9d0cf865",
-                "execution_seconds": 77.58704662322998,
-                "queue_seconds": 0.0,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-10_mvcnet_srtd_c1_lab10_r1-full-w1",
-                "transaction_id": "mvcnet-srtd-c1-tx-20260910-r1",
-                "waiting_for_resources": false,
-                "wall_seconds": 77.58704662322998
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-10T04:12:32.849376+00:00",
-            "result": {
-              "action": "FETCH_VERIFY_INTAKE",
-              "run_id": "2026-09-10_mvcnet_srtd_c1_lab10_r1-full-w1",
-              "scientific_stop_boundary": "NEXT_SCIENTIFIC_DECISION",
-              "timing": {
-                "contract_sha256": "ae511d3a9a1a64a73aa5f26ae758bc45821dc292b42621e692cf1cfb9d0cf865",
-                "execution_seconds": 376.78810119628906,
-                "queue_seconds": 0.0,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-10_mvcnet_srtd_c1_lab10_r1-full-w1",
-                "transaction_id": "mvcnet-srtd-c1-tx-20260910-r1",
-                "waiting_for_resources": false,
-                "wall_seconds": 376.78810119628906
-              }
-            }
-          },
-          {
-            "operation": "fetch",
-            "recorded_at": "2026-09-10T04:12:51.193665+00:00",
-            "result": {
-              "artifact_manifest_sha256": "ca8c4d1f6b9fc62d0a19d15673d9e69b8806fd256427389d76f7d9034abfae4b",
-              "contract_sha256": "ae511d3a9a1a64a73aa5f26ae758bc45821dc292b42621e692cf1cfb9d0cf865",
-              "run_id": "2026-09-10_mvcnet_srtd_c1_lab10_r1-full-w1",
-              "transaction_id": "mvcnet-srtd-c1-tx-20260910-r1",
-              "verified": true
-            }
-          }
-        ]
-      }
-    },
-    {
-      "decision": {
-        "decision": "NO_SIGNAL",
-        "reason": "frozen S0/P0/N0 screen did not pass all paired gates; no_paper_claim",
-        "round_id": "mvcnet-source-factorized-head-screen-lab10-r2"
-      },
-      "decision_record": "ai4s/programs/mvcnet/research/mvcnet-source-factorized-head-screen-lab10-r2_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-source-factorized-head-screen-lab10-r2",
-      "round_id": "mvcnet-source-factorized-head-screen-lab10-r2",
-      "run": {
-        "bundle_id": "2026-09-10_mvcnet_sfh_lab10_bundle_r2",
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 4.75,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 57,
-        "recorded_at": "2026-09-10T07:34:27.292111+00:00",
-        "recovery_of": "2026-09-10_mvcnet_sfh_lab10_r1-full-w1",
-        "round_id": "mvcnet-source-factorized-head-screen-lab10-r2",
-        "run_prefix": "2026-09-10_mvcnet_sfh_lab10_r2",
-        "transaction_operations": [
-          {
-            "operation": "launch",
-            "recorded_at": "2026-09-10T07:45:41.281413+00:00",
-            "result": {
-              "action": "SUBMISSION_SENT_NOT_VERIFIED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-09-10_mvcnet_sfh_lab10_r2-full-w1"
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-10T07:46:33.115174+00:00",
-            "result": {
-              "action": "WAIT_FOR_RESOURCES",
-              "node_id": "smoke",
-              "run_id": "2026-09-10_mvcnet_sfh_lab10_r2-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "706d2021dd66ebb9477b144b39aa09ccddf4788f878bf6921110da72428ee556",
-                "execution_seconds": 11.236568212509155,
-                "queue_seconds": 38.85790419578552,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-10_mvcnet_sfh_lab10_r2-full-w1",
-                "transaction_id": "mvcnet-sfh-tx-20260910-r2",
-                "waiting_for_resources": true,
-                "wall_seconds": 50.09447240829468
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-10T13:06:50.148921+00:00",
-            "result": {
-              "action": "FETCH_VERIFY_INTAKE",
-              "run_id": "2026-09-10_mvcnet_sfh_lab10_r2-full-w1",
-              "scientific_stop_boundary": "NEXT_SCIENTIFIC_DECISION",
-              "timing": {
-                "contract_sha256": "706d2021dd66ebb9477b144b39aa09ccddf4788f878bf6921110da72428ee556",
-                "execution_seconds": 8992.07553267479,
-                "queue_seconds": 75.22376537322998,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-10_mvcnet_sfh_lab10_r2-full-w1",
-                "transaction_id": "mvcnet-sfh-tx-20260910-r2",
-                "waiting_for_resources": false,
-                "wall_seconds": 9067.29929804802
-              }
-            }
-          },
-          {
-            "operation": "fetch",
-            "recorded_at": "2026-09-10T13:07:42.194223+00:00",
-            "result": {
-              "artifact_manifest_sha256": "70c09f03f9ac9fce4900727b176e5dbe61016fbed2900d7107ba7bb64e507973",
-              "contract_sha256": "706d2021dd66ebb9477b144b39aa09ccddf4788f878bf6921110da72428ee556",
-              "run_id": "2026-09-10_mvcnet_sfh_lab10_r2-full-w1",
-              "transaction_id": "mvcnet-sfh-tx-20260910-r2",
-              "verified": true
-            }
-          }
-        ]
-      }
-    },
-    {
-      "decision": {
-        "decision": "NO_SIGNAL",
-        "reason": "frozen S0/C0/P0 screen did not pass all main gates; C0-S0 cannot promote; no_paper_claim",
-        "round_id": "mvcnet-energy-complementarity-screen-lab10-r3"
-      },
-      "decision_record": "ai4s/programs/mvcnet/research/mvcnet-energy-complementarity-screen-lab10-r3_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-energy-complementarity-screen-lab10-r3",
-      "round_id": "mvcnet-energy-complementarity-screen-lab10-r3",
-      "run": {
-        "bundle_id": "2026-09-11_mvcnet_energy_lab10_bundle_r3",
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "dispatch_units": 10,
-        "estimated_training_hours": 0.833,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 57,
-        "recorded_at": "2026-09-11T09:10:36.901187+00:00",
-        "recovery_of": "2026-09-11_mvcnet_energy_lab10_r2-full-w1",
-        "round_id": "mvcnet-energy-complementarity-screen-lab10-r3",
-        "run_prefix": "2026-09-11_mvcnet_energy_lab10_r3",
-        "transaction_operations": [
-          {
-            "operation": "upload",
-            "recorded_at": "2026-09-11T09:12:23.211665+00:00",
-            "result": {
-              "action": "UPLOADED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-09-11_mvcnet_energy_lab10_r3-full-w1"
-            }
-          },
-          {
-            "operation": "launch",
-            "recorded_at": "2026-09-11T09:13:35.753891+00:00",
-            "result": {
-              "action": "SUBMISSION_SENT_NOT_VERIFIED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-09-11_mvcnet_energy_lab10_r3-full-w1"
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-11T09:14:01.471254+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "smoke",
-              "run_id": "2026-09-11_mvcnet_energy_lab10_r3-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "8e682f3e2cb6e6beea2a4436cb3e04fe425ce05984c8cc28908d09334f2b7d57",
-                "execution_seconds": 22.393019914627075,
-                "queue_seconds": 0.0,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-11_mvcnet_energy_lab10_r3-full-w1",
-                "transaction_id": "mvcnet-energy-tx-20260911-r3",
-                "waiting_for_resources": false,
-                "wall_seconds": 22.393019914627075
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-11T09:15:25.222193+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "screen",
-              "run_id": "2026-09-11_mvcnet_energy_lab10_r3-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "8e682f3e2cb6e6beea2a4436cb3e04fe425ce05984c8cc28908d09334f2b7d57",
-                "execution_seconds": 106.14168882369995,
-                "queue_seconds": 0.0,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-11_mvcnet_energy_lab10_r3-full-w1",
-                "transaction_id": "mvcnet-energy-tx-20260911-r3",
-                "waiting_for_resources": false,
-                "wall_seconds": 106.14168882369995
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-11T11:11:04.583373+00:00",
-            "result": {
-              "action": "FETCH_VERIFY_INTAKE",
-              "run_id": "2026-09-11_mvcnet_energy_lab10_r3-full-w1",
-              "scientific_stop_boundary": "NEXT_SCIENTIFIC_DECISION",
-              "timing": {
-                "contract_sha256": "8e682f3e2cb6e6beea2a4436cb3e04fe425ce05984c8cc28908d09334f2b7d57",
-                "execution_seconds": 3284.867282152176,
-                "queue_seconds": 0.0,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-11_mvcnet_energy_lab10_r3-full-w1",
-                "transaction_id": "mvcnet-energy-tx-20260911-r3",
-                "waiting_for_resources": false,
-                "wall_seconds": 3284.867282152176
-              }
-            }
-          },
-          {
-            "operation": "fetch",
-            "recorded_at": "2026-09-11T11:11:54.846236+00:00",
-            "result": {
-              "artifact_manifest_sha256": "0e012778c1cf7b518239b69820aab3020a928f039835ed37232852713c1a2547",
-              "contract_sha256": "8e682f3e2cb6e6beea2a4436cb3e04fe425ce05984c8cc28908d09334f2b7d57",
-              "run_id": "2026-09-11_mvcnet_energy_lab10_r3-full-w1",
-              "transaction_id": "mvcnet-energy-tx-20260911-r3",
-              "verified": true
-            }
-          }
-        ]
-      }
-    },
-    {
-      "decision": {
-        "aggregate": {
-          "endpoint": {
-            "gates_passed": false,
-            "loo_accuracy_gains_pp": [
-              -2.8564453125,
-              -2.63671875,
-              -2.8483072916666665,
-              -2.5553385416666665,
-              -2.6204427083333335,
-              -2.7506510416666665,
-              -1.7496744791666667,
-              -2.8483072916666665,
-              -2.5065104166666665
-            ],
-            "minimum_direction_seed_gain_pp": -14.84375,
-            "overall_accuracy_gain_pp": -2.5969328703703702,
-            "overall_ce_gain": 0.031767697118924555,
-            "per_subject_seed": [
-              {
-                "accuracy_gain_pp": -2.4739583333333335,
-                "ce_gain": -0.0566773529876311,
-                "seed": 35,
-                "subject": 0
+          "check_count": 90,
+          "contract_sha256": "0ed5a269ffbd23153e16072b428c6b0c7d45f77800571bc253613d9d04be5606",
+          "datasets": {
+            "BNCI2014001": {
+              "arm_accuracy_pct": {
+                "C": 58.82523148148148,
+                "Cw": 59.92476851851852,
+                "M4": 59.780092592592595,
+                "P": 58.24652777777778,
+                "W": 59.558256172839506
               },
-              {
-                "accuracy_gain_pp": 1.4322916666666667,
-                "ce_gain": -0.051770274722436005,
-                "seed": 36,
-                "subject": 0
+              "arm_pass": {
+                "W": false
               },
-              {
-                "accuracy_gain_pp": -1.8229166666666667,
-                "ce_gain": -0.01549290209133436,
-                "seed": 35,
-                "subject": 1
+              "contrasts_pp": {
+                "Cw-C": {
+                  "by_person": {
+                    "0": -4.774305555555555,
+                    "1": 0.6076388888888888,
+                    "2": -0.08680555555555555,
+                    "3": 0.0,
+                    "4": 14.23611111111111,
+                    "5": -0.6076388888888888,
+                    "6": 0.6944444444444444,
+                    "7": -1.0416666666666667,
+                    "8": 0.8680555555555556
+                  },
+                  "by_seed": {
+                    "8": 3.10570987654321,
+                    "9": -0.9066358024691358
+                  },
+                  "largest_gain_person": 4,
+                  "mean": 1.099537037037037,
+                  "mean_excluding_largest_gain_person": -0.5425347222222222,
+                  "new_correct": 625,
+                  "new_wrong": 511
+                },
+                "P-C": {
+                  "by_person": {
+                    "0": 3.2118055555555554,
+                    "1": -2.951388888888889,
+                    "2": 2.2569444444444446,
+                    "3": -2.0833333333333335,
+                    "4": 3.90625,
+                    "5": -3.5590277777777777,
+                    "6": -11.71875,
+                    "7": 2.2569444444444446,
+                    "8": 3.4722222222222223
+                  },
+                  "by_seed": {
+                    "8": 0.7908950617283951,
+                    "9": -1.9483024691358024
+                  },
+                  "largest_gain_person": 4,
+                  "mean": -0.5787037037037037,
+                  "mean_excluding_largest_gain_person": -1.1393229166666667,
+                  "new_correct": 885,
+                  "new_wrong": 945
+                },
+                "W-C": {
+                  "by_person": {
+                    "0": -0.2604166666666667,
+                    "1": 0.0,
+                    "2": 0.4340277777777778,
+                    "3": -1.9097222222222223,
+                    "4": 12.413194444444445,
+                    "5": -0.6076388888888888,
+                    "6": -5.381944444444445,
+                    "7": -0.5208333333333334,
+                    "8": 2.4305555555555554
+                  },
+                  "by_seed": {
+                    "8": 1.871141975308642,
+                    "9": -0.4050925925925926
+                  },
+                  "largest_gain_person": 4,
+                  "mean": 0.7330246913580247,
+                  "mean_excluding_largest_gain_person": -0.7269965277777778,
+                  "new_correct": 691,
+                  "new_wrong": 615
+                },
+                "W-Cw": {
+                  "by_person": {
+                    "0": 4.513888888888889,
+                    "1": -0.6076388888888888,
+                    "2": 0.5208333333333334,
+                    "3": -1.9097222222222223,
+                    "4": -1.8229166666666667,
+                    "5": 0.0,
+                    "6": -6.076388888888889,
+                    "7": 0.5208333333333334,
+                    "8": 1.5625
+                  },
+                  "by_seed": {
+                    "8": -1.2345679012345678,
+                    "9": 0.5015432098765432
+                  },
+                  "checks": {
+                    "harm_guard": true,
+                    "loo_positive": false,
+                    "minimum": false,
+                    "seed_positive": false,
+                    "severe_guard": true
+                  },
+                  "largest_gain_person": 0,
+                  "leave_one_out_pp": {
+                    "0": -0.9765625,
+                    "1": -0.3363715277777778,
+                    "2": -0.4774305555555556,
+                    "3": -0.1736111111111111,
+                    "4": -0.18446180555555555,
+                    "5": -0.4123263888888889,
+                    "6": 0.3472222222222222,
+                    "7": -0.4774305555555556,
+                    "8": -0.6076388888888888
+                  },
+                  "mean": -0.36651234567901236,
+                  "mean_excluding_largest_gain_person": -0.9765625,
+                  "new_correct": 604,
+                  "new_wrong": 642,
+                  "people_harmed_10": [],
+                  "people_harmed_5": [
+                    6
+                  ],
+                  "person_bootstrap95": [
+                    -2.2376543209876547,
+                    1.3503086419753088
+                  ],
+                  "threshold_pp": 0.6
+                },
+                "W-M4": {
+                  "by_person": {
+                    "0": 3.5590277777777777,
+                    "1": -0.9548611111111112,
+                    "2": 0.8680555555555556,
+                    "3": -1.5625,
+                    "4": -1.1284722222222223,
+                    "5": 0.6076388888888888,
+                    "6": -4.340277777777778,
+                    "7": 0.1736111111111111,
+                    "8": 0.78125
+                  },
+                  "by_seed": {
+                    "8": -0.5208333333333334,
+                    "9": 0.07716049382716049
+                  },
+                  "checks": {
+                    "harm_guard": true,
+                    "loo_positive": false,
+                    "minimum": false,
+                    "seed_positive": false,
+                    "severe_guard": true
+                  },
+                  "largest_gain_person": 0,
+                  "leave_one_out_pp": {
+                    "0": -0.6944444444444444,
+                    "1": -0.13020833333333334,
+                    "2": -0.3580729166666667,
+                    "3": -0.054253472222222224,
+                    "4": -0.10850694444444445,
+                    "5": -0.3255208333333333,
+                    "6": 0.29296875,
+                    "7": -0.2712673611111111,
+                    "8": -0.3472222222222222
+                  },
+                  "mean": -0.22183641975308643,
+                  "mean_excluding_largest_gain_person": -0.6944444444444444,
+                  "new_correct": 550,
+                  "new_wrong": 573,
+                  "people_harmed_10": [],
+                  "people_harmed_5": [],
+                  "person_bootstrap95": [
+                    -1.60108024691358,
+                    1.099537037037037
+                  ],
+                  "threshold_pp": 1.0
+                },
+                "W-P": {
+                  "by_person": {
+                    "0": -3.4722222222222223,
+                    "1": 2.951388888888889,
+                    "2": -1.8229166666666667,
+                    "3": 0.1736111111111111,
+                    "4": 8.506944444444445,
+                    "5": 2.951388888888889,
+                    "6": 6.336805555555555,
+                    "7": -2.7777777777777777,
+                    "8": -1.0416666666666667
+                  },
+                  "by_seed": {
+                    "8": 1.0802469135802468,
+                    "9": 1.5432098765432098
+                  },
+                  "checks": {
+                    "harm_guard": true,
+                    "loo_positive": true,
+                    "minimum": true,
+                    "seed_positive": true,
+                    "severe_guard": true
+                  },
+                  "largest_gain_person": 4,
+                  "leave_one_out_pp": {
+                    "0": 1.9097222222222223,
+                    "1": 1.1067708333333333,
+                    "2": 1.7035590277777777,
+                    "3": 1.4539930555555556,
+                    "4": 0.4123263888888889,
+                    "5": 1.1067708333333333,
+                    "6": 0.68359375,
+                    "7": 1.8229166666666667,
+                    "8": 1.6059027777777777
+                  },
+                  "mean": 1.3117283950617284,
+                  "mean_excluding_largest_gain_person": 0.4123263888888889,
+                  "new_correct": 727,
+                  "new_wrong": 591,
+                  "people_harmed_10": [],
+                  "people_harmed_5": [],
+                  "person_bootstrap95": [
+                    -1.109182098765432,
+                    3.9544753086419746
+                  ],
+                  "threshold_pp": 0.0
+                }
               },
-              {
-                "accuracy_gain_pp": -2.734375,
-                "ce_gain": -0.018711175718011175,
-                "seed": 36,
-                "subject": 1
+              "dataset": "BNCI2014001",
+              "descriptive_timing": {
+                "C": {
+                  "median_seconds": 494.56100000000004,
+                  "observed_without_contention": 0
+                },
+                "Cw": {
+                  "median_seconds": 510.95550000000003,
+                  "observed_without_contention": 0
+                },
+                "M4": {
+                  "median_seconds": 403.21500000000003,
+                  "observed_without_contention": 0
+                },
+                "P": {
+                  "median_seconds": 801.663,
+                  "observed_without_contention": 0
+                },
+                "W": {
+                  "median_seconds": 792.421,
+                  "observed_without_contention": 0
+                }
               },
-              {
-                "accuracy_gain_pp": 2.0833333333333335,
-                "ce_gain": 0.0062713582933244805,
-                "seed": 35,
-                "subject": 2
-              },
-              {
-                "accuracy_gain_pp": -3.2552083333333335,
-                "ce_gain": -0.04760968196452925,
-                "seed": 36,
-                "subject": 2
-              },
-              {
-                "accuracy_gain_pp": -2.34375,
-                "ce_gain": -0.061895373116734875,
-                "seed": 35,
-                "subject": 3
-              },
-              {
-                "accuracy_gain_pp": -3.515625,
-                "ce_gain": -0.08657977209028889,
-                "seed": 36,
-                "subject": 3
-              },
-              {
-                "accuracy_gain_pp": -1.5625,
-                "ce_gain": 0.08233542751600209,
-                "seed": 35,
-                "subject": 4
-              },
-              {
-                "accuracy_gain_pp": -3.255208333333333,
-                "ce_gain": 0.15575661280014652,
-                "seed": 36,
-                "subject": 4
-              },
-              {
-                "accuracy_gain_pp": -0.26041666666666663,
-                "ce_gain": 0.19841027621884,
-                "seed": 35,
-                "subject": 5
-              },
-              {
-                "accuracy_gain_pp": -2.4739583333333335,
-                "ce_gain": 0.6814662109295778,
-                "seed": 36,
-                "subject": 5
-              },
-              {
-                "accuracy_gain_pp": -8.59375,
-                "ce_gain": -0.11005384412237029,
-                "seed": 35,
-                "subject": 6
-              },
-              {
-                "accuracy_gain_pp": -10.15625,
-                "ce_gain": -0.1287578805091555,
-                "seed": 36,
-                "subject": 6
-              },
-              {
-                "accuracy_gain_pp": -1.5625,
-                "ce_gain": -0.047869942814525335,
-                "seed": 35,
-                "subject": 7
-              },
-              {
-                "accuracy_gain_pp": 0.390625,
-                "ce_gain": -0.0008152742957301395,
-                "seed": 36,
-                "subject": 7
-              },
-              {
-                "accuracy_gain_pp": -5.989583333333334,
-                "ce_gain": 0.06703536613211669,
-                "seed": 35,
-                "subject": 8
-              },
-              {
-                "accuracy_gain_pp": -0.6510416666666666,
-                "ce_gain": 0.006776770683381339,
-                "seed": 36,
-                "subject": 8
-              }
-            ],
-            "seed_accuracy_gains_pp": [
-              -2.5028935185185186,
-              -2.6909722222222223
-            ],
-            "subject_accuracy_gains_pp": [
-              -0.5208333333333334,
-              -2.2786458333333335,
-              -0.5859375,
-              -2.9296875,
-              -2.4088541666666665,
-              -1.3671875,
-              -9.375,
-              -0.5859375,
-              -3.3203125000000004
-            ]
-          },
-          "independent_subjects": 9,
-          "main": {
-            "gates_passed": false,
-            "loo_accuracy_gains_pp": [
-              -2.490234375,
-              -2.5390625,
-              -2.44140625,
-              -2.1321614583333335,
-              -2.0589192708333335,
-              -2.2542317708333335,
-              -1.2858072916666665,
-              -2.5309244791666665,
-              -2.189127604166667
-            ],
-            "minimum_direction_seed_gain_pp": -15.364583333333334,
-            "overall_accuracy_gain_pp": -2.2135416666666665,
-            "overall_ce_gain": 0.027291237006719364,
-            "per_subject_seed": [
-              {
-                "accuracy_gain_pp": -0.3906249999999998,
-                "ce_gain": -0.05784724225998211,
-                "seed": 35,
-                "subject": 0
-              },
-              {
-                "accuracy_gain_pp": 0.390625,
-                "ce_gain": -0.0744819784500308,
-                "seed": 36,
-                "subject": 0
-              },
-              {
-                "accuracy_gain_pp": 2.213541666666667,
-                "ce_gain": 0.02560500809365429,
-                "seed": 35,
-                "subject": 1
-              },
-              {
-                "accuracy_gain_pp": -1.4322916666666665,
-                "ce_gain": -0.008694865536459817,
-                "seed": 36,
-                "subject": 1
-              },
-              {
-                "accuracy_gain_pp": 4.036458333333334,
-                "ce_gain": 0.03445243622826405,
-                "seed": 35,
-                "subject": 2
-              },
-              {
-                "accuracy_gain_pp": -4.817708333333333,
-                "ce_gain": -0.058271770671954604,
-                "seed": 36,
-                "subject": 2
-              },
-              {
-                "accuracy_gain_pp": -2.213541666666667,
-                "ce_gain": -0.06575526526334619,
-                "seed": 35,
-                "subject": 3
-              },
-              {
-                "accuracy_gain_pp": -3.515625,
-                "ce_gain": -0.07629402657446471,
-                "seed": 36,
-                "subject": 3
-              },
-              {
-                "accuracy_gain_pp": -4.947916666666667,
-                "ce_gain": 0.020132503937581925,
-                "seed": 35,
-                "subject": 4
-              },
-              {
-                "accuracy_gain_pp": -1.953125,
-                "ce_gain": 0.0822841426944112,
-                "seed": 36,
-                "subject": 4
-              },
-              {
-                "accuracy_gain_pp": -2.2135416666666665,
-                "ce_gain": 0.20098646829851807,
-                "seed": 35,
-                "subject": 5
-              },
-              {
-                "accuracy_gain_pp": -1.5625,
-                "ce_gain": 0.6605150736566773,
-                "seed": 36,
-                "subject": 5
-              },
-              {
-                "accuracy_gain_pp": -8.854166666666668,
-                "ce_gain": -0.11617185294917892,
-                "seed": 35,
-                "subject": 6
-              },
-              {
-                "accuracy_gain_pp": -10.416666666666668,
-                "ce_gain": -0.13661241910160143,
-                "seed": 36,
-                "subject": 6
-              },
-              {
-                "accuracy_gain_pp": -0.5208333333333333,
-                "ce_gain": -0.03819831634220677,
-                "seed": 35,
-                "subject": 7
-              },
-              {
-                "accuracy_gain_pp": 1.171875,
-                "ce_gain": 0.0033758646611127263,
-                "seed": 36,
-                "subject": 7
-              },
-              {
-                "accuracy_gain_pp": -4.817708333333333,
-                "ce_gain": 0.09116168057992502,
-                "seed": 35,
-                "subject": 8
-              },
-              {
-                "accuracy_gain_pp": 0.0,
-                "ce_gain": 0.005056825120029362,
-                "seed": 36,
-                "subject": 8
-              }
-            ],
-            "seed_accuracy_gains_pp": [
-              -1.9675925925925926,
-              -2.459490740740741
-            ],
-            "subject_accuracy_gains_pp": [
-              1.1102230246251565e-16,
-              0.3906250000000002,
-              -0.39062499999999956,
-              -2.8645833333333335,
-              -3.4505208333333335,
-              -1.8880208333333333,
-              -9.635416666666668,
-              0.32552083333333337,
-              -2.4088541666666665
-            ]
-          },
-          "seen_vs_last100": {
-            "gates_passed": false,
-            "loo_accuracy_gains_pp": [
-              -0.36621093749999994,
-              -0.09765625000000001,
-              -0.40690104166666663,
-              -0.4231770833333333,
-              -0.5615234375,
-              -0.4964192708333333,
-              -0.4638671875,
-              -0.31738281249999994,
-              -0.31738281249999994
-            ],
-            "minimum_direction_seed_gain_pp": -5.46875,
-            "overall_accuracy_gain_pp": -0.38339120370370366,
-            "overall_ce_gain": 0.004476460112205193,
-            "per_subject_seed": [
-              {
-                "accuracy_gain_pp": -2.0833333333333335,
-                "ce_gain": 0.0011698892723510101,
-                "seed": 35,
-                "subject": 0
-              },
-              {
-                "accuracy_gain_pp": 1.0416666666666667,
-                "ce_gain": 0.02271170372759479,
-                "seed": 36,
-                "subject": 0
-              },
-              {
-                "accuracy_gain_pp": -4.036458333333333,
-                "ce_gain": -0.04109791018498865,
-                "seed": 35,
-                "subject": 1
-              },
-              {
-                "accuracy_gain_pp": -1.3020833333333333,
-                "ce_gain": -0.010016310181551358,
-                "seed": 36,
-                "subject": 1
-              },
-              {
-                "accuracy_gain_pp": -1.953125,
-                "ce_gain": -0.02818107793493957,
-                "seed": 35,
-                "subject": 2
-              },
-              {
-                "accuracy_gain_pp": 1.5625,
-                "ce_gain": 0.010662088707425355,
-                "seed": 36,
-                "subject": 2
-              },
-              {
-                "accuracy_gain_pp": -0.13020833333333334,
-                "ce_gain": 0.00385989214661131,
-                "seed": 35,
-                "subject": 3
-              },
-              {
-                "accuracy_gain_pp": 0.0,
-                "ce_gain": -0.010285745515824174,
-                "seed": 36,
-                "subject": 3
-              },
-              {
-                "accuracy_gain_pp": 3.385416666666667,
-                "ce_gain": 0.062202923578420166,
-                "seed": 35,
-                "subject": 4
-              },
-              {
-                "accuracy_gain_pp": -1.3020833333333335,
-                "ce_gain": 0.07347247010573532,
-                "seed": 36,
-                "subject": 4
-              },
-              {
-                "accuracy_gain_pp": 1.953125,
-                "ce_gain": -0.0025761920796780746,
-                "seed": 35,
-                "subject": 5
-              },
-              {
-                "accuracy_gain_pp": -0.9114583333333334,
-                "ce_gain": 0.020951137272900544,
-                "seed": 36,
-                "subject": 5
-              },
-              {
-                "accuracy_gain_pp": 0.26041666666666674,
-                "ce_gain": 0.00611800882680863,
-                "seed": 35,
-                "subject": 6
-              },
-              {
-                "accuracy_gain_pp": 0.26041666666666663,
-                "ce_gain": 0.007854538592445948,
-                "seed": 36,
-                "subject": 6
-              },
-              {
-                "accuracy_gain_pp": -1.0416666666666667,
-                "ce_gain": -0.009671626472318562,
-                "seed": 35,
-                "subject": 7
-              },
-              {
-                "accuracy_gain_pp": -0.78125,
-                "ce_gain": -0.004191138956842866,
-                "seed": 36,
-                "subject": 7
-              },
-              {
-                "accuracy_gain_pp": -1.171875,
-                "ce_gain": -0.024126314447808328,
-                "seed": 35,
-                "subject": 8
-              },
-              {
-                "accuracy_gain_pp": -0.6510416666666667,
-                "ce_gain": 0.0017199455633519767,
-                "seed": 36,
-                "subject": 8
-              }
-            ],
-            "seed_accuracy_gains_pp": [
-              -0.5353009259259259,
-              -0.2314814814814815
-            ],
-            "subject_accuracy_gains_pp": [
-              -0.5208333333333334,
-              -2.669270833333333,
-              -0.1953125,
-              -0.06510416666666667,
-              1.0416666666666667,
-              0.5208333333333333,
-              0.2604166666666667,
-              -0.9114583333333334,
-              -0.9114583333333334
-            ]
-          }
-        },
-        "decision": "INSUFFICIENT_DIAGNOSTIC_SUPPORT",
-        "reason": "complete frozen six-source selection-transfer diagnostic did not pass the fixed main gate",
-        "round_id": "mvcnet-source-selection-transfer-d0-lab10-r8"
-      },
-      "decision_record": "ai4s/programs/mvcnet/research/mvcnet-source-selection-transfer-d0-lab10-r8_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-source-selection-transfer-d0-lab10-r8",
-      "round_id": "mvcnet-source-selection-transfer-d0-lab10-r8",
-      "run": {
-        "bundle_id": "2026-09-14_mvcnet_sstd0_lab10_bundle_r8",
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "dispatch_units": 18,
-        "estimated_training_hours": 1.5,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 38,
-        "recorded_at": "2026-09-14T15:28:04.530324+00:00",
-        "retry_of": "2026-09-14_mvcnet_sstd0_lab10_r7-full-w1",
-        "round_id": "mvcnet-source-selection-transfer-d0-lab10-r8",
-        "run_prefix": "2026-09-14_mvcnet_sstd0_lab10_r8",
-        "transaction_operations": [
-          {
-            "operation": "upload",
-            "recorded_at": "2026-09-14T15:28:30.523978+00:00",
-            "result": {
-              "action": "UPLOADED_VERIFIED",
-              "archive_sha256": "9d56849d0509e2cb10090f3f18a6b858c5cab6b9f6f65034085a475bf8fffdd2",
-              "files": 111,
-              "run_id": "2026-09-14_mvcnet_sstd0_lab10_r8-full-w1"
-            }
-          },
-          {
-            "operation": "launch",
-            "recorded_at": "2026-09-14T15:28:42.695209+00:00",
-            "result": {
-              "action": "SUBMISSION_SENT_NOT_VERIFIED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-09-14_mvcnet_sstd0_lab10_r8-full-w1"
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-14T15:28:58.664248+00:00",
-            "result": {
-              "action": "WAIT_FOR_RESOURCES",
-              "node_id": "diagnostic",
-              "run_id": "2026-09-14_mvcnet_sstd0_lab10_r8-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "ed8a7c71def64770486b2027a1af12d08b74f1c9fe3cf48d4d5911f16fdff21e",
-                "execution_seconds": 12.328562498092651,
-                "queue_seconds": 1.2366766929626465,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-14_mvcnet_sstd0_lab10_r8-full-w1",
-                "transaction_id": "mvcnet-sstd0-tx-20260914-r8",
-                "waiting_for_resources": true,
-                "wall_seconds": 13.565239191055298
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-14T15:39:14.040736+00:00",
-            "result": {
-              "action": "FETCH_VERIFY_INTAKE",
-              "run_id": "2026-09-14_mvcnet_sstd0_lab10_r8-full-w1",
-              "scientific_stop_boundary": "NEXT_SCIENTIFIC_DECISION",
-              "timing": {
-                "contract_sha256": "ed8a7c71def64770486b2027a1af12d08b74f1c9fe3cf48d4d5911f16fdff21e",
-                "execution_seconds": 211.79992842674255,
-                "queue_seconds": 62.43610668182373,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-14_mvcnet_sstd0_lab10_r8-full-w1",
-                "transaction_id": "mvcnet-sstd0-tx-20260914-r8",
-                "waiting_for_resources": false,
-                "wall_seconds": 274.2360351085663
-              }
-            }
-          },
-          {
-            "operation": "fetch",
-            "recorded_at": "2026-09-14T15:41:12.974670+00:00",
-            "result": {
-              "artifact_manifest_sha256": "80e5ed7587fd7bca995fe3d3153af73ca56bcc47debe85d712abb5383a18cee9",
-              "contract_sha256": "ed8a7c71def64770486b2027a1af12d08b74f1c9fe3cf48d4d5911f16fdff21e",
-              "run_id": "2026-09-14_mvcnet_sstd0_lab10_r8-full-w1",
-              "transaction_id": "mvcnet-sstd0-tx-20260914-r8",
-              "verified": true
-            }
-          }
-        ]
-      }
-    },
-    {
-      "decision": {
-        "aggregate": {
-          "N0-S0": {
-            "gates_passed": false,
-            "loo_gains_pp": [
-              0.6944444444444444,
-              0.7269965277777778,
-              0.4014756944444444,
-              0.5967881944444444,
-              0.3255208333333333,
-              0.7052951388888888,
-              0.6510416666666666,
-              0.11935763888888891,
-              1.1610243055555556
-            ],
-            "mean_accuracy_gain_pp": 0.5979938271604939,
-            "mean_ce_gain": 0.03157671338227008,
-            "minimum_pair_gain_pp": -8.159722222222221,
-            "seed_gains_pp": [
-              0.0,
-              1.1959876543209877
-            ],
-            "subject_gains_pp": [
-              -0.17361111111111116,
-              -0.4340277777777779,
-              2.170138888888889,
-              0.607638888888889,
-              2.7777777777777777,
-              -0.2604166666666665,
-              0.17361111111111094,
-              4.427083333333333,
-              -3.9062499999999996
-            ]
-          },
-          "P0-N0": {
-            "gates_passed": false,
-            "loo_gains_pp": [
-              -1.07421875,
-              -1.0416666666666665,
-              -0.9982638888888888,
-              -0.9982638888888888,
-              -0.9006076388888888,
-              -1.1935763888888888,
-              -1.1610243055555556,
-              -0.6293402777777777,
-              -1.3780381944444444
-            ],
-            "mean_accuracy_gain_pp": -1.0416666666666667,
-            "mean_ce_gain": -0.0011569742718150046,
-            "minimum_pair_gain_pp": -5.381944444444445,
-            "seed_gains_pp": [
-              -0.7523148148148149,
-              -1.3310185185185186
-            ],
-            "subject_gains_pp": [
-              -0.7812499999999999,
-              -1.0416666666666667,
-              -1.3888888888888888,
-              -1.3888888888888888,
-              -2.170138888888889,
-              0.17361111111111105,
-              -0.08680555555555558,
-              -4.340277777777778,
-              1.6493055555555558
-            ]
-          },
-          "P0-S0": {
-            "gates_passed": false,
-            "loo_gains_pp": [
-              -0.3797743055555556,
-              -0.31467013888888895,
-              -0.5967881944444444,
-              -0.4014756944444445,
-              -0.5750868055555556,
-              -0.48828125000000006,
-              -0.509982638888889,
-              -0.509982638888889,
-              -0.2170138888888889
-            ],
-            "mean_accuracy_gain_pp": -0.44367283950617287,
-            "mean_ce_gain": 0.030419739110455077,
-            "minimum_pair_gain_pp": -5.902777777777778,
-            "seed_gains_pp": [
-              -0.7523148148148149,
-              -0.13503086419753085
-            ],
-            "subject_gains_pp": [
-              -0.9548611111111112,
-              -1.4756944444444444,
-              0.78125,
-              -0.7812500000000001,
-              0.6076388888888888,
-              -0.08680555555555547,
-              0.08680555555555558,
-              0.08680555555555558,
-              -2.2569444444444446
-            ]
-          }
-        },
-        "decision": "NO_SIGNAL",
-        "round_id": "mvcnet-shared-subnetwork-screen-lab10-r3"
-      },
-      "decision_record": "ai4s/programs/mvcnet/research/mvcnet-shared-subnetwork-screen-lab10-r3_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-shared-subnetwork-screen-lab10-r3",
-      "round_id": "mvcnet-shared-subnetwork-screen-lab10-r3",
-      "run": {
-        "bundle_id": "2026-09-15_mvcnet_ssn_lab10_bundle_r3",
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "dispatch_units": 97,
-        "estimated_training_hours": 8.083,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 112,
-        "recorded_at": "2026-09-15T07:06:13.012664+00:00",
-        "recovery_of": "2026-09-15_mvcnet_ssn_lab10_r2-full-w1",
-        "round_id": "mvcnet-shared-subnetwork-screen-lab10-r3",
-        "run_prefix": "2026-09-15_mvcnet_ssn_lab10_r3",
-        "transaction_operations": [
-          {
-            "operation": "upload",
-            "recorded_at": "2026-09-15T07:06:31.311452+00:00",
-            "result": {
-              "action": "UPLOADED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-09-15_mvcnet_ssn_lab10_r3-full-w1"
-            }
-          },
-          {
-            "operation": "launch",
-            "recorded_at": "2026-09-15T07:07:33.669773+00:00",
-            "result": {
-              "action": "SUBMISSION_SENT_NOT_VERIFIED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-09-15_mvcnet_ssn_lab10_r3-full-w1"
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-15T07:07:46.953169+00:00",
-            "result": {
-          
+              "development_review": {
+                "flags": [],
+                "scope": "CURRENT_ONLY",
+                "single_class": [
+                  [
+                    "fit-C-BNCI2014001-seed8-outer4",
+                    1
+                  ]
+                ],
+                "source_probes": {
+                  "fit-C-BNCI2014001-seed8-outer0": [
+                    {
+                      "affine_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "epoch": 1,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "group_within_grad_l2": [
+                        4.759808507017506,
+                        1.6068133894345438,
+                        9.479014543458076,
+                        3.1729320776808367
+                      ],
+                      "head_grad_cos": [
+                        0.4066748889218164,
+                        0.4554336934453349,
+                        0.4695729276164373
+                      ],
+                      "loss_by_route": [
+                        1.4456813335418701,
+                        1.4293591976165771,
+                        1.4340600967407227,
+                        1.4031805992126465
+                      ],
+                      "reconstructed_loss_error": 4.76837158203125e-07,
+                      "route_common_abs": [
+                        0.010633663507178426,
+                        0.010851301020011306,
+                        0.010387801099568605,
+                        0.010850282153114676
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        0.259350448846817,
+                        0.25221434235572815,
+                        0.26993072032928467
+                      ],
+                      "epoch": 5,
+                      "feature_rel_l2": [
+                        0.028695356100797653,
+                        0.03470601141452789,
+                        0.03306113928556442
+                      ],
+                      "group_within_grad_l2": [
+                        4.8769547680111005,
+                        3.65529608250765,
+                        5.781019458304449,
+                        3.0201402831440136
+                      ],
+                      "head_grad_cos": [
+                        0.5853564644063756,
+                        0.5822369971017538,
+                        0.5499871680743373
+                      ],
+                      "loss_by_route": [
+                        1.0798259973526,
+                        1.0760338306427002,
+                        1.1355892419815063,
+                        1.1144163608551025
+                      ],
+                      "reconstructed_loss_error": 4.76837158203125e-07,
+                      "route_common_abs": [
+                        0.013607236323878169,
+                        0.013869922142475843,
+                        0.014387570030521601,
+                        0.012396004516631365
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        0.8369017243385315,
+                        0.8012068867683411,
+                        0.7989481687545776
+                      ],
+                      "epoch": 50,
+                      "feature_rel_l2": [
+                        0.04468410462141037,
+                        0.052834052592515945,
+                        0.04042768105864525
+                      ],
+                      "group_within_grad_l2": [
+                        8.274347094382737,
+                        1.5136613784049606,
+                        11.997000919423552,
+                        1.7619852866900718
+                      ],
+                      "head_grad_cos": [
+                        0.38921299198275017,
+                        0.4741664270636626,
+                        0.5090061556758705
+                      ],
+                      "loss_by_route": [
+                        0.8119643926620483,
+                        0.7516803741455078,
+                        0.7966058254241943,
+                        0.8213988542556763
+                      ],
+                      "reconstructed_loss_error": 2.384185791015625e-07,
+                      "route_common_abs": [
+                        0.01370889731333591,
+                        0.013128970575053245,
+                        0.013759431429207325,
+                        0.013079830838250928
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        0.9168440699577332,
+                        0.9150071144104004,
+                        1.050108790397644
+                      ],
+                      "epoch": 100,
+                      "feature_rel_l2": [
+                        0.051919687539339066,
+                        0.05693793296813965,
+                        0.057575758546590805
+                      ],
+                      "group_within_grad_l2": [
+                        8.525924534637502,
+                        1.1396227539408341,
+                        12.61931336878076,
+                        1.3164671130332202
+                      ],
+                      "head_grad_cos": [
+                        0.34901714096566583,
+                        0.3338670069952183,
+                        0.2857640475311883
+                      ],
+                      "loss_by_route": [
+                        0.7408048510551453,
+                        0.7271400094032288,
+                        0.6956644058227539,
+                        0.6032387018203735
+                      ],
+                      "reconstructed_loss_error": 2.384185791015625e-07,
+                      "route_common_abs": [
+                        0.01472857518820092,
+                        0.014656100538559258,
+                        0.012355397222563624,
+                        0.013826135778799653
+                      ]
+                    }
+                  ],
+                  "fit-C-BNCI2014001-seed8-outer1": [
+                    {
+                      "affine_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "epoch": 1,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "group_within_grad_l2": [
+                        5.43598203162389,
+                        1.7203972508979137,
+                        9.605174157262187,
+                        3.119020610119489
+                      ],
+                      "head_grad_cos": [
+                        0.41331799864656854,
+                        0.4613588001482498,
+                        0.4628371026575385
+                      ],
+                      "loss_by_route": [
+                        1.4481182098388672,
+                        1.4359501600265503,
+                        1.4336903095245361,
+                        1.3996963500976562
+                      ],
+                      "reconstructed_loss_error": 4.76837158203125e-07,
+                      "route_common_abs": [
+                        0.010614791652187705,
+                        0.01086449483409524,
+                        0.010380644351243973,
+                        0.010864539770409465
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        0.29217422008514404,
+                        0.2833772301673889,
+                        0.2944657504558563
+                      ],
+                      "epoch": 5,
+                      "feature_rel_l2": [
+                        0.03377240523695946,
+                        0.038150593638420105,
+                        0.03480576351284981
+                      ],
+                      "group_within_grad_l2": [
+                        4.481606463271857,
+                        3.6462063446871023,
+                        5.712162286262097,
+                        2.922331092706109
+                      ],
+                      "head_grad_cos": [
+                        0.597790970481836,
+                        0.600048032136203,
+                        0.6164390297209117
+                      ],
+                      "loss_by_route": [
+                        1.0168254375457764,
+                        0.9652568101882935,
+                        1.0315861701965332,
+                        1.025707721710205
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.012703505111858249,
+                        0.01272901869378984,
+                        0.014513975533191115,
+                        0.013790796045213938
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        0.8378647565841675,
+                        0.8516745567321777,
+                        0.7643640041351318
+                      ],
+                      "epoch": 50,
+                      "feature_rel_l2": [
+                        0.052996911108493805,
+                        0.058972474187612534,
+                        0.053879398852586746
+                      ],
+                      "group_within_grad_l2": [
+                        8.11009217725527,
+                        1.2770434398169974,
+                        11.184459674471062,
+                        1.859009783365153
+                      ],
+                      "head_grad_cos": [
+                        0.42929231895077186,
+                        0.36810391832188205,
+                        0.4568813888069997
+                      ],
+                      "loss_by_route": [
+                        0.7539925575256348,
+                        0.7252762913703918,
+                        0.7853842973709106,
+                        0.6977145671844482
+                      ],
+                      "reconstructed_loss_error": 2.384185791015625e-07,
+                      "route_common_abs": [
+                        0.01262014708481729,
+                        0.011189485841896385,
+                        0.012311783619225025,
+                        0.012529315543361008
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        0.8215360045433044,
+                        0.7733333706855774,
+                        0.7769449353218079
+                      ],
+                      "epoch": 100,
+                      "feature_rel_l2": [
+                        0.05676627531647682,
+                        0.059846196323633194,
+                        0.0568777360022068
+                      ],
+                      "group_within_grad_l2": [
+                        7.0374915374927225,
+                        1.033772955705188,
+                        9.915119144100125,
+                        1.1409561376485946
+                      ],
+                      "head_grad_cos": [
+                        0.25414172049810335,
+                        0.25703986005352686,
+                        0.27358805040468637
+                      ],
+                      "loss_by_route": [
+                        0.6110149621963501,
+                        0.6406959891319275,
+                        0.6395254731178284,
+                        0.5791821479797363
+                      ],
+                      "reconstructed_loss_error": 2.384185791015625e-07,
+                      "route_common_abs": [
+                        0.012236516355187632,
+                        0.01261192187666893,
+                        0.012777229072526097,
+                        0.01470840798356221
+                      ]
+                    }
+                  ],
+                  "fit-C-BNCI2014001-seed8-outer2": [
+                    {
+                      "affine_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "epoch": 1,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "group_within_grad_l2": [
+                        5.499013509399286,
+                        1.701262714788931,
+                        9.791556083283117,
+                        2.918391244944756
+                      ],
+                      "head_grad_cos": [
+                        0.3794522030530013,
+                        0.4187675806649309,
+                        0.43478432419839624
+                      ],
+                      "loss_by_route": [
+                        1.4346320629119873,
+                        1.4269222021102905,
+                        1.4287959337234497,
+                        1.4057512283325195
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.010665850946679711,
+                        0.010918290354311466,
+                        0.010428781621158123,
+                        0.010924697970040143
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        0.2513618767261505,
+                        0.2814265191555023,
+                        0.2940725088119507
+                      ],
+                      "epoch": 5,
+                      "feature_rel_l2": [
+                        0.03392685949802399,
+                        0.044023677706718445,
+                        0.04057924076914787
+                      ],
+                      "group_within_grad_l2": [
+                        5.401172968366016,
+                        2.9946744259284137,
+                        7.730006242373263,
+                        3.0677222684781134
+                      ],
+                      "head_grad_cos": [
+                        0.5593693383806402,
+                        0.5489630942014257,
+                        0.5553268648507719
+                      ],
+                      "loss_by_route": [
+                        1.0743024349212646,
+                        1.021331548690796,
+                        1.0874558687210083,
+                        1.0784943103790283
+                      ],
+                      "reconstructed_loss_error": 4.76837158203125e-07,
+                      "route_common_abs": [
+                        0.013419169466942549,
+                        0.013496624073013663,
+                        0.01410770625807345,
+                        0.013494999730028212
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        0.7828673720359802,
+                        0.8281295895576477,
+                        0.735069990158081
+                      ],
+                      "epoch": 50,
+                      "feature_rel_l2": [
+                        0.06212049350142479,
+                        0.06316737085580826,
+                        0.058348093181848526
+                      ],
+                      "group_within_grad_l2": [
+                        7.72066818057386,
+                        1.4835988549969468,
+                        9.765878941544106,
+                        1.5903289830789231
+                      ],
+                      "head_grad_cos": [
+                        0.40533646803644674,
+                        0.43837940472584985,
+                        0.4720729529117434
+                      ],
+                      "loss_by_route": [
+                        0.8310526609420776,
+                        0.8147163391113281,
+                        0.8030110597610474,
+                        0.8016861081123352
+                      ],
+                      "reconstructed_loss_error": 2.384185791015625e-07,
+                      "route_common_abs": [
+                        0.012715240503894165,
+                        0.012818891904316843,
+                        0.014626069460064173,
+                        0.011960169395024423
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        0.797820508480072,
+                        0.899146318435669,
+                        0.8889405131340027
+                      ],
+                      "epoch": 100,
+                      "feature_rel_l2": [
+                        0.06153497472405434,
+                        0.06413765251636505,
+                        0.06786399334669113
+                      ],
+                      "group_within_grad_l2": [
+                        9.745963638717045,
+                        1.0413588702406142,
+                        9.541984032018046,
+                        1.1935502039094237
+                      ],
+                      "head_grad_cos": [
+                        0.3208222556937603,
+                        0.3889331198560364,
+                        0.3739319952914404
+                      ],
+                      "loss_by_route": [
+                        0.6649175882339478,
+                        0.6698154211044312,
+                        0.6678836345672607,
+                        0.6788744926452637
+                      ],
+                      "reconstructed_loss_error": 2.384185791015625e-07,
+                      "route_common_abs": [
+                        0.014378513267729431,
+                        0.012034098152071238,
+                        0.014315631532554107,
+                        0.01240548007262987
+                      ]
+                    }
+                  ],
+                  "fit-C-BNCI2014001-seed8-outer3": [
+                    {
+                      "affine_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "epoch": 1,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "group_within_grad_l2": [
+                        6.205806969516736,
+                        1.8275346070582008,
+                        10.67426216799912,
+                        3.1719320765752377
+                      ],
+                      "head_grad_cos": [
+                        0.409052954170302,
+                        0.4689622917318866,
+                        0.47568181507349644
+                      ],
+                      "loss_by_route": [
+                        1.430670976638794,
+                        1.4277477264404297,
+                        1.427780032157898,
+                        1.3886404037475586
+                      ],
+                      "reconstructed_loss_error": 4.76837158203125e-07,
+                      "route_common_abs": [
+                        0.010650714277289808,
+                        0.010873786406591535,
+                        0.010382157051935792,
+                        0.010871145990677178
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        0.27465298771858215,
+                        0.29871171712875366,
+                        0.2932021915912628
+                      ],
+                      "epoch": 5,
+                      "feature_rel_l2": [
+                        0.031130298972129822,
+                        0.03851830214262009,
+                        0.03615988790988922
+                      ],
+                      "group_within_grad_l2": [
+                        6.312258278000816,
+                        3.3849311725890567,
+                        6.667933552837942,
+                        2.778658109182722
+                      ],
+                      "head_grad_cos": [
+                        0.5896730943011171,
+                        0.5522109645287936,
+                        0.5801646056119756
+                      ],
+                      "loss_by_route": [
+                        0.9731436371803284,
+                        1.0111587047576904,
+                        1.0507670640945435,
+                        1.0134257078170776
+                      ],
+                      "reconstructed_loss_error": 4.76837158203125e-07,
+                      "route_common_abs": [
+                        0.011517831706441939,
+                        0.013321508304215968,
+                        0.014327950775623322,
+                        0.013851496230927296
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        0.7248684167861938,
+                        0.7815022468566895,
+                        0.7352238297462463
+                      ],
+                      "epoch": 50,
+                      "feature_rel_l2": [
+                        0.05061686784029007,
+                        0.05361081287264824,
+                        0.05207620561122894
+                      ],
+                      "group_within_grad_l2": [
+                        7.409933052735525,
+                        1.25452481629106,
+                        8.737212522654797,
+                        1.5092385291839578
+                      ],
+                      "head_grad_cos": [
+                        0.27940468893620307,
+                        0.25537867400037717,
+                        0.34905399265478076
+                      ],
+                      "loss_by_route": [
+                        0.7378233075141907,
+                        0.7162526249885559,
+                        0.6609652638435364,
+                        0.6072563529014587
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.010738841316197067,
+                        0.012263215729035437,
+                        0.012226855556946248,
+                        0.012557828798890114
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        0.8330774307250977,
+                        0.8181095719337463,
+                        0.7882475256919861
+                      ],
+                      "epoch": 100,
+                      "feature_rel_l2": [
+                        0.05328606814146042,
+                        0.047291647642850876,
+                        0.04591674357652664
+                      ],
+                      "group_within_grad_l2": [
+                        7.227336977134978,
+                        0.8907626400328446,
+                        6.575979027153635,
+                        0.7953830033794628
+                      ],
+                      "head_grad_cos": [
+                        0.21955953590488803,
+                        0.22848957270712783,
+                        0.22584010265937998
+                      ],
+                      "loss_by_route": [
+                        0.5287220478057861,
+                        0.500128448009491,
+                        0.5806155204772949,
+                        0.5148888826370239
+                      ],
+                      "reconstructed_loss_error": 4.76837158203125e-07,
+                      "route_common_abs": [
+                        0.013218809734098613,
+                        0.014602558687329292,
+                        0.013946210965514183,
+                        0.014115613885223866
+                      ]
+                    }
+                  ],
+                  "fit-C-BNCI2014001-seed8-outer4": [
+                    {
+                      "affine_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "epoch": 1,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "group_within_grad_l2": [
+                        337988011777685.7,
+                        1.833819297730413,
+                        716987709048.525,
+                        3.300559904298746
+                      ],
+                      "head_grad_cos": [
+                        0.43222397483066605,
+                        0.4917228767206899,
+                        0.4715970927070284
+                      ],
+                      "loss_by_route": [
+                        1.4305040836334229,
+                        1.4256895780563354,
+                        1.426546335220337,
+                        1.3886513710021973
+                      ],
+                      "reconstructed_loss_error": 4.76837158203125e-07,
+                      "route_common_abs": [
+                        0.01059455773793161,
+                        0.010814841603860259,
+                        0.010342215653508902,
+                        0.010852324543520808
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        0.23831696808338165,
+                        0.247501939535141,
+                        0.2566346824169159
+                      ],
+                      "epoch": 5,
+                      "feature_rel_l2": [
+                        0.4359896183013916,
+                        0.15961961448192596,
+                        0.16056346893310547
+                      ],
+                      "group_within_grad_l2": [
+                        1.8516320172135405,
+                        1.751329212450594,
+                        2.0397292499003576,
+                        2.2200164566214022
+                      ],
+                      "head_grad_cos": [
+                        0.4473087645803795,
+                        0.48622737252840903,
+                        0.450513892647185
+                      ],
+                      "loss_by_route": [
+                        1.3898277282714844,
+                        1.3862524032592773,
+                        1.4132230281829834,
+                        1.3856990337371826
+                      ],
+                      "reconstructed_loss_error": 4.76837158203125e-07,
+                      "route_common_abs": [
+                        0.01014365116134286,
+                        0.007930702529847622,
+                        0.013049814384430647,
+                        0.009853154886513948
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        0.858195424079895,
+                        0.8862770795822144,
+                        0.9048246145248413
+                      ],
+                      "epoch": 50,
+                      "feature_rel_l2": [
+                        0.40408775210380554,
+                        0.42201778292655945,
+                        0.38918304443359375
+                      ],
+                      "group_within_grad_l2": [
+                        0.3633898718658202,
+                        0.85293878293296,
+                        0.9423724855268837,
+                        2.695705745878708
+                      ],
+                      "head_grad_cos": [
+                        0.6049697274123729,
+                        0.5779829641703008,
+                        0.6235453475528602
+                      ],
+                      "loss_by_route": [
+                        1.3792985677719116,
+                        1.3879761695861816,
+                        1.3728383779525757,
+                        1.393759846687317
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.008079359773546457,
+                        0.008211938664317131,
+                        0.008141907397657633,
+                        0.008191368542611599
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        1.1657084226608276,
+                        1.1747190952301025,
+                        1.220866322517395
+                      ],
+                      "epoch": 100,
+                      "feature_rel_l2": [
+                        0.22133700549602509,
+                        0.22554835677146912,
+                        0.21943990886211395
+                      ],
+                      "group_within_grad_l2": [
+                        0.29027065155254,
+                        1.3836076090121319,
+                        0.11721032654153087,
+                        0.9340614601907624
+                      ],
+                      "head_grad_cos": [
+                        0.3753715628792432,
+                        0.46606592369946415,
+                        0.41422579814839117
+                      ],
+                      "loss_by_route": [
+                        1.384284257888794,
+                        1.39585280418396,
+                        1.3729510307312012,
+                        1.3781224489212036
+                      ],
+                      "reconstructed_loss_error": 4.76837158203125e-07,
+                      "route_common_abs": [
+                        0.0106541559798643,
+                        0.010097237303853035,
+                        0.008282518945634365,
+                        0.008147084154188633
+                      ]
+                    }
+                  ],
+                  "fit-C-BNCI2014001-seed8-outer5": [
+                    {
+                      "affine_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "epoch": 1,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "group_within_grad_l2": [
+                        6.458167313047828,
+                        1.7345951413060339,
+                        11.234489602385052,
+                        3.3632257952296696
+                      ],
+                      "head_grad_cos": [
+                        0.4204634392943042,
+                        0.48344741962484783,
+                        0.44913411074984094
+                      ],
+                      "loss_by_route": [
+                        1.425719976425171,
+                        1.421919584274292,
+                        1.4252381324768066,
+                        1.3833633661270142
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.010687536327168345,
+                        0.010898144915699959,
+                        0.010409895330667496,
+                        0.01091816439293325
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        0.2618364989757538,
+                        0.298913836479187,
+                        0.28752124309539795
+                      ],
+                      "epoch": 5,
+                      "feature_rel_l2": [
+                        0.031169896945357323,
+                        0.03989001363515854,
+                        0.03502889722585678
+                      ],
+                      "group_within_grad_l2": [
+                        5.971594937433746,
+                        2.822619467345627,
+                        7.118041697490663,
+                        2.662134381523016
+                      ],
+                      "head_grad_cos": [
+                        0.4901908705844324,
+                        0.4906846120442657,
+                        0.5205760213017269
+                      ],
+                      "loss_by_route": [
+                        0.9825141429901123,
+                        0.9954065084457397,
+                        0.9915175437927246,
+                        0.9810104966163635
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.013595311436802149,
+                        0.014186436077579856,
+                        0.014372889185324311,
+                        0.014242830511648208
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        0.6959564089775085,
+                        0.7281168103218079,
+                        0.7348081469535828
+                      ],
+                      "epoch": 50,
+                      "feature_rel_l2": [
+                        0.05467265099287033,
+                        0.0551469661295414,
+                        0.0557902455329895
+                      ],
+                      "group_within_grad_l2": [
+                        12.277541663752139,
+                        1.2882003798363506,
+                        7.78462081757344,
+                        1.0198590412583444
+                      ],
+                      "head_grad_cos": [
+                        0.43669369490113275,
+                        0.34781811043393446,
+                        0.3083107388307136
+                      ],
+                      "loss_by_route": [
+                        0.6497220396995544,
+                        0.6006487607955933,
+                        0.5873211622238159,
+                        0.583967924118042
+                      ],
+                      "reconstructed_loss_error": 2.384185791015625e-07,
+                      "route_common_abs": [
+                        0.013684526202268898,
+                        0.012632887810468674,
+                        0.013041276019066572,
+                        0.014547323322403827
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        0.8116883635520935,
+                        0.8324453234672546,
+                        0.7567422389984131
+                      ],
+                      "epoch": 100,
+                      "feature_rel_l2": [
+                        0.04944135993719101,
+                        0.05020451173186302,
+                        0.05332111939787865
+                      ],
+                      "group_within_grad_l2": [
+                        12.714085327738967,
+                        1.1970769393534462,
+                        11.330175911820584,
+                        1.0698057778919214
+                      ],
+                      "head_grad_cos": [
+                        0.2769684987561385,
+                        0.3399704043365897,
+                        0.3171160166539459
+                      ],
+                      "loss_by_route": [
+                        0.4835525155067444,
+                        0.4571988582611084,
+                        0.5448549389839172,
+                        0.46845173835754395
+                      ],
+                      "reconstructed_loss_error": 1.1920928955078125e-07,
+                      "route_common_abs": [
+                        0.013645540209836327,
+                        0.011501824716106057,
+                        0.012004740070551634,
+                        0.014500024881272111
+                      ]
+                    }
+                  ],
+                  "fit-C-BNCI2014001-seed8-outer6": [
+                    {
+                      "affine_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "epoch": 1,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "group_within_grad_l2": [
+                        6.418760870912278,
+                        1.7140740324765082,
+                        10.595773603770727,
+                        3.151997896266472
+                      ],
+                      "head_grad_cos": [
+                        0.3815706896119847,
+                        0.45895356274390775,
+                        0.4264591026355649
+                      ],
+                      "loss_by_route": [
+                        1.4068453311920166,
+                        1.424006700515747,
+                        1.4296047687530518,
+                        1.3874645233154297
+                      ],
+                      "reconstructed_loss_error": 4.76837158203125e-07,
+                      "route_common_abs": [
+                        0.01105167344212532,
+                        0.010777011048048735,
+                        0.010271447710692883,
+                        0.010772752575576305
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        0.2866940498352051,
+                        0.27077144384384155,
+                        0.3058307468891144
+                      ],
+                      "epoch": 5,
+                      "feature_rel_l2": [
+                        0.032737571746110916,
+                        0.03801526501774788,
+                        0.043099138885736465
+                      ],
+                      "group_within_grad_l2": [
+                        5.052087437302062,
+                        2.834375661050374,
+                        7.555001482393469,
+                        3.079618189587712
+                      ],
+                      "head_grad_cos": [
+                        0.5716412525701458,
+                        0.5626279362191169,
+                        0.5608971796747233
+                      ],
+                      "loss_by_route": [
+                        1.037323236465454,
+                        1.0461270809173584,
+                        1.0647366046905518,
+                        1.0611470937728882
+                      ],
+                      "reconstructed_loss_error": 4.76837158203125e-07,
+                      "route_common_abs": [
+                        0.011692977277562022,
+                        0.012111340183764696,
+                        0.012894176761619747,
+                        0.013327493099495769
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        0.8623559474945068,
+                        0.8527635931968689,
+                        0.7976763844490051
+                      ],
+                      "epoch": 50,
+                      "feature_rel_l2": [
+                        0.055705685168504715,
+                        0.05454259365797043,
+                        0.05344121530652046
+                      ],
+                      "group_within_grad_l2": [
+                        6.785044373246282,
+                        1.2293065486630932,
+                        6.989698544028518,
+                        1.1628339803714478
+                      ],
+                      "head_grad_cos": [
+                        0.3823671885630052,
+                        0.36998235029577553,
+                        0.35528962455405916
+                      ],
+                      "loss_by_route": [
+                        0.6231497526168823,
+                        0.6913089752197266,
+                        0.5951429605484009,
+                        0.5877244472503662
+                      ],
+                      "reconstructed_loss_error": 4.76837158203125e-07,
+                      "route_common_abs": [
+                        0.01421271392609924,
+                        0.014499777957098559,
+                        0.011970684263360454,
+                        0.01458504781476222
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        0.9573508501052856,
+                        0.9860861301422119,
+                        0.8670443296432495
+                      ],
+                      "epoch": 100,
+                      "feature_rel_l2": [
+                        0.05045735090970993,
+                        0.04987514391541481,
+                        0.05084451287984848
+                      ],
+                      "group_within_grad_l2": [
+                        6.1635079222548175,
+                        0.9837188067849348,
+                        5.118946806426443,
+                        0.777995255610319
+                      ],
+                      "head_grad_cos": [
+                        0.3279324477289832,
+                        0.36169134965500316,
+                        0.27320522496778765
+                      ],
+                      "loss_by_route": [
+                        0.48928186297416687,
+                        0.5773397088050842,
+                        0.612004280090332,
+                        0.47796666622161865
+                      ],
+                      "reconstructed_loss_error": 2.384185791015625e-07,
+                      "route_common_abs": [
+                        0.011982142314082012,
+                        0.012062402591709542,
+                        0.015496503066970035,
+                        0.012365910923108459
+                      ]
+                    }
+                  ],
+                  "fit-C-BNCI2014001-seed8-outer7": [
+                    {
+                      "affine_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "epoch": 1,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "group_within_grad_l2": [
+                        5.812037364228501,
+                        1.6384980467154735,
+                        11.210604583158373,
+                        3.2067727762954537
+                      ],
+                      "head_grad_cos": [
+                        0.39167752280014095,
+                        0.4465140488441744,
+                        0.4012126811872052
+                      ],
+                      "loss_by_route": [
+                        1.3966681957244873,
+                        1.4170446395874023,
+                        1.4336196184158325,
+                        1.372957706451416
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.011117716319859028,
+                        0.01084629725664854,
+                        0.010307155316695571,
+                        0.010829701786860824
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        0.30629220604896545,
+                        0.28138238191604614,
+                        0.28848305344581604
+                      ],
+                      "epoch": 5,
+                      "feature_rel_l2": [
+                        0.03630191460251808,
+                        0.04034581780433655,
+                        0.04326514154672623
+                      ],
+                      "group_within_grad_l2": [
+                        5.92567694189388,
+                        2.8810234436974422,
+                        7.4632296511217975,
+                        3.328003999119613
+                      ],
+                      "head_grad_cos": [
+                        0.583737920756531,
+                        0.5529990624263568,
+                        0.537662203386339
+                      ],
+                      "loss_by_route": [
+                        1.0915852785110474,
+                        1.0275993347167969,
+                        1.0560053586959839,
+                        1.0604947805404663
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.011861737933941185,
+                        0.010908029042184353,
+                        0.011196089908480644,
+                        0.012463451130315661
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        0.8781703114509583,
+                        0.7258586883544922,
+                        0.7310585975646973
+                      ],
+                      "epoch": 50,
+                      "feature_rel_l2": [
+                        0.047830164432525635,
+                        0.057322874665260315,
+                        0.05653485283255577
+                      ],
+                      "group_within_grad_l2": [
+                        6.124645222326723,
+                        1.4915438684834825,
+                        7.085218486934279,
+                        1.3465668146647878
+                      ],
+                      "head_grad_cos": [
+                        0.3926848256558103,
+                        0.38863182006850705,
+                        0.42606705257325256
+                      ],
+                      "loss_by_route": [
+                        0.6785906553268433,
+                        0.696640133857727,
+                        0.6321998834609985,
+                        0.543432354927063
+                      ],
+                      "reconstructed_loss_error": 2.384185791015625e-07,
+                      "route_common_abs": [
+                        0.01249495625961572,
+                        0.014119451603619382,
+                        0.013167997123673558,
+                        0.012345600640401244
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        1.0165272951126099,
+                        0.8147525191307068,
+                        0.7992590069770813
+                      ],
+                      "epoch": 100,
+                      "feature_rel_l2": [
+                        0.04770638421177864,
+                        0.04778683930635452,
+                        0.04904445633292198
+                      ],
+                      "group_within_grad_l2": [
+                        10.980738903872513,
+                        1.3443152345556504,
+                        7.786743709979177,
+                        0.9235201745688265
+                      ],
+                      "head_grad_cos": [
+                        0.24085943507989083,
+                        0.20895814951177621,
+                        0.28988511879653167
+                      ],
+                      "loss_by_route": [
+                        0.6208751201629639,
+                        0.6398748159408569,
+                        0.8552578687667847,
+                        0.5351000428199768
+                      ],
+                      "reconstructed_loss_error": 2.384185791015625e-07,
+                      "route_common_abs": [
+                        0.013514512218534946,
+                        0.015422425820247554,
+                        0.01562493006071243,
+                        0.013019688823987963
+                      ]
+                    }
+                  ],
+                  "fit-C-BNCI2014001-seed8-outer8": [
+                    {
+                      "affine_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "epoch": 1,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "group_within_grad_l2": [
+                        7.288857074595038,
+                        1.6132278937484903,
+                        11.556590076541957,
+                        3.3306813641833806
+                      ],
+                      "head_grad_cos": [
+                        0.41550271358204816,
+                        0.4720248442691658,
+                        0.44298090132863893
+                      ],
+                      "loss_by_route": [
+                        1.3905088901519775,
+                        1.4081224203109741,
+                        1.4293231964111328,
+                        1.371589183807373
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.011380958836525679,
+                        0.010542532661929727,
+                        0.010275974636897445,
+                        0.011206967756152153
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        0.2953403890132904,
+                        0.272965669631958,
+                        0.25890955328941345
+                      ],
+                      "epoch": 5,
+                      "feature_rel_l2": [
+                        0.03631521016359329,
+                        0.042520809918642044,
+                        0.03685751557350159
+                      ],
+                      "group_within_grad_l2": [
+                        5.479898798391701,
+                        3.921084992881023,
+                        8.148097189089741,
+                        3.448113266176915
+                      ],
+                      "head_grad_cos": [
+                        0.6863217405550233,
+                        0.603498824505196,
+                        0.6246978249350981
+                      ],
+                      "loss_by_route": [
+                        1.0819634199142456,
+                        1.0809929370880127,
+                        1.0980298519134521,
+                        1.1113464832305908
+                      ],
+                      "reconstructed_loss_error": 4.76837158203125e-07,
+                      "route_common_abs": [
+                        0.010677616694010794,
+                        0.009669529856182635,
+                        0.013116782443830743,
+                        0.011793964426033199
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        0.870891273021698,
+                        0.8698314428329468,
+                        0.7380390763282776
+                      ],
+                      "epoch": 50,
+                      "feature_rel_l2": [
+                        0.06043374910950661,
+                        0.06287103146314621,
+                        0.058708298951387405
+                      ],
+                      "group_within_grad_l2": [
+                        12.445457574779022,
+                        1.7572696957650946,
+                        7.804616005624861,
+                        1.2206273499263371
+                      ],
+                      "head_grad_cos": [
+                        0.4284296339291042,
+                        0.38174255530932943,
+                        0.3857965645497452
+                      ],
+                      "loss_by_route": [
+                        0.6430136561393738,
+                        0.6188755035400391,
+                        0.6431694030761719,
+                        0.603499174118042
+                      ],
+                      "reconstructed_loss_error": 2.384185791015625e-07,
+                      "route_common_abs": [
+                        0.015292800288079889,
+                        0.01355579774826765,
+                        0.014136587498796871,
+                        0.012504135724157095
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        0.7543188333511353,
+                        0.9069889187812805,
+                        0.780997633934021
+                      ],
+                      "epoch": 100,
+                      "feature_rel_l2": [
+                        0.04896096885204315,
+                        0.05092131718993187,
+                        0.049014829099178314
+                      ],
+                      "group_within_grad_l2": [
+                        11.223919213928482,
+                        1.4337313037552082,
+                        13.277161495074385,
+                        1.2668494223990787
+                      ],
+                      "head_grad_cos": [
+                        0.22180992332664626,
+                        0.20417396358989387,
+                        0.14376210667396533
+                      ],
+                      "loss_by_route": [
+                        0.6923049688339233,
+                        0.6368842124938965,
+                        0.626882791519165,
+                        0.7168089151382446
+                      ],
+                      "reconstructed_loss_error": 2.384185791015625e-07,
+                      "route_common_abs": [
+                        0.015070540190208703,
+                        0.012070643715560436,
+                        0.015003929380327463,
+                        0.015200358531728853
+                      ]
+                    }
+                  ],
+                  "fit-C-BNCI2014001-seed9-outer0": [
+                    {
+                      "affine_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "epoch": 1,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "group_within_grad_l2": [
+                        7.039479687374956,
+                        4.859177462060896,
+                        8.932655707149328,
+                        3.13332150861742
+                      ],
+                      "head_grad_cos": [
+                        0.7146737455298768,
+                        0.7241261244606886,
+                        0.7328013141518352
+                      ],
+                      "loss_by_route": [
+                        1.4532402753829956,
+                        1.4837737083435059,
+                        1.438840627670288,
+                        1.467156171798706
+                      ],
+                      "reconstructed_loss_error": 4.76837158203125e-07,
+                      "route_common_abs": [
+                        0.01140880724415183,
+                        0.010509186889976263,
+                        0.010039178421720862,
+                        0.01079701678827405
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        0.26604682207107544,
+                        0.26195916533470154,
+                        0.26966166496276855
+                      ],
+                      "epoch": 5,
+                      "feature_rel_l2": [
+                        0.03888270631432533,
+                        0.03462373465299606,
+                        0.037621717900037766
+                      ],
+                      "group_within_grad_l2": [
+                        8.261897702239434,
+                        3.058239778635662,
+                        10.64475099166299,
+                        3.2016611927179848
+                      ],
+                      "head_grad_cos": [
+                        0.5957912807381771,
+                        0.5721896557626236,
+                        0.5910799999359847
+                      ],
+                      "loss_by_route": [
+                        1.1963340044021606,
+                        1.183976650238037,
+                        1.0813233852386475,
+                        1.1197954416275024
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.010915198363363743,
+                        0.01137841446325183,
+                        0.012067149888025597,
+                        0.012352817226201296
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        0.7947232723236084,
+                        0.6967292428016663,
+                        0.8217043280601501
+                      ],
+                      "epoch": 50,
+                      "feature_rel_l2": [
+                        0.056255947798490524,
+                        0.05267483741044998,
+                        0.06266871094703674
+                      ],
+                      "group_within_grad_l2": [
+                        9.488272816083093,
+                        1.8822581311437507,
+                        11.71815600040625,
+                        2.330956573369888
+                      ],
+                      "head_grad_cos": [
+                        0.4402424594693725,
+                        0.5359114571635544,
+                        0.46755001021571785
+                      ],
+                      "loss_by_route": [
+                        0.6989085674285889,
+                        0.7634224891662598,
+                        0.7849773168563843,
+                        0.8009471893310547
+                      ],
+                      "reconstructed_loss_error": 4.76837158203125e-07,
+                      "route_common_abs": [
+                        0.010976661695167422,
+                        0.01533082439266309,
+                        0.01417121371923713,
+                        0.012886609882116318
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        0.8185924291610718,
+                        0.7891315817832947,
+                        0.7701392769813538
+                      ],
+                      "epoch": 100,
+                      "feature_rel_l2": [
+                        0.05469493940472603,
+                        0.05109654366970062,
+                        0.056086644530296326
+                      ],
+                      "group_within_grad_l2": [
+                        6.470296096290546,
+                        1.315355078616241,
+                        7.608544552882306,
+                        1.326083211014556
+                      ],
+                      "head_grad_cos": [
+                        0.3889848675655967,
+                        0.46203219402675366,
+                        0.4199452560936304
+                      ],
+                      "loss_by_route": [
+                        0.7581475973129272,
+                        0.6965007781982422,
+                        0.6134175062179565,
+                        0.6056731939315796
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.014257489703595638,
+                        0.014750183094292879,
+                        0.013480992754921317,
+                        0.013402846176177263
+                      ]
+                    }
+                  ],
+                  "fit-C-BNCI2014001-seed9-outer1": [
+                    {
+                      "affine_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "epoch": 1,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "group_within_grad_l2": [
+                        8.100312591760954,
+                        4.41900512821496,
+                        8.904404281255948,
+                        3.2951500556482856
+                      ],
+                      "head_grad_cos": [
+                        0.6847096665986545,
+                        0.7001746360166585,
+                        0.7055347511202716
+                      ],
+                      "loss_by_route": [
+                        1.4478373527526855,
+                        1.4895238876342773,
+                        1.442692518234253,
+                        1.4718554019927979
+                      ],
+                      "reconstructed_loss_error": 9.5367431640625e-07,
+                      "route_common_abs": [
+                        0.010622152127325535,
+                        0.010517913615331054,
+                        0.010051647434011102,
+                        0.010832339525222778
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        0.30730384588241577,
+                        0.27870622277259827,
+                        0.2780090570449829
+                      ],
+                      "epoch": 5,
+                      "feature_rel_l2": [
+                        0.04607626423239708,
+                        0.03706919774413109,
+                        0.04101124033331871
+                      ],
+                      "group_within_grad_l2": [
+                        6.667839220453898,
+                        3.222801979762166,
+                        10.373643946770622,
+                        3.0181361125081625
+                      ],
+                      "head_grad_cos": [
+                        0.565329164372145,
+                        0.5390838758795182,
+                        0.6087389380857235
+                      ],
+                      "loss_by_route": [
+                        1.1262459754943848,
+                        1.174638032913208,
+                        1.1149702072143555,
+                        1.1330249309539795
+                      ],
+                      "reconstructed_loss_error": 4.76837158203125e-07,
+                      "route_common_abs": [
+                        0.011259138584136963,
+                        0.011321741621941328,
+                        0.012734388466924429,
+                        0.01269355759723112
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        0.7747290134429932,
+                        0.744177520275116,
+                        0.7898767590522766
+                      ],
+                      "epoch": 50,
+                      "feature_rel_l2": [
+                        0.060049694031476974,
+                        0.06088707968592644,
+                        0.05716283619403839
+                      ],
+                      "group_within_grad_l2": [
+                        10.038084814687533,
+                        1.9303485321782403,
+                        12.06944337401042,
+                        2.429072306825703
+                      ],
+                      "head_grad_cos": [
+                        0.41972614808607567,
+                        0.5351037888331611,
+                        0.5116714685699104
+                      ],
+                      "loss_by_route": [
+                        0.7481080293655396,
+                        0.9069541692733765,
+                        0.7590475082397461,
+                        0.8138346672058105
+                      ],
+                      "reconstructed_loss_error": 2.384185791015625e-07,
+                      "route_common_abs": [
+                        0.01318070141132921,
+                        0.015442185325809987,
+                        0.014973293524235487,
+                        0.01222450181376189
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        0.8104625940322876,
+                        0.8827999830245972,
+                        0.9002673029899597
+                      ],
+                      "epoch": 100,
+                      "feature_rel_l2": [
+                        0.0566117949783802,
+                        0.05586915835738182,
+                        0.056130245327949524
+                      ],
+                      "group_within_grad_l2": [
+                        6.89529923818849,
+                        1.2080733270584723,
+                        9.591304514060463,
+                        1.6154483590400968
+                      ],
+                      "head_grad_cos": [
+                        0.37023222906905195,
+                        0.4615492763621534,
+                        0.35355911109489707
+                      ],
+                      "loss_by_route": [
+                        0.5852672457695007,
+                        0.6111717820167542,
+                        0.5587743520736694,
+                        0.6992830038070679
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.013523651286959648,
+                        0.014827274077106267,
+                        0.012526000384241343,
+                        0.015137816894110756
+                      ]
+                    }
+                  ],
+                  "fit-C-BNCI2014001-seed9-outer2": [
+                    {
+                      "affine_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "epoch": 1,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "group_within_grad_l2": [
+                        8.425770403969523,
+                        4.6603229683281,
+                        9.704197439690864,
+                        3.584667143274903
+                      ],
+                      "head_grad_cos": [
+                        0.7217089623801419,
+                        0.7368122133781108,
+                        0.7351223114714646
+                      ],
+                      "loss_by_route": [
+                        1.4449362754821777,
+                        1.4846365451812744,
+                        1.4286444187164307,
+                        1.4661242961883545
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.009840168990194798,
+                        0.010617690393701196,
+                        0.010124416556209326,
+                        0.010914961341768503
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        0.2693004906177521,
+                        0.2785884439945221,
+                        0.2601224482059479
+                      ],
+                      "epoch": 5,
+                      "feature_rel_l2": [
+                        0.04094981402158737,
+                        0.035458315163850784,
+                        0.03440503776073456
+                      ],
+                      "group_within_grad_l2": [
+                        4.926499529105997,
+                        2.607455320502226,
+                        7.857549173736811,
+                        2.755974682578949
+                      ],
+                      "head_grad_cos": [
+                        0.46572239321066655,
+                        0.4420833773940903,
+                        0.4419525061121183
+                      ],
+                      "loss_by_route": [
+                        1.1274242401123047,
+                        1.2237958908081055,
+                        1.1513729095458984,
+                        1.1505365371704102
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.010454821167513728,
+                        0.011346716899424791,
+                        0.012657776474952698,
+                        0.0117236272781156
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        0.7735126614570618,
+                        0.7227383255958557,
+                        0.7658096551895142
+                      ],
+                      "epoch": 50,
+                      "feature_rel_l2": [
+                        0.05754929780960083,
+                        0.06159374490380287,
+                        0.05837548151612282
+                      ],
+                      "group_within_grad_l2": [
+                        9.994683452295707,
+                        2.247085448683529,
+                        8.131565760027591,
+                        1.7296762240273444
+                      ],
+                      "head_grad_cos": [
+                        0.3744154138616274,
+                        0.3681865976911928,
+                        0.40471087863762206
+                      ],
+                      "loss_by_route": [
+                        0.7749546766281128,
+                        0.8443918228149414,
+                        0.7631852626800537,
+                        0.7766297459602356
+                      ],
+                      "reconstructed_loss_error": 2.384185791015625e-07,
+                      "route_common_abs": [
+                        0.01362080122999032,
+                        0.01364175381604582,
+                        0.012714464799501002,
+                        0.013385106110945344
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        0.9052527546882629,
+                        0.8870749473571777,
+                        0.8968807458877563
+                      ],
+                      "epoch": 100,
+                      "feature_rel_l2": [
+                        0.06131920590996742,
+                        0.0542248971760273,
+                        0.06058155372738838
+                      ],
+                      "group_within_grad_l2": [
+                        7.183803364270212,
+                        1.4332455397867494,
+                        9.305704731248186,
+                        1.4554592507010387
+                      ],
+                      "head_grad_cos": [
+                        0.27563775181859046,
+                        0.2745226407139407,
+                        0.39373718332762053
+                      ],
+                      "loss_by_route": [
+                        0.6556259989738464,
+                        0.6743435263633728,
+                        0.590056300163269,
+                        0.6906729936599731
+                      ],
+                      "reconstructed_loss_error": 2.384185791015625e-07,
+                      "route_common_abs": [
+                        0.01382993464358151,
+                        0.015126453014090657,
+                        0.015171767133447034,
+                        0.015345417972071118
+                      ]
+                    }
+                  ],
+                  "fit-C-BNCI2014001-seed9-outer3": [
+                    {
+                      "affine_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "epoch": 1,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "group_within_grad_l2": [
+                        7.418776991657241,
+                        4.487691118686622,
+                        11.254070684163338,
+                        3.4487060917696826
+                      ],
+                      "head_grad_cos": [
+                        0.703999126451128,
+                        0.7229628194379354,
+                        0.7205471999365349
+                      ],
+                      "loss_by_route": [
+                        1.4494709968566895,
+                        1.4838451147079468,
+                        1.4363555908203125,
+                        1.4668588638305664
+                      ],
+                      "reconstructed_loss_error": 4.76837158203125e-07,
+                      "route_common_abs": [
+                        0.009805482113733888,
+                        0.010534349363297224,
+                        0.01029056217521429,
+                        0.010856136213988066
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        0.2773696780204773,
+                        0.2704917788505554,
+                        0.25824955105781555
+                      ],
+                      "epoch": 5,
+                      "feature_rel_l2": [
+                        0.040432583540678024,
+                        0.03334634751081467,
+                        0.03250906616449356
+                      ],
+                      "group_within_grad_l2": [
+                        4.4817910939413546,
+                        2.647359839105733,
+                        12.011648825363585,
+                        2.822061330639125
+                      ],
+                      "head_grad_cos": [
+                        0.46365693579004313,
+                        0.4166222298116498,
+                        0.4818143264873125
+                      ],
+                      "loss_by_route": [
+                        1.1124651432037354,
+                        1.1997357606887817,
+                        1.119272232055664,
+                        1.1307048797607422
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.011599596589803696,
+                        0.011916350806131959,
+                        0.011887817759998143,
+                        0.011969774728640914
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        0.905149519443512,
+                        0.8118268251419067,
+                        0.7822760343551636
+                      ],
+                      "epoch": 50,
+                      "feature_rel_l2": [
+                        0.06116161495447159,
+                        0.0660022646188736,
+                        0.05511859804391861
+                      ],
+                      "group_within_grad_l2": [
+                        8.873730418891773,
+                        2.1385672918434153,
+                        7.412875211924515,
+                        1.488711383395147
+                      ],
+                      "head_grad_cos": [
+                        0.45974649212923974,
+                        0.5521753172980407,
+                        0.4431246877325379
+                      ],
+                      "loss_by_route": [
+                        0.7204731702804565,
+                        0.7063655257225037,
+                        0.7064924240112305,
+                        0.7021648287773132
+                      ],
+                      "reconstructed_loss_error": 2.384185791015625e-07,
+                      "route_common_abs": [
+                        0.013341408368432894,
+                        0.01428818580461666,
+                        0.01314818294486031,
+                        0.013727798475883901
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        0.7825236916542053,
+                        0.9646963477134705,
+                        0.8811449408531189
+                      ],
+                      "epoch": 100,
+                      "feature_rel_l2": [
+                        0.056412484496831894,
+                        0.048665616661310196,
+                        0.05889228358864784
+                      ],
+                      "group_within_grad_l2": [
+                        7.942804379564132,
+                        1.5115103907968779,
+                        10.082372536569958,
+                        1.6342846217622495
+                      ],
+                      "head_grad_cos": [
+                        0.4685953866993585,
+                        0.398503842033462,
+                        0.46298071173212674
+                      ],
+                      "loss_by_route": [
+                        0.6366663575172424,
+                        0.6267362833023071,
+                        0.5414215922355652,
+                        0.726003885269165
+                      ],
+                      "reconstructed_loss_error": 2.384185791015625e-07,
+                      "route_common_abs": [
+                        0.014588073710910976,
+                        0.014666127448435873,
+                        0.014149996917694807,
+                        0.015526979164860677
+                      ]
+                    }
+                  ],
+                  "fit-C-BNCI2014001-seed9-outer4": [
+                    {
+                      "affine_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "epoch": 1,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "group_within_grad_l2": [
+                        6.649814810274222,
+                        4.3028442139114516,
+                        9.176034781884379,
+                        3.329091628542398
+                      ],
+                      "head_grad_cos": [
+                        0.6883071532979196,
+                        0.705173254287233,
+                        0.7047077019562318
+                      ],
+                      "loss_by_route": [
+                        1.4362059831619263,
+                        1.4677937030792236,
+                        1.4354581832885742,
+                        1.457033634185791
+                      ],
+                      "reconstructed_loss_error": 4.76837158203125e-07,
+                      "route_common_abs": [
+                        0.0097695286385715,
+                        0.010499199386686087,
+                        0.010245035402476788,
+                        0.010809413623064756
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        0.28101062774658203,
+                        0.26501157879829407,
+                        0.2426503449678421
+                      ],
+                      "epoch": 5,
+                      "feature_rel_l2": [
+                        0.04233027249574661,
+                        0.034781280905008316,
+                        0.031120408326387405
+                      ],
+                      "group_within_grad_l2": [
+                        4.539879697958028,
+                        2.5236523091305045,
+                        6.27725491518557,
+                        2.7250900044325688
+                      ],
+                      "head_grad_cos": [
+                        0.4269795411955946,
+                        0.4247350969552238,
+                        0.4295911410667349
+                      ],
+                      "loss_by_route": [
+                        1.1151281595230103,
+                        1.2246832847595215,
+                        1.1463878154754639,
+                        1.1495399475097656
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.010948517126962543,
+                        0.01245500857476145,
+                        0.012312368722632527,
+                        0.011231729527935386
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        0.7666986584663391,
+                        0.7886618375778198,
+                        0.7707253694534302
+                      ],
+                      "epoch": 50,
+                      "feature_rel_l2": [
+                        0.06464070826768875,
+                        0.06717658042907715,
+                        0.060085661709308624
+                      ],
+                      "group_within_grad_l2": [
+                        9.697562437256702,
+                        2.0360620595266052,
+                        9.54996944208378,
+                        1.4684727109158866
+                      ],
+                      "head_grad_cos": [
+                        0.2917544082008082,
+                        0.34521523516936076,
+                        0.4018035331574456
+                      ],
+                      "loss_by_route": [
+                        0.8105539083480835,
+                        0.7641185522079468,
+                        0.7233302593231201,
+                        0.9480701684951782
+                      ],
+                      "reconstructed_loss_error": 2.384185791015625e-07,
+                      "route_common_abs": [
+                        0.015235036950528524,
+                        0.0153437379603929,
+                        0.012993017342523672,
+                        0.01461344436120271
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        0.8482021689414978,
+                        0.9296785593032837,
+                        0.8906190395355225
+                      ],
+                      "epoch": 100,
+                      "feature_rel_l2": [
+                        0.05616924539208412,
+                        0.05176842212677002,
+                        0.05938740819692612
+                      ],
+                      "group_within_grad_l2": [
+                        8.922989291610422,
+                        1.0293286936971602,
+                        8.850696660479175,
+                        1.4099263182146395
+                      ],
+                      "head_grad_cos": [
+                        0.3389934590500422,
+                        0.28026533592006664,
+                        0.4491105521429938
+                      ],
+                      "loss_by_route": [
+                        0.5886080265045166,
+                        0.5943316221237183,
+                        0.5331823229789734,
+                        0.5947824120521545
+                      ],
+                      "reconstructed_loss_error": 2.384185791015625e-07,
+                      "route_common_abs": [
+                        0.01286335670738481,
+                        0.0112111223861575
 ```
