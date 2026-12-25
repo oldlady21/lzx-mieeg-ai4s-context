@@ -2,27 +2,12 @@
 
 完整脱敏文件：`ai4s/programs/mvcnet/research/STATE.yaml`（[原文件](../STATE.yaml)）。
 
-完整公开文件 SHA-256：`7c315624b8cf0f601da66494188d66d33a5c1417602eb73a787431970652b0e1`。UTF-8 字节范围：[7000000, 7500000) / 15999915。
+完整公开文件 SHA-256：`db2dfa1378078f9dcf39c50493f137fc6647613552c933a5163cde6a3645ff96`。UTF-8 字节范围：[7000000, 7500000) / 31639365。
 
 这是连续文本片段，可能从 JSON 字段中间开始；按分段顺序拼接代码块可恢复完整脱敏正文。不是单独有效的 State，也不授予执行权限。
 
 ```yaml
-                "epoch": 50,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_within_grad_l2": [
-                        12.353173618160499,
-                        1.9474212437243625,
-                        11.580447516794992,
-                        1.3251943183485084
-                      ],
-                      "head_grad_cos": [
-                        0.48202832944128315,
-                        0.16530560133973282,
-                        0.23123540212515192
+         0.23123540212515192
                       ],
                       "loss_by_route": [
                         0.6887919902801514,
@@ -11153,806 +11138,976 @@
       },
       "closing_status": "COMPLETE_MAX_ROUNDS",
       "closure_reason": "User authorized selecting one bounded S revision after independent review with automatic dispatch and technical fixes. 001 single-backbone M4 S A G seeds 14/15. 24h incl prep from 2026-12-22 17:01:32 +08 and 18h Lab10 excluding pure queue. No agy. Freeze and hand off after verifying this Run and physical remote state. No interim effects, no control promotion."
-    }
-  ],
-  "campaign": {
-    "allowed_transitions": [
-      "SCREEN_NEW"
-    ],
-    "authorization_reason": "User authorized selecting one bounded S revision after independent review with automatic dispatch and technical fixes. 001 single-backbone M4 S A G seeds 14/15. 24h incl prep from 2026-12-22 17:01:32 +08 and 18h Lab10 excluding pure queue. No agy. Freeze and hand off after verifying this Run and physical remote state. No interim effects, no control promotion.",
-    "campaign_id": "mvcnet-group-anchor-20261222",
-    "continuation_policy_version": "evidence_to_design_v1",
-    "decision_policy": "stop_at_positive",
-    "execution_authorization": {
-      "allowed_operations": [
-        "upload",
-        "launch",
-        "probe",
-        "fetch",
-        "intake"
-      ],
-      "allowed_transitions": [
-        "SCREEN_NEW"
-      ],
-      "authorization_ref": "ai4s/programs/mvcnet/research/group_anchor_001_20261222/AUTHORITY.md",
+    },
+    {
       "campaign_id": "mvcnet-group-anchor-20261222",
-      "executor_id": "lab10",
-      "recorded_at": "2026-12-22T09:25:40.936093+00:00",
-      "research_scope": {
-        "allow_new_module": true,
-        "allowed_module_ids": [
-          "src.models.ai4s.mvcnet.group_anchor_001"
-        ],
-        "allowed_stages": [
-          "full"
-        ],
-        "data_scope_id": "bnci2014001_ga001_loso_clean_raw_development",
-        "question_id": "mvcnet-group-anchor-001"
-      },
-      "source_sha256": "6381e761ae0c48f1d8ebc6fa852506b91c450bb8e9ed03b15531d71cff60999e"
-    },
-    "governance_chain_id": "mvcnet-transaction-v4.7",
-    "invalid_behavior": "fail_closed_without_advancing",
-    "positive_signal_behavior": "pause_for_human_review",
-    "purpose": "user-authorized bounded AI4S campaign",
-    "queue_accounting": {
-      "2026-12-22_mvcnet_group_anchor_001_lab10-full-w1": {
-        "contract_sha256": "8620ce51041a19af8b0b3ebb55f4333c192c473d2fd5a7bff096632ac7366e7f",
-        "queue_seconds": 1.932809829711914,
-        "run_id": "2026-12-22_mvcnet_group_anchor_001_lab10-full-w1",
-        "transaction_id": "2026-12-22_mvcnet_group_anchor_001_lab10-tx"
-      }
-    },
-    "round_decisions": [],
-    "started_at": "2026-12-22T09:24:28.612090+00:00"
-  },
-  "capacity_rollover_history": [
-    {
-      "budget_settlement_sha256": "37e031bed599a289971c210a481e1df6cbe70fdcf31d4df91619b3f61c218a73",
-      "check_dispatch_count": 270,
-      "kind": "verified_gpu10_operational_rollover",
-      "parent_proof_path": "_work\\s8_loso_extension_20261118\\gpu10\\parent_drain.json",
-      "parent_proof_sha256": "d17ed03163af590acfba53d81042b8078ec6c291ac9ed86ce754ea4875e4475a",
-      "parent_round_id": "mvcnet-acm-s8-loso-extension",
-      "parent_run": {
-        "bundle_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-bundle",
-        "dispatch_status": "PENDING_UPLOAD",
-        "estimated_training_hours": 38.0,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 540,
-        "recorded_at": "2026-11-18T01:40:06.100887+00:00",
-        "round_id": "mvcnet-acm-s8-loso-extension",
-        "run_prefix": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10",
-        "transaction_operations": [
-          {
-            "operation": "upload",
-            "recorded_at": "2026-11-18T01:40:22.754995+00:00",
-            "result": {
-              "action": "UPLOADED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-full-w1"
-            }
-          },
-          {
-            "operation": "launch",
-            "recorded_at": "2026-11-18T01:40:25.399837+00:00",
-            "result": {
-              "action": "SUBMISSION_SENT_NOT_VERIFIED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-full-w1"
-            }
-          }
-        ]
-      },
-      "parent_run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-full-w1",
-      "recorded_at": "2026-11-18T02:34:31.123085+00:00",
-      "reused_fit_count": 22,
-      "terminal_ledger_sha256": "a6eec4b365437c7364e1382d67c551379c722368b40e2a8e757eddc91a83e1ec",
-      "unstarted_fit_count": 248
-    },
-    {
-      "budget_settlement_sha256": "04cfa06dc08ee24d32507e85f6f2999a4be38a6932d1199c44f548d82bd1ba80",
-      "check_dispatch_count": 270,
-      "kind": "verified_gpu10_operational_rollover",
-      "parent_proof_path": "_work\\s8_loso_extension_20261118\\gpu10\\parent_drain.json",
-      "parent_proof_sha256": "d17ed03163af590acfba53d81042b8078ec6c291ac9ed86ce754ea4875e4475a",
-      "parent_round_id": "mvcnet-acm-s8-loso-extension-gpu10",
-      "parent_run": {
-        "bundle_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-bundle",
-        "capacity_rollover_of": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-full-w1",
-        "dispatch_status": "PENDING_UPLOAD",
-        "dispatch_units": 518,
-        "estimated_training_hours": 37.582,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 540,
-        "recorded_at": "2026-11-18T02:34:31.123085+00:00",
-        "round_id": "mvcnet-acm-s8-loso-extension-gpu10",
-        "run_prefix": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10",
-        "transaction_operations": [
-          {
-            "operation": "upload",
-            "recorded_at": "2026-11-18T02:34:41.114743+00:00",
-            "result": {
-              "action": "UPLOADED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-full-w1"
-            }
-          },
-          {
-            "operation": "launch",
-            "recorded_at": "2026-11-18T02:34:44.473669+00:00",
-            "result": {
-              "action": "SUBMISSION_SENT_NOT_VERIFIED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-full-w1"
-            }
-          }
-        ]
-      },
-      "parent_run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-full-w1",
-      "recorded_at": "2026-11-18T02:40:48.348463+00:00",
-      "reused_fit_count": 22,
-      "terminal_ledger_sha256": "a6eec4b365437c7364e1382d67c551379c722368b40e2a8e757eddc91a83e1ec",
-      "unstarted_fit_count": 248
-    },
-    {
-      "check_dispatch_count": 270,
-      "kind": "verified_s8_gpu10_pack_rollover",
-      "max_active_tasks": 10,
-      "parent_run": {
-        "bundle_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-importfix1-bundle",
-        "capacity_rollover_of": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-full-w1",
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "dispatch_units": 518,
-        "estimated_training_hours": 37.582,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 540,
-        "recorded_at": "2026-11-18T02:40:48.348463+00:00",
-        "round_id": "mvcnet-acm-s8-loso-extension-gpu10-importfix1",
-        "run_prefix": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-importfix1",
-        "transaction_operations": [
-          {
-            "operation": "upload",
-            "recorded_at": "2026-11-18T02:40:53.174657+00:00",
-            "result": {
-              "action": "UPLOADED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-importfix1-full-w1"
-            }
-          },
-          {
-            "operation": "launch",
-            "recorded_at": "2026-11-18T02:40:55.871849+00:00",
-            "result": {
-              "action": "SUBMISSION_SENT_NOT_VERIFIED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-importfix1-full-w1"
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-11-18T02:42:03.293670+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "science",
-              "run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-importfix1-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "95c0195f1c6acf7ff000e9ca5384ea610b9ad5931a6e5da3a7733655b935f424",
-                "execution_seconds": 64.52348971366882,
-                "queue_seconds": 1.4207758903503418,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-importfix1-full-w1",
-                "transaction_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-importfix1-tx",
-                "waiting_for_resources": false,
-                "wall_seconds": 65.94426560401917
-              }
-            }
-          }
-        ]
-      },
-      "parent_run_ids": [
-        "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-full-w1",
-        "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-importfix1-full-w1"
-      ],
-      "recorded_at": "2026-11-18T05:08:39.702448+00:00",
-      "reused_fit_count": 89,
-      "settlement_path": "ai4s/_work/s8_loso_extension_20261118/gpu10/pack1/budget_settlement.json",
-      "settlement_sha256": "d82bcd707f2e8d0d2f7dfc337114338f63402b881f6eb32ddd922eff15cda84b",
-      "sources": [
-        {
-          "contract_path": "ai4s/programs/mvcnet/research/mvcnet-acm-s8-loso-extension.yaml",
-          "ledger_path": "ai4s/_work/s8_loso_extension_20261118/gpu10/transaction_status.json",
-          "ledger_sha256": "a6eec4b365437c7364e1382d67c551379c722368b40e2a8e757eddc91a83e1ec",
-          "proof_path": "ai4s/_work/s8_loso_extension_20261118/gpu10/parent_drain.json",
-          "proof_sha256": "d17ed03163af590acfba53d81042b8078ec6c291ac9ed86ce754ea4875e4475a",
-          "queue_clock_path": "ai4s/_work/s8_loso_extension_20261118/gpu10/science.queue_clock.json",
-          "queue_clock_sha256": "963ab9bfd7bb776ea1d7d5106490691f94afec1ea651d50f78c5e3a938039358",
-          "scheduler_path": "ai4s/_work/s8_loso_extension_20261118/gpu10/parent_drain_scheduler.json",
-          "scheduler_sha256": "50e6fec754d46cb1ccb37281cd91dfa98ca1e220609278849ed9096d24f02611"
-        },
-        {
-          "contract_path": "ai4s/programs/mvcnet/research/mvcnet-acm-s8-loso-extension-gpu10-importfix1.yaml",
-          "ledger_path": "ai4s/_work/s8_loso_extension_20261118/gpu10/pack1/transaction_status.json",
-          "ledger_sha256": "21a778e1a7a56cf7e9befd830b53775ab6361f5dc08c381f25b25cdc95af8349",
-          "proof_path": "ai4s/_work/s8_loso_extension_20261118/gpu10/pack1/parent_drain.json",
-          "proof_sha256": "1bd5df1edce2e446492493d1405b555a092c86ad453d2c7c159fda50da4b10cb",
-          "queue_clock_path": "ai4s/_work/s8_loso_extension_20261118/gpu10/pack1/science.queue_clock.json",
-          "queue_clock_sha256": "7d1dc01817313b23e75774e4bccea87c1234099247a2efea1f5dc28d3a23bb1b",
-          "scheduler_path": "ai4s/_work/s8_loso_extension_20261118/gpu10/pack1/parent_drain_scheduler.json",
-          "scheduler_sha256": "e931d842f8124561559606a73096f5607ee1bb54990905151bd1d84dc663a852"
-        }
-      ],
-      "unstarted_fit_count": 181
-    },
-    {
-      "check_dispatch_count": 270,
-      "checkfinish": {
-        "check_dispatch_count": 270,
-        "fit_dispatch_count": 0,
-        "fit_scheduler_metrics_path": "ai4s/_work/s8_loso_extension_20261118/gpu10/pack1/checkfix1/scheduler_metrics.json",
-        "fit_scheduler_metrics_sha256": "c817c4c36ae83019bf0579f31ed2b55963673a3ead89b28bea7db4d2c458eb22",
-        "fit_seal_path": "ai4s/_work/s8_loso_extension_20261118/gpu10/pack1/checkfix1/fit_seal.json",
-        "fit_seal_sha256": "0ef765a2fa3c9ee523c8dfcfe8085338f2d7a32138736152877188cee5f2b77e",
-        "parent_bundle_root": "[REDACTED_MACHINE]",
-        "parent_check_dispatch_count": 0,
-        "parent_contract_path": "ai4s/programs/mvcnet/research/mvcnet-acm-s8-loso-extension-gpu10-pack1.yaml",
-        "parent_contract_sha256": "a42a2d04baa175076ff3a36209d198136c7e1076a7b7ee0469ffb461dc249cbe",
-        "parent_failure_log_path": "ai4s/_work/s8_loso_extension_20261118/gpu10/pack1/checkfix1/science.log",
-        "parent_failure_log_sha256": "75135e2ddb36643dc4e18580c5a0169c3677b290976fe49694af94a7543d606e",
-        "parent_ledger_path": "ai4s/_work/s8_loso_extension_20261118/gpu10/pack1/checkfix1/transaction_status.json",
-        "parent_ledger_sha256": "340a6a176336e375c379ec78cfe726410acbd626c18c4b5617577f417424bd77",
-        "parent_run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-pack1-full-w1",
-        "settlement_path": "ai4s/_work/s8_loso_extension_20261118/gpu10/pack1/checkfix1/budget_settlement.json",
-        "settlement_sha256": "32d19127d61c8529c2938b3bcea876d0383091808caaa8f38edb93ccc33be392"
-      },
-      "fit_dispatch_count": 0,
-      "kind": "verified_s8_checks_only_repair",
-      "parent_run": {
-        "bundle_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-pack1-bundle",
-        "capacity_rollover_of": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-importfix1-full-w1",
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "dispatch_units": 451,
-        "estimated_training_hours": 35.178,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 540,
-        "recorded_at": "2026-11-18T05:08:39.702448+00:00",
-        "round_id": "mvcnet-acm-s8-loso-extension-gpu10-pack1",
-        "run_prefix": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-pack1",
-        "transaction_operations": [
-          {
-            "operation": "upload",
-            "recorded_at": "2026-11-18T05:08:54.246392+00:00",
-            "result": {
-              "action": "UPLOADED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-pack1-full-w1"
-            }
-          },
-          {
-            "operation": "launch",
-            "recorded_at": "2026-11-18T05:09:36.276303+00:00",
-            "result": {
-              "action": "SUBMISSION_SENT_NOT_VERIFIED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-pack1-full-w1"
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-11-18T05:11:56.146394+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "science",
-              "run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-pack1-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "a42a2d04baa175076ff3a36209d198136c7e1076a7b7ee0469ffb461dc249cbe",
-                "execution_seconds": 138.22561049461365,
-                "queue_seconds": 0.0,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-pack1-full-w1",
-                "transaction_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-pack1-tx",
-                "waiting_for_resources": false,
-                "wall_seconds": 138.22561049461365
-              }
-            }
-          }
-        ]
-      },
-      "parent_run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-pack1-full-w1",
-      "recorded_at": "2026-11-18T08:39:07.605625+00:00",
-      "reused_fit_count": 270
-    }
-  ],
-  "completed_rounds": [
-    {
-      "decision": {
-        "decision": "SCREEN_POSITIVE",
-        "reason": "complete frozen screen passed all stability gates",
-        "round_id": "mvcnet-r01-vcn-p1-new-seed-stability-v0.1"
-      },
-      "decision_record": "ai4s/archive/programs/mvcnet/research/mvcnet-r01-vcn-p1-new-seed-stability-v0.1_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-r01-vcn-p1-new-seed-stability-v0.1",
-      "round_id": "mvcnet-r01-vcn-p1-new-seed-stability-v0.1",
-      "run": {
-        "bundle_id": "2026-08-30_ai4s_mvcnet_r01_seed56_b0p1_bundle_r1b",
-        "estimated_training_hours": 7.407,
-        "planned_units": 36,
-        "recorded_at": "2026-08-30T05:40:20.694905+00:00",
-        "retry_of": "2026-08-30_ai4s_mvcnet_r01_seed56_b0p1-check",
-        "round_id": "mvcnet-r01-vcn-p1-new-seed-stability-v0.1",
-        "run_prefix": "2026-08-30_ai4s_mvcnet_r01_seed56_b0p1b"
-      }
-    },
-    {
-      "decision": {
-        "decision": "SCREEN_POSITIVE",
-        "reason": "complete frozen screen passed all stability gates",
-        "round_id": "mvcnet-lab10-l1-seed78-fixed1024-v1.0"
-      },
-      "decision_record": "ai4s/archive/programs/mvcnet/research/mvcnet-lab10-l1-seed78-fixed1024-v1.0_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-lab10-l1-seed78-fixed1024-v1.0",
-      "round_id": "mvcnet-lab10-l1-seed78-fixed1024-v1.0",
-      "run": {
-        "bundle_id": "2026-08-31_ai4s_mvcnet_lab10_l1_seed78_bundle_fixed1024_r1b",
-        "estimated_training_hours": 7.407,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 36,
-        "recorded_at": "2026-08-31T17:18:35.803010+00:00",
-        "retry_of": "2026-08-31_ai4s_mvcnet_lab10_l1_seed78_fixed1024-full-w1",
-        "round_id": "mvcnet-lab10-l1-seed78-fixed1024-v1.0",
-        "run_prefix": "2026-08-31_ai4s_mvcnet_lab10_l1_seed78_fixed1024_r1b"
-      }
-    },
-    {
-      "decision": {
-        "decision": "SCREEN_POSITIVE",
-        "reason": "complete frozen screen passed all stability gates",
-        "round_id": "mvcnet-lab10-l2-seed910-fixed1024-v1.0"
-      },
-      "decision_record": "ai4s/archive/programs/mvcnet/research/mvcnet-lab10-l2-seed910-fixed1024-v1.0_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-lab10-l2-seed910-fixed1024-v1.0",
-      "round_id": "mvcnet-lab10-l2-seed910-fixed1024-v1.0",
-      "run": {
-        "bundle_id": "2026-09-01_ai4s_mvcnet_lab10_l2_seed910_bundle_fixed1024_r1",
-        "dispatch_receipt": {
-          "observed_at": "2026-09-01T04:25:58.876917+00:00",
-          "path": "ai4s/archive/programs/mvcnet/research/dispatch_receipts/2026-09-01_ai4s_mvcnet_lab10_l2_seed910_fixed1024_r1-full-w1/run_status.json",
-          "remote_status": "running"
-        },
-        "dispatch_reconciled_at": "2026-09-01T04:17:58.835128+00:00",
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 7.407,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 36,
-        "recorded_at": "2026-09-01T03:28:33.011537+00:00",
-        "round_id": "mvcnet-lab10-l2-seed910-fixed1024-v1.0",
-        "run_prefix": "2026-09-01_ai4s_mvcnet_lab10_l2_seed910_fixed1024_r1"
-      }
-    },
-    {
-      "decision": {
-        "decision": "SCREEN_POSITIVE",
-        "reason": "complete frozen screen passed all stability gates",
-        "round_id": "mvcnet-lab10-l3-seed1112-fixed1024-v1.0"
-      },
-      "decision_record": "ai4s/archive/programs/mvcnet/research/mvcnet-lab10-l3-seed1112-fixed1024-v1.0_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-lab10-l3-seed1112-fixed1024-v1.0",
-      "round_id": "mvcnet-lab10-l3-seed1112-fixed1024-v1.0",
-      "run": {
-        "bundle_id": "2026-09-01_ai4s_mvcnet_lab10_l3_seed1112_bundle_fixed1024_r1",
-        "dispatch_receipt": {
-          "observed_at": "2026-09-01T12:14:35.300277+00:00",
-          "path": "ai4s/archive/programs/mvcnet/research/dispatch_receipts/2026-09-01_ai4s_mvcnet_lab10_l3_seed1112_fixed1024_r1-full-w1/run_status.json",
-          "remote_status": "running"
-        },
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 7.407,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 36,
-        "recorded_at": "2026-09-01T12:13:26.525251+00:00",
-        "round_id": "mvcnet-lab10-l3-seed1112-fixed1024-v1.0",
-        "run_prefix": "2026-09-01_ai4s_mvcnet_lab10_l3_seed1112_fixed1024_r1"
-      }
-    },
-    {
-      "decision": {
-        "decision": "SCREEN_POSITIVE",
-        "reason": "complete frozen screen passed all stability gates",
-        "round_id": "mvcnet-lab10-l4-seed1314-fixed1024-v1.0"
-      },
-      "decision_record": "ai4s/archive/programs/mvcnet/research/mvcnet-lab10-l4-seed1314-fixed1024-v1.0_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-lab10-l4-seed1314-fixed1024-v1.0",
-      "round_id": "mvcnet-lab10-l4-seed1314-fixed1024-v1.0",
-      "run": {
-        "bundle_id": "2026-09-01_ai4s_mvcnet_lab10_l4_seed1314_bundle_fixed1024_r1",
-        "dispatch_receipt": {
-          "observed_at": "2026-09-01T16:10:06.848920+00:00",
-          "path": "ai4s/archive/programs/mvcnet/research/dispatch_receipts/2026-09-01_ai4s_mvcnet_lab10_l4_seed1314_fixed1024_r1-full-w1/run_status.json",
-          "remote_status": "running"
-        },
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 7.407,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 36,
-        "recorded_at": "2026-09-01T16:09:04.732950+00:00",
-        "round_id": "mvcnet-lab10-l4-seed1314-fixed1024-v1.0",
-        "run_prefix": "2026-09-01_ai4s_mvcnet_lab10_l4_seed1314_fixed1024_r1"
-      }
-    },
-    {
-      "decision": {
-        "decision": "SCREEN_POSITIVE",
-        "reason": "complete frozen screen passed all stability gates",
-        "round_id": "mvcnet-lab10-l5-seed1516-fixed1024-v1.0"
-      },
-      "decision_record": "ai4s/archive/programs/mvcnet/research/mvcnet-lab10-l5-seed1516-fixed1024-v1.0_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-lab10-l5-seed1516-fixed1024-v1.0",
-      "round_id": "mvcnet-lab10-l5-seed1516-fixed1024-v1.0",
-      "run": {
-        "bundle_id": "2026-09-01_ai4s_mvcnet_lab10_l5_seed1516_bundle_fixed1024_r1",
-        "dispatch_receipt": {
-          "observed_at": "2026-09-02T00:14:07.139536+00:00",
-          "path": "ai4s/archive/programs/mvcnet/research/dispatch_receipts/2026-09-01_ai4s_mvcnet_lab10_l5_seed1516_fixed1024_r1-full-w1/run_status.json",
-          "remote_status": "running"
-        },
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 7.407,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 36,
-        "recorded_at": "2026-09-01T22:11:00.611170+00:00",
-        "round_id": "mvcnet-lab10-l5-seed1516-fixed1024-v1.0",
-        "run_prefix": "2026-09-01_ai4s_mvcnet_lab10_l5_seed1516_fixed1024_r1"
-      }
-    },
-    {
-      "decision": {
-        "decision": "SCREEN_POSITIVE",
-        "reason": "complete frozen screen passed all stability gates",
-        "round_id": "mvcnet-lab10-l6-seed1718-fixed1024-v1.0"
-      },
-      "decision_record": "ai4s/archive/programs/mvcnet/research/mvcnet-lab10-l6-seed1718-fixed1024-v1.0_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-lab10-l6-seed1718-fixed1024-v1.0",
-      "round_id": "mvcnet-lab10-l6-seed1718-fixed1024-v1.0",
-      "run": {
-        "bundle_id": "2026-09-02_ai4s_mvcnet_lab10_l6_seed1718_bundle_fixed1024_r1",
-        "dispatch_receipt": {
-          "observed_at": "2026-09-02T04:17:09.881936+00:00",
-          "path": "ai4s/archive/programs/mvcnet/research/dispatch_receipts/2026-09-02_ai4s_mvcnet_lab10_l6_seed1718_fixed1024_r1-full-w1/run_status.json",
-          "remote_status": "running"
-        },
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 7.407,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 36,
-        "recorded_at": "2026-09-02T04:16:01.581269+00:00",
-        "round_id": "mvcnet-lab10-l6-seed1718-fixed1024-v1.0",
-        "run_prefix": "2026-09-02_ai4s_mvcnet_lab10_l6_seed1718_fixed1024_r1"
-      }
-    },
-    {
-      "decision": {
-        "decision": "SCREEN_POSITIVE",
-        "reason": "complete frozen screen passed all stability gates",
-        "round_id": "mvcnet-lab10-l7-seed1920-fixed1024-v1.0"
-      },
-      "decision_record": "ai4s/archive/programs/mvcnet/research/mvcnet-lab10-l7-seed1920-fixed1024-v1.0_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-lab10-l7-seed1920-fixed1024-v1.0",
-      "round_id": "mvcnet-lab10-l7-seed1920-fixed1024-v1.0",
-      "run": {
-        "bundle_id": "2026-09-02_ai4s_mvcnet_lab10_l7_seed1920_bundle_fixed1024_r1",
-        "dispatch_receipt": {
-          "observed_at": "2026-09-02T08:16:55.428470+00:00",
-          "path": "ai4s/archive/programs/mvcnet/research/dispatch_receipts/2026-09-02_ai4s_mvcnet_lab10_l7_seed1920_fixed1024_r1-full-w1/run_status.json",
-          "remote_status": "running"
-        },
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 7.407,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 36,
-        "recorded_at": "2026-09-02T08:15:38.984875+00:00",
-        "round_id": "mvcnet-lab10-l7-seed1920-fixed1024-v1.0",
-        "run_prefix": "2026-09-02_ai4s_mvcnet_lab10_l7_seed1920_fixed1024_r1"
-      }
-    },
-    {
-      "decision": {
-        "decision": "INVALID",
-        "reason": "matrix is incomplete",
-        "round_id": "mvcnet-scva-cvc-s0p0-screen-lab10-v0.1"
-      },
-      "decision_record": "ai4s/archive/programs/mvcnet/research/mvcnet-scva-cvc-s0p0-screen-lab10-v0.1_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-scva-cvc-s0p0-screen-lab10-v0.1",
-      "round_id": "mvcnet-scva-cvc-s0p0-screen-lab10-v0.1",
-      "run": {
-        "bundle_id": "2026-09-03_ai4s_mvcnet_scva_s0p0_bundle_lab10_r1",
-        "dispatch_receipt": {
-          "observed_at": "2026-09-02T20:16:38.898524+00:00",
-          "path": "ai4s/archive/programs/mvcnet/research/dispatch_receipts/2026-09-03_ai4s_mvcnet_scva_s0p0_lab10_r1-full-w1/run_status.json",
-          "remote_status": "running"
-        },
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 7.407,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 36,
-        "recorded_at": "2026-09-02T20:10:46.694057+00:00",
-        "round_id": "mvcnet-scva-cvc-s0p0-screen-lab10-v0.1",
-        "run_prefix": "2026-09-03_ai4s_mvcnet_scva_s0p0_lab10_r1"
-      }
-    },
-    {
-      "decision": {
+      "closed_at": "2026-12-22T13:47:01.486376+00:00",
+      "closing_decision": {
+        "claim_status": "no_paper_claim",
         "decision": "NO_SIGNAL",
-        "reason": "overall paired delta is below the frozen minimum meaningful effect",
-        "round_id": "mvcnet-scva-cvc-s0p0-screen-lab10-v0.2"
-      },
-      "decision_record": "ai4s/archive/programs/mvcnet/research/mvcnet-scva-cvc-s0p0-screen-lab10-v0.2_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-scva-cvc-s0p0-screen-lab10-v0.2",
-      "round_id": "mvcnet-scva-cvc-s0p0-screen-lab10-v0.2",
-      "run": {
-        "bundle_id": "2026-09-03_ai4s_mvcnet_scva_s0p0_bundle_lab10_r2",
-        "dispatch_receipt": {
-          "observed_at": "2026-09-03T01:13:15.239712+00:00",
-          "path": "ai4s/archive/programs/mvcnet/research/dispatch_receipts/2026-09-03_ai4s_mvcnet_scva_s0p0_lab10_r2-full-w1/run_status.json",
-          "remote_status": "running"
-        },
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 7.407,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 36,
-        "recorded_at": "2026-09-03T01:08:21.537253+00:00",
-        "round_id": "mvcnet-scva-cvc-s0p0-screen-lab10-v0.2",
-        "run_prefix": "2026-09-03_ai4s_mvcnet_scva_s0p0_lab10_r2"
-      }
-    },
-    {
-      "decision": {
-        "decision": "PROMISING_INCOMPLETE",
-        "reason": "positive average exists but complete formal stability/control gates do not all pass",
-        "round_id": "mvcnet-tapr-v0.1-screen-lab10-r1"
-      },
-      "decision_record": "ai4s/programs/mvcnet/research/mvcnet-tapr-v0.1-screen-lab10-r1_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-tapr-v0.1-screen-lab10-r1",
-      "round_id": "mvcnet-tapr-v0.1-screen-lab10-r1",
-      "run": {
-        "bundle_id": "2026-09-07_mvcnet_tapr_lab10_bundle_r5",
-        "dispatch_receipt": {
-          "observed_at": "2026-09-07T03:04:07.182786+00:00",
-          "path": "ai4s\\_work\\tapr_20260906\\remote_r5_launch\\transaction_status.json",
-          "sha256": "77fe797e8493d9d1940b2899860e1b7fb2138e082993b4b573b692171f61444e",
-          "type": "transaction_ledger"
-        },
-        "dispatch_status": "REMOTE_COMPLETE_FETCHED_VERIFIED",
-        "estimated_training_hours": 4.0,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 9,
-        "queue_time_policy": "exclude_resource_wait",
-        "recorded_at": "2026-09-06T10:27:20.342317+00:00",
-        "recovery_analysis": {
-          "analysis_sha256": "ffd39280c1487f61cfa33a77bf352045039abc7dc9e2a33817ede1885a6c11ee",
-          "device_association_review": "UNRESOLVED",
-          "formal_decision_registered": false,
-          "frozen_rule_result": "NO_SIGNAL",
-          "independent_review": "BACKEND_UNAVAILABLE",
-          "path": "ai4s/programs/mvcnet/research/tapr_r4_r5_analysis/REPORT.md",
-          "r5_manifest_verified": true,
-          "retained_r4_task_hashes_verified": true,
-          "task_count": 45
-        },
-        "repair_record": "ai4s/programs/mvcnet/research/TAPR_COMPAT_REPAIR_20260906.md",
-        "retained_task_units": 37,
-        "retry_of": "2026-09-07_mvcnet_tapr_lab10_r4-full-w1",
-        "round_id": "mvcnet-tapr-v0.1-screen-lab10-r1",
-        "run_prefix": "2026-09-07_mvcnet_tapr_lab10_r5",
-        "ssh_alias": "[REDACTED_MACHINE]",
-        "transaction_timeout_seconds": 14400,
-        "transport_authorization": "用户：直接从本机通过新增的ssh [REDACTED_MACHINE]-via-ccmu链路推送实验"
-      }
-    },
-    {
-      "decision": {
-        "decision": "NO_SIGNAL",
-        "reason": "overall paired delta is below the frozen minimum meaningful effect",
-        "round_id": "mvcnet-tcrd-v0.1-screen-lab10-r1"
-      },
-      "decision_record": "ai4s/programs/mvcnet/research/mvcnet-tcrd-v0.1-screen-lab10-r1_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-tcrd-v0.1-screen-lab10-r1",
-      "round_id": "mvcnet-tcrd-v0.1-screen-lab10-r1",
-      "run": {
-        "bundle_id": "2026-09-07_mvcnet_tcrd_lab10_bundle_r1",
-        "dispatch_receipt": {
-          "observed_at": "2026-09-07T06:12:49.975982+00:00",
-          "path": "ai4s/_work/tcrd_20260907/remote_launch/transaction_status.json",
-          "sha256": "f5c9b4d9ad3f275cfef5cd975cf89fc6b4a0d415744db05b8c2a4ad75a120ec2",
-          "type": "transaction_ledger"
-        },
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 9.877,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 48,
-        "recorded_at": "2026-09-07T06:10:55.172653+00:00",
-        "round_id": "mvcnet-tcrd-v0.1-screen-lab10-r1",
-        "run_prefix": "2026-09-07_mvcnet_tcrd_lab10_r1",
-        "ssh_alias": "[REDACTED_MACHINE]"
-      }
-    },
-    {
-      "decision": {
-        "decision": "INSUFFICIENT_DIAGNOSTIC_SUPPORT",
-        "reason": "source-only diagnostic observation; no performance screen or paper claim",
-        "round_id": "mvcnet-vogr-d0-diagnostic-lab10-r1"
-      },
-      "decision_record": "ai4s/programs/mvcnet/research/mvcnet-vogr-d0-diagnostic-lab10-r1_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-vogr-d0-diagnostic-lab10-r1",
-      "round_id": "mvcnet-vogr-d0-diagnostic-lab10-r1",
-      "run": {
-        "bundle_id": "2026-09-07_mvcnet_vogr_lab10_bundle_r3",
-        "dispatch_receipt": {
-          "observed_at": "2026-09-07T14:00:29.987326+00:00",
-          "path": "ai4s\\_work\\vogr_20260907\\remote_r3_launch\\transaction_status.json",
-          "sha256": "e86120d72e756178a16cb94ac92515895d12a405d6329ab42cae14db49d422c4",
-          "type": "transaction_ledger"
-        },
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 4.0,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 8,
-        "recorded_at": "2026-09-07T11:13:47.375902+00:00",
-        "retained_task_units": 11,
-        "retry_of": "2026-09-07_mvcnet_vogr_lab10_r2-full-w1",
-        "round_id": "mvcnet-vogr-d0-diagnostic-lab10-r1",
-        "run_prefix": "2026-09-07_mvcnet_vogr_lab10_r3",
-        "ssh_alias": "[REDACTED_MACHINE]",
-        "transaction_timeout_seconds": 14400,
-        "transport_authorization": "VOGR_AUTHORIZATION.md: user confirmed one-stage 10h GPU0-9 execution"
-      }
-    },
-    {
-      "decision": {
-        "decision": "NO_SIGNAL",
-        "reason": "overall paired delta is below the frozen minimum meaningful effect",
-        "round_id": "mvcnet-ocst-v0.1-screen-lab10-r1-repair2"
-      },
-      "decision_record": "ai4s/programs/mvcnet/research/mvcnet-ocst-v0.1-screen-lab10-r1-repair2_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-ocst-v0.1-screen-lab10-r1-repair2",
-      "round_id": "mvcnet-ocst-v0.1-screen-lab10-r1-repair2",
-      "run": {
-        "bundle_id": "2026-09-08_mvcnet_ocst_lab10_bundle_r3",
-        "dispatch_receipt": {
-          "observed_at": "2026-09-08T04:50:22.231840+00:00",
-          "path": "ai4s/_work/ocst_20260908/r3_launch/transaction_status.json",
-          "sha256": "2f137b78b8310f2e45fd3b3807170f468dc4cf959eeb9321b8e2ac18b6168872"
-        },
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 12.5,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "new_fit_units": 61,
-        "planned_units": 95,
-        "recorded_at": "2026-09-08T04:46:53.855070+00:00",
-        "retry_of": "2026-09-08_mvcnet_ocst_lab10_r2-full-w1",
-        "reused_scientific_units": 34,
-        "round_id": "mvcnet-ocst-v0.1-screen-lab10-r1-repair2",
-        "run_prefix": "2026-09-08_mvcnet_ocst_lab10_r3",
-        "ssh_alias": "[REDACTED_MACHINE]",
-        "transaction_operations": [
-          {
-            "operation": "upload",
-            "recorded_at": "2026-09-08T04:50:22.231840+00:00",
-            "result": {
-              "action": "UPLOADED_VERIFIED",
-              "receipt": "ai4s/programs/mvcnet/research/OCST_R3_UPLOAD_RECEIPT_20260908.json"
-            }
+        "mvcnet_group_anchor_analysis": {
+          "arm_pass": {
+            "G": false
           },
-          {
-            "operation": "launch",
-            "recorded_at": "2026-09-08T04:50:22.231840+00:00",
-            "result": {
-              "action": "REMOTE_ACCEPTED",
-              "pid": "[REDACTED_MACHINE]"
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-08T04:51:20.344270+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "screen",
-              "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "bee4cac0704cd8c4ea7bd1873f482b70b8ce32db3fa94d7750853dadb84ee342",
-                "execution_seconds": 105.12116718292236,
-                "queue_seconds": 0.0,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-                "transaction_id": "mvcnet-ocst-tx-20260908-r3",
-                "waiting_for_resources": false,
-                "wall_seconds": 105.12116718292236
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-08T13:37:16.569957+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "screen",
-              "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "bee4cac0704cd8c4ea7bd1873f482b70b8ce32db3fa94d7750853dadb84ee342",
-                "execution_seconds": 21410.546359539032,
-                "queue_seconds": 10248.405418634415,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-                "transaction_id": "mvcnet-ocst-tx-20260908-r3",
-                "waiting_for_resources": false,
-                "wall_seconds": 31658.951778173447
-              }
-            },
-            "transport_host": "[REDACTED_MACHINE]"
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-08T14:19:59.685481+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "screen",
-              "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "bee4cac0704cd8c4ea7bd1873f482b70b8ce32db3fa94d7750853dadb84ee342",
-                "execution_seconds": 23974.25834965706,
-                "queue_seconds": 10248.405418634415,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-                "transaction_id": "mvcnet-ocst-tx-20260908-r3",
-                "waiting_for_resources": false,
-                "wall_seconds": 34222.66376829147
-              }
-            },
-            "transport_host": "[REDACTED_MACHINE]"
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-08T16:02:43.425536+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "screen",
-              "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "bee4cac0704cd8c4ea7bd1873f482b70b8ce32db3fa94d7750853dadb84ee342",
-                "execution_seconds": 30138.163298606873,
-                "queue_seconds": 10248.405418634415,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-                "transaction_id": "mvcnet-ocst-tx-20260908-r3",
-                "waiting_for_resources": false,
-                "wall_seconds": 40386.56871724129
-              }
-            },
-            "transport_host": "[REDACTED_MACHINE]"
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-
+          "check_count": 72,
+          "contract_sha256": "8620ce51041a19af8b0b3ebb55f4333c192c473d2fd5a7bff096632ac7366e7f",
+          "datasets": {
+            "BNCI2014001": {
+              "arm_accuracy_pct": {
+                "A": 62.65432098765432,
+                "G": 61.73804012345679,
+                "M4": 59.52932098765432,
+                "S": 61.68016975308642
+              },
+              "arm_pass": {
+                "G": false
+              },
+              "contrasts_pp": {
+                "A-M4": {
+                  "by_person": {
+                    "0": 1.7361111111111112,
+                    "1": 2.517361111111111,
+                    "2": -0.5208333333333334,
+                    "3": 3.4722222222222223,
+                    "4": 9.722222222222221,
+                    "5": 2.951388888888889,
+                    "6": 6.163194444444445,
+                    "7": 1.1284722222222223,
+                    "8": 0.9548611111111112
+                  },
+                  "by_seed": {
+                    "14": 3.3371913580246915,
+                    "15": 2.9128086419753085
+                  },
+                  "largest_gain_person": 4,
+                  "mean": 3.125,
+                  "mean_excluding_largest_gain_person": 2.3003472222222223,
+                  "new_correct": 1090,
+                  "new_wrong": 766
+                },
+                "A-S": {
+                  "by_person": {
+                    "0": 2.6909722222222223,
+                    "1": 0.1736111111111111,
+                    "2": 1.4756944444444444,
+                    "3": 3.4722222222222223,
+                    "4": 1.4756944444444444,
+                    "5": -1.5625,
+                    "6": 0.3472222222222222,
+                    "7": -0.78125,
+                    "8": 1.4756944444444444
+                  },
+                  "by_seed": {
+                    "14": 1.3888888888888888,
+                    "15": 0.5594135802469136
+                  },
+                  "largest_gain_person": 3,
+                  "mean": 0.9741512345679012,
+                  "mean_excluding_largest_gain_person": 0.6618923611111112,
+                  "new_correct": 727,
+                  "new_wrong": 626
+                },
+                "B-M4": {
+                  "by_person": {
+                    "0": -0.4340277777777778,
+                    "1": 2.2569444444444446,
+                    "2": -1.2152777777777777,
+                    "3": -0.3472222222222222,
+                    "4": 7.118055555555555,
+                    "5": 5.555555555555555,
+                    "6": 4.600694444444445,
+                    "7": 2.0833333333333335,
+                    "8": -0.6076388888888888
+                  },
+                  "by_seed": {
+                    "14": 2.1026234567901234,
+                    "15": 2.121913580246914
+                  },
+                  "largest_gain_person": 4,
+                  "mean": 2.1122685185185186,
+                  "mean_excluding_largest_gain_person": 1.4865451388888888,
+                  "new_correct": 1212,
+                  "new_wrong": 993
+                },
+                "B-S": {
+                  "by_person": {
+                    "0": 0.5208333333333334,
+                    "1": -0.08680555555555555,
+                    "2": 0.78125,
+                    "3": -0.3472222222222222,
+                    "4": -1.1284722222222223,
+                    "5": 1.0416666666666667,
+                    "6": -1.2152777777777777,
+                    "7": 0.1736111111111111,
+                    "8": -0.08680555555555555
+                  },
+                  "by_seed": {
+                    "14": 0.15432098765432098,
+                    "15": -0.23148148148148148
+                  },
+                  "largest_gain_person": 5,
+                  "mean": -0.038580246913580245,
+                  "mean_excluding_largest_gain_person": -0.1736111111111111,
+                  "new_correct": 149,
+                  "new_wrong": 153
+                },
+                "G-A": {
+                  "by_person": {
+                    "0": -3.2118055555555554,
+                    "1": -0.78125,
+                    "2": -0.2604166666666667,
+                    "3": -2.34375,
+                    "4": -1.0416666666666667,
+                    "5": 0.0,
+                    "6": -1.8229166666666667,
+                    "7": 3.125,
+                    "8": -1.9097222222222223
+                  },
+                  "by_seed": {
+                    "14": -1.060956790123457,
+                    "15": -0.7716049382716049
+                  },
+                  "checks": {
+                    "harm_guard": true,
+                    "loo_positive": false,
+                    "minimum": false,
+                    "people_positive": false,
+                    "seed_positive": false,
+                    "severe_guard": true
+                  },
+                  "largest_gain_person": 7,
+                  "leave_one_out_pp": {
+                    "0": -0.6293402777777778,
+                    "1": -0.9331597222222222,
+                    "2": -0.9982638888888888,
+                    "3": -0.7378472222222222,
+                    "4": -0.9006076388888888,
+                    "5": -1.0308159722222223,
+                    "6": -0.8029513888888888,
+                    "7": -1.4214409722222223,
+                    "8": -0.7921006944444444
+                  },
+                  "mean": -0.9162808641975309,
+                  "mean_excluding_largest_gain_person": -1.4214409722222223,
+                  "new_correct": 596,
+                  "new_wrong": 691,
+                  "people_harmed_10": [],
+                  "people_harmed_5": [],
+                  "person_bootstrap95": [
+                    -1.9290123456790123,
+                    0.33757716049382713
+                  ],
+                  "positive_people": 1,
+                  "threshold_pp": 0.6
+                },
+                "G-B": {
+                  "by_person": {
+                    "0": -1.0416666666666667,
+                    "1": -0.5208333333333334,
+                    "2": 0.4340277777777778,
+                    "3": 1.4756944444444444,
+                    "4": 1.5625,
+                    "5": -2.6041666666666665,
+                    "6": -0.2604166666666667,
+                    "7": 2.170138888888889,
+                    "8": -0.3472222222222222
+                  },
+                  "by_seed": {
+                    "14": 0.1736111111111111,
+                    "15": 0.019290123456790122
+                  },
+                  "checks": {
+                    "harm_guard": true,
+                    "loo_positive": false,
+                    "minimum": false,
+                    "people_positive": false,
+                    "seed_positive": true,
+                    "severe_guard": true
+                  },
+                  "largest_gain_person": 7,
+                  "leave_one_out_pp": {
+                    "0": 0.2387152777777778,
+                    "1": 0.1736111111111111,
+                    "2": 0.054253472222222224,
+                    "3": -0.0759548611111111,
+                    "4": -0.08680555555555555,
+                    "5": 0.4340277777777778,
+                    "6": 0.1410590277777778,
+                    "7": -0.16276041666666666,
+                    "8": 0.1519097222222222
+                  },
+                  "mean": 0.09645061728395062,
+                  "mean_excluding_largest_gain_person": -0.16276041666666666,
+                  "new_correct": 627,
+                  "new_wrong": 617,
+                  "people_harmed_10": [],
+                  "people_harmed_5": [],
+                  "person_bootstrap95": [
+                    -0.8391203703703703,
+                    0.9934413580246912
+                  ],
+                  "positive_people": 4,
+                  "threshold_pp": 0.6
+                },
+                "G-M4": {
+                  "by_person": {
+                    "0": -1.4756944444444444,
+                    "1": 1.7361111111111112,
+                    "2": -0.78125,
+                    "3": 1.1284722222222223,
+                    "4": 8.680555555555555,
+                    "5": 2.951388888888889,
+                    "6": 4.340277777777778,
+                    "7": 4.253472222222222,
+                    "8": -0.9548611111111112
+                  },
+                  "by_seed": {
+                    "14": 2.2762345679012346,
+                    "15": 2.1412037037037037
+                  },
+                  "checks": {
+                    "harm_guard": true,
+                    "loo_positive": true,
+                    "minimum": true,
+                    "people_positive": true,
+                    "seed_positive": true,
+                    "severe_guard": true
+                  },
+                  "largest_gain_person": 4,
+                  "leave_one_out_pp": {
+                    "0": 2.6692708333333335,
+                    "1": 2.267795138888889,
+                    "2": 2.5824652777777777,
+                    "3": 2.34375,
+                    "4": 1.3997395833333333,
+                    "5": 2.1158854166666665,
+                    "6": 1.9422743055555556,
+                    "7": 1.953125,
+                    "8": 2.6041666666666665
+                  },
+                  "mean": 2.208719135802469,
+                  "mean_excluding_largest_gain_person": 1.3997395833333333,
+                  "new_correct": 1158,
+                  "new_wrong": 929,
+                  "people_harmed_10": [],
+                  "people_harmed_5": [],
+                  "person_bootstrap95": [
+                    0.32793209876543217,
+                    4.2826485339505975
+                  ],
+                  "positive_people": 6,
+                  "threshold_pp": 1.0
+                },
+                "G-S": {
+                  "by_person": {
+                    "0": -0.5208333333333334,
+                    "1": -0.6076388888888888,
+                    "2": 1.2152777777777777,
+                    "3": 1.1284722222222223,
+                    "4": 0.4340277777777778,
+                    "5": -1.5625,
+                    "6": -1.4756944444444444,
+                    "7": 2.34375,
+                    "8": -0.4340277777777778
+                  },
+                  "by_seed": {
+                    "14": 0.3279320987654321,
+                    "15": -0.21219135802469136
+                  },
+                  "checks": {
+                    "harm_guard": true,
+                    "minimum": true,
+                    "severe_guard": true
+                  },
+                  "largest_gain_person": 7,
+                  "leave_one_out_pp": {
+                    "0": 0.13020833333333334,
+                    "1": 0.1410590277777778,
+                    "2": -0.08680555555555555,
+                    "3": -0.0759548611111111,
+                    "4": 0.010850694444444444,
+                    "5": 0.2604166666666667,
+                    "6": 0.2495659722222222,
+                    "7": -0.22786458333333334,
+                    "8": 0.1193576388888889
+                  },
+                  "mean": 0.05787037037037037,
+                  "mean_excluding_largest_gain_person": -0.22786458333333334,
+                  "new_correct": 591,
+                  "new_wrong": 585,
+                  "people_harmed_10": [],
+                  "people_harmed_5": [],
+                  "person_bootstrap95": [
+                    -0.7429108796296294,
+                    0.8969907407407407
+                  ],
+                  "positive_people": 4,
+                  "threshold_pp": -0.5
+                },
+                "S-M4": {
+                  "by_person": {
+                    "0": -0.9548611111111112,
+                    "1": 2.34375,
+                    "2": -1.9965277777777777,
+                    "3": 0.0,
+                    "4": 8.246527777777779,
+                    "5": 4.513888888888889,
+                    "6": 5.815972222222222,
+                    "7": 1.9097222222222223,
+                    "8": -0.5208333333333334
+                  },
+                  "by_seed": {
+                    "14": 1.9483024691358024,
+                    "15": 2.353395061728395
+                  },
+                  "largest_gain_person": 4,
+                  "mean": 2.150848765432099,
+                  "mean_excluding_largest_gain_person": 1.3888888888888888,
+                  "new_correct": 1211,
+                  "new_wrong": 988
+                }
+              },
+              "dataset": "BNCI2014001",
+              "descriptive_timing": {
+                "A": {
+                  "median_seconds": 297.1165,
+                  "observed_without_contention": 0
+                },
+                "G": {
+                  "median_seconds": 369.3695,
+                  "observed_without_contention": 0
+                },
+                "M4": {
+                  "median_seconds": 276.4755,
+                  "observed_without_contention": 0
+                },
+                "S": {
+                  "median_seconds": 340.1205,
+                  "observed_without_contention": 0
+                }
+              },
+              "development_review": {
+                "flags": [],
+                "scope": "CURRENT_ONLY",
+                "single_class": [],
+                "source_probes": {
+                  "fit-A-BNCI2014001-seed14-outer0": [
+                    {
+                      "affine_l2": [],
+                      "detail_grad": 5.184999781690254,
+                      "detail_logit_rms": 0.0,
+                      "detail_rms": 0.9995693887103632,
+                      "detail_weight": 0.0,
+                      "epoch": 1,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "ga_detail_gap_l2": 0.08958547562360764,
+                      "group_coarse_share": 0.5,
+                      "group_within_grad_l2": [
+                        6.499921131253068,
+                        1.65460281811162,
+                        10.724096812953773,
+                        3.0219228684851123
+                      ],
+                      "head_grad_cos": [
+                        0.4191725973209105,
+                        0.4222699311356962,
+                        0.4417004369832235
+                      ],
+                      "loss_by_route": [
+                        1.4154365062713623,
+                        1.386972427368164,
+                        1.4182049036026,
+                        1.391986608505249
+                      ],
+                      "raw_loss_parts": [
+                        [
+                          2.7844996452331543,
+                          2.8281006813049316
+                        ],
+                        [
+                          2.7844996452331543,
+                          2.8281006813049316
+                        ]
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.00961671257391572,
+                        0.010542615782469511,
+                        0.009954222245141864,
+                        0.009643624071031809
+                      ],
+                      "route_gradient_error": 1.862645149230957e-09,
+                      "within_coarse_share": 0.5
+                    },
+                    {
+                      "affine_l2": [],
+                      "detail_grad": 5.059907106150517,
+                      "detail_logit_rms": 0.5079174369253415,
+                      "detail_rms": 0.9996026526678977,
+                      "detail_weight": 0.5807569764268005,
+                      "epoch": 5,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "ga_detail_gap_l2": 0.07202044129371643,
+                      "group_coarse_share": 0.5,
+                      "group_within_grad_l2": [
+                        6.107926610293104,
+                        2.3413300004736652,
+                        10.962395504499467,
+                        2.726778738011293
+                      ],
+                      "head_grad_cos": [
+                        0.4565994135079614,
+                        0.4139912167123094,
+                        0.43589245031359175
+                      ],
+                      "loss_by_route": [
+                        1.175328254699707,
+                        1.1188747882843018,
+                        1.1280698776245117,
+                        1.1793427467346191
+                      ],
+                      "raw_loss_parts": [
+                        [
+                          2.4450297355651855,
+                          2.0243887901306152
+                        ],
+                        [
+                          2.508852481842041,
+                          2.2249605655670166
+                        ]
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.013615295174531639,
+                        0.0115461484529078,
+                        0.012324009876465425,
+                        0.012264509685337543
+                      ],
+                      "route_gradient_error": 1.862645149230957e-09,
+                      "within_coarse_share": 0.5
+                    },
+                    {
+                      "affine_l2": [],
+                      "detail_grad": 2.8963660493686407,
+                      "detail_logit_rms": 0.8602647725379449,
+                      "detail_rms": 0.999382849081054,
+                      "detail_weight": 1.0762585529985722,
+                      "epoch": 50,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "ga_detail_gap_l2": 0.044948920607566833,
+                      "group_coarse_share": 0.5,
+                      "group_within_grad_l2": [
+                        9.100544273097386,
+                        1.4366745372140954,
+                        8.1948122469309,
+                        1.2152002032395963
+                      ],
+                      "head_grad_cos": [
+                        0.22788009377898935,
+                        0.15525215471429507,
+                        0.2560077981235801
+                      ],
+                      "loss_by_route": [
+                        0.717204749584198,
+                        0.6793367862701416,
+                        0.6583118438720703,
+                        0.6772818565368652
+                      ],
+                      "raw_loss_parts": [
+                        [
+                          1.5692176818847656,
+                          0.8459129333496094
+                        ],
+                        [
+                          1.783955454826355,
+                          1.2651844024658203
+                        ]
+                      ],
+                      "reconstructed_loss_error": 2.384185791015625e-07,
+                      "route_common_abs": [
+                        0.012021554401144385,
+                        0.015477717854082584,
+                        0.014396744322539234,
+                        0.011908889515325427
+                      ],
+                      "route_gradient_error": 9.313225746154785e-10,
+                      "within_coarse_share": 0.5
+                    },
+                    {
+                      "affine_l2": [],
+                      "detail_grad": 3.055665584968642,
+                      "detail_logit_rms": 0.800489785036224,
+                      "detail_rms": 0.9993087901544547,
+                      "detail_weight": 1.1819518381447036,
+                      "epoch": 100,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "ga_detail_gap_l2": 0.03770233318209648,
+                      "group_coarse_share": 0.5,
+                      "group_within_grad_l2": [
+                        10.803604510129748,
+                        1.4290890997107772,
+                        6.620937808932195,
+                        0.8504158334728101
+                      ],
+                      "head_grad_cos": [
+                        0.34737196495173706,
+                        0.1657658975612899,
+                        0.2863553263675104
+                      ],
+                      "loss_by_route": [
+                        0.7526137232780457,
+                        0.6008497476577759,
+                        0.6132253408432007,
+                        0.6992571353912354
+                      ],
+                      "raw_loss_parts": [
+                        [
+                          1.6415414810180664,
+                          0.681318998336792
+                        ],
+                        [
+                          1.9541270732879639,
+                          1.0549042224884033
+                        ]
+                      ],
+                      "reconstructed_loss_error": 2.384185791015625e-07,
+                      "route_common_abs": [
+                        0.01486421562731266,
+                        0.012397384092764696,
+                        0.01313051744364202,
+                        0.015157196110521909
+                      ],
+                      "route_gradient_error": 1.862645149230957e-09,
+                      "within_coarse_share": 0.5
+                    }
+                  ],
+                  "fit-A-BNCI2014001-seed14-outer1": [
+                    {
+                      "affine_l2": [],
+                      "detail_grad": 5.003834762253875,
+                      "detail_logit_rms": 0.0,
+                      "detail_rms": 0.9995980119172385,
+                      "detail_weight": 0.0,
+                      "epoch": 1,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "ga_detail_gap_l2": 0.08962290734052658,
+                      "group_coarse_share": 0.5,
+                      "group_within_grad_l2": [
+                        6.4925105668173,
+                        1.6742883213150455,
+                        10.876366111765602,
+                        3.08248602307394
+                      ],
+                      "head_grad_cos": [
+                        0.4283812069264015,
+                        0.42582427530801503,
+                        0.45557331926061684
+                      ],
+                      "loss_by_route": [
+                        1.4124724864959717,
+                        1.3801605701446533,
+                        1.4163849353790283,
+                        1.3947968482971191
+                      ],
+                      "raw_loss_parts": [
+                        [
+                          2.7728679180145264,
+                          2.830946922302246
+                        ],
+                        [
+                          2.7728679180145264,
+                          2.830946922302246
+                        ]
+                      ],
+                      "reconstructed_loss_error": 4.76837158203125e-07,
+                      "route_common_abs": [
+                        0.009614423383027315,
+                        0.010506663704290986,
+                        0.009919837350025773,
+                        0.009604361839592457
+                      ],
+                      "route_gradient_error": 1.862645149230957e-09,
+                      "within_coarse_share": 0.5
+                    },
+                    {
+                      "affine_l2": [],
+                      "detail_grad": 5.233925359231835,
+                      "detail_logit_rms": 0.5820170768528059,
+                      "detail_rms": 0.9995937339100152,
+                      "detail_weight": 0.5796498184875182,
+                      "epoch": 5,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "ga_detail_gap_l2": 0.07317257672548294,
+                      "group_coarse_share": 0.5,
+                      "group_within_grad_l2": [
+                        6.518172310834698,
+                        2.5096908436886887,
+                        15.076155901882192,
+                        2.672343979978694
+                      ],
+                      "head_grad_cos": [
+                        0.42539962665622766,
+                        0.42195087495616823,
+                        0.4251824973308021
+                      ],
+                      "loss_by_route": [
+                        1.1889703273773193,
+                        1.1276140213012695,
+                        1.1511833667755127,
+                        1.1815838813781738
+                      ],
+                      "raw_loss_parts": [
+                        [
+                          2.4691407680511475,
+                          2.057401418685913
+                        ],
+                        [
+                          2.469755172729492,
+                          2.302406072616577
+                        ]
+                      ],
+                      "reconstructed_loss_error": 4.76837158203125e-07,
+                      "route_common_abs": [
+                        0.01210219954373315,
+                        0.013236261438578367,
+                        0.012847721576690674,
+                        0.013996738940477371
+                      ],
+                      "route_gradient_error": 1.862645149230957e-09,
+                      "within_coarse_share": 0.5
+                    },
+                    {
+                      "affine_l2": [],
+                      "detail_grad": 2.901314238380632,
+                      "detail_logit_rms": 0.8346668093416982,
+                      "detail_rms": 0.9993801993041821,
+                      "detail_weight": 1.0667511573909743,
+                      "epoch": 50,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "ga_detail_gap_l2": 0.0427258126437664,
+                      "group_coarse_share": 0.5,
+                      "group_within_grad_l2": [
+                        8.301188645600863,
+                        1.3744197400579117,
+                        8.68016466362022,
+                        1.1370970668260603
+                      ],
+                      "head_grad_cos": [
+                        0.1827204799321282,
+                        0.16501913907126625,
+                        0.267385588205049
+                      ],
+                      "loss_by_route": [
+                        0.6418269872665405,
+                        0.6344891786575317,
+                        0.5403546094894409,
+                        0.6029247045516968
+                      ],
+                      "raw_loss_parts": [
+                        [
+                          1.3335644006729126,
+                          0.8202109336853027
+                        ],
+                        [
+                          1.475480318069458,
+                          1.2099355459213257
+                        ]
+                      ],
+                      "reconstructed_loss_error": 4.76837158203125e-07,
+                      "route_common_abs": [
+                        0.01361893373541534,
+                        0.014806616120040417,
+                        0.01201902818866074,
+                        0.014816626848187298
+                      ],
+                      "route_gradient_error": 1.862645149230957e-09,
+                      "within_coarse_share": 0.5
+                    },
+                    {
+                      "affine_l2": [],
+                      "detail_grad": 2.8093266615498402,
+                      "detail_logit_rms": 0.7844310038741873,
+                      "detail_rms": 0.9992864016337955,
+                      "detail_weight": 1.1491904865979712,
+                      "epoch": 100,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "ga_detail_gap_l2": 0.04097934067249298,
+                      "group_coarse_share": 0.5,
+                      "group_within_grad_l2": [
+                        10.346976434136986,
+                        1.309325159985681,
+                        6.825229525184272,
+                        0.8779609232107544
+                      ],
+                      "head_grad_cos": [
+                        0.24497101517598552,
+                        0.23102278847959906,
+                        0.22455869821446386
+                      ],
+                      "loss_by_route": [
+                        0.5855007171630859,
+                        0.49041396379470825,
+                        0.6082925796508789,
+                        0.5564199686050415
+                      ],
+                      "raw_loss_parts": [
+                        [
+                          1.2400543689727783,
+                          0.7550545930862427
+                        ],
+                        [
+                          1.592505931854248,
+                          0.8936396837234497
+                        ]
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.01465846915380098,
+                        0.013023956678807735,
+                        0.014334400507237888,
+                        0.012692528704064898
+                      ],
+                      "route_gradient_error": 1.862645149230957e-09,
+                      "within_coarse_share": 0.5
+                    }
+                  ],
+                  "fit-A-BNCI2014001-seed14-outer2": [
+                    {
+                      "affine_l2": [],
+                      "detail_grad": 5.124385941404767,
+                      "detail_logit_rms": 0.0,
+                      "detail_rms": 0.9996045546119134,
+                      "detail_weight": 0.0,
+                      "epoch": 1,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "ga_detail_gap_l2": 0.08970877528190613,
+                      "group_coarse_share": 0.5,
+                      "group_within_grad_l2": [
+                        7.156608466944705,
+                        1.685353954287381,
+                        10.193297237602952,
+                        3.0173597809083517
+                      ],
+                      "head_grad_cos": [
+                        0.4280581403386592,
+                        0.4161869440503323,
+                        0.45032933754848714
+                      ],
+                      "loss_by_route": [
+                        1.4162343740463257,
+                        1.3816807270050049,
+                        1.4183778762817383,
+                        1.3925981521606445
+                      ],
+                      "raw_loss_parts": [
+                        [
+                          2.773362398147583,
+                          2.835528612136841
+                        ],
+                        [
+                          2.773362398147583,
+                          2.835528612136841
+                        ]
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.00964107527397573,
+                        0.01053962018340826,
+                        0.009968492202460766,
+                        0.009614820592105389
+                      ],
+                      "route_gradient_error": 1.862645149230957e-09,
+                      "within_coarse_share": 0.5
+                    },
+                    {
+                      "affine_l2": [],
+                      "detail_grad": 5.4018190574752145,
+                      "detail_logit_rms": 0.5098897880627266,
+                      "detail_rms": 0.9996576342231603,
+                      "detail_weight": 0.5602723565914454,
+                      "epoch": 5,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "ga_detail_gap_l2": 0.07689578086137772,
+                      "group_coarse_share": 0.5,
+                      "group_within_grad_l2": [
+                        7.1880954651082964,
+                        2.5185104473377153,
+                        12.532226082164286,
+                        2.9917862916646043
+                      ],
+                      "head_grad_cos": [
+                        0.443697108776964,
+                        0.4327162469012402,
+                        0.46030470920633215
+                      ],
+                      "loss_by_route": [
+                        1.1896774768829346,
+                        1.1891295909881592,
+                        1.1757001876831055,
+                        1.247295618057251
+                      ],
+                      "raw_loss_parts": [
+                        [
+                          2.411892890930176,
+                          2.247429847717285
+                        ],
+                        [
+                          2.5028653144836426,
+                          2.441417694091797
+                        ]
+                      ],
+                      "reconstructed_loss_error": 4.76837158203125e-07,
+                      "route_common_abs": [
+                        0.013787817326374352,
+                        0.011207049479708076,
+                        0.012893448511022143,
+                        0.012709737056866288
+                      ],
+                      "route_gradient_error": 1.862645149230957e-09,
+                      "within_coarse_share": 0.5
+                    },
+                    {
+                      "affine_l2": [],
+                      "detail_grad": 3.05521138715913,
+                      "detail_logit_rms": 0.8309511172775647,
+                      "detail_rms": 0.9994087532106541,
+                      "detail_weight": 1.0557011668936425,
+                      "epoch": 50,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "ga_detail_gap_l2": 0.04474703595042229,
+                      "group_coarse_share": 0.5,
+                      "group_within_grad_l2": [
+                        10.244326621632059,
+                        1.788725496357349,
+                        9.669553113522117,
+                        1.091838138748911
+                      ],
+                      "head_grad_cos": [
+                        0.2793085224623442,
+                        0.2868183871667312,
+                        0.410778869796951
+                      ],
+                      "loss_by_route": [
+                        0.6890178918838501,
+                        0.671664834022522,
+                        0.6083196401596069,
+                        0.6427185535430908
+                      ],
+                      "raw_loss_parts": [
+                        [
+                          1.4767119884490967,
+                          0.8855105638504028
+                        ],
+                        [
+                          1.6526837348937988,
+                          1.2085356712341309
+                        ]
+                      ],
+                      "reconstructed_loss_error": 2.384185791015625e-07,
+                      "route_common_abs": [
+                        0.013477853359290748,
+                        0.014172429218888283,
+                        0.011536852805875242,
+                        0.013631244248244911
+                      ],
+                      "route_gradient_error": 1.862645149230957e-09,
+                      "within_coarse_share": 0.5
+                    },
+                    {
+                      "affine_l2": [],
+                      "detail_grad": 2.8841109818353963,
+                      "detail_logit_rms": 0.874125556286534,
+                      "detail_rms": 0.999285379398311,
+                      "detail_weight": 1.1428066391633278,
+                      "epoch": 100,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "ga_detail_gap_l2": 0.039763063192367554,
+                      "group_coarse_share": 0.5,
+                      "group_within_grad_l2": [
+                        8.123746177566524,
+                        1.0844287343055714,
+                        6.503376038659295,
+                        0.7593347301514091
+                      ],
+                      "head_grad_cos": [
+                        0.32911429989945934,
+                        0.003581444339765566,
+                        0.0683318011782964
+                      ],
+                      "loss_by_route": [
+                        0.695751428604126,
+                        0.5299981236457825,
+                        0.5719600319862366,
+                        0.5040441751480103
+                      ],
+                      "raw_loss_parts": [
+                        [
+                          1.3584939241409302,
+                          0.680214524269104
+                        ],
+                        [
+                          1.6251014471054077,
+                          0.9396977424621582
+                        ]
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.014753332128748298,
+                        0.013995378627441823,
+                        0.013778282940620556,
+                        0.011033379938453436
+                      ],
+                      "route_gradient_error": 1.862645149230957e-09,
+                      "within_coarse_share": 0.5
+                    }
+                  ],
+       
 ```

@@ -2,7 +2,7 @@
 
 完整脱敏文件：`ai4s/programs/mvcnet/research/STATE.yaml`（[原文件](../STATE.yaml)）。
 
-完整公开文件 SHA-256：`7c315624b8cf0f601da66494188d66d33a5c1417602eb73a787431970652b0e1`。UTF-8 字节范围：[0, 500000) / 15999915。
+完整公开文件 SHA-256：`db2dfa1378078f9dcf39c50493f137fc6647613552c933a5163cde6a3645ff96`。UTF-8 字节范围：[0, 500000) / 31639365。
 
 这是连续文本片段，可能从 JSON 字段中间开始；按分段顺序拼接代码块可恢复完整脱敏正文。不是单独有效的 State，也不授予执行权限。
 
@@ -39,73 +39,58 @@
     "status": "CLOSED_NO_SIGNAL_EXACT_CONFIGURATION",
     "total_budget_hours": 42
   },
-  "active_round": "mvcnet-group-anchor-001-v1",
+  "active_round": "mvcnet-odd-support-v1",
   "active_run": {
-    "bundle_id": "2026-12-22_mvcnet_group_anchor_001_lab10-bundle",
+    "bundle_id": "2026-12-25_mvcnet_odd_support_lab10-bundle",
     "dispatch_status": "REMOTE_ACCEPTED",
-    "estimated_training_hours": 18.0,
+    "estimated_training_hours": 5.0,
     "execution_mode": "user_managed",
     "executor_id": "lab10",
-    "planned_units": 148,
-    "recorded_at": "2026-12-22T09:26:52.942855+00:00",
-    "round_id": "mvcnet-group-anchor-001-v1",
-    "run_prefix": "2026-12-22_mvcnet_group_anchor_001_lab10",
+    "planned_units": 130,
+    "recorded_at": "2026-12-25T13:40:06.037259+00:00",
+    "round_id": "mvcnet-odd-support-v1",
+    "run_prefix": "2026-12-25_mvcnet_odd_support_lab10",
     "transaction_operations": [
       {
         "operation": "upload",
-        "recorded_at": "2026-12-22T09:29:34.454108+00:00",
+        "recorded_at": "2026-12-25T13:41:39.474379+00:00",
         "result": {
           "action": "UPLOADED",
+          "bundle_id": "2026-12-25_mvcnet_odd_support_lab10-bundle",
+          "contract_sha256": "2e744cf0ae5fecd02d32a3a8dae4e173c02d3553e36e0419b62c34117eb27a2b",
+          "existing_files": 0,
           "monitor_powershell": "[REDACTED_MACHINE]",
-          "run_id": "2026-12-22_mvcnet_group_anchor_001_lab10-full-w1"
+          "run_id": "2026-12-25_mvcnet_odd_support_lab10-full-w1",
+          "source_manifest_sha256": "8bd5e574f76f10339e216bc8f751eb857624b84df2d54546dc2f49db865c0cda",
+          "verified_files": 14
         }
       },
       {
         "operation": "launch",
-        "recorded_at": "2026-12-22T09:30:00.534694+00:00",
+        "recorded_at": "2026-12-25T13:42:27.032661+00:00",
         "result": {
           "action": "SUBMISSION_SENT_NOT_VERIFIED",
           "monitor_powershell": "[REDACTED_MACHINE]",
-          "run_id": "2026-12-22_mvcnet_group_anchor_001_lab10-full-w1"
+          "run_id": "2026-12-25_mvcnet_odd_support_lab10-full-w1"
         }
       },
       {
         "operation": "probe",
-        "recorded_at": "2026-12-22T09:30:37.103994+00:00",
+        "recorded_at": "2026-12-25T13:43:17.836021+00:00",
         "result": {
           "action": "RECONCILE_SAME_NODE",
           "node_id": "qualification",
-          "run_id": "2026-12-22_mvcnet_group_anchor_001_lab10-full-w1",
+          "run_id": "2026-12-25_mvcnet_odd_support_lab10-full-w1",
           "status": "RUNNING",
           "timing": {
-            "contract_sha256": "8620ce51041a19af8b0b3ebb55f4333c192c473d2fd5a7bff096632ac7366e7f",
-            "execution_seconds": 34.30541372299194,
-            "queue_seconds": 0.9580216407775879,
+            "contract_sha256": "2e744cf0ae5fecd02d32a3a8dae4e173c02d3553e36e0419b62c34117eb27a2b",
+            "execution_seconds": 49.49011301994324,
+            "queue_seconds": 0.0,
             "queue_time_policy": "exclude_resource_wait",
-            "run_id": "2026-12-22_mvcnet_group_anchor_001_lab10-full-w1",
-            "transaction_id": "2026-12-22_mvcnet_group_anchor_001_lab10-tx",
+            "run_id": "2026-12-25_mvcnet_odd_support_lab10-full-w1",
+            "transaction_id": "2026-12-25_mvcnet_odd_support_lab10-tx",
             "waiting_for_resources": false,
-            "wall_seconds": 35.26343536376953
-          }
-        }
-      },
-      {
-        "operation": "probe",
-        "recorded_at": "2026-12-22T09:31:47.317902+00:00",
-        "result": {
-          "action": "RECONCILE_SAME_NODE",
-          "node_id": "science",
-          "run_id": "2026-12-22_mvcnet_group_anchor_001_lab10-full-w1",
-          "status": "RUNNING",
-          "timing": {
-            "contract_sha256": "8620ce51041a19af8b0b3ebb55f4333c192c473d2fd5a7bff096632ac7366e7f",
-            "execution_seconds": 103.54317784309387,
-            "queue_seconds": 1.932809829711914,
-            "queue_time_policy": "exclude_resource_wait",
-            "run_id": "2026-12-22_mvcnet_group_anchor_001_lab10-full-w1",
-            "transaction_id": "2026-12-22_mvcnet_group_anchor_001_lab10-tx",
-            "waiting_for_resources": false,
-            "wall_seconds": 105.47598767280579
+            "wall_seconds": 49.49011301994324
           }
         }
       }
@@ -14106,5 +14091,16 @@
                             "snapshot": 32
                           },
                           {
-                            "accur
+                            "accuracy_change": 0.0,
+                            "ce_improvement": 2.0272610345983821e-07,
+                            "pseudo_subject": 7,
+                            "relative_to_pre_ce": 2.924467536912821e-07,
+                            "seed": 4,
+                            "snapshot": 8
+                          },
+                          {
+                            "accuracy_change": 0.0013157894736842146,
+                            "ce_improvement": 6.014508179053024e-06,
+                            "pseudo_subject": 7,
+                            "relative_to
 ```

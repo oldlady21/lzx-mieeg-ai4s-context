@@ -2,23 +2,12 @@
 
 完整脱敏文件：`ai4s/programs/mvcnet/research/STATE.yaml`（[原文件](../STATE.yaml)）。
 
-完整公开文件 SHA-256：`7c315624b8cf0f601da66494188d66d33a5c1417602eb73a787431970652b0e1`。UTF-8 字节范围：[500000, 1000000) / 15999915。
+完整公开文件 SHA-256：`db2dfa1378078f9dcf39c50493f137fc6647613552c933a5163cde6a3645ff96`。UTF-8 字节范围：[500000, 1000000) / 31639365。
 
 这是连续文本片段，可能从 JSON 字段中间开始；按分段顺序拼接代码块可恢复完整脱敏正文。不是单独有效的 State，也不授予执行权限。
 
 ```yaml
-acy_change": 0.0,
-                            "ce_improvement": 2.0272610345983821e-07,
-                            "pseudo_subject": 7,
-                            "relative_to_pre_ce": 2.924467536912821e-07,
-                            "seed": 4,
-                            "snapshot": 8
-                          },
-                          {
-                            "accuracy_change": 0.0013157894736842146,
-                            "ce_improvement": 6.014508179053024e-06,
-                            "pseudo_subject": 7,
-                            "relative_to_pre_ce": 8.677218687190855e-06,
+_pre_ce": 8.677218687190855e-06,
                             "seed": 4,
                             "snapshot": 32
                           }
@@ -13768,5 +13757,15 @@ acy_change": 0.0,
                       },
                       "81-90": {
                         "gradient_l2": 15.067469024658203,
-               
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7039130434782608,
+                        "train_loss": 3.9968621706140453,
+                        "val_acc": 0.7370689655172413,
+                        "val_ce_original": 0.710441082517306,
+                        "val_ce_sample_weighted": 0.7143445559616748
+                      },
+                      "91-100": {
+                        "gradient_l2": 16.28892765045166,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.712336
 ```
