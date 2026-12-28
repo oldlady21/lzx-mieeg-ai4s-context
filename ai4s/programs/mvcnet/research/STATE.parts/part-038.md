@@ -2,350 +2,2103 @@
 
 完整脱敏文件：`ai4s/programs/mvcnet/research/STATE.yaml`（[原文件](../STATE.yaml)）。
 
-完整公开文件 SHA-256：`db2dfa1378078f9dcf39c50493f137fc6647613552c933a5163cde6a3645ff96`。UTF-8 字节范围：[18500000, 19000000) / 31639365。
+完整公开文件 SHA-256：`183c062a8c9c5a6b4a6bc7554c4adc8e66066216f7a682d968aceb93a354d70a`。UTF-8 字节范围：[18500000, 19000000) / 32496320。
 
 这是连续文本片段，可能从 JSON 字段中间开始；按分段顺序拼接代码块可恢复完整脱敏正文。不是单独有效的 State，也不授予执行权限。
 
 ```yaml
- [
-                        46,
-                        28,
-                        65,
-                        5
-                      ],
-                      [
-                        37,
-                        21,
-                        5,
-                        81
-                      ]
-                    ],
-                    "correct": 386,
-                    "counts": [
-                      221,
-                      175,
-                      79,
-                      101
-                    ],
-                    "denominator": 576,
-                    "group": {
-                      "abs_hand_bias_pp": 18.75,
-                      "feet_tongue_direct": 88.88888888888889,
-                      "group_accuracy": 72.91666666666667,
-                      "group_errors": 156,
-                      "hand_pred_pct": 68.75,
-                      "nll_group": 0.5660791688150157,
-                      "nll_within": 0.31240464692392617,
-                      "true_hand_direct": 89.23611111111111,
-                      "within_blocked": 127,
-                      "within_correct": 513
+                  "val_ce_original": 0.6997852971156439,
+                        "val_ce_sample_weighted": 0.7015269854973102
+                      }
                     },
-                    "macro_f1_pct": 66.27272282796929,
-                    "minimum_count_errors": 108,
-                    "nll": 0.8784838157389417,
-                    "pairwise_auc": {
-                      "0-1": 0.9562114197530864,
-                      "0-2": 0.8924093364197531,
-                      "0-3": 0.9282407407407407,
-                      "1-2": 0.9134355709876543,
-                      "1-3": 0.9186921296296297,
-                      "2-3": 0.9510030864197531
+                    "selected": {
+                      "gradient_l2": 26.578922271728516,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7146739130434783,
+                      "train_loss": 3.174340737277064,
+                      "val_acc": 0.7650862068965517,
+                      "val_ce_original": 0.7035662432511648,
+                      "val_ce_sample_weighted": 0.7063176714140793
                     },
-                    "recall_pct": {
-                      "0": 86.11111111111111,
-                      "1": 80.55555555555556,
-                      "2": 45.138888888888886,
-                      "3": 56.25
-                    },
-                    "truth": [
-                      144,
-                      144,
-                      144,
-                      144
-                    ]
+                    "selected_epoch": 98,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
                   },
-                  "X": {
-                    "brier": 0.4930293136293015,
-                    "confusion": [
-                      [
-                        125,
-                        9,
-                        6,
-                        4
-                      ],
-                      [
-                        23,
-                        109,
-                        4,
-                        8
-                      ],
-                      [
-                        50,
-                        17,
-                        73,
-                        4
-                      ],
-                      [
-                        46,
-                        20,
-                        8,
-                        70
-                      ]
-                    ],
-                    "correct": 377,
-                    "counts": [
-                      244,
-                      155,
-                      91,
-                      86
-                    ],
-                    "denominator": 576,
-                    "group": {
-                      "abs_hand_bias_pp": 19.270833333333332,
-                      "feet_tongue_direct": 86.45833333333333,
-                      "group_accuracy": 73.09027777777777,
-                      "group_errors": 155,
-                      "hand_pred_pct": 69.27083333333333,
-                      "nll_group": 0.5710096473747848,
-                      "nll_within": 0.3519373056636032,
-                      "true_hand_direct": 85.41666666666667,
-                      "within_blocked": 118,
-                      "within_correct": 495
+                  "fit-P-BNCI2014001-seed1-outer4": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 10.52531566619873,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.4982608695652174,
+                        "train_loss": 4.641491483819896,
+                        "val_acc": 0.5600215517241379,
+                        "val_ce_original": 1.0883162498474122,
+                        "val_ce_sample_weighted": 1.09096133338994
+                      },
+                      "11-20": {
+                        "gradient_l2": 12.730497264862061,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6082880434782609,
+                        "train_loss": 3.9769557015649206,
+                        "val_acc": 0.666271551724138,
+                        "val_ce_original": 0.898623701930046,
+                        "val_ce_sample_weighted": 0.9024385402942526
+                      },
+                      "21-30": {
+                        "gradient_l2": 12.098119735717773,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6444565217391304,
+                        "train_loss": 3.7227162011738484,
+                        "val_acc": 0.6950431034482758,
+                        "val_ce_original": 0.8318583506345749,
+                        "val_ce_sample_weighted": 0.8364814427392236
+                      },
+                      "81-90": {
+                        "gradient_l2": 15.062122821807861,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7070923913043478,
+                        "train_loss": 3.1992522802846186,
+                        "val_acc": 0.7506465517241379,
+                        "val_ce_original": 0.706524869799614,
+                        "val_ce_sample_weighted": 0.7088003627185164
+                      },
+                      "91-100": {
+                        "gradient_l2": 15.339281463623047,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7163858695652174,
+                        "train_loss": 3.160934167072691,
+                        "val_acc": 0.7614224137931034,
+                        "val_ce_original": 0.6906120991706849,
+                        "val_ce_sample_weighted": 0.6930494407127643
+                      }
                     },
-                    "macro_f1_pct": 65.08497836980914,
-                    "minimum_count_errors": 111,
-                    "nll": 0.9229469530383879,
-                    "pairwise_auc": {
-                      "0-1": 0.9417920524691358,
-                      "0-2": 0.8733603395061729,
-                      "0-3": 0.9192708333333334,
-                      "1-2": 0.8954957561728395,
-                      "1-3": 0.8990644290123457,
-                      "2-3": 0.9360050154320988
+                    "selected": {
+                      "gradient_l2": 14.307076454162598,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.716304347826087,
+                      "train_loss": 3.1236261211592575,
+                      "val_acc": 0.7758620689655172,
+                      "val_ce_original": 0.6906647702058156,
+                      "val_ce_sample_weighted": 0.692807845000563
                     },
-                    "recall_pct": {
-                      "0": 86.80555555555556,
-                      "1": 75.69444444444444,
-                      "2": 50.69444444444444,
-                      "3": 48.611111111111114
+                    "selected_epoch": 99,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-P-BNCI2014001-seed1-outer5": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 10.469855690002442,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.4973369565217392,
+                        "train_loss": 4.653204539726521,
+                        "val_acc": 0.5741379310344827,
+                        "val_ce_original": 1.0855211333433785,
+                        "val_ce_sample_weighted": 1.088996885357232
+                      },
+                      "11-20": {
+                        "gradient_l2": 14.037762641906738,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.619945652173913,
+                        "train_loss": 3.9074973866857334,
+                        "val_acc": 0.6872844827586206,
+                        "val_ce_original": 0.8663466199239094,
+                        "val_ce_sample_weighted": 0.8710350125000395
+                      },
+                      "21-30": {
+                        "gradient_l2": 13.72006721496582,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6546195652173914,
+                        "train_loss": 3.633124039090913,
+                        "val_acc": 0.7216594827586207,
+                        "val_ce_original": 0.7849579749504726,
+                        "val_ce_sample_weighted": 0.7911008680688923
+                      },
+                      "81-90": {
+                        "gradient_l2": 18.509520530700684,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7224456521739131,
+                        "train_loss": 3.0841260161893116,
+                        "val_acc": 0.7648706896551724,
+                        "val_ce_original": 0.6651760805646578,
+                        "val_ce_sample_weighted": 0.6661235526717942
+                      },
+                      "91-100": {
+                        "gradient_l2": 16.555936908721925,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7277173913043478,
+                        "train_loss": 3.0455920601713244,
+                        "val_acc": 0.7727370689655172,
+                        "val_ce_original": 0.6535553487141927,
+                        "val_ce_sample_weighted": 0.654481340276784
+                      }
                     },
-                    "truth": [
-                      144,
-                      144,
-                      144,
-                      144
-                    ]
+                    "selected": {
+                      "gradient_l2": 11.902987480163574,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7266304347826087,
+                      "train_loss": 3.0281627301512093,
+                      "val_acc": 0.7877155172413793,
+                      "val_ce_original": 0.653101791938146,
+                      "val_ce_sample_weighted": 0.6541634674729973
+                    },
+                    "selected_epoch": 94,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-P-BNCI2014001-seed1-outer6": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 9.71967635154724,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.4864945652173914,
+                        "train_loss": 4.722681098559807,
+                        "val_acc": 0.5535560344827586,
+                        "val_ce_original": 1.1086944826443992,
+                        "val_ce_sample_weighted": 1.1117197482750334
+                      },
+                      "11-20": {
+                        "gradient_l2": 12.193098068237305,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5927173913043478,
+                        "train_loss": 4.093573450220043,
+                        "val_acc": 0.6437499999999999,
+                        "val_ce_original": 0.9248529833555221,
+                        "val_ce_sample_weighted": 0.9304296092740421
+                      },
+                      "21-30": {
+                        "gradient_l2": 13.174395751953124,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6278260869565218,
+                        "train_loss": 3.843904882052849,
+                        "val_acc": 0.6808189655172414,
+                        "val_ce_original": 0.8531920886039733,
+                        "val_ce_sample_weighted": 0.8586518591847913
+                      },
+                      "81-90": {
+                        "gradient_l2": 15.133535003662109,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6940217391304349,
+                        "train_loss": 3.306624687129054,
+                        "val_acc": 0.7331896551724137,
+                        "val_ce_original": 0.7427564207712809,
+                        "val_ce_sample_weighted": 0.7459395478511679
+                      },
+                      "91-100": {
+                        "gradient_l2": 15.623093509674073,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6969565217391304,
+                        "train_loss": 3.2768412466706898,
+                        "val_acc": 0.7438577586206897,
+                        "val_ce_original": 0.7306527237097422,
+                        "val_ce_sample_weighted": 0.7342110861992014
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 13.586841583251953,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7016304347826087,
+                      "train_loss": 3.266686410739504,
+                      "val_acc": 0.7575431034482759,
+                      "val_ce_original": 0.7212233126163483,
+                      "val_ce_sample_weighted": 0.7250136404201902
+                    },
+                    "selected_epoch": 93,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-P-BNCI2014001-seed1-outer7": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 9.90935230255127,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.47375,
+                        "train_loss": 4.823499800418985,
+                        "val_acc": 0.5357758620689655,
+                        "val_ce_original": 1.1412963918844858,
+                        "val_ce_sample_weighted": 1.144706630706787
+                      },
+                      "11-20": {
+                        "gradient_l2": 12.984362411499024,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5804347826086957,
+                        "train_loss": 4.210412427063646,
+                        "val_acc": 0.6399784482758621,
+                        "val_ce_original": 0.9635147698720296,
+                        "val_ce_sample_weighted": 0.9688118634552791
+                      },
+                      "21-30": {
+                        "gradient_l2": 13.605525302886964,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6158695652173913,
+                        "train_loss": 3.9596689483215073,
+                        "val_acc": 0.6730603448275863,
+                        "val_ce_original": 0.8873397890726725,
+                        "val_ce_sample_weighted": 0.8933506320262776
+                      },
+                      "81-90": {
+                        "gradient_l2": 15.733227920532226,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6876630434782609,
+                        "train_loss": 3.4046275130633648,
+                        "val_acc": 0.7241379310344828,
+                        "val_ce_original": 0.7607734193404515,
+                        "val_ce_sample_weighted": 0.767179869988869
+                      },
+                      "91-100": {
+                        "gradient_l2": 13.566936683654784,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6920652173913042,
+                        "train_loss": 3.3660808937302953,
+                        "val_acc": 0.7234913793103448,
+                        "val_ce_original": 0.7526207472880682,
+                        "val_ce_sample_weighted": 0.7586892343800643
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 17.592456817626953,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7002717391304348,
+                      "train_loss": 3.354114733893296,
+                      "val_acc": 0.7349137931034483,
+                      "val_ce_original": 0.7457040707270305,
+                      "val_ce_sample_weighted": 0.7508082800898058
+                    },
+                    "selected_epoch": 90,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-P-BNCI2014001-seed1-outer8": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 11.430901050567627,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.48326086956521747,
+                        "train_loss": 4.781007619972887,
+                        "val_acc": 0.5553879310344827,
+                        "val_ce_original": 1.1181130095322929,
+                        "val_ce_sample_weighted": 1.1221736883294995
+                      },
+                      "11-20": {
+                        "gradient_l2": 13.66278953552246,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5855978260869564,
+                        "train_loss": 4.14376690017766,
+                        "val_acc": 0.6398706896551725,
+                        "val_ce_original": 0.9483503540356952,
+                        "val_ce_sample_weighted": 0.9533104261447644
+                      },
+                      "21-30": {
+                        "gradient_l2": 14.592830657958984,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6241304347826087,
+                        "train_loss": 3.904802202356273,
+                        "val_acc": 0.6716594827586208,
+                        "val_ce_original": 0.8806845557689666,
+                        "val_ce_sample_weighted": 0.8868160954837141
+                      },
+                      "81-90": {
+                        "gradient_l2": 15.251729011535645,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6869565217391305,
+                        "train_loss": 3.3478321597493923,
+                        "val_acc": 0.7288793103448276,
+                        "val_ce_original": 0.7516337198019029,
+                        "val_ce_sample_weighted": 0.7599321023143571
+                      },
+                      "91-100": {
+                        "gradient_l2": 14.701261138916015,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6871195652173914,
+                        "train_loss": 3.3273459635931872,
+                        "val_acc": 0.734698275862069,
+                        "val_ce_original": 0.7479597105582554,
+                        "val_ce_sample_weighted": 0.7563360190597074
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 15.835454940795898,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.6885869565217392,
+                      "train_loss": 3.302424060887304,
+                      "val_acc": 0.7435344827586207,
+                      "val_ce_original": 0.7393746674060822,
+                      "val_ce_sample_weighted": 0.7470864139754196
+                    },
+                    "selected_epoch": 100,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-P-BNCI2014001-seed2-outer0": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 10.98062219619751,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.4949184782608695,
+                        "train_loss": 4.718195532519242,
+                        "val_acc": 0.534051724137931,
+                        "val_ce_original": 1.113954765399297,
+                        "val_ce_sample_weighted": 1.124423219006637
+                      },
+                      "11-20": {
+                        "gradient_l2": 13.316605758666991,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5983967391304349,
+                        "train_loss": 4.097075603337123,
+                        "val_acc": 0.6432112068965518,
+                        "val_ce_original": 0.9293251985311508,
+                        "val_ce_sample_weighted": 0.9452595393205512
+                      },
+                      "21-30": {
+                        "gradient_l2": 13.463283061981201,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6299728260869566,
+                        "train_loss": 3.8502517597428687,
+                        "val_acc": 0.6685344827586208,
+                        "val_ce_original": 0.8617838335037231,
+                        "val_ce_sample_weighted": 0.8794138709018972
+                      },
+                      "81-90": {
+                        "gradient_l2": 13.984842014312743,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6932608695652174,
+                        "train_loss": 3.3459657155234233,
+                        "val_acc": 0.7185344827586208,
+                        "val_ce_original": 0.7455746784806252,
+                        "val_ce_sample_weighted": 0.7633014106031123
+                      },
+                      "91-100": {
+                        "gradient_l2": 15.630948066711426,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6961684782608695,
+                        "train_loss": 3.327439219787203,
+                        "val_acc": 0.7240301724137932,
+                        "val_ce_original": 0.7400002120931944,
+                        "val_ce_sample_weighted": 0.7579029702420893
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 12.632355690002441,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.696195652173913,
+                      "train_loss": 3.343849547978105,
+                      "val_acc": 0.7413793103448276,
+                      "val_ce_original": 0.7447737117608388,
+                      "val_ce_sample_weighted": 0.7613001404137447
+                    },
+                    "selected_epoch": 90,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-P-BNCI2014001-seed2-outer1": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 10.519194173812867,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.51625,
+                        "train_loss": 4.590409232830179,
+                        "val_acc": 0.5723060344827586,
+                        "val_ce_original": 1.0756687311331432,
+                        "val_ce_sample_weighted": 1.0828613455953269
+                      },
+                      "11-20": {
+                        "gradient_l2": 13.432882118225098,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6226902173913044,
+                        "train_loss": 3.9058659545306496,
+                        "val_acc": 0.675,
+                        "val_ce_original": 0.8811364098389944,
+                        "val_ce_sample_weighted": 0.8918273640090021
+                      },
+                      "21-30": {
+                        "gradient_l2": 13.991458129882812,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6588858695652173,
+                        "train_loss": 3.632274280745407,
+                        "val_acc": 0.6965517241379311,
+                        "val_ce_original": 0.8138788294792174,
+                        "val_ce_sample_weighted": 0.8271749917803138
+                      },
+                      "81-90": {
+                        "gradient_l2": 15.41814546585083,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7271739130434783,
+                        "train_loss": 3.0884110545289927,
+                        "val_acc": 0.7584051724137931,
+                        "val_ce_original": 0.6874966847896576,
+                        "val_ce_sample_weighted": 0.7012941938022087
+                      },
+                      "91-100": {
+                        "gradient_l2": 14.645201396942138,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7301086956521738,
+                        "train_loss": 3.0572019934654238,
+                        "val_acc": 0.7639008620689656,
+                        "val_ce_original": 0.6806047386924426,
+                        "val_ce_sample_weighted": 0.6944085280956893
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 15.395772933959961,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7260869565217392,
+                      "train_loss": 3.082030103124421,
+                      "val_acc": 0.7780172413793104,
+                      "val_ce_original": 0.6619293491045634,
+                      "val_ce_sample_weighted": 0.6752431700969564
+                    },
+                    "selected_epoch": 99,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-P-BNCI2014001-seed2-outer2": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 9.820797634124755,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.4768206521739131,
+                        "train_loss": 4.798479901922161,
+                        "val_acc": 0.5211206896551724,
+                        "val_ce_original": 1.1347371510664623,
+                        "val_ce_sample_weighted": 1.144028566418023
+                      },
+                      "11-20": {
+                        "gradient_l2": 13.606401729583741,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5798913043478262,
+                        "train_loss": 4.1942634541412875,
+                        "val_acc": 0.6217672413793103,
+                        "val_ce_original": 0.9566778198877971,
+                        "val_ce_sample_weighted": 0.9719157745098246
+                      },
+                      "21-30": {
+                        "gradient_l2": 13.661552238464356,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6139402173913043,
+                        "train_loss": 3.9420990783592744,
+                        "val_acc": 0.6579741379310345,
+                        "val_ce_original": 0.8859940447409947,
+                        "val_ce_sample_weighted": 0.9027495928879441
+                      },
+                      "81-90": {
+                        "gradient_l2": 14.903040981292724,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6829891304347826,
+                        "train_loss": 3.43408046220911,
+                        "val_acc": 0.7134698275862068,
+                        "val_ce_original": 0.7589177478353183,
+                        "val_ce_sample_weighted": 0.7766091184883281
+                      },
+                      "91-100": {
+                        "gradient_l2": 14.788256740570068,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6865217391304348,
+                        "train_loss": 3.4011098705489062,
+                        "val_acc": 0.721551724137931,
+                        "val_ce_original": 0.7547579287489256,
+                        "val_ce_sample_weighted": 0.7724304903683991
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 17.176361083984375,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.678804347826087,
+                      "train_loss": 3.3979522729742118,
+                      "val_acc": 0.7338362068965517,
+                      "val_ce_original": 0.7530214538176855,
+                      "val_ce_sample_weighted": 0.7707722932100296
+                    },
+                    "selected_epoch": 92,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-P-BNCI2014001-seed2-outer3": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 10.499757194519043,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5063858695652174,
+                        "train_loss": 4.628360214726678,
+                        "val_acc": 0.5581896551724138,
+                        "val_ce_original": 1.0902476521333058,
+                        "val_ce_sample_weighted": 1.098225634468013
+                      },
+                      "11-20": {
+                        "gradient_l2": 14.400776386260986,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6163858695652173,
+                        "train_loss": 3.968294617636451,
+                        "val_acc": 0.6665948275862069,
+                        "val_ce_original": 0.9001951255400977,
+                        "val_ce_sample_weighted": 0.9120752269851751
+                      },
+                      "21-30": {
+                        "gradient_l2": 12.452049732208252,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6471739130434783,
+                        "train_loss": 3.7136572143127173,
+                        "val_acc": 0.6921336206896552,
+                        "val_ce_original": 0.8309463618199031,
+                        "val_ce_sample_weighted": 0.8442045818115103
+                      },
+                      "81-90": {
+                        "gradient_l2": 15.722840595245362,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7127989130434782,
+                        "train_loss": 3.200064717490098,
+                        "val_acc": 0.7491379310344828,
+                        "val_ce_original": 0.7058343509833017,
+                        "val_ce_sample_weighted": 0.7200427839468265
+                      },
+                      "91-100": {
+                        "gradient_l2": 14.98675012588501,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7128532608695652,
+                        "train_loss": 3.174063132960221,
+                        "val_acc": 0.7483836206896551,
+                        "val_ce_original": 0.7038051372766494,
+                        "val_ce_sample_weighted": 0.7181392999558613
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 18.714887619018555,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7160326086956522,
+                      "train_loss": 3.1798828264762617,
+                      "val_acc": 0.7575431034482759,
+                      "val_ce_original": 0.6942067980766297,
+                      "val_ce_sample_weighted": 0.708998690391409
+                    },
+                    "selected_epoch": 85,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-P-BNCI2014001-seed2-outer4": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 10.318591451644897,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.507391304347826,
+                        "train_loss": 4.605928903201531,
+                        "val_acc": 0.5461206896551725,
+                        "val_ce_original": 1.0935836410522461,
+                        "val_ce_sample_weighted": 1.1010871580962476
+                      },
+                      "11-20": {
+                        "gradient_l2": 13.643395614624023,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6109239130434783,
+                        "train_loss": 3.940610994552743,
+                        "val_acc": 0.6497844827586207,
+                        "val_ce_original": 0.905274385213852,
+                        "val_ce_sample_weighted": 0.9166635844214209
+                      },
+                      "21-30": {
+                        "gradient_l2": 12.989274787902833,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6475815217391304,
+                        "train_loss": 3.7020638379557376,
+                        "val_acc": 0.6788793103448276,
+                        "val_ce_original": 0.8458303376038868,
+                        "val_ce_sample_weighted": 0.8591665646125529
+                      },
+                      "81-90": {
+                        "gradient_l2": 15.015137767791748,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7100815217391304,
+                        "train_loss": 3.162871828161437,
+                        "val_acc": 0.743426724137931,
+                        "val_ce_original": 0.7154116700092952,
+                        "val_ce_sample_weighted": 0.7307743674722211
+                      },
+                      "91-100": {
+                        "gradient_l2": 15.418032360076904,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.714945652173913,
+                        "train_loss": 3.1331271245561796,
+                        "val_acc": 0.7389008620689654,
+                        "val_ce_original": 0.7137434767683347,
+                        "val_ce_sample_weighted": 0.7292644601957552
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 18.585548400878906,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7048913043478261,
+                      "train_loss": 3.1492114724784064,
+                      "val_acc": 0.7607758620689655,
+                      "val_ce_original": 0.7022340307633083,
+                      "val_ce_sample_weighted": 0.7183335202521292
+                    },
+                    "selected_epoch": 85,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-P-BNCI2014001-seed2-outer5": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 10.221729755401611,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5115760869565217,
+                        "train_loss": 4.598008915062609,
+                        "val_acc": 0.5557112068965517,
+                        "val_ce_original": 1.0825887954235078,
+                        "val_ce_sample_weighted": 1.0909898291374076
+                      },
+                      "11-20": {
+                        "gradient_l2": 13.001802539825439,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.618641304347826,
+                        "train_loss": 3.90328496077965,
+                        "val_acc": 0.6747844827586207,
+                        "val_ce_original": 0.8726161942879358,
+                        "val_ce_sample_weighted": 0.8864782369342343
+                      },
+                      "21-30": {
+                        "gradient_l2": 13.648402881622314,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6531521739130436,
+                        "train_loss": 3.627178293261035,
+                        "val_acc": 0.7056034482758621,
+                        "val_ce_original": 0.7922421373923619,
+                        "val_ce_sample_weighted": 0.8074654706593218
+                      },
+                      "81-90": {
+                        "gradient_l2": 17.792088413238524,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7224184782608696,
+                        "train_loss": 3.079199799586987,
+                        "val_acc": 0.7633620689655173,
+                        "val_ce_original": 0.6562379199266435,
+                        "val_ce_sample_weighted": 0.671732989056357
+                      },
+                      "91-100": {
+                        "gradient_l2": 18.96769561767578,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7230434782608697,
+                        "train_loss": 3.056793824968667,
+                        "val_acc": 0.7620689655172415,
+                        "val_ce_original": 0.6522196924686432,
+                        "val_ce_sample_weighted": 0.6680375604793942
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 23.154605865478516,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7228260869565217,
+                      "train_loss": 3.1075432958274054,
+                      "val_acc": 0.78125,
+                      "val_ce_original": 0.6445413986841838,
+                      "val_ce_sample_weighted": 0.660269441275761
+                    },
+                    "selected_epoch": 85,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-P-BNCI2014001-seed2-outer6": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 9.442570209503174,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5004891304347827,
+                        "train_loss": 4.642202921571403,
+                        "val_acc": 0.5359913793103448,
+                        "val_ce_original": 1.105939970413844,
+                        "val_ce_sample_weighted": 1.1138386019344988
+                      },
+                      "11-20": {
+                        "gradient_l2": 10.3592041015625,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5942934782608695,
+                        "train_loss": 4.040442926308204,
+                        "val_acc": 0.6314655172413792,
+                        "val_ce_original": 0.9383086709181466,
+                        "val_ce_sample_weighted": 0.9506165592834867
+                      },
+                      "21-30": {
+                        "gradient_l2": 11.571383953094482,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6248913043478261,
+                        "train_loss": 3.8168002038166433,
+                        "val_acc": 0.6615301724137932,
+                        "val_ce_original": 0.8788940801223118,
+                        "val_ce_sample_weighted": 0.8931161147767102
+                      },
+                      "81-90": {
+                        "gradient_l2": 14.696222400665283,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6921739130434783,
+                        "train_loss": 3.3177902616303543,
+                        "val_acc": 0.7275862068965517,
+                        "val_ce_original": 0.7527674499154091,
+                        "val_ce_sample_weighted": 0.76952964360344
+                      },
+                      "91-100": {
+                        "gradient_l2": 14.568789005279541,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6937228260869566,
+                        "train_loss": 3.2729461336957995,
+                        "val_acc": 0.7216594827586207,
+                        "val_ce_original": 0.7426874340573947,
+                        "val_ce_sample_weighted": 0.7600569497408538
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 15.478469848632812,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.6951086956521739,
+                      "train_loss": 3.3343991205610077,
+                      "val_acc": 0.7413793103448276,
+                      "val_ce_original": 0.7382678141196569,
+                      "val_ce_sample_weighted": 0.7563628518375857
+                    },
+                    "selected_epoch": 85,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-P-BNCI2014001-seed2-outer7": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 8.357594013214111,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.4775815217391305,
+                        "train_loss": 4.80007808989492,
+                        "val_acc": 0.512823275862069,
+                        "val_ce_original": 1.1464188667138417,
+                        "val_ce_sample_weighted": 1.1529874452229205
+                      },
+                      "11-20": {
+                        "gradient_l2": 10.990390872955322,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5787500000000001,
+                        "train_loss": 4.219992513903256,
+                        "val_acc": 0.6237068965517241,
+                        "val_ce_original": 0.9785988036791485,
+                        "val_ce_sample_weighted": 0.9887937015500563
+                      },
+                      "21-30": {
+                        "gradient_l2": 12.258096981048585,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6187771739130434,
+                        "train_loss": 3.9466362805202087,
+                        "val_acc": 0.6587284482758621,
+                        "val_ce_original": 0.8983401757478713,
+                        "val_ce_sample_weighted": 0.9109441168349365
+                      },
+                      "81-90": {
+                        "gradient_l2": 15.608735466003418,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6882608695652175,
+                        "train_loss": 3.412074449966694,
+                        "val_acc": 0.7193965517241379,
+                        "val_ce_original": 0.7598148626089095,
+                        "val_ce_sample_weighted": 0.7750745228652296
+                      },
+                      "91-100": {
+                        "gradient_l2": 14.093114852905273,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.688641304347826,
+                        "train_loss": 3.3712997674942016,
+                        "val_acc": 0.7235991379310345,
+                        "val_ce_original": 0.7532978083690007,
+                        "val_ce_sample_weighted": 0.7681548517325829
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 14.084976196289062,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.69375,
+                      "train_loss": 3.381355149992581,
+                      "val_acc": 0.7446120689655172,
+                      "val_ce_original": 0.7384641389052073,
+                      "val_ce_sample_weighted": 0.7531271987947924
+                    },
+                    "selected_epoch": 99,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-P-BNCI2014001-seed2-outer8": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 9.399607515335083,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.48834239130434787,
+                        "train_loss": 4.74459973902538,
+                        "val_acc": 0.5255387931034483,
+                        "val_ce_original": 1.1444415771961212,
+                        "val_ce_sample_weighted": 1.1483331341167975
+                      },
+                      "11-20": {
+                        "gradient_l2": 12.983745193481445,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5922554347826087,
+                        "train_loss": 4.0898962732019095,
+                        "val_acc": 0.6220905172413793,
+                        "val_ce_original": 0.9762282105286916,
+                        "val_ce_sample_weighted": 0.9800329263868004
+                      },
+                      "21-30": {
+                        "gradient_l2": 13.668800926208496,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6271195652173913,
+                        "train_loss": 3.823104273039719,
+                        "val_acc": 0.6609913793103448,
+                        "val_ce_original": 0.9040504610538482,
+                        "val_ce_sample_weighted": 0.9072811239752274
+                      },
+                      "81-90": {
+                        "gradient_l2": 15.82548713684082,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6883695652173912,
+                        "train_loss": 3.3068198495897754,
+                        "val_acc": 0.7171336206896551,
+                        "val_ce_original": 0.7816840738058091,
+                        "val_ce_sample_weighted": 0.7832575247205538
+                      },
+                      "91-100": {
+                        "gradient_l2": 13.799012184143066,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6998369565217392,
+                        "train_loss": 3.24930100440979,
+                        "val_acc": 0.7181034482758621,
+                        "val_ce_original": 0.7749099630117415,
+                        "val_ce_sample_weighted": 0.7766999559155826
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 13.709870338439941,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7024456521739131,
+                      "train_loss": 3.25158389272361,
+                      "val_acc": 0.7359913793103449,
+                      "val_ce_original": 0.7670401076475779,
+                      "val_ce_sample_weighted": 0.7686142921447754
+                    },
+                    "selected_epoch": 100,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-R1-BNCI2014001-seed1-outer0": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 16.237043476104738,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5043206521739131,
+                        "train_loss": 4.597346393404336,
+                        "val_acc": 0.5629310344827586,
+                        "val_ce_original": 1.0889710772037504,
+                        "val_ce_sample_weighted": 1.09014239927818
+                      },
+                      "11-20": {
+                        "gradient_l2": 23.699676513671875,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6122282608695653,
+                        "train_loss": 3.8736639096819125,
+                        "val_acc": 0.6574353448275861,
+                        "val_ce_original": 0.9052679610252381,
+                        "val_ce_sample_weighted": 0.9090391709886749
+                      },
+                      "21-30": {
+                        "gradient_l2": 23.522946929931642,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6459239130434782,
+                        "train_loss": 3.5809130146585657,
+                        "val_acc": 0.6796336206896552,
+                        "val_ce_original": 0.8422346462806065,
+                        "val_ce_sample_weighted": 0.8490361238348072
+                      },
+                      "81-90": {
+                        "gradient_l2": 20.66509656906128,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7085597826086956,
+                        "train_loss": 3.0524527159230463,
+                        "val_acc": 0.7227370689655171,
+                        "val_ce_original": 0.7498970723152161,
+                        "val_ce_sample_weighted": 0.7559925638396164
+                      },
+                      "91-100": {
+                        "gradient_l2": 21.314333152770995,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7117119565217391,
+                        "train_loss": 3.029268020802531,
+                        "val_acc": 0.7198275862068966,
+                        "val_ce_original": 0.7461948599418005,
+                        "val_ce_sample_weighted": 0.7520297604388204
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 23.008581161499023,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7152173913043478,
+                      "train_loss": 3.0348769467452477,
+                      "val_acc": 0.7456896551724138,
+                      "val_ce_original": 0.7389531016349793,
+                      "val_ce_sample_weighted": 0.7446079788536861
+                    },
+                    "selected_epoch": 85,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-R1-BNCI2014001-seed1-outer1": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 16.175100135803223,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5177989130434782,
+                        "train_loss": 4.494020544660502,
+                        "val_acc": 0.5823275862068966,
+                        "val_ce_original": 1.0597346460819246,
+                        "val_ce_sample_weighted": 1.0604296213593976
+                      },
+                      "11-20": {
+                        "gradient_l2": 23.339969062805174,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6360326086956521,
+                        "train_loss": 3.6813382247398643,
+                        "val_acc": 0.6851293103448276,
+                        "val_ce_original": 0.8545976018905639,
+                        "val_ce_sample_weighted": 0.8559122241776566
+                      },
+                      "21-30": {
+                        "gradient_l2": 23.529960060119627,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6688858695652173,
+                        "train_loss": 3.3802869344579762,
+                        "val_acc": 0.715948275862069,
+                        "val_ce_original": 0.7826489863793055,
+                        "val_ce_sample_weighted": 0.7868717672496006
+                      },
+                      "81-90": {
+                        "gradient_l2": 21.853095722198486,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.731195652173913,
+                        "train_loss": 2.851504421439664,
+                        "val_acc": 0.7665948275862069,
+                        "val_ce_original": 0.6784310509761176,
+                        "val_ce_sample_weighted": 0.6819136153007376
+                      },
+                      "91-100": {
+                        "gradient_l2": 20.8506778717041,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7367934782608696,
+                        "train_loss": 2.8157621455603636,
+                        "val_acc": 0.7731681034482759,
+                        "val_ce_original": 0.670768561164538,
+                        "val_ce_sample_weighted": 0.6734469491859962
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 17.225149154663086,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7355978260869566,
+                      "train_loss": 2.8186935063066154,
+                      "val_acc": 0.7823275862068966,
+                      "val_ce_original": 0.665717895825704,
+                      "val_ce_sample_weighted": 0.6679635068465923
+                    },
+                    "selected_epoch": 86,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-R1-BNCI2014001-seed1-outer2": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 15.666642379760741,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.4923641304347826,
+                        "train_loss": 4.633383406030721,
+                        "val_acc": 0.5411637931034483,
+                        "val_ce_original": 1.1151734169324237,
+                        "val_ce_sample_weighted": 1.1166673929526887
+                      },
+                      "11-20": {
+                        "gradient_l2": 19.836003303527832,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6011684782608697,
+                        "train_loss": 3.9436722027844398,
+                        "val_acc": 0.6387931034482759,
+                        "val_ce_original": 0.9415125248829523,
+                        "val_ce_sample_weighted": 0.9448001094933213
+                      },
+                      "21-30": {
+                        "gradient_l2": 21.761647987365723,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.635,
+                        "train_loss": 3.663535876931815,
+                        "val_acc": 0.6660560344827586,
+                        "val_ce_original": 0.8796871268749236,
+                        "val_ce_sample_weighted": 0.8858592600658023
+                      },
+                      "81-90": {
+                        "gradient_l2": 19.00731964111328,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6931793478260869,
+                        "train_loss": 3.1479475876380656,
+                        "val_acc": 0.711206896551724,
+                        "val_ce_original": 0.7847292753060658,
+                        "val_ce_sample_weighted": 0.7921642722754643
+                      },
+                      "91-100": {
+                        "gradient_l2": 21.58450803756714,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7011956521739131,
+                        "train_loss": 3.0922601416193203,
+                        "val_acc": 0.7110991379310343,
+                        "val_ce_original": 0.7821510428190231,
+                        "val_ce_sample_weighted": 0.7888399677029972
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 16.92432403564453,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.6942934782608695,
+                      "train_loss": 3.156804388967054,
+                      "val_acc": 0.7241379310344828,
+                      "val_ce_original": 0.7622751553853353,
+                      "val_ce_sample_weighted": 0.7701551235955337
+                    },
+                    "selected_epoch": 86,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-R1-BNCI2014001-seed1-outer3": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 16.94355173110962,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5091847826086957,
+                        "train_loss": 4.55810670030528,
+                        "val_acc": 0.5608836206896551,
+                        "val_ce_original": 1.0828008457024894,
+                        "val_ce_sample_weighted": 1.0843492542875226
+                      },
+                      "11-20": {
+                        "gradient_l2": 21.622395324707032,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6275271739130435,
+                        "train_loss": 3.7530036552199,
+                        "val_acc": 0.6709051724137931,
+                        "val_ce_original": 0.8803097605705261,
+                        "val_ce_sample_weighted": 0.8834165805372699
+                      },
+                      "21-30": {
+                        "gradient_l2": 23.52211093902588,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6610054347826088,
+                        "train_loss": 3.4740373475798245,
+                        "val_acc": 0.691271551724138,
+                        "val_ce_original": 0.8173203454415005,
+                        "val_ce_sample_weighted": 0.8228915270032553
+                      },
+                      "81-90": {
+                        "gradient_l2": 22.620314598083496,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7205706521739131,
+                        "train_loss": 2.955502134150472,
+                        "val_acc": 0.7377155172413793,
+                        "val_ce_original": 0.721963134209315,
+                        "val_ce_sample_weighted": 0.7259232048330635
+                      },
+                      "91-100": {
+                        "gradient_l2": 22.168305015563966,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7286141304347826,
+                        "train_loss": 2.8769221982051585,
+                        "val_acc": 0.7375,
+                        "val_ce_original": 0.7135756313800812,
+                        "val_ce_sample_weighted": 0.7180572176801747
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 18.588668823242188,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7244565217391304,
+                      "train_loss": 2.910540847942747,
+                      "val_acc": 0.7532327586206896,
+                      "val_ce_original": 0.7019476473331452,
+                      "val_ce_sample_weighted": 0.7082916333757597
+                    },
+                    "selected_epoch": 94,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-R1-BNCI2014001-seed1-outer4": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 15.866812992095948,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5021467391304348,
+                        "train_loss": 4.5796783130744405,
+                        "val_acc": 0.5566810344827585,
+                        "val_ce_original": 1.0863329664866128,
+                        "val_ce_sample_weighted": 1.089801969815945
+                      },
+                      "11-20": {
+                        "gradient_l2": 18.95201416015625,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6176902173913044,
+                        "train_loss": 3.805642112781262,
+                        "val_acc": 0.6775862068965517,
+                        "val_ce_original": 0.8863424122333526,
+                        "val_ce_sample_weighted": 0.8907995201390365
+                      },
+                      "21-30": {
+                        "gradient_l2": 20.10222759246826,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.652445652173913,
+                        "train_loss": 3.509164734544425,
+                        "val_acc": 0.7044181034482759,
+                        "val_ce_original": 0.8214152538776398,
+                        "val_ce_sample_weighted": 0.8272153796820805
+                      },
+                      "81-90": {
+                        "gradient_l2": 20.769120693206787,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7185597826086957,
+                        "train_loss": 2.9518756346455937,
+                        "val_acc": 0.7476293103448277,
+                        "val_ce_original": 0.704483629266421,
+                        "val_ce_sample_weighted": 0.7097366910556266
+                      },
+                      "91-100": {
+                        "gradient_l2": 22.078697681427002,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7224184782608696,
+                        "train_loss": 2.9152315717318964,
+                        "val_acc": 0.751616379310345,
+                        "val_ce_original": 0.6983768399556478,
+                        "val_ce_sample_weighted": 0.7035683481857695
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 15.63719654083252,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7127717391304348,
+                      "train_loss": 2.9569770837652274,
+                      "val_acc": 0.7607758620689655,
+                      "val_ce_original": 0.6999128520488739,
+                      "val_ce_sample_weighted": 0.7035954759038728
+                    },
+                    "selected_epoch": 82,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-R1-BNCI2014001-seed1-outer5": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 16.32265157699585,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5082065217391304,
+                        "train_loss": 4.536464459320594,
+                        "val_acc": 0.5668103448275862,
+                        "val_ce_original": 1.0713735981782277,
+                        "val_ce_sample_weighted": 1.0735026232127487
+                      },
+                      "11-20": {
+                        "gradient_l2": 19.427552032470704,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6220923913043477,
+                        "train_loss": 3.7492296893021155,
+                        "val_acc": 0.6809267241379311,
+                        "val_ce_original": 0.86473763803641,
+                        "val_ce_sample_weighted": 0.8689357350612508
+                      },
+                      "21-30": {
+                        "gradient_l2": 21.359061431884765,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6611684782608697,
+                        "train_loss": 3.4412530286558742,
+                        "val_acc": 0.7090517241379309,
+                        "val_ce_original": 0.7946180411179861,
+                        "val_ce_sample_weighted": 0.8012106926276766
+                      },
+                      "81-90": {
+                        "gradient_l2": 23.84708547592163,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7319565217391305,
+                        "train_loss": 2.8230987413176174,
+                        "val_acc": 0.7514008620689655,
+                        "val_ce_original": 0.6690612278381983,
+                        "val_ce_sample_weighted": 0.6746478558614337
+                      },
+                      "91-100": {
+                        "gradient_l2": 22.12320327758789,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7327717391304348,
+                        "train_loss": 2.8024456714761667,
+                        "val_acc": 0.7592672413793105,
+                        "val_ce_original": 0.659501593609651,
+                        "val_ce_sample_weighted": 0.6648251344417704
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 23.373010635375977,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7377717391304348,
+                      "train_loss": 2.83239000008024,
+                      "val_acc": 0.771551724137931,
+                      "val_ce_original": 0.6514083554347356,
+                      "val_ce_sample_weighted": 0.6571191765111069
+                    },
+                    "selected_epoch": 96,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-R1-BNCI2014001-seed1-outer6": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 16.51226634979248,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.496820652173913,
+                        "train_loss": 4.60714282167369,
+                        "val_acc": 0.5566810344827586,
+                        "val_ce_original": 1.0925589664777122,
+                        "val_ce_sample_weighted": 1.095696608773593
+                      },
+                      "11-20": {
+                        "gradient_l2": 20.543135833740234,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6136956521739131,
+                        "train_loss": 3.8470952325853807,
+                        "val_acc": 0.6575431034482758,
+                        "val_ce_original": 0.9045900297164916,
+                        "val_ce_sample_weighted": 0.9109872976253772
+                      },
+                      "21-30": {
+                        "gradient_l2": 19.004262447357178,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6459782608695652,
+                        "train_loss": 3.5640374323417396,
+                        "val_acc": 0.6793103448275863,
+                        "val_ce_original": 0.8435279442866642,
+                        "val_ce_sample_weighted": 0.8514667486322336
+                      },
+                      "81-90": {
+                        "gradient_l2": 25.15284366607666,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7028260869565217,
+                        "train_loss": 3.071343523058398,
+                        "val_acc": 0.7242456896551724,
+                        "val_ce_original": 0.7506970211863517,
+                        "val_ce_sample_weighted": 0.7570150962163662
+                      },
+                      "91-100": {
+                        "gradient_l2": 20.79046974182129,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7082608695652174,
+                        "train_loss": 3.045710118063565,
+                        "val_acc": 0.7245689655172415,
+                        "val_ce_original": 0.7504621960719426,
+                        "val_ce_sample_weighted": 0.7564708590507507
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 21.873329162597656,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.70625,
+                      "train_loss": 3.035618613506186,
+                      "val_acc": 0.7413793103448276,
+                      "val_ce_original": 0.7292673846085866,
+                      "val_ce_sample_weighted": 0.736566619626407
+                    },
+                    "selected_epoch": 97,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-R1-BNCI2014001-seed1-outer7": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 17.107716751098632,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.49114130434782605,
+                        "train_loss": 4.652131133655022,
+                        "val_acc": 0.5364224137931034,
+                        "val_ce_original": 1.1180794330437978,
+                        "val_ce_sample_weighted": 1.1203955157049772
+                      },
+                      "11-20": {
+                        "gradient_l2": 23.333734703063964,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6018749999999999,
+                        "train_loss": 3.9446308732032778,
+                        "val_acc": 0.6370689655172413,
+                        "val_ce_original": 0.9458683121204376,
+                        "val_ce_sample_weighted": 0.9509127244867127
+                      },
+                      "21-30": {
+                        "gradient_l2": 20.534948348999023,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6380706521739132,
+                        "train_loss": 3.6552431250440662,
+                        "val_acc": 0.663793103448276,
+                        "val_ce_original": 0.8854098790884016,
+                        "val_ce_sample_weighted": 0.8917734433864725
+                      },
+                      "81-90": {
+                        "gradient_l2": 23.612644577026366,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7021195652173913,
+                        "train_loss": 3.1340613324066693,
+                        "val_acc": 0.7113146551724138,
+                        "val_ce_original": 0.7790600810448328,
+                        "val_ce_sample_weighted": 0.7857836075897875
+                      },
+                      "91-100": {
+                        "gradient_l2": 18.338453578948975,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7035597826086957,
+                        "train_loss": 3.09603955046884,
+                        "val_acc": 0.7115301724137931,
+                        "val_ce_original": 0.7738340330123902,
+                        "val_ce_sample_weighted": 0.780943236782633
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 16.6256103515625,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.6986413043478261,
+                      "train_loss": 3.1158443730452965,
+                      "val_acc": 0.7252155172413793,
+                      "val_ce_original": 0.7646298031012217,
+                      "val_ce_sample_weighted": 0.7725056656475725
+                    },
+                    "selected_epoch": 82,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-R1-BNCI2014001-seed1-outer8": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 19.982316493988037,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5014945652173913,
+                        "train_loss": 4.601455464445311,
+                        "val_acc": 0.558728448275862,
+                        "val_ce_original": 1.0899437459309895,
+                        "val_ce_sample_weighted": 1.0969210371888916
+                      },
+                      "11-20": {
+                        "gradient_l2": 24.819624519348146,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6072010869565216,
+                        "train_loss": 3.9037214694351987,
+                        "val_acc": 0.6422413793103449,
+                        "val_ce_original": 0.9206605700651804,
+                        "val_ce_sample_weighted": 0.9296739537140418
+                      },
+                      "21-30": {
+                        "gradient_l2": 22.096990203857423,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6414130434782609,
+                        "train_loss": 3.6357758246619127,
+                        "val_acc": 0.6669181034482758,
+                        "val_ce_original": 0.87062890569369,
+                        "val_ce_sample_weighted": 0.8806468114770691
+                      },
+                      "81-90": {
+                        "gradient_l2": 21.767599296569824,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.703858695652174,
+                        "train_loss": 3.116810880447256,
+                        "val_acc": 0.7094827586206897,
+                        "val_ce_original": 0.7727703658739726,
+                        "val_ce_sample_weighted": 0.7838594604155114
+                      },
+                      "91-100": {
+                        "gradient_l2": 20.897622680664064,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7101086956521738,
+                        "train_loss": 3.066996199714726,
+                        "val_acc": 0.7105603448275862,
+                        "val_ce_original": 0.7655205871661505,
+                        "val_ce_sample_weighted": 0.7765560532438345
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 20.40102767944336,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.6910326086956522,
+                      "train_loss": 3.1024905648724785,
+                      "val_acc": 0.7241379310344828,
+                      "val_ce_original": 0.7753571073214213,
+                      "val_ce_sample_weighted": 0.7848411695710544
+                    },
+                    "selected_epoch": 79,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-R1-BNCI2014001-seed2-outer0": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 18.86885061264038,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5084510869565217,
+                        "train_loss": 4.560667906136349,
+                        "val_acc": 0.5292025862068966,
+                        "val_ce_original": 1.1203710536162057,
+                        "val_ce_sample_weighted": 1.1279757914872006
+                      },
+                      "11-20": {
+                        "gradient_l2": 21.128190994262695,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6134510869565217,
+                        "train_loss": 3.828980651806141,
+                        "val_acc": 0.6317887931034484,
+                        "val_ce_original": 0.9303912997245789,
+                        "val_ce_sample_weighted": 0.9433952230831671
+                      },
+                      "21-30": {
+                        "gradient_l2": 20.08806447982788,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6488315217391305,
+                        "train_loss": 3.576346726253115,
+                        "val_acc": 0.6590517241379311,
+                        "val_ce_original": 0.8684145681063334,
+                        "val_ce_sample_weighted": 0.8837963796895126
+                      },
+                      "81-90": {
+                        "gradient_l2": 18.936716175079347,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7088315217391304,
+                        "train_loss": 3.024634875305768,
+                        "val_acc": 0.7174568965517242,
+                        "val_ce_original": 0.7606459875901539,
+                        "val_ce_sample_weighted": 0.7765329640487145
+                      },
+                      "91-100": {
+                        "gradient_l2": 22.848692321777342,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7107065217391305,
+                        "train_loss": 3.0131653105390486,
+                        "val_acc": 0.7226293103448276,
+                        "val_ce_original": 0.7536957858006159,
+                        "val_ce_sample_weighted": 0.7685944135846763
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 20.582059860229492,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7138586956521739,
+                      "train_loss": 3.021340921007354,
+                      "val_acc": 0.7316810344827587,
+                      "val_ce_original": 0.7593621989091237,
+                      "val_ce_sample_weighted": 0.774388654478665
+                    },
+                    "selected_epoch": 84,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-R1-BNCI2014001-seed2-outer1": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 19.036228275299074,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5240217391304347,
+                        "train_loss": 4.438064599448237,
+                        "val_acc": 0.5598060344827587,
+                        "val_ce_original": 1.0801411624749502,
+                        "val_ce_sample_weighted": 1.0887428082268813
+                      },
+                      "11-20": {
+                        "gradient_l2": 24.275397109985352,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6444565217391304,
+                        "train_loss": 3.6383080190625683,
+                        "val_acc": 0.6648706896551724,
+                        "val_ce_original": 0.8773928451538084,
+                        "val_ce_sample_weighted": 0.8892155343088609
+                      },
+                      "21-30": {
+                        "gradient_l2": 21.06129035949707,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6717663043478261,
+                        "train_loss": 3.371487598172549,
+                        "val_acc": 0.6878232758620689,
+                        "val_ce_original": 0.8188347568114598,
+                        "val_ce_sample_weighted": 0.8319880944901501
+                      },
+                      "81-90": {
+                        "gradient_l2": 20.12101831436157,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7366304347826086,
+                        "train_loss": 2.8088686423055056,
+                        "val_acc": 0.7398706896551726,
+                        "val_ce_original": 0.710978781580925,
+                        "val_ce_sample_weighted": 0.7261887027271862
+                      },
+                      "91-100": {
+                        "gradient_l2": 23.03369884490967,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7403260869565218,
+                        "train_loss": 2.7852178127601226,
+                        "val_acc": 0.7421336206896552,
+                        "val_ce_original": 0.7075744976600011,
+                        "val_ce_sample_weighted": 0.72224567604476
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 19.870370864868164,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7358695652173913,
+                      "train_loss": 2.8091655065273415,
+                      "val_acc": 0.7521551724137931,
+                      "val_ce_original": 0.7053706506888072,
+                      "val_ce_sample_weighted": 0.7201483095514363
+                    },
+                    "selected_epoch": 92,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-R1-BNCI2014001-seed2-outer2": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 17.13589572906494,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.4908695652173913,
+                        "train_loss": 4.641229101707195,
+                        "val_acc": 0.5315732758620689,
+                        "val_ce_original": 1.1172518726189933,
+                        "val_ce_sample_weighted": 1.1260152656456521
+                      },
+                      "11-20": {
+                        "gradient_l2": 23.275136947631836,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6023641304347827,
+                        "train_loss": 3.93620993721074,
+                        "val_acc": 0.6413793103448275,
+                        "val_ce_original": 0.9315684111913045,
+                        "val_ce_sample_weighted": 0.946319819935437
+                      },
+                      "21-30": {
+                        "gradient_l2": 21.059358406066895,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6318206521739131,
+                        "train_loss": 3.6858491860587024,
+                        "val_acc": 0.6586206896551725,
+                        "val_ce_original": 0.8737767452001572,
+                        "val_ce_sample_weighted": 0.8903494285098438
+                      },
+                      "81-90": {
+                        "gradient_l2": 21.256645965576173,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6958423913043479,
+                        "train_loss": 3.1405390690112935,
+                        "val_acc": 0.7089439655172415,
+                        "val_ce_original": 0.7685106585423152,
+                        "val_ce_sample_weighted": 0.7873267205624744
+                      },
+                      "91-100": {
+                        "gradient_l2": 22.151101112365723,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7010326086956522,
+                        "train_loss": 3.111745845654915,
+                        "val_acc": 0.7054956896551724,
+                        "val_ce_original": 0.7683035079638163,
+                        "val_ce_sample_weighted": 0.7869664086350079
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 25.188520431518555,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.69375,
+                      "train_loss": 3.145660708690512,
+                      "val_acc": 0.7209051724137931,
+                      "val_ce_original": 0.7597328503926595,
+                      "val_ce_sample_weighted": 0.778069584534086
+                    },
+                    "selected_epoch": 92,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-R1-BNCI2014001-seed2-outer3": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 17.211048316955566,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5182065217391304,
+                        "train_loss": 4.4967959477983666,
+                        "val_acc": 0.5576508620689655,
+                        "val_ce_original": 1.0796142506599424,
+                        "val_ce_sample_weighted": 1.0872720636170488
+                      },
+                      "11-20": {
+                        "gradient_l2": 25.301692962646484,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6352445652173913,
+                        "train_loss": 3.69197855776754,
+                        "val_acc": 0.677478448275862,
+                        "val_ce_original": 0.8699329763650894,
+                        "val_ce_sample_weighted": 0.8820320617536017
+                      },
+                      "21-30": {
+                        "gradient_l2": 21.63313045501709,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6625,
+                        "train_loss": 3.4521712196284335,
+                        "val_acc": 0.6961206896551724,
+                        "val_ce_original": 0.8175626397132874,
+                        "val_ce_sample_weighted": 0.8313239134591202
+                      },
+                      "81-90": {
+                        "gradient_l2": 22.185639572143554,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7248097826086958,
+                        "train_loss": 2.911070273045836,
+                        "val_acc": 0.7355603448275863,
+                        "val_ce_original": 0.7254015232125918,
+                        "val_ce_sample_weighted": 0.7421145384167802
+                      },
+                      "91-100": {
+                        "gradient_l2": 22.49370002746582,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7243478260869566,
+                        "train_loss": 2.8930403448384383,
+                        "val_acc": 0.7396551724137931,
+                        "val_ce_original": 0.7185411789019904,
+                        "val_ce_sample_weighted": 0.7349669311580987
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 17.886945724487305,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7154891304347826,
+                      "train_loss": 2.9482029059837602,
+                      "val_acc": 0.7489224137931034,
+                      "val_ce_original": 0.7140318463246028,
+                      "val_ce_sample_weighted": 0.7310343420711057
+                    },
+                    "selected_epoch": 80,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-R1-BNCI2014001-seed2-outer4": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 16.162197494506835,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5148097826086957,
+                        "train_loss": 4.5163029498067395,
+                        "val_acc": 0.5478448275862069,
+                        "val_ce_original": 1.0854730768998462,
+                        "val_ce_sample_weighted": 1.093454794431555
+                      },
+                      "11-20": {
+                        "gradient_l2": 22.406682205200195,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6270652173913043,
+                        "train_loss": 3.7475925396228655,
+                        "val_acc": 0.6619612068965517,
+                        "val_ce_original": 0.8915000063180922,
+                        "val_ce_sample_weighted": 0.9040311557465586
+                      },
+                      "21-30": {
+                        "gradient_l2": 20.68774633407593,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6561684782608694,
+                        "train_loss": 3.491964248131061,
+                        "val_acc": 0.6893318965517241,
+                        "val_ce_original": 0.8350918396313987,
+                        "val_ce_sample_weighted": 0.8491634726524353
+                      },
+                      "81-90": {
+                        "gradient_l2": 21.590284442901613,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7247010869565216,
+                        "train_loss": 2.9069078472153893,
+                        "val_acc": 0.7344827586206896,
+                        "val_ce_original": 0.7120479919513066,
+                        "val_ce_sample_weighted": 0.7272045558896558
+                      },
+                      "91-100": {
+                        "gradient_l2": 21.957592296600343,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.730516304347826,
+                        "train_loss": 2.853184069436172,
+                        "val_acc": 0.7344827586206897,
+                        "val_ce_original": 0.7179586738348007,
+                        "val_ce_sample_weighted": 0.7326257346005276
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 20.039716720581055,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7339673913043478,
+                      "train_loss": 2.8447164091570625,
+                      "val_acc": 0.7510775862068966,
+                      "val_ce_original": 0.7170842230319977,
+                      "val_ce_sample_weighted": 0.731960561768762
+                    },
+                    "selected_epoch": 95,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-R1-BNCI2014001-seed2-outer5": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 17.21697778701782,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5165489130434783,
+                        "train_loss": 4.474529652759946,
+                        "val_acc": 0.5438577586206897,
+                        "val_ce_original": 1.0842190456390381,
+                        "val_ce_sample_weighted": 1.092539957474018
+                      },
+                      "11-20": {
+                        "gradient_l2": 21.24131088256836,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6349184782608696,
+                        "train_loss": 3.6483340357912,
+                        "val_acc": 0.6603448275862069,
+                        "val_ce_original": 0.8691035505135855,
+                        "val_ce_sample_weighted": 0.8825015026947549
+                      },
+                      "21-30": {
+                        "gradient_l2": 21.94452896118164,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6674728260869565,
+                        "train_loss": 3.366269264138978,
+                        "val_acc": 0.6894396551724137,
+                        "val_ce_original": 0.8039816045761109,
+                        "val_ce_sample_weighted": 0.8188954916493646
+                      },
+                      "81-90": {
+                        "gradient_l2": 19.735461044311524,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.734266304347826,
+                        "train_loss": 2.791427927592705,
+                        "val_acc": 0.7414870689655173,
+                        "val_ce_original": 0.6793998749057452,
+                        "val_ce_sample_weighted": 0.6944807689251571
+                      },
+                      "91-100": {
+                        "gradient_l2": 22.789042472839355,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7347010869565217,
+                        "train_loss": 2.763524567053236,
+                        "val_acc": 0.7461206896551724,
+                        "val_ce_original": 0.679532882074515,
+                        "val_ce_sample_weighted": 0.694150029225596
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 22.573789596557617,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7339673913043478,
+                      "train_loss": 2.784975824684932,
+                      "val_acc": 0.759698275862069,
+                      "val_ce_original": 0.6637585699558258,
+                      "val_ce_sample_weighted": 0.6758236936454115
+                    },
+                    "selected_epoch": 99,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-R1-BNCI2014001-seed2-outer6": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 15.584283065795898,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5027989130434782,
+                        "train_loss": 4.584836322274701,
+                        "val_acc": 0.5275862068965517,
+                        "val_ce_original": 1.1113469366232556,
+                        "val_ce_sample_weighted": 1.1200990835140492
+                      },
+                      "11-20": {
+                        "gradient_l2": 17.622768306732176,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6171739130434782,
+                        "train_loss": 3.7982243694108107,
+                        "val_acc": 0.6373922413793104,
+                        "val_ce_original": 0.9188405927022298,
+                        "val_ce_sample_weighted": 0.9322772683768438
+                      },
+                      "21-30": {
+                        "gradient_l2": 20.53634910583496,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6514130434782608,
+                        "train_loss": 3.5477228090680883,
+                        "val_acc": 0.6695043103448276,
+                        "val_ce_original": 0.8603920916716257,
+                        "val_ce_sample_weighted": 0.8757147040860407
+                      },
+                      "81-90": {
+                        "gradient_l2": 23.0378436088562,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7089673913043477,
+                        "train_loss": 3.0254128045049207,
+                        "val_acc": 0.7089439655172414,
+                        "val_ce_original": 0.7709826636314393,
+                        "val_ce_sample_weighted": 0.788484419317081
+                      },
+                      "91-100": {
+                        "gradient_l2": 21.57642345428467,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7134239130434782,
+                        "train_loss": 2.9898027872217114,
+                        "val_acc": 0.715301724137931,
+                        "val_ce_original": 0.7624421034256617,
+                        "val_ce_sample_weighted": 0.7793281910748316
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 18.39196014404297,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7084239130434783,
+                      "train_loss": 2.9877626772584587,
+                      "val_acc": 0.7327586206896551,
+                      "val_ce_original": 0.7463801741600037,
+                      "val_ce_sample_weighted": 0.7626149017235329
+                    },
+                    "selected_epoch": 99,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-R1-BNCI2014001-seed2-outer7": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 16.569357776641844,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.49399456521739127,
+                        "train_loss": 4.64420560063987,
+                        "val_acc": 0.5345905172413794,
+                        "val_ce_original": 1.1259239423274994,
+                        "val_ce_sample_weighted": 1.133030562154178
+                      },
+                      "11-20": {
+                        "gradient_l2": 19.928615188598634,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6046467391304348,
+                        "train_loss": 3.913155108484729,
+                        "val_acc": 0.6290948275862067,
+                        "val_ce_original": 0.9458006731669109,
+                        "val_ce_sample_weighted": 0.95732463577698
+                      },
+                      "21-30": {
+                        "gradient_l2": 22.53986873626709,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6380434782608695,
+                        "train_loss": 3.653040307143639,
+                        "val_acc": 0.6591594827586207,
+                        "val_ce_original": 0.8879423687855402,
+                        "val_ce_sample_weighted": 0.9009072520609559
+                      },
+                      "81-90": {
+                        "gradient_l2": 21.94297037124634,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7075815217391304,
+                        "train_loss": 3.055259756384225,
+                        "val_acc": 0.7150862068965517,
+                        "val_ce_original": 0.7728143123785653,
+                        "val_ce_sample_weighted": 0.7880495322161709
+                      },
+                      "91-100": {
+                        "gradient_l2": 21.086614990234374,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.713913043478261,
+                        "train_loss": 3.023610463841208,
+                        "val_acc": 0.7169181034482759,
+                        "val_ce_original": 0.7697335741917293,
+                        "val_ce_sample_weighted": 0.7845247693102936
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 22.368423461914062,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7057065217391304,
+                      "train_loss": 3.0265390256355547,
+                      "val_acc": 0.728448275862069,
+                      "val_ce_original": 0.7661555647850037,
+                      "val_ce_sample_weighted": 0.7822368011392397
+                    },
+                    "selected_epoch": 81,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-R1-BNCI2014001-seed2-outer8": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 18.2782639503479,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5046195652173913,
+                        "train_loss": 4.593271754116848,
+                        "val_acc": 0.5338362068965516,
+                        "val_ce_original": 1.1231353970368703,
+                        "val_ce_sample_weighted": 1.1229075298227111
+                      },
+                      "11-20": {
+                        "gradient_l2": 19.832524585723878,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6175815217391303,
+                        "train_loss": 3.8404146083470048,
+                        "val_acc": 0.6404094827586206,
+                        "val_ce_original": 0.9383062883218128,
+                        "val_ce_sample_weighted": 0.9405222228888809
+                      },
+                      "21-30": {
+                        "gradient_l2": 21.15035457611084,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6486413043478261,
+                        "train_loss": 3.581580573114856,
+                        "val_acc": 0.6587284482758621,
+                        "val_ce_original": 0.8813678721586863,
+                        "val_ce_sample_weighted": 0.8831475958741943
+                      },
+                      "81-90": {
+                        "gradient_l2": 24.913660526275635,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7095108695652174,
+                        "train_loss": 3.053050629023848,
+                        "val_acc": 0.7010775862068966,
+                        "val_ce_original": 0.8054761966069538,
+                        "val_ce_sample_weighted": 0.8061679527677338
+                      },
+                      "91-100": {
+                        "gradient_l2": 18.051415348052977,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.715461956521739,
+                        "train_loss": 2.996063347109433,
+                        "val_acc": 0.7072198275862068,
+                        "val_ce_original": 0.7944951772689819,
+                        "val_ce_sample_weighted": 0.7954239224565439
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 22.096548080444336,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7184782608695652,
+                      "train_loss": 2.9807429478086274,
+                      "val_acc": 0.7165948275862069,
+                      "val_ce_original": 0.7997117976347605,
+                      "val_ce_sample_weighted": 0.8011097866913368
+                    },
+                    "selected_epoch": 93,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
                   }
-                },
-                "seed3-outer7": {
-                  "M4": {
-                    "brier": 0.3780102832557186,
+                }
+              },
+              "disposition": "NO_CONJUNCTION_PASSED",
+              "fold_metrics": {
+                "seed1-outer0": {
+                  "C": {
+                    "brier": 0.49730505667502783,
                     "confusion": [
                       [
-                        106,
-                        8,
-                        11,
-                        19
+                        88,
+                        24,
+                        26,
+                        6
                       ],
                       [
-                        2,
-                        124,
+                        35,
+                        93,
+                        14,
+                        2
+                      ],
+                      [
                         5,
-                        13
-                      ],
-                      [
-                        9,
-                        38,
-                        70,
-                        27
-                      ],
-                      [
-                        2,
-                        11,
-                        10,
-                        121
-                      ]
-                    ],
-                    "correct": 421,
-                    "counts": [
-                      119,
-                      181,
-                      96,
-                      180
-                    ],
-                    "denominator": 576,
-                    "group": {
-                      "abs_hand_bias_pp": 2.0833333333333335,
-                      "feet_tongue_direct": 82.98611111111111,
-                      "group_accuracy": 81.25,
-                      "group_errors": 108,
-                      "hand_pred_pct": 52.083333333333336,
-                      "nll_group": 0.4086825483700113,
-                      "nll_within": 0.2982556991093672,
-                      "true_hand_direct": 91.66666666666667,
-                      "within_blocked": 82,
-                      "within_correct": 503
-                    },
-                    "macro_f1_pct": 72.4851871711821,
-                    "minimum_count_errors": 73,
-                    "nll": 0.7069382474793785,
-                    "pairwise_auc": {
-                      "0-1": 0.9792631172839507,
-                      "0-2": 0.9291570216049383,
-                      "0-3": 0.9749228395061729,
-                      "1-2": 0.9426601080246914,
-                      "1-3": 0.9594907407407407,
-                      "2-3": 0.9320023148148148
-                    },
-                    "recall_pct": {
-                      "0": 73.61111111111111,
-                      "1": 86.11111111111111,
-                      "2": 48.611111111111114,
-                      "3": 84.02777777777777
-                    },
-                    "truth": [
-                      144,
-                      144,
-                      144,
-                      144
-                    ]
-                  },
-                  "P": {
-                    "brier": 0.38566997276913156,
-                    "confusion": [
-                      [
-                        102,
-                        13,
-                        6,
+                        8,
+                        108,
                         23
                       ],
                       [
-                        3,
-                        122,
-                        2,
-                        17
-                      ],
-                      [
-                        10,
-                        52,
-                        61,
-                        21
-                      ],
-                      [
-                        2,
-                        14,
-                        5,
-                        123
-                      ]
-                    ],
-                    "correct": 408,
-                    "counts": [
-                      117,
-                      201,
-                      74,
-                      184
-                    ],
-                    "denominator": 576,
-                    "group": {
-                      "abs_hand_bias_pp": 5.208333333333333,
-                      "feet_tongue_direct": 82.98611111111111,
-                      "group_accuracy": 78.125,
-                      "group_errors": 126,
-                      "hand_pred_pct": 55.208333333333336,
-                      "nll_group": 0.43216293985840365,
-                      "nll_within": 0.28700634989538515,
-                      "true_hand_direct": 89.93055555555556,
-                      "within_blocked": 90,
-                      "within_correct": 498
-                    },
-                    "macro_f1_pct": 69.96221499342073,
-                    "minimum_count_errors": 97,
-                    "nll": 0.7191692897537888,
-                    "pairwise_auc": {
-                      "0-1": 0.9797453703703703,
-                      "0-2": 0.9319058641975309,
-                      "0-3": 0.9675443672839507,
-                      "1-2": 0.9510513117283951,
-                      "1-3": 0.9588155864197531,
-                      "2-3": 0.9555844907407407
-                    },
-                    "recall_pct": {
-                      "0": 70.83333333333333,
-                      "1": 84.72222222222223,
-                      "2": 42.361111111111114,
-                      "3": 85.41666666666667
-                    },
-                    "truth": [
-                      144,
-                      144,
-                      144,
-                      144
-                    ]
-                  },
-                  "Q": {
-                    "brier": 0.3960541597019814,
-                    "confusion": [
-                      [
-                        98,
-                        10,
-                        9,
-                        27
-                      ],
-                      [
+                        7,
                         1,
-                        124,
-                        2,
-                        17
-                      ],
-                      [
-                        9,
-                        47,
                         57,
-                        31
-                      ],
-                      [
-                        0,
-                        12,
-                        5,
-                        127
+                        79
                       ]
                     ],
-                    "correct": 406,
+                    "correct": 368,
                     "counts": [
-                      108,
-                      193,
-                      73,
-                      202
+                      135,
+                      126,
+                      205,
+                      110
                     ],
                     "denominator": 576,
-                    "group": {
-                      "abs_hand_bias_pp": 2.2569444444444446,
-                      "feet_tongue_direct": 81.59722222222223,
-                      "group_accuracy": 78.64583333333333,
-                      "group_errors": 123,
-                      "hand_pred_pct": 52.25694444444444,
-                      "nll_group": 0.4401065355667989,
-                      "nll_within": 0.301573320325617,
-                      "true_hand_direct": 92.01388888888889,
-                      "within_blocked": 94,
-                      "within_correct": 500
-                    },
-                    "macro_f1_pct": 69.32831226626884,
-                    "minimum_count_errors": 107,
-                    "nll": 0.7416798558924159,
+                    "macro_f1_pct": 64.01679201320836,
+                    "minimum_count_errors": 61,
+                    "nll": 0.9095420060490752,
                     "pairwise_auc": {
-                      "0-1": 0.9824942129629629,
-                      "0-2": 0.9349922839506173,
-                      "0-3": 0.9743923611111112,
-                      "1-2": 0.9395736882716049,
-                      "1-3": 0.9622878086419753,
-                      "2-3": 0.9527874228395061
+                      "0-1": 0.8168885030864198,
+                      "0-2": 0.9524980709876543,
+                      "0-3": 0.933545524691358,
+                      "1-2": 0.9579475308641975,
+                      "1-3": 0.9704378858024691,
+                      "2-3": 0.7933063271604939
                     },
                     "recall_pct": {
-                      "0": 68.05555555555556,
-                      "1": 86.11111111111111,
-                      "2": 39.583333333333336,
-                      "3": 88.19444444444444
+                      "0": 61.111111111111114,
+                      "1": 64.58333333333333,
+                      "2": 75.0,
+                      "3": 54.861111111111114
                     },
                     "truth": [
                       144,
@@ -354,2173 +2107,57 @@
                       144
                     ]
                   },
-                  "X": {
-                    "brier": 0.4260369211060422,
-                    "confusion": [
-                      [
-                        87,
-                        12,
-                        13,
-                        32
-                      ],
-                      [
-                        1,
-                        125,
-                        1,
-                        17
-                      ],
-                      [
-                        6,
-                        46,
-                        55,
-                        37
-                      ],
-                      [
-                        0,
-                        9,
-                        5,
-                        130
-                      ]
-                    ],
-                    "correct": 397,
-                    "counts": [
-                      94,
-                      192,
-                      74,
-                      216
-                    ],
-                    "denominator": 576,
-                    "group": {
-                      "abs_hand_bias_pp": 0.3472222222222222,
-                      "feet_tongue_direct": 78.47222222222223,
-                      "group_accuracy": 78.47222222222223,
-                      "group_errors": 124,
-                      "hand_pred_pct": 49.65277777777778,
-                      "nll_group": 0.4572121220842978,
-                      "nll_within": 0.3489930043060733,
-                      "true_hand_direct": 89.58333333333333,
-                      "within_blocked": 87,
-                      "within_correct": 484
-                    },
-                    "macro_f1_pct": 67.54873585519834,
-                    "minimum_count_errors": 120,
-                    "nll": 0.8062051263903711,
-                    "pairwise_auc": {
-                      "0-1": 0.9795042438271605,
-                      "0-2": 0.9117476851851852,
-                      "0-3": 0.9711130401234568,
-                      "1-2": 0.9368248456790124,
-                      "1-3": 0.9623360339506173,
-                      "2-3": 0.9418402777777778
-                    },
-                    "recall_pct": {
-                      "0": 60.416666666666664,
-                      "1": 86.80555555555556,
-                      "2": 38.19444444444444,
-                      "3": 90.27777777777777
-                    },
-                    "truth": [
-                      144,
-                      144,
-                      144,
-                      144
-                    ]
-                  }
-                },
-                "seed3-outer8": {
                   "M4": {
-                    "brier": 0.5418205748017392,
+                    "brier": 0.5069417844775418,
                     "confusion": [
                       [
                         90,
-                        43,
-                        10,
-                        1
-                      ],
-                      [
-                        2,
-                        81,
-                        43,
-                        18
-                      ],
-                      [
-                        10,
-                        23,
-                        79,
-                        32
-                      ],
-                      [
-                        4,
-                        1,
                         24,
-                        115
-                      ]
-                    ],
-                    "correct": 365,
-                    "counts": [
-                      106,
-                      148,
-                      156,
-                      166
-                    ],
-                    "denominator": 576,
-                    "group": {
-                      "abs_hand_bias_pp": 5.902777777777778,
-                      "feet_tongue_direct": 77.08333333333333,
-                      "group_accuracy": 80.90277777777777,
-                      "group_errors": 110,
-                      "hand_pred_pct": 44.09722222222222,
-                      "nll_group": 0.6931873105216579,
-                      "nll_within": 0.563724993893278,
-                      "true_hand_direct": 77.77777777777777,
-                      "within_blocked": 81,
-                      "within_correct": 446
-                    },
-                    "macro_f1_pct": 63.58491677713949,
-                    "minimum_count_errors": 38,
-                    "nll": 1.256912304414936,
-                    "pairwise_auc": {
-                      "0-1": 0.9047550154320988,
-                      "0-2": 0.9592978395061729,
-                      "0-3": 0.9962384259259259,
-                      "1-2": 0.7935474537037037,
-                      "1-3": 0.9470486111111112,
-                      "2-3": 0.871045524691358
-                    },
-                    "recall_pct": {
-                      "0": 62.5,
-                      "1": 56.25,
-                      "2": 54.861111111111114,
-                      "3": 79.86111111111111
-                    },
-                    "truth": [
-                      144,
-                      144,
-                      144,
-                      144
-                    ]
-                  },
-                  "P": {
-                    "brier": 0.46619837242767737,
-                    "confusion": [
-                      [
-                        93,
-                        47,
-                        3,
-                        1
-                      ],
-                      [
-                        4,
-                        91,
-                        33,
-                        16
-                      ],
-                      [
-                        11,
-                        23,
-                        93,
-                        17
-                      ],
-                      [
-                        3,
-                        1,
-                        17,
-                        123
-                      ]
-                    ],
-                    "correct": 400,
-                    "counts": [
-                      111,
-                      162,
-                      146,
-                      157
-                    ],
-                    "denominator": 576,
-                    "group": {
-                      "abs_hand_bias_pp": 2.6041666666666665,
-                      "feet_tongue_direct": 86.80555555555556,
-                      "group_accuracy": 84.20138888888889,
-                      "group_errors": 91,
-                      "hand_pred_pct": 47.395833333333336,
-                      "nll_group": 0.554539879302956,
-                      "nll_within": 0.4823112800328557,
-                      "true_hand_direct": 77.43055555555556,
-                      "within_blocked": 73,
-                      "within_correct": 473
-                    },
-                    "macro_f1_pct": 69.57095160972702,
-                    "minimum_count_errors": 33,
-                    "nll": 1.0368511593358118,
-                    "pairwise_auc": {
-                      "0-1": 0.9132426697530864,
-                      "0-2": 0.9746817129629629,
-                      "0-3": 0.9963831018518519,
-                      "1-2": 0.8429783950617284,
-                      "1-3": 0.9487364969135802,
-                      "2-3": 0.9293499228395061
-                    },
-                    "recall_pct": {
-                      "0": 64.58333333333333,
-                      "1": 63.19444444444444,
-                      "2": 64.58333333333333,
-                      "3": 85.41666666666667
-                    },
-                    "truth": [
-                      144,
-                      144,
-                      144,
-                      144
-                    ]
-                  },
-                  "Q": {
-                    "brier": 0.5343943718692892,
-                    "confusion": [
-                      [
-                        86,
-                        50,
-                        7,
-                        1
-                      ],
-                      [
-                        2,
-                        85,
-                        49,
-                        8
-                      ],
-                      [
-                        6,
-                        23,
-                        102,
-                        13
-                      ],
-                      [
-                        4,
-                        3,
-                        34,
-                        103
-                      ]
-                    ],
-                    "correct": 376,
-                    "counts": [
-                      98,
-                      161,
-                      192,
-                      125
-                    ],
-                    "denominator": 576,
-                    "group": {
-                      "abs_hand_bias_pp": 5.034722222222222,
-                      "feet_tongue_direct": 81.94444444444444,
-                      "group_accuracy": 82.46527777777777,
-                      "group_errors": 101,
-                      "hand_pred_pct": 44.96527777777778,
-                      "nll_group": 0.624422189535176,
-                      "nll_within": 0.5675544068626667,
-                      "true_hand_direct": 77.43055555555556,
-                      "within_blocked": 83,
-                      "within_correct": 459
-                    },
-                    "macro_f1_pct": 66.02657411204135,
-                    "minimum_count_errors": 65,
-                    "nll": 1.1919765963978426,
-                    "pairwise_auc": {
-                      "0-1": 0.9265046296296297,
-                      "0-2": 0.9692322530864198,
-                      "0-3": 0.9950327932098766,
-                      "1-2": 0.8231095679012346,
-                      "1-3": 0.9464216820987654,
-                      "2-3": 0.8996913580246914
-                    },
-                    "recall_pct": {
-                      "0": 59.72222222222222,
-                      "1": 59.02777777777778,
-                      "2": 70.83333333333333,
-                      "3": 71.52777777777777
-                    },
-                    "truth": [
-                      144,
-                      144,
-                      144,
-                      144
-                    ]
-                  },
-                  "X": {
-                    "brier": 0.5238252027217828,
-                    "confusion": [
-                      [
-                        105,
-                        34,
-                        4,
-                        1
-                      ],
-                      [
-                        2,
-                        86,
-                        39,
-                        17
-                      ],
-                      [
-                        12,
-                        27,
-                        73,
-                        32
-                      ],
-                      [
-                        6,
-                        1,
-                        27,
-                        110
-                      ]
-                    ],
-                    "correct": 374,
-                    "counts": [
-                      125,
-                      148,
-                      143,
-                      160
-                    ],
-                    "denominator": 576,
-                    "group": {
-                      "abs_hand_bias_pp": 2.6041666666666665,
-                      "feet_tongue_direct": 77.77777777777777,
-                      "group_accuracy": 81.42361111111111,
-                      "group_errors": 107,
-                      "hand_pred_pct": 47.395833333333336,
-                      "nll_group": 0.6363623389133399,
-                      "nll_within": 0.5423760590449846,
-                      "true_hand_direct": 81.25,
-                      "within_blocked": 84,
-                      "within_correct": 458
-                    },
-                    "macro_f1_pct": 65.05263131979669,
-                    "minimum_count_errors": 20,
-                    "nll": 1.1787383979583244,
-                    "pairwise_auc": {
-                      "0-1": 0.9116512345679012,
-                      "0-2": 0.970679012345679,
-                      "0-3": 0.9958043981481481,
-                      "1-2": 0.8139949845679012,
-                      "1-3": 0.9445408950617284,
-                      "2-3": 0.8624131944444444
-                    },
-                    "recall_pct": {
-                      "0": 72.91666666666667,
-                      "1": 59.72222222222222,
-                      "2": 50.69444444444444,
-                      "3": 76.38888888888889
-                    },
-                    "truth": [
-                      144,
-                      144,
-                      144,
-                      144
-                    ]
-                  }
-                },
-                "seed5-outer0": {
-                  "M4": {
-                    "brier": 0.49228521261523284,
-                    "confusion": [
-                      [
-                        102,
-                        17,
-                        12,
-                        13
-                      ],
-                      [
-                        47,
-                        82,
-                        10,
-                        5
-                      ],
-                      [
-                        8,
-                        8,
-                        102,
-                        26
-                      ],
-                      [
-                        12,
-                        3,
-                        46,
-                        83
-                      ]
-                    ],
-                    "correct": 369,
-                    "counts": [
-                      169,
-                      110,
-                      170,
-                      127
-                    ],
-                    "denominator": 576,
-                    "group": {
-                      "abs_hand_bias_pp": 1.5625,
-                      "feet_tongue_direct": 72.56944444444444,
-                      "group_accuracy": 87.67361111111111,
-                      "group_errors": 71,
-                      "hand_pred_pct": 48.4375,
-                      "nll_group": 0.30755585461065327,
-                      "nll_within": 0.5832606678316472,
-                      "true_hand_direct": 72.22222222222223,
-                      "within_blocked": 48,
-                      "within_correct": 417
-                    },
-                    "macro_f1_pct": 63.991353349016514,
-                    "minimum_count_errors": 51,
-                    "nll": 0.8908165224423004,
-                    "pairwise_auc": {
-                      "0-1": 0.824266975308642,
-                      "0-2": 0.9605034722222222,
-                      "0-3": 0.9332079475308642,
-                      "1-2": 0.9632040895061729,
-                      "1-3": 0.9675925925925926,
-                      "2-3": 0.7882426697530864
-                    },
-                    "recall_pct": {
-                      "0": 70.83333333333333,
-                      "1": 56.94444444444444,
-                      "2": 70.83333333333333,
-                      "3": 57.638888888888886
-                    },
-                    "truth": [
-                      144,
-                      144,
-                      144,
-                      144
-                    ]
-                  },
-                  "P": {
-                    "brier": 0.46353644973251673,
-                    "confusion": [
-                      [
-                        119,
-                        10,
-                        14,
-                        1
-                      ],
-                      [
-                        41,
-                        96,
-                        4,
-                        3
-                      ],
-                      [
-                        11,
-                        5,
-                        105,
-                        23
-                      ],
-                      [
-                        18,
-                        2,
-                        46,
-                        78
-                      ]
-                    ],
-                    "correct": 398,
-                    "counts": [
-                      189,
-                      113,
-                      169,
-                      105
-                    ],
-                    "denominator": 576,
-                    "group": {
-                      "abs_hand_bias_pp": 2.4305555555555554,
-                      "feet_tongue_direct": 71.875,
-                      "group_accuracy": 89.93055555555556,
-                      "group_errors": 58,
-                      "hand_pred_pct": 52.43055555555556,
-                      "nll_group": 0.33626343899763333,
-                      "nll_within": 0.5030156964194132,
-                      "true_hand_direct": 80.55555555555556,
-                      "within_blocked": 41,
-                      "within_correct": 439
-                    },
-                    "macro_f1_pct": 68.98072421113106,
-                    "minimum_count_errors": 70,
-                    "nll": 0.8392791354170465,
-                    "pairwise_auc": {
-                      "0-1": 0.9001253858024691,
-                      "0-2": 0.9659047067901234,
-                      "0-3": 0.9387538580246914,
-                      "1-2": 0.9723668981481481,
-                      "1-3": 0.9767071759259259,
-                      "2-3": 0.814429012345679
-                    },
-                    "recall_pct": {
-                      "0": 82.63888888888889,
-                      "1": 66.66666666666667,
-                      "2": 72.91666666666667,
-                      "3": 54.166666666666664
-                    },
-                    "truth": [
-                      144,
-                      144,
-                      144,
-                      144
-                    ]
-                  },
-                  "Q": {
-                    "brier": 0.4662561974454904,
-                    "confusion": [
-                      [
-                        98,
                         22,
-                        14,
-                        10
+                        8
                       ],
                       [
-                        32,
+                        35,
+                        94,
+                        12,
+                        3
+                      ],
+                      [
+                        9,
+                        11,
                         102,
-                        5,
-                        5
+                        22
                       ],
                       [
-                        12,
-                        7,
-                        97,
-                        28
-                      ],
-                      [
-                        14,
-                        1,
-                        42,
-                        87
-                      ]
-                    ],
-                    "correct": 384,
-                    "counts": [
-                      156,
-                      132,
-                      158,
-                      130
-                    ],
-                    "denominator": 576,
-                    "group": {
-                      "abs_hand_bias_pp": 0.0,
-                      "feet_tongue_direct": 71.52777777777777,
-                      "group_accuracy": 88.19444444444444,
-                      "group_errors": 68,
-                      "hand_pred_pct": 50.0,
-                      "nll_group": 0.3221657729456995,
-                      "nll_within": 0.514775409413859,
-                      "true_hand_direct": 77.77777777777777,
-                      "within_blocked": 46,
-                      "within_correct": 430
-                    },
-                    "macro_f1_pct": 66.74710926066429,
-                    "minimum_count_errors": 26,
-                    "nll": 0.8369411823595585,
-                    "pairwise_auc": {
-                      "0-1": 0.8708526234567902,
-                      "0-2": 0.9534143518518519,
-                      "0-3": 0.9252025462962963,
-                      "1-2": 0.9736689814814815,
-                      "1-3": 0.9833622685185185,
-                      "2-3": 0.7974054783950617
-                    },
-                    "recall_pct": {
-                      "0": 68.05555555555556,
-                      "1": 70.83333333333333,
-                      "2": 67.36111111111111,
-                      "3": 60.416666666666664
-                    },
-                    "truth": [
-                      144,
-                      144,
-                      144,
-                      144
-                    ]
-                  },
-                  "X": {
-                    "brier": 0.47739919657067365,
-                    "confusion": [
-                      [
-                        108,
-                        14,
-                        16,
-                        6
-                      ],
-                      [
-                        43,
-                        86,
-                        12,
-                        3
-                      ],
-                      [
-                        9,
-                        5,
-                        105,
-                        25
-                      ],
-                      [
-                        14,
-                        0,
+                        6,
+                        3,
                         55,
-                        75
-                      ]
-                    ],
-                    "correct": 374,
-                    "counts": [
-                      174,
-                      105,
-                      188,
-                      109
-                    ],
-                    "denominator": 576,
-                    "group": {
-                      "abs_hand_bias_pp": 1.5625,
-                      "feet_tongue_direct": 68.75,
-                      "group_accuracy": 88.71527777777777,
-                      "group_errors": 65,
-                      "hand_pred_pct": 48.4375,
-                      "nll_group": 0.30053635054993183,
-                      "nll_within": 0.5628864794161691,
-                      "true_hand_direct": 77.08333333333333,
-                      "within_blocked": 46,
-                      "within_correct": 420
-                    },
-                    "macro_f1_pct": 64.88559578009256,
-                    "minimum_count_errors": 74,
-                    "nll": 0.8634228299661009,
-                    "pairwise_auc": {
-                      "0-1": 0.8796296296296297,
-                      "0-2": 0.9671585648148148,
-                      "0-3": 0.9402006172839507,
-                      "1-2": 0.9760320216049383,
-                      "1-3": 0.9787326388888888,
-                      "2-3": 0.7854938271604939
-                    },
-                    "recall_pct": {
-                      "0": 75.0,
-                      "1": 59.72222222222222,
-                      "2": 72.91666666666667,
-                      "3": 52.083333333333336
-                    },
-                    "truth": [
-                      144,
-                      144,
-                      144,
-                      144
-                    ]
-                  }
-                },
-                "seed5-outer1": {
-                  "M4": {
-                    "brier": 0.6586256248114797,
-                    "confusion": [
-                      [
-                        36,
-                        20,
-                        60,
-                        28
-                      ],
-                      [
-                        12,
-                        47,
-                        54,
-                        31
-                      ],
-                      [
-                        8,
-                        11,
-                        108,
-                        17
-                      ],
-                      [
-                        7,
-                        31,
-                        32,
-                        74
-                      ]
-                    ],
-                    "correct": 265,
-                    "counts": [
-                      63,
-                      109,
-                      254,
-                      150
-                    ],
-                    "denominator": 576,
-                    "group": {
-                      "abs_hand_bias_pp": 20.13888888888889,
-                      "feet_tongue_direct": 75.34722222222223,
-                      "group_accuracy": 60.06944444444444,
-                      "group_errors": 230,
-                      "hand_pred_pct": 29.86111111111111,
-                      "nll_group": 0.696260502836108,
-                      "nll_within": 0.5467297947496503,
-                      "true_hand_direct": 69.44444444444444,
-                      "within_blocked": 152,
-                      "within_correct": 417
-                    },
-                    "macro_f1_pct": 44.1370629329055,
-                    "minimum_count_errors": 116,
-                    "nll": 1.2429902975857583,
-                    "pairwise_auc": {
-                      "0-1": 0.7556423611111112,
-                      "0-2": 0.7729552469135802,
-                      "0-3": 0.7780189043209876,
-                      "1-2": 0.7900752314814815,
-                      "1-3": 0.7396797839506173,
-                      "2-3": 0.8540219907407407
-                    },
-                    "recall_pct": {
-                      "0": 25.0,
-                      "1": 32.638888888888886,
-                      "2": 75.0,
-                      "3": 51.388888888888886
-                    },
-                    "truth": [
-                      144,
-                      144,
-                      144,
-                      144
-                    ]
-                  },
-                  "P": {
-                    "brier": 0.6901043902766568,
-                    "confusion": [
-                      [
-                        30,
-                        26,
-                        53,
-                        35
-                      ],
-                      [
-                        7,
-                        50,
-                        39,
-                        48
-                      ],
-                      [
-                        3,
-                        16,
-                        88,
-                        37
-                      ],
-                      [
-                        15,
-                        31,
-                        11,
-                        87
-                      ]
-                    ],
-                    "correct": 255,
-                    "counts": [
-                      55,
-                      123,
-                      191,
-                      207
-                    ],
-                    "denominator": 576,
-                    "group": {
-                      "abs_hand_bias_pp": 19.09722222222222,
-                      "feet_tongue_direct": 74.65277777777777,
-                      "group_accuracy": 58.333333333333336,
-                      "group_errors": 240,
-                      "hand_pred_pct": 30.90277777777778,
-                      "nll_group": 0.7171549596480524,
-                      "nll_within": 0.5775581034471489,
-                      "true_hand_direct": 65.27777777777777,
-                      "within_blocked": 148,
-                      "within_correct": 403
-                    },
-                    "macro_f1_pct": 42.428475073732216,
-                    "minimum_count_errors": 110,
-                    "nll": 1.2947130630952013,
-                    "pairwise_auc": {
-                      "0-1": 0.7275270061728395,
-                      "0-2": 0.7025462962962963,
-                      "0-3": 0.6868730709876543,
-                      "1-2": 0.7611400462962963,
-                      "1-3": 0.7131558641975309,
-                      "2-3": 0.8200713734567902
-                    },
-                    "recall_pct": {
-                      "0": 20.833333333333332,
-                      "1": 34.72222222222222,
-                      "2": 61.111111111111114,
-                      "3": 60.416666666666664
-                    },
-                    "truth": [
-                      144,
-                      144,
-                      144,
-                      144
-                    ]
-                  },
-                  "Q": {
-                    "brier": 0.681212629715389,
-                    "confusion": [
-                      [
-                        30,
-                        18,
-                        55,
-                        41
-                      ],
-                      [
-                        9,
-                        44,
-                        39,
-                        52
-                      ],
-                      [
-                        7,
-                        15,
-                        87,
-                        35
-                      ],
-                      [
-                        8,
-                        24,
-                        15,
-                        97
-                      ]
-                    ],
-                    "correct": 258,
-                    "counts": [
-                      54,
-                      101,
-                      196,
-                      225
-                    ],
-                    "denominator": 576,
-                    "group": {
-                      "abs_hand_bias_pp": 23.09027777777778,
-                      "feet_tongue_direct": 74.65277777777777,
-                      "group_accuracy": 58.15972222222222,
-                      "group_errors": 241,
-                      "hand_pred_pct": 26.90972222222222,
-                      "nll_group": 0.7201277890307455,
-                      "nll_within": 0.5618125203292974,
-                      "true_hand_direct": 68.05555555555556,
-                      "within_blocked": 153,
-                      "within_correct": 411
-                    },
-                    "macro_f1_pct": 42.49309849586545,
-                    "minimum_count_errors": 133,
-                    "nll": 1.281940309360043,
-                    "pairwise_auc": {
-                      "0-1": 0.7553530092592593,
-                      "0-2": 0.7170138888888888,
-                      "0-3": 0.7463348765432098,
-                      "1-2": 0.7714120370370371,
-                      "1-3": 0.7288773148148148,
-                      "2-3": 0.828125
-                    },
-                    "recall_pct": {
-                      "0": 20.833333333333332,
-                      "1": 30.555555555555557,
-                      "2": 60.416666666666664,
-                      "3": 67.36111111111111
-                    },
-                    "truth": [
-                      144,
-                      144,
-                      144,
-                      144
-                    ]
-                  },
-                  "X": {
-                    "brier": 0.6406281275913243,
-                    "confusion": [
-                      [
-                        54,
-                        27,
-                        35,
-                        28
-                      ],
-                      [
-                        17,
-                        64,
-                        29,
-                        34
-                      ],
-                      [
-                        13,
-                        24,
-                        79,
-                        28
-                      ],
-                      [
-                        22,
-                        26,
-                        9,
-                        87
-                      ]
-                    ],
-                    "correct": 284,
-                    "counts": [
-                      106,
-                      141,
-                      152,
-                      177
-                    ],
-                    "denominator": 576,
-                    "group": {
-                      "abs_hand_bias_pp": 7.118055555555555,
-                      "feet_tongue_direct": 78.125,
-                      "group_accuracy": 63.36805555555556,
-                      "group_errors": 211,
-                      "hand_pred_pct": 42.88194444444444,
-                      "nll_group": 0.6609303491563401,
-                      "nll_within": 0.5341652982023807,
-                      "true_hand_direct": 69.44444444444444,
-                      "within_blocked": 141,
-                      "within_correct": 425
-                    },
-                    "macro_f1_pct": 48.92406663919206,
-                    "minimum_count_errors": 41,
-                    "nll": 1.1950956473587206,
-                    "pairwise_auc": {
-                      "0-1": 0.7699170524691358,
-                      "0-2": 0.7482156635802469,
-                      "0-3": 0.7501446759259259,
-                      "1-2": 0.7730034722222222,
-                      "1-3": 0.7719907407407407,
-                      "2-3": 0.8521412037037037
-                    },
-                    "recall_pct": {
-                      "0": 37.5,
-                      "1": 44.44444444444444,
-                      "2": 54.861111111111114,
-                      "3": 60.416666666666664
-                    },
-                    "truth": [
-                      144,
-                      144,
-                      144,
-                      144
-                    ]
-                  }
-                },
-                "seed5-outer2": {
-                  "M4": {
-                    "brier": 0.32595754003741384,
-                    "confusion": [
-                      [
-                        120,
-                        6,
-                        7,
-                        11
-                      ],
-                      [
-                        30,
-                        95,
-                        14,
-                        5
-                      ],
-                      [
-                        13,
-                        6,
-                        111,
-                        14
-                      ],
-                      [
-                        4,
-                        4,
-                        8,
-                        128
-                      ]
-                    ],
-                    "correct": 454,
-                    "counts": [
-                      167,
-                      111,
-                      140,
-                      158
-                    ],
-                    "denominator": 576,
-                    "group": {
-                      "abs_hand_bias_pp": 1.7361111111111112,
-                      "feet_tongue_direct": 89.93055555555556,
-                      "group_accuracy": 88.88888888888889,
-                      "group_errors": 64,
-                      "hand_pred_pct": 48.263888888888886,
-                      "nll_group": 0.32576738789826076,
-                      "nll_within": 0.29125070566213446,
-                      "true_hand_direct": 83.68055555555556,
-                      "within_blocked": 46,
-                      "within_correct": 500
-                    },
-                    "macro_f1_pct": 78.65436198325908,
-                    "minimum_count_errors": 37,
-                    "nll": 0.6170180935603953,
-                    "pairwise_auc": {
-                      "0-1": 0.9371624228395061,
-                      "0-2": 0.9730902777777778,
-                      "0-3": 0.9718846450617284,
-                      "1-2": 0.9701003086419753,
-                      "1-3": 0.9795524691358025,
-                      "2-3": 0.9695216049382716
-                    },
-                    "recall_pct": {
-                      "0": 83.33333333333333,
-                      "1": 65.97222222222223,
-                      "2": 77.08333333333333,
-                      "3": 88.88888888888889
-                    },
-                    "truth": [
-                      144,
-                      144,
-                      144,
-                      144
-                    ]
-                  },
-                  "P": {
-                    "brier": 0.3102247472221562,
-                    "confusion": [
-                      [
-                        123,
-                        5,
-                        12,
-                        4
-                      ],
-                      [
-                        19,
-                        103,
-                        14,
-                        8
-                      ],
-                      [
-                        10,
-                        3,
-                        123,
-                        8
-                      ],
-                      [
-                        7,
-                        0,
-                        16,
-                        121
-                      ]
-                    ],
-                    "correct": 470,
-                    "counts": [
-                      159,
-                      111,
-                      165,
-                      141
-                    ],
-                    "denominator": 576,
-                    "group": {
-                      "abs_hand_bias_pp": 3.125,
-                      "feet_tongue_direct": 90.27777777777777,
-                      "group_accuracy": 89.93055555555556,
-                      "group_errors": 58,
-                      "hand_pred_pct": 46.875,
-                      "nll_group": 0.3153701750352528,
-                      "nll_within": 0.2777078938042594,
-                      "true_hand_direct": 89.58333333333333,
-                      "within_blocked": 48,
-                      "within_correct": 518
-                    },
-                    "macro_f1_pct": 81.62409093114067,
-                    "minimum_count_errors": 36,
-                    "nll": 0.5930780688395122,
-                    "pairwise_auc": {
-                      "0-1": 0.9756462191358025,
-                      "0-2": 0.9721739969135802,
-                      "0-3": 0.9742959104938271,
-                      "1-2": 0.9872685185185185,
-                      "1-3": 0.9857735339506173,
-                      "2-3": 0.9690393518518519
-                    },
-                    "recall_pct": {
-                      "0": 85.41666666666667,
-                      "1": 71.52777777777777,
-                      "2": 85.41666666666667,
-                      "3": 84.02777777777777
-                    },
-                    "truth": [
-                      144,
-                      144,
-                      144,
-                      144
-                    ]
-                  },
-                  "Q": {
-                    "brier": 0.31657472074424686,
-                    "confusion": [
-                      [
-                        117,
-                        5,
-                        16,
-                        6
-                      ],
-                      [
-                        27,
-                        95,
-                        16,
-                        6
-                      ],
-                      [
-                        11,
-                        2,
-                        125,
-                        6
-                      ],
-                      [
-                        6,
-                        4,
-                        14,
-                        120
-                      ]
-                    ],
-                    "correct": 457,
-                    "counts": [
-                      161,
-                      106,
-                      171,
-                      138
-                    ],
-                    "denominator": 576,
-                    "group": {
-                      "abs_hand_bias_pp": 3.6458333333333335,
-                      "feet_tongue_direct": 91.66666666666667,
-                      "group_accuracy": 88.36805555555556,
-                      "group_errors": 67,
-                      "hand_pred_pct": 46.354166666666664,
-                      "nll_group": 0.3091434127847741,
-                      "nll_within": 0.2902945314207912,
-                      "true_hand_direct": 85.06944444444444,
-                      "within_blocked": 52,
-                      "within_correct": 509
-                    },
-                    "macro_f1_pct": 79.29819345480314,
-                    "minimum_count_errors": 44,
-                    "nll": 0.5994379442055652,
-                    "pairwise_auc": {
-                      "0-1": 0.9505208333333334,
-                      "0-2": 0.9651331018518519,
-                      "0-3": 0.9761284722222222,
-                      "1-2": 0.9899209104938271,
-                      "1-3": 0.9839409722222222,
-                      "2-3": 0.9719810956790124
-                    },
-                    "recall_pct": {
-                      "0": 81.25,
-                      "1": 65.97222222222223,
-                      "2": 86.80555555555556,
-                      "3": 83.33333333333333
-                    },
-                    "truth": [
-                      144,
-                      144,
-                      144,
-                      144
-                    ]
-                  },
-                  "X": {
-                    "brier": 0.32662861557036116,
-                    "confusion": [
-                      [
-                        98,
-                        6,
-                        27,
-                        13
-                      ],
-                      [
-                        19,
-                        97,
-                        21,
-                        7
-                      ],
-                      [
-                        5,
-                        2,
-                        131,
-                        6
-                      ],
-                      [
-                        6,
-                        2,
-                        15,
-                        121
-                      ]
-                    ],
-                    "correct": 447,
-                    "counts": [
-                      128,
-                      107,
-                      194,
-                      147
-                    ],
-                    "denominator": 576,
-                    "group": {
-                      "abs_hand_bias_pp": 9.20138888888889,
-                      "feet_tongue_direct": 90.97222222222223,
-                      "group_accuracy": 85.59027777777777,
-                      "group_errors": 83,
-                      "hand_pred_pct": 40.798611111111114,
-                      "nll_group": 0.3362648434340364,
-                      "nll_within": 0.27357848748322167,
-                      "true_hand_direct": 86.80555555555556,
-                      "within_blocked": 65,
-                      "within_correct": 512
-                    },
-                    "macro_f1_pct": 77.50649127742447,
-                    "minimum_count_errors": 53,
-                    "nll": 0.6098433309172581,
-                    "pairwise_auc": {
-                      "0-1": 0.9595871913580247,
-                      "0-2": 0.9720775462962963,
-                      "0-3": 0.9786844135802469,
-                      "1-2": 0.9874614197530864,
-                      "1-3": 0.9845679012345679,
-                      "2-3": 0.9748263888888888
-                    },
-                    "recall_pct": {
-                      "0": 68.05555555555556,
-                      "1": 67.36111111111111,
-                      "2": 90.97222222222223,
-                      "3": 84.02777777777777
-                    },
-                    "truth": [
-                      144,
-                      144,
-                      144,
-                      144
-                    ]
-                  }
-                },
-                "seed5-outer3": {
-                  "M4": {
-                    "brier": 0.5979145180534332,
-                    "confusion": [
-                      [
-                        55,
-                        37,
-                        49,
-                        3
-                      ],
-                      [
-                        14,
-                        94,
-                        33,
-                        3
-                      ],
-                      [
-                        11,
-                        26,
-                        97,
-                        10
-                      ],
-                      [
-                        8,
-                        42,
-                        39,
-                        55
-                      ]
-                    ],
-                    "correct": 301,
-                    "counts": [
-                      88,
-                      199,
-                      218,
-                      71
-                    ],
-                    "denominator": 576,
-                    "group": {
-                      "abs_hand_bias_pp": 0.1736111111111111,
-                      "feet_tongue_direct": 73.26388888888889,
-                      "group_accuracy": 69.61805555555556,
-                      "group_errors": 175,
-                      "hand_pred_pct": 49.826388888888886,
-                      "nll_group": 0.5533981379806687,
-                      "nll_within": 0.5305897545614339,
-                      "true_hand_direct": 71.875,
-                      "within_blocked": 117,
-                      "within_correct": 418
-                    },
-                    "macro_f1_pct": 51.744559912234834,
-                    "minimum_count_errors": 129,
-                    "nll": 1.0839878925421023,
-                    "pairwise_auc": {
-                      "0-1": 0.8260513117283951,
-                      "0-2": 0.8061342592592593,
-                      "0-3": 0.9285300925925926,
-                      "1-2": 0.8451967592592593,
-                      "1-3": 0.8811728395061729,
-                      "2-3": 0.8600983796296297
-                    },
-                    "recall_pct": {
-                      "0": 38.19444444444444,
-                      "1": 65.27777777777777,
-                      "2": 67.36111111111111,
-                      "3": 38.19444444444444
-                    },
-                    "truth": [
-                      144,
-                      144,
-                      144,
-                      144
-                    ]
-                  },
-                  "P": {
-                    "brier": 0.6108057238354987,
-                    "confusion": [
-                      [
-                        29,
-                        33,
-                        68,
-                        14
-                      ],
-                      [
-                        4,
-                        106,
-                        31,
-                        3
-                      ],
-                      [
-                        9,
-                        26,
-                        95,
-                        14
-                      ],
-                      [
-                        2,
-                        26,
-                        39,
-                        77
-                      ]
-                    ],
-                    "correct": 307,
-                    "counts": [
-                      44,
-                      191,
-                      233,
-                      108
-                    ],
-                    "denominator": 576,
-                    "group": {
-                      "abs_hand_bias_pp": 9.20138888888889,
-                      "feet_tongue_direct": 76.73611111111111,
-                      "group_accuracy": 68.92361111111111,
-                      "group_errors": 179,
-                      "hand_pred_pct": 40.798611111111114,
-                      "nll_group": 0.5856481926221546,
-                      "nll_within": 0.5307200341568925,
-                      "true_hand_direct": 69.79166666666667,
-                      "within_blocked": 115,
-                      "within_correct": 422
-                    },
-                    "macro_f1_pct": 51.41090875363387,
-                    "minimum_count_errors": 136,
-                    "nll": 1.1163682267790471,
-                    "pairwise_auc": {
-                      "0-1": 0.84765625,
-                      "0-2": 0.7714120370370371,
-                      "0-3": 0.9254918981481481,
-                      "1-2": 0.8334780092592593,
-                      "1-3": 0.9071180555555556,
-                      "2-3": 0.8682002314814815
-                    },
-                    "recall_pct": {
-                      "0": 20.13888888888889,
-                      "1": 73.61111111111111,
-                      "2": 65.97222222222223,
-                      "3": 53.47222222222222
-                    },
-                    "truth": [
-                      144,
-                      144,
-                      144,
-                      144
-                    ]
-                  },
-                  "Q": {
-                    "brier": 0.5755637119506593,
-                    "confusion": [
-                      [
-                        52,
-                        40,
-                        39,
-                        13
-                      ],
-                      [
-                        6,
-                        101,
-                        29,
-                        8
-                      ],
-                      [
-                        14,
-                        35,
-                        81,
-                        14
-                      ],
-                      [
-                        2,
-                        31,
-                        29,
-                        82
-                      ]
-                    ],
-                    "correct": 316,
-                    "counts": [
-                      74,
-                      207,
-                      178,
-                      117
-                    ],
-                    "denominator": 576,
-                    "group": {
-                      "abs_hand_bias_pp": 1.2152777777777777,
-                      "feet_tongue_direct": 78.47222222222223,
-                      "group_accuracy": 70.3125,
-                      "group_errors": 171,
-                      "hand_pred_pct": 48.78472222222222,
-                      "nll_group": 0.5490891214813884,
-                      "nll_within": 0.4969245496877369,
-                      "true_hand_direct": 72.22222222222223,
-                      "within_blocked": 118,
-                      "within_correct": 434
-                    },
-                    "macro_f1_pct": 54.600521904140734,
-                    "minimum_count_errors": 97,
-                    "nll": 1.0460136711691252,
-                    "pairwise_auc": {
-                      "0-1": 0.8556134259259259,
-                      "0-2": 0.7957658179012346,
-                      "0-3": 0.9279996141975309,
-                      "1-2": 0.8259066358024691,
-                      "1-3": 0.9053819444444444,
-                      "2-3": 0.8727816358024691
-                    },
-                    "recall_pct": {
-                      "0": 36.111111111111114,
-                      "1": 70.13888888888889,
-                      "2": 56.25,
-                      "3": 56.94444444444444
-                    },
-                    "truth": [
-                      144,
-                      144,
-                      144,
-                      144
-                    ]
-                  },
-                  "X": {
-                    "brier": 0.6124867168289789,
-                    "confusion": [
-                      [
-                        40,
-                        58,
-                        42,
-                        4
-                      ],
-                      [
-                        4,
-                        118,
-                        16,
-                        6
-                      ],
-                      [
-                        11,
-                        51,
-                        68,
-                        14
-                      ],
-                      [
-                        5,
-                        62,
-                        20,
-                        57
-                      ]
-                    ],
-                    "correct": 283,
-                    "counts": [
-                      60,
-                      289,
-                      146,
-                      81
-                    ],
-                    "denominator": 576,
-                    "group": {
-                      "abs_hand_bias_pp": 10.590277777777779,
-                      "feet_tongue_direct": 74.65277777777777,
-                      "group_accuracy": 65.79861111111111,
-                      "group_errors": 197,
-                      "hand_pred_pct": 60.59027777777778,
-                      "nll_group": 0.5697938294370452,
-                      "nll_within": 0.5459452971378366,
-                      "true_hand_direct": 66.66666666666667,
-                      "within_blocked": 124,
-                      "within_correct": 407
-                    },
-                    "macro_f1_pct": 47.82059221713691,
-                    "minimum_count_errors": 147,
-                    "nll": 1.1157391265748817,
-                    "pairwise_auc": {
-                      "0-1": 0.8445216049382716,
-                      "0-2": 0.7648533950617284,
-                      "0-3": 0.9151234567901234,
-                      "1-2": 0.8343942901234568,
-                      "1-3": 0.8992091049382716,
-                      "2-3": 0.8454861111111112
-                    },
-                    "recall_pct": {
-                      "0": 27.77777777777778,
-                      "1": 81.94444444444444,
-                      "2": 47.22222222222222,
-                      "3": 39.583333333333336
-                    },
-                    "truth": [
-                      144,
-                      144,
-                      144,
-                      144
-                    ]
-                  }
-                },
-                "seed5-outer4": {
-                  "M4": {
-                    "brier": 0.6738301135231262,
-                    "confusion": [
-                      [
-                        137,
-                        6,
-                        0,
-                        1
-                      ],
-                      [
-                        31,
-                        112,
-                        0,
-                        1
-                      ],
-                      [
-                        76,
-                        50,
-                        17,
-                        1
-                      ],
-                      [
-                        86,
-                        52,
-                        0,
-                        6
-                      ]
-                    ],
-                    "correct": 272,
-                    "counts": [
-                      330,
-                      220,
-                      17,
-                      9
-                    ],
-                    "denominator": 576,
-                    "group": {
-                      "abs_hand_bias_pp": 45.486111111111114,
-                      "feet_tongue_direct": 78.81944444444444,
-                      "group_accuracy": 53.81944444444444,
-                      "group_errors": 266,
-                      "hand_pred_pct": 95.48611111111111,
-                      "nll_group": 0.9082777654112315,
-                      "nll_within": 0.4088396954651856,
-                      "true_hand_direct": 86.80555555555556,
-                      "within_blocked": 205,
-                      "within_correct": 477
-                    },
-                    "macro_f1_pct": 37.07637959717988,
-                    "minimum_count_errors": 262,
-                    "nll": 1.317117460876417,
-                    "pairwise_auc": {
-                      "0-1": 0.9455536265432098,
-                      "0-2": 0.9395254629629629,
-                      "0-3": 0.8256655092592593,
-                      "1-2": 0.900366512345679,
-                      "1-3": 0.7799479166666666,
-                      "2-3": 0.8825713734567902
-                    },
-                    "recall_pct": {
-                      "0": 95.13888888888889,
-                      "1": 77.77777777777777,
-                      "2": 11.805555555555555,
-                      "3": 4.166666666666667
-                    },
-                    "truth": [
-                      144,
-                      144,
-                      144,
-                      144
-                    ]
-                  },
-                  "P": {
-                    "brier": 0.75170799827856,
-                    "confusion": [
-                      [
-                        142,
-                        2,
-                        0,
-                        0
-                      ],
-                      [
-                        70,
-                        71,
-                        3,
-                        0
-                      ],
-                      [
-                        116,
-                        16,
-                        12,
-                        0
-                      ],
-                      [
-                        129,
-                        15,
-                        0,
-                        0
-                      ]
-                    ],
-                    "correct": 225,
-                    "counts": [
-                      457,
-                      104,
-                      15,
-                      0
-                    ],
-                    "denominator": 576,
-                    "group": {
-                      "abs_hand_bias_pp": 47.395833333333336,
-                      "feet_tongue_direct": 74.65277777777777,
-                      "group_accuracy": 51.5625,
-                      "group_errors": 279,
-                      "hand_pred_pct": 97.39583333333333,
-                      "nll_group": 0.947513743154576,
-                      "nll_within": 0.4987127561426983,
-                      "true_hand_direct": 74.30555555555556,
-                      "within_blocked": 204,
-                      "within_correct": 429
-                    },
-                    "macro_f1_pct": 29.901744961481324,
-                    "minimum_count_errors": 313,
-                    "nll": 1.446226499297274,
-                    "pairwise_auc": {
-                      "0-1": 0.9457947530864198,
-                      "0-2": 0.9308931327160493,
-                      "0-3": 0.8127893518518519,
-                      "1-2": 0.8733121141975309,
-                      "1-3": 0.7931616512345679,
-                      "2-3": 0.9090470679012346
-                    },
-                    "recall_pct": {
-                      "0": 98.61111111111111,
-                      "1": 49.30555555555556,
-                      "2": 8.333333333333334,
-                      "3": 0.0
-                    },
-                    "truth": [
-                      144,
-                      144,
-                      144,
-                      144
-                    ]
-                  },
-                  "Q": {
-                    "brier": 0.687034311840858,
-                    "confusion": [
-                      [
-                        138,
-                        6,
-                        0,
-                        0
-                      ],
-                      [
-                        30,
-                        114,
-                        0,
-                        0
-                      ],
-                      [
-                        83,
-                        46,
-                        15,
-                        0
-                      ],
-                      [
-                        95,
-                        48,
-                        0,
-                        1
-                      ]
-                    ],
-                    "correct": 268,
-                    "counts": [
-                      346,
-                      214,
-                      15,
-                      1
-                    ],
-                    "denominator": 576,
-                    "group": {
-                      "abs_hand_bias_pp": 47.22222222222222,
-                      "feet_tongue_direct": 79.51388888888889,
-                      "group_accuracy": 52.77777777777778,
-                      "group_errors": 272,
-                      "hand_pred_pct": 97.22222222222223,
-                      "nll_group": 0.9417201633839937,
-                      "nll_within": 0.405618774777314,
-                      "true_hand_direct": 87.5,
-                      "within_blocked": 213,
-                      "within_correct": 481
-                    },
-                    "macro_f1_pct": 35.0652290808408,
-                    "minimum_count_errors": 272,
-                    "nll": 1.347338938161308,
-                    "pairwise_auc": {
-                      "0-1": 0.9512442129629629,
-                      "0-2": 0.9470003858024691,
-                      "0-3": 0.8348765432098766,
-                      "1-2": 0.9033082561728395,
-                      "1-3": 0.8191068672839507,
-                      "2-3": 0.9079861111111112
-                    },
-                    "recall_pct": {
-                      "0": 95.83333333333333,
-                      "1": 79.16666666666667,
-                      "2": 10.416666666666666,
-                      "3": 0.6944444444444444
-                    },
-                    "truth": [
-                      144,
-                      144,
-                      144,
-                      144
-                    ]
-                  },
-                  "X": {
-                    "brier": 0.6768561193531765,
-                    "confusion": [
-                      [
-                        138,
-                        5,
-                        0,
-                        1
-                      ],
-                      [
-                        34,
-                        109,
-                        0,
-                        1
-                      ],
-                      [
-                        91,
-                        44,
-                        8,
-                        1
-                      ],
-                      [
-                        100,
-                        39,
-                        0,
-                        5
-                      ]
-                    ],
-                    "correct": 260,
-                    "counts": [
-                      363,
-                      197,
-                      8,
-                      8
-                    ],
-                    "denominator": 576,
-                    "group": {
-                      "abs_hand_bias_pp": 47.22222222222222,
-                      "feet_tongue_direct": 82.29166666666667,
-                      "group_accuracy": 52.083333333333336,
-                      "group_errors": 276,
-                      "hand_pred_pct": 97.22222222222223,
-                      "nll_group": 0.8937448806736659,
-                      "nll_within": 0.4015313571233797,
-                      "true_hand_direct": 85.76388888888889,
-                      "within_blocked": 224,
-                      "within_correct": 484
-                    },
-                    "macro_f1_pct": 33.8681879371771,
-                    "minimum_count_errors": 272,
-                    "nll": 1.2952762377970455,
-                    "pairwise_auc": {
-                      "0-1": 0.9524980709876543,
-                      "0-2": 0.9348476080246914,
-                      "0-3": 0.834008487654321,
-                      "1-2": 0.8862847222222222,
-                      "1-3": 0.8435570987654321,
-                      "2-3": 0.9120370370370371
-                    },
-                    "recall_pct": {
-                      "0": 95.83333333333333,
-                      "1": 75.69444444444444,
-                      "2": 5.555555555555555,
-                      "3": 3.4722222222222223
-                    },
-                    "truth": [
-                      144,
-                      144,
-                      144,
-                      144
-                    ]
-                  }
-                },
-                "seed5-outer5": {
-                  "M4": {
-                    "brier": 0.8322491086612889,
-                    "confusion": [
-                      [
-                        47,
-                        11,
-                        26,
-                        60
-                      ],
-                      [
-                        8,
-                        26,
-                        44,
-                        66
-                      ],
-                      [
-                        4,
-                        3,
-                        80,
-                        57
-                      ],
-                      [
-                        9,
-                        3,
-                        20,
-                        112
-                      ]
-                    ],
-                    "correct": 265,
-                    "counts": [
-                      68,
-                      43,
-                      170,
-                      295
-                    ],
-                    "denominator": 576,
-                    "group": {
-                      "abs_hand_bias_pp": 30.729166666666668,
-                      "feet_tongue_direct": 70.83333333333333,
-                      "group_accuracy": 62.673611111111114,
-                      "group_errors": 215,
-                      "hand_pred_pct": 19.270833333333332,
-                      "nll_group": 1.4930219818012729,
-                      "nll_within": 0.7174491312462122,
-                      "true_hand_direct": 79.86111111111111,
-                      "within_blocked": 169,
-                      "within_correct": 434
-                    },
-                    "macro_f1_pct": 43.531895058218126,
-                    "minimum_count_errors": 177,
-                    "nll": 2.2104711130474852,
-                    "pairwise_auc": {
-                      "0-1": 0.8636188271604939,
-                      "0-2": 0.8678626543209876,
-                      "0-3": 0.8400366512345679,
-                      "1-2": 0.7959104938271605,
-                      "1-3": 0.7803337191358025,
-                      "2-3": 0.8001060956790124
-                    },
-                    "recall_pct": {
-                      "0": 32.638888888888886,
-                      "1": 18.055555555555557,
-                      "2": 55.55555555555556,
-                      "3": 77.77777777777777
-                    },
-                    "truth": [
-                      144,
-                      144,
-                      144,
-                      144
-                    ]
-                  },
-                  "P": {
-                    "brier": 0.8550899054746217,
-                    "confusion": [
-                      [
-                        20,
-                        8,
-                        50,
-                        66
-                      ],
-                      [
-                        4,
-                        23,
-                        46,
-                        71
-                      ],
-                      [
-                        4,
-                        1,
-                        94,
-                        45
-                      ],
-                      [
-                        3,
-                        4,
-                        36,
-                        101
-                      ]
-                    ],
-                    "correct": 238,
-                    "counts": [
-                      31,
-                      36,
-                      226,
-                      283
-                    ],
-                    "denominator": 576,
-                    "group": {
-                      "abs_hand_bias_pp": 38.36805555555556,
-                      "feet_tongue_direct": 69.79166666666667,
-                      "group_accuracy": 57.46527777777778,
-                      "group_errors": 245,
-                      "hand_pred_pct": 11.631944444444445,
-                      "nll_group": 1.5408560770382296,
-                      "nll_within": 0.6215396149715231,
-                      "true_hand_direct": 78.125,
-                      "within_blocked": 188,
-                      "within_correct": 426
-                    },
-                    "macro_f1_pct": 36.63257519814897,
-                    "minimum_count_errors": 221,
-                    "nll": 2.1623956920097527,
-                    "pairwise_auc": {
-                      "0-1": 0.8724922839506173,
-                      "0-2": 0.8937114197530864,
-                      "0-3": 0.8347318672839507,
-                      "1-2": 0.8585551697530864,
-                      "1-3": 0.7978877314814815,
-                      "2-3": 0.7796103395061729
-                    },
-                    "recall_pct": {
-                      "0": 13.88888888888889,
-                      "1": 15.972222222222221,
-                      "2": 65.27777777777777,
-                      "3": 70.13888888888889
-                    },
-                    "truth": [
-                      144,
-                      144,
-                      144,
-                      144
-                    ]
-                  },
-                  "Q": {
-                    "brier": 0.7864257502029779,
-                    "confusion": [
-                      [
-                        41,
-                        9,
-                        35,
-                        59
-                      ],
-                      [
-                        7,
-                        29,
-                        46,
-                        62
-                      ],
-                      [
-                        6,
-                        2,
-                        100,
-                        36
-                      ],
-                      [
-                        13,
-                        2,
-                        27,
-                        102
-                      ]
-                    ],
-                    "correct": 272,
-                    "counts": [
-                      67,
-                      42,
-                      208,
-                      259
-                    ],
-                    "denominator": 576,
-                    "group": {
-                      "abs_hand_bias_pp": 31.07638888888889,
-                      "feet_tongue_direct": 74.65277777777777,
-                      "group_accuracy": 60.9375,
-                      "group_errors": 225,
-                      "hand_pred_pct": 18.92361111111111,
-                      "nll_group": 1.2720608095618138,
-                      "nll_within": 0.604949962731615,
-                      "true_hand_direct": 81.25,
-                      "within_blocked": 177,
-                      "within_correct": 449
-                    },
-                    "macro_f1_pct": 44.37097103833841,
-                    "minimum_count_errors": 179,
-                    "nll": 1.8770107722934286,
-                    "pairwise_auc": {
-                      "0-1": 0.8799672067901234,
-                      "0-2": 0.8966531635802469,
-                      "0-3": 0.835985725308642,
-                      "1-2": 0.8452932098765432,
-                      "1-3": 0.8172260802469136,
-                      "2-3": 0.8071469907407407
-                    },
-                    "recall_pct": {
-                      "0": 28.47222222222222,
-                      "1": 20.13888888888889,
-                      "2": 69.44444444444444,
-                      "3": 70.83333333333333
-                    },
-                    "truth": [
-                      144,
-                      144,
-                      144,
-                      144
-                    ]
-                  },
-                  "X": {
-                    "brier": 0.84383427097215,
-                    "confusion": [
-                      [
-                        31,
-                        7,
-                        47,
-                        59
-                      ],
-                      [
-                        5,
-                        19,
-                        52,
-                        68
-                      ],
-                      [
-                        3,
-                        4,
-                        95,
-                        42
-                      ],
-                      [
-                        7,
-                        2,
-                        31,
-                        104
-                      ]
-                    ],
-                    "correct": 249,
-                    "counts": [
-                      46,
-                      32,
-                      225,
-                      273
-                    ],
-                    "denominator": 576,
-                    "group": {
-                      "abs_hand_bias_pp": 36.458333333333336,
-                      "feet_tongue_direct": 72.22222222222223,
-                      "group_accuracy": 57.986111111111114,
-                      "group_errors": 242,
-                      "hand_pred_pct": 13.541666666666666,
-                      "nll_group": 1.5639309292662702,
-                      "nll_within": 0.6092655057476123,
-                      "true_hand_direct": 82.63888888888889,
-                      "within_blocked": 197,
-                      "within_correct": 446
-                    },
-                    "macro_f1_pct": 38.898274716671985,
-                    "minimum_count_errors": 210,
-                    "nll": 2.1731964350138826,
-                    "pairwise_auc": {
-                      "0-1": 0.867139274691358,
-                      "0-2": 0.8848379629629629,
-                      "0-3": 0.8440393518518519,
-                      "1-2": 0.8094618055555556,
-                      "1-3": 0.8003954475308642,
-                      "2-3": 0.8040605709876543
-                    },
-                    "recall_pct": {
-                      "0": 21.52777777777778,
-                      "1": 13.194444444444445,
-                      "2": 65.97222222222223,
-                      "3": 72.22222222222223
-                    },
-                    "truth": [
-                      144,
-                      144,
-                      144,
-                      144
-                    ]
-                  }
-                },
-                "seed5-outer6": {
-                  "M4": {
-                    "brier": 0.4447142510087605,
-                    "confusion": [
-                      [
-                        116,
-                        12,
-                        12,
-                        4
-                      ],
-                      [
-                        11,
-                        116,
-                        6,
-                        11
-                      ],
-                      [
-                        30,
-                        23,
-                        88,
-                        3
-                      ],
-                      [
-                        23,
-                        31,
-                        10,
                         80
                       ]
                     ],
-                    "correct": 400,
+                    "correct": 366,
                     "counts": [
-                      180,
-                      182,
-                      116,
-                      98
+                      140,
+                      132,
+                      191,
+                      113
                     ],
                     "denominator": 576,
-                    "group": {
-                      "abs_hand_bias_pp": 12.847222222222221,
-                      "feet_tongue_direct": 84.72222222222223,
-                      "group_accuracy": 75.69444444444444,
-                      "group_errors": 140,
-                      "hand_pred_pct": 62.84722222222222,
-                      "nll_group": 0.503099592942115,
-                      "nll_within": 0.33184338483389275,
-                      "true_hand_direct": 88.19444444444444,
-                      "within_blocked": 98,
-                      "within_correct": 498
-                    },
-                    "macro_f1_pct": 69.14464815375766,
-                    "minimum_count_errors": 74,
-                    "nll": 0.8349429777760078,
+                    "macro_f1_pct": 63.66213886142687,
+                    "minimum_count_errors": 47,
+                    "nll": 0.925958802843803,
                     "pairwise_auc": {
-                      "0-1": 0.9514853395061729,
-                      "0-2": 0.9057677469135802,
-                      "0-3": 0.923804012345679,
-                      "1-2": 0.941454475308642,
-                      "1-3": 0.8924093364197531,
-                      "2-3": 0.9423225308641975
+                      "0-1": 0.7996720679012346,
+                      "0-2": 0.9456500771604939,
+                      "0-3": 0.9278549382716049,
+                      "1-2": 0.9569347993827161,
+                      "1-3": 0.9660976080246914,
+                      "2-3": 0.7899787808641975
                     },
                     "recall_pct": {
-                      "0": 80.55555555555556,
-                      "1": 80.55555555555556,
-                      "2": 61.111111111111114,
+                      "0": 62.5,
+                      "1": 65.27777777777777,
+                      "2": 70.83333333333333,
                       "3": 55.55555555555556
                     },
                     "truth": [
@@ -2531,141 +2168,57 @@
                     ]
                   },
                   "P": {
-                    "brier": 0.5266034367433741,
+                    "brier": 0.47350866335147374,
                     "confusion": [
                       [
-                        122,
-                        12,
-                        8,
-                        2
-                      ],
-                      [
-                        17,
-                        119,
-                        5,
+                        110,
+                        16,
+                        15,
                         3
                       ],
                       [
-                        55,
-                        29,
-                        57,
-                        3
-                      ],
-                      [
-                        43,
-                        38,
-                        8,
-                        55
-                      ]
-                    ],
-                    "correct": 353,
-                    "counts": [
-                      237,
-                      198,
-                      78,
-                      63
-                    ],
-                    "denominator": 576,
-                    "group": {
-                      "abs_hand_bias_pp": 25.520833333333332,
-                      "feet_tongue_direct": 85.06944444444444,
-                      "group_accuracy": 68.22916666666667,
-                      "group_errors": 183,
-                      "hand_pred_pct": 75.52083333333333,
-                      "nll_group": 0.6144669268544879,
-                      "nll_within": 0.3622918721172398,
-                      "true_hand_direct": 88.19444444444444,
-                      "within_blocked": 146,
-                      "within_correct": 499
-                    },
-                    "macro_f1_pct": 59.531021498804705,
-                    "minimum_count_errors": 147,
-                    "nll": 0.9767587989717276,
-                    "pairwise_auc": {
-                      "0-1": 0.9613715277777778,
-                      "0-2": 0.8551311728395061,
-                      "0-3": 0.8978105709876543,
-                      "1-2": 0.8905285493827161,
-                      "1-3": 0.9093846450617284,
-                      "2-3": 0.9206211419753086
-                    },
-                    "recall_pct": {
-                      "0": 84.72222222222223,
-                      "1": 82.63888888888889,
-                      "2": 39.583333333333336,
-                      "3": 38.19444444444444
-                    },
-                    "truth": [
-                      144,
-                      144,
-                      144,
-                      144
-                    ]
-                  },
-                  "Q": {
-                    "brier": 0.4661712818262003,
-                    "confusion": [
-                      [
-                        120,
-                        11,
-                        11,
-                        2
-                      ],
-                      [
-                        12,
-                        120,
+                        42,
+                        94,
                         7,
-                        5
+                        1
                       ],
                       [
-                        41,
-                        23,
-                        76,
-                        4
-                      ],
-                      [
-                        30,
-                        34,
+                        11,
                         9,
-                        71
+                        100,
+                        24
+                      ],
+                      [
+                        16,
+                        3,
+                        50,
+                        75
                       ]
                     ],
-                    "correct": 387,
+                    "correct": 379,
                     "counts": [
-                      203,
-                      188,
-                      103,
-                      82
+                      179,
+                      122,
+                      172,
+                      103
                     ],
                     "denominator": 576,
-                    "group": {
-                      "abs_hand_bias_pp": 17.881944444444443,
-                      "feet_tongue_direct": 84.72222222222223,
-                      "group_accuracy": 73.4375,
-                      "group_errors": 153,
-                      "hand_pred_pct": 67.88194444444444,
-                      "nll_group": 0.5427021209522429,
-                      "nll_within": 0.33351287494793785,
-                      "true_hand_direct": 88.54166666666667,
-                      "within_blocked": 112,
-                      "within_correct": 499
-                    },
-                    "macro_f1_pct": 66.45593542543256,
-                    "minimum_count_errors": 103,
-                    "nll": 0.8762149959001808,
+                    "macro_f1_pct": 65.70200775436501,
+                    "minimum_count_errors": 63,
+                    "nll": 0.8705205607832551,
                     "pairwise_auc": {
-                      "0-1": 0.9525462962962963,
-                      "0-2": 0.8868152006172839,
-                      "0-3": 0.9214409722222222,
-                      "1-2": 0.9215374228395061,
-                      "1-3": 0.9025848765432098,
-                      "2-3": 0.9422260802469136
+                      "0-1": 0.8777006172839507,
+                      "0-2": 0.9574652777777778,
+                      "0-3": 0.9418402777777778,
+                      "1-2": 0.9581886574074074,
+                      "1-3": 0.9714988425925926,
+                      "2-3": 0.7970679012345679
                     },
                     "recall_pct": {
-                      "0": 83.33333333333333,
-                      "1": 83.33333333333333,
-                      "2": 52.77777777777778,
-                      "3": 49.30555555555556
+                      "0": 76.38888888888889,
+                      "1": 65.27777777777777,
+                      "2": 69.44444444444444,
+                      "3": 52.083333333333336
                     },
                     "truth": [
                       144,
@@ -2674,70 +2227,58 @@
                       144
                     ]
                   },
-                  "X": {
-                    "brier": 0.5223177676908553,
+                  "R1": {
+                    "brier": 0.49892428987870957,
                     "confusion": [
                       [
-                        122,
-                        16,
-                        5,
-                        1
+                        79,
+                        32,
+                        23,
+                        10
                       ],
                       [
-                        16,
-                        122,
-                        3,
-                        3
+                        28,
+                        101,
+                        13,
+                        2
                       ],
                       [
-                        55,
-                        34,
-                        54,
-                        1
+                        6,
+                        9,
+                        103,
+                        26
                       ],
                       [
-                        42,
-                        42,
-                        10,
-                        50
+                        9,
+                        1,
+                        47,
+                        87
                       ]
                     ],
-                    "correct": 348,
+                    "correct": 370,
                     "counts": [
-                      235,
-                      214,
-                      72,
-                      55
+                      122,
+                      143,
+                      186,
+                      125
                     ],
                     "denominator": 576,
-                    "group": {
-                      "abs_hand_bias_pp": 27.95138888888889,
-                      "feet_tongue_direct": 84.02777777777777,
-                      "group_accuracy": 67.88194444444444,
-                      "group_errors": 185,
-                      "hand_pred_pct": 77.95138888888889,
-                      "nll_group": 0.6139702248318117,
-                      "nll_within": 0.36261927649984055,
-                      "true_hand_direct": 87.5,
-                      "within_blocked": 146,
-                      "within_correct": 494
-                    },
-                    "macro_f1_pct": 58.19690702299102,
-                    "minimum_count_errors": 161,
-                    "nll": 0.9765895013316523,
+                    "macro_f1_pct": 64.22250719901412,
+                    "minimum_count_errors": 42,
+                    "nll": 0.9360287893600076,
                     "pairwise_auc": {
-                      "0-1": 0.9489293981481481,
-                      "0-2": 0.8874421296296297,
-                      "0-3": 0.9208140432098766,
-                      "1-2": 0.9100597993827161,
-                      "1-3": 0.9117959104938271,
-                      "2-3": 0.9256847993827161
+                      "0-1": 0.8012635030864198,
+                      "0-2": 0.9458429783950617,
+                      "0-3": 0.9255883487654321,
+                      "1-2": 0.9479166666666666,
+                      "1-3": 0.9722704475308642,
+                      "2-3": 0.7928240740740741
                     },
                     "recall_pct": {
-                      "0": 84.72222222222223,
-                      "1": 84.72222222222223,
-                      "2": 37.5,
-                      "3": 34.72222222222222
+                      "0": 54.861111111111114,
+                      "1": 70.13888888888889,
+                      "2": 71.52777777777777,
+                      "3": 60.416666666666664
                     },
                     "truth": [
                       144,
@@ -2747,71 +2288,119 @@
                     ]
                   }
                 },
-                "seed5-outer7": {
-                  "M4": {
-                    "brier": 0.4141584722174968,
+                "seed1-outer1": {
+                  "C": {
+                    "brier": 0.6496030345371321,
                     "confusion": [
                       [
-                        86,
-                        13,
-                        19,
-                        26
+                        46,
+                        28,
+                        41,
+                        29
                       ],
                       [
-                        2,
-                        124,
-                        6,
-                        12
-                      ],
-                      [
-                        5,
-                        43,
-                        72,
+                        11,
+                        71,
+                        38,
                         24
                       ],
                       [
-                        0,
-                        13,
-                        11,
-                        120
+                        6,
+                        20,
+                        92,
+                        26
+                      ],
+                      [
+                        6,
+                        44,
+                        24,
+                        70
                       ]
                     ],
-                    "correct": 402,
+                    "correct": 279,
                     "counts": [
-                      93,
-                      193,
-                      108,
-                      182
+                      69,
+                      163,
+                      195,
+                      149
                     ],
                     "denominator": 576,
-                    "group": {
-                      "abs_hand_bias_pp": 0.3472222222222222,
-                      "feet_tongue_direct": 84.375,
-                      "group_accuracy": 78.47222222222223,
-                      "group_errors": 124,
-                      "hand_pred_pct": 49.65277777777778,
-                      "nll_group": 0.45101959341982795,
-                      "nll_within": 0.32989865716654926,
-                      "true_hand_direct": 89.23611111111111,
-                      "within_blocked": 98,
-                      "within_correct": 500
-                    },
-                    "macro_f1_pct": 69.23170828954588,
-                    "minimum_count_errors": 87,
-                    "nll": 0.7809182505863771,
+                    "macro_f1_pct": 47.87635400642802,
+                    "minimum_count_errors": 75,
+                    "nll": 1.2160753398441713,
                     "pairwise_auc": {
-                      "0-1": 0.9751639660493827,
-                      "0-2": 0.9099151234567902,
-                      "0-3": 0.9716435185185185,
-                      "1-2": 0.9356674382716049,
-                      "1-3": 0.9616608796296297,
-                      "2-3": 0.9263599537037037
+                      "0-1": 0.7493730709876543,
+                      "0-2": 0.7811053240740741,
+                      "0-3": 0.7642746913580247,
+                      "1-2": 0.8004918981481481,
+                      "1-3": 0.7288290895061729,
+                      "2-3": 0.8302951388888888
                     },
                     "recall_pct": {
-                      "0": 59.72222222222222,
-                      "1": 86.11111111111111,
-                      "2": 50.0,
-                      "3": 83.33333333333333
+                      "0": 31.944444444444443,
+                      "1": 49.30555555555556,
+                      "2": 63.888888888888886,
+                      "3": 48.611111111111114
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  },
+                  "M4": {
+                    "brier": 0.6439850240203966,
+                    "confusion": [
+                      [
+                        41,
+                        36,
+                        41,
+                        26
+                      ],
+                      [
+                        10,
+                        79,
+                        35,
+                        20
+                      ],
+                      [
+                        8,
+                        23,
+                        92,
+                        21
+                      ],
+                      [
+                        8,
+                        45,
+                        23,
+                        68
+                      ]
+                    ],
+                    "correct": 280,
+                    "counts": [
+                      67,
+                      183,
+                      191,
+                      135
+                    ],
+                    "denominator": 576,
+                    "macro_f1_pct": 47.71287372568796,
+                    "minimum_count_errors": 86,
+                    "nll": 1.2063945789715476,
+                    "pairwise_auc": {
+                      "0-1": 0.7544849537037037,
+                      "0-2": 0.7829378858024691,
+                      "0-3": 0.7687596450617284,
+                      "1-2": 0.8063271604938271,
+                      "1-3": 0.7321566358024691,
+                      "2-3": 0.849633487654321
+                    },
+                    "recall_pct": {
+                      "0": 28.47222222222222,
+                      "1": 54.861111111111114,
+                      "2": 63.888888888888886,
+                      "3": 47.22222222222222
                     },
                     "truth": [
                       144,
@@ -2821,69 +2410,57 @@
                     ]
                   },
                   "P": {
-                    "brier": 0.3837083359308998,
+                    "brier": 0.663477387662852,
                     "confusion": [
                       [
-                        100,
+                        38,
+                        18,
+                        51,
+                        37
+                      ],
+                      [
                         12,
-                        10,
-                        22
+                        48,
+                        41,
+                        43
                       ],
                       [
-                        1,
-                        122,
-                        3,
-                        18
-                      ],
-                      [
-                        10,
-                        47,
-                        65,
-                        22
-                      ],
-                      [
-                        2,
                         11,
-                        6,
-                        125
+                        16,
+                        86,
+                        31
+                      ],
+                      [
+                        21,
+                        21,
+                        17,
+                        85
                       ]
                     ],
-                    "correct": 412,
+                    "correct": 257,
                     "counts": [
-                      113,
-                      192,
-                      84,
-                      187
+                      82,
+                      103,
+                      195,
+                      196
                     ],
                     "denominator": 576,
-                    "group": {
-                      "abs_hand_bias_pp": 2.951388888888889,
-                      "feet_tongue_direct": 84.02777777777777,
-                      "group_accuracy": 78.64583333333333,
-                      "group_errors": 123,
-                      "hand_pred_pct": 52.951388888888886,
-                      "nll_group": 0.4376543395356058,
-                      "nll_within": 0.28293361126029065,
-                      "true_hand_direct": 92.01388888888889,
-                      "within_blocked": 95,
-                      "within_correct": 507
-                    },
-                    "macro_f1_pct": 70.74657601454824,
-                    "minimum_count_errors": 91,
-                    "nll": 0.7205879507958964,
+                    "macro_f1_pct": 43.30804461801201,
+                    "minimum_count_errors": 103,
+                    "nll": 1.2298131425901755,
                     "pairwise_auc": {
-                      "0-1": 0.9831211419753086,
-                      "0-2": 0.9222125771604939,
-                      "0-3": 0.9770929783950617,
-                      "1-2": 0.9372106481481481,
-                      "1-3": 0.9621913580246914,
-                      "2-3": 0.955102237654321
+                      "0-1": 0.7589699074074074,
+                      "0-2": 0.7405960648148148,
+                      "0-3": 0.7241512345679012,
+                      "1-2": 0.7873263888888888,
+                      "1-3": 0.7278645833333334,
+                      "2-3": 0.8468846450617284
                     },
                     "recall_pct": {
-                      "0": 69.44444444444444,
-                      "1": 84.72222222222223,
-                      "2": 45.138888888888886,
-                      "3": 86.80555555555556
+                      "0": 26.38888888888889,
+                      "1": 33.333333333333336,
+                      "2": 59.72222222222222,
+                      "3": 59.02777777777778
                     },
                     "truth": [
                       144,
@@ -2892,142 +2469,58 @@
                       144
                     ]
                   },
-                  "Q": {
-                    "brier": 0.3984714693316257,
+                  "R1": {
+                    "brier": 0.6434870596946918,
                     "confusion": [
                       [
-                        75,
-                        15,
-                        20,
-                        34
+                        55,
+                        17,
+                        40,
+                        32
                       ],
                       [
-                        1,
-                        122,
-                        5,
-                        16
-                      ],
-                      [
-                        4,
-                        33,
-                        77,
+                        21,
+                        51,
+                        42,
                         30
                       ],
                       [
-                        0,
-                        8,
                         9,
-                        127
-                      ]
-                    ],
-                    "correct": 401,
-                    "counts": [
-                      80,
-                      178,
-                      111,
-                      207
-                    ],
-                    "denominator": 576,
-                    "group": {
-                      "abs_hand_bias_pp": 5.208333333333333,
-                      "feet_tongue_direct": 83.68055555555556,
-                      "group_accuracy": 79.16666666666667,
-                      "group_errors": 120,
-                      "hand_pred_pct": 44.791666666666664,
-                      "nll_group": 0.42669796639385466,
-                      "nll_within": 0.31985609140044735,
-                      "true_hand_direct": 88.88888888888889,
-                      "within_blocked": 96,
-                      "within_correct": 497
-                    },
-                    "macro_f1_pct": 68.87437811430779,
-                    "minimum_count_errors": 97,
-                    "nll": 0.746554057794302,
-                    "pairwise_auc": {
-                      "0-1": 0.9802758487654321,
-                      "0-2": 0.9386574074074074,
-                      "0-3": 0.9764178240740741,
-                      "1-2": 0.945360725308642,
-                      "1-3": 0.9626253858024691,
-                      "2-3": 0.9467592592592593
-                    },
-                    "recall_pct": {
-                      "0": 52.083333333333336,
-                      "1": 84.72222222222223,
-                      "2": 53.47222222222222,
-                      "3": 88.19444444444444
-                    },
-                    "truth": [
-                      144,
-                      144,
-                      144,
-                      144
-                    ]
-                  },
-                  "X": {
-                    "brier": 0.39235917275923576,
-                    "confusion": [
+                        9,
+                        100,
+                        26
+                      ],
                       [
-                        85,
-                        12,
+                        13,
                         22,
-                        25
-                      ],
-                      [
-                        1,
-                        124,
-                        4,
-                        15
-                      ],
-                      [
-                        4,
-                        41,
-                        72,
-                        27
-                      ],
-                      [
-                        0,
-                        10,
-                        7,
-                        127
+                        26,
+                        83
                       ]
                     ],
-                    "correct": 408,
+                    "correct": 289,
                     "counts": [
-                      90,
-                      187,
-                      105,
-                      194
+                      98,
+                      99,
+                      208,
+                      171
                     ],
                     "denominator": 576,
-                    "group": {
-                      "abs_hand_bias_pp": 1.9097222222222223,
-                      "feet_tongue_direct": 85.06944444444444,
-                      "group_accuracy": 78.99305555555556,
-                      "group_errors": 121,
-                      "hand_pred_pct": 48.09027777777778,
-                      "nll_group": 0.43377167053074445,
-                      "nll_within": 0.298016033492001,
-                      "true_hand_direct": 89.58333333333333,
-                      "within_blocked": 95,
-                      "within_correct": 503
-                    },
-                    "macro_f1_pct": 70.1383245609885,
-                    "minimum_count_errors": 93,
-                    "nll": 0.7317877040227455,
+                    "macro_f1_pct": 49.23661215327881,
+                    "minimum_count_errors": 91,
+                    "nll": 1.1991245658462257,
                     "pairwise_auc": {
-                      "0-1": 0.9813368055555556,
-                      "0-2": 0.9162326388888888,
-                      "0-3": 0.9725115740740741,
-                      "1-2": 0.939477237654321,
-                      "1-3": 0.9631076388888888,
-                      "2-3": 0.9375964506172839
+                      "0-1": 0.7566068672839507,
+                      "0-2": 0.7850115740740741,
+                      "0-3": 0.7885802469135802,
+                      "1-2": 0.8068576388888888,
+                      "1-3": 0.7250192901234568,
+                      "2-3": 0.8290412808641975
                     },
                     "recall_pct": {
-                      "0": 59.02777777777778,
-                      "1": 86.11111111111111,
-                      "2": 50.0,
-                      "3": 88.19444444444444
+                      "0": 38.19444444444444,
+                      "1": 35.416666666666664,
+                      "2": 69.44444444444444,
+                      "3": 57.638888888888886
                     },
                     "truth": [
                       144,
@@ -3037,70 +2530,1328 @@
                     ]
                   }
                 },
-                "seed5-outer8": {
-                  "M4": {
-                    "brier": 0.5479406128014568,
+                "seed1-outer2": {
+                  "C": {
+                    "brier": 0.3345460295118673,
                     "confusion": [
                       [
-                        86,
-                        48,
-                        8,
-                        2
+                        121,
+                        4,
+                        10,
+                        9
                       ],
                       [
+                        37,
+                        77,
+                        22,
+                        8
+                      ],
+                      [
+                        12,
                         2,
-                        86,
-                        29,
-                        27
+                        120,
+                        10
                       ],
                       [
+                        4,
+                        4,
+                        11,
+                        125
+                      ]
+                    ],
+                    "correct": 443,
+                    "counts": [
+                      174,
+                      87,
+                      163,
+                      152
+                    ],
+                    "denominator": 576,
+                    "macro_f1_pct": 76.35066270560401,
+                    "minimum_count_errors": 57,
+                    "nll": 0.6342067324674798,
+                    "pairwise_auc": {
+                      "0-1": 0.9366319444444444,
+                      "0-2": 0.9755979938271605,
+                      "0-3": 0.9799382716049383,
+                      "1-2": 0.9787326388888888,
+                      "1-3": 0.9724633487654321,
+                      "2-3": 0.972608024691358
+                    },
+                    "recall_pct": {
+                      "0": 84.02777777777777,
+                      "1": 53.47222222222222,
+                      "2": 83.33333333333333,
+                      "3": 86.80555555555556
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  },
+                  "M4": {
+                    "brier": 0.33570318686658435,
+                    "confusion": [
+                      [
+                        122,
+                        4,
+                        11,
+                        7
+                      ],
+                      [
+                        37,
+                        74,
+                        25,
+                        8
+                      ],
+                      [
+                        11,
+                        2,
+                        122,
+                        9
+                      ],
+                      [
+                        4,
+                        4,
+                        15,
+                        121
+                      ]
+                    ],
+                    "correct": 439,
+                    "counts": [
+                      174,
+                      84,
+                      173,
+                      145
+                    ],
+                    "denominator": 576,
+                    "macro_f1_pct": 75.58761837611073,
+                    "minimum_count_errors": 60,
+                    "nll": 0.6362653266775795,
+                    "pairwise_auc": {
+                      "0-1": 0.9400559413580247,
+                      "0-2": 0.9753086419753086,
+                      "0-3": 0.978491512345679,
+                      "1-2": 0.9793113425925926,
+                      "1-3": 0.9753568672839507,
+                      "2-3": 0.9728973765432098
+                    },
+                    "recall_pct": {
+                      "0": 84.72222222222223,
+                      "1": 51.388888888888886,
+                      "2": 84.72222222222223,
+                      "3": 84.02777777777777
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  },
+                  "P": {
+                    "brier": 0.3227835388072179,
+                    "confusion": [
+                      [
+                        125,
+                        7,
+                        7,
+                        5
+                      ],
+                      [
+                        22,
+                        108,
+                        10,
+                        4
+                      ],
+                      [
+                        11,
+                        7,
+                        120,
+                        6
+                      ],
+                      [
+                        10,
+                        5,
+                        13,
+                        116
+                      ]
+                    ],
+                    "correct": 469,
+                    "counts": [
+                      168,
+                      127,
+                      150,
+                      131
+                    ],
+                    "denominator": 576,
+                    "macro_f1_pct": 81.45732290025911,
+                    "minimum_count_errors": 30,
+                    "nll": 0.6229941380217223,
+                    "pairwise_auc": {
+                      "0-1": 0.9667245370370371,
+                      "0-2": 0.9781057098765432,
+                      "0-3": 0.9702449845679012,
+                      "1-2": 0.9878954475308642,
+                      "1-3": 0.9817708333333334,
+                      "2-3": 0.9649402006172839
+                    },
+                    "recall_pct": {
+                      "0": 86.80555555555556,
+                      "1": 75.0,
+                      "2": 83.33333333333333,
+                      "3": 80.55555555555556
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  },
+                  "R1": {
+                    "brier": 0.3318267297370138,
+                    "confusion": [
+                      [
+                        126,
+                        5,
                         8,
-                        24,
-                        71,
-                        41
+                        5
+                      ],
+                      [
+                        36,
+                        85,
+                        18,
+                        5
+                      ],
+                      [
+                        11,
+                        2,
+                        123,
+                        8
                       ],
                       [
                         5,
-                        3,
+                        7,
+                        15,
+                        117
+                      ]
+                    ],
+                    "correct": 451,
+                    "counts": [
+                      178,
+                      99,
+                      164,
+                      135
+                    ],
+                    "denominator": 576,
+                    "macro_f1_pct": 77.99020372847707,
+                    "minimum_count_errors": 54,
+                    "nll": 0.6321836033971162,
+                    "pairwise_auc": {
+                      "0-1": 0.9361496913580247,
+                      "0-2": 0.9809992283950617,
+                      "0-3": 0.9782503858024691,
+                      "1-2": 0.9749228395061729,
+                      "1-3": 0.9694251543209876,
+                      "2-3": 0.9677372685185185
+                    },
+                    "recall_pct": {
+                      "0": 87.5,
+                      "1": 59.02777777777778,
+                      "2": 85.41666666666667,
+                      "3": 81.25
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  }
+                },
+                "seed1-outer3": {
+                  "C": {
+                    "brier": 0.5974344867397269,
+                    "confusion": [
+                      [
+                        66,
+                        21,
+                        55,
+                        2
+                      ],
+                      [
+                        18,
+                        70,
+                        51,
+                        5
+                      ],
+                      [
+                        16,
+                        20,
+                        100,
+                        8
+                      ],
+                      [
+                        12,
+                        29,
+                        43,
+                        60
+                      ]
+                    ],
+                    "correct": 296,
+                    "counts": [
+                      112,
+                      140,
+                      249,
+                      75
+                    ],
+                    "denominator": 576,
+                    "macro_f1_pct": 51.6358451093907,
+                    "minimum_count_errors": 105,
+                    "nll": 1.0754752038758624,
+                    "pairwise_auc": {
+                      "0-1": 0.8491030092592593,
+                      "0-2": 0.8134645061728395,
+                      "0-3": 0.9305073302469136,
+                      "1-2": 0.8227237654320988,
+                      "1-3": 0.8678626543209876,
+                      "2-3": 0.8582658179012346
+                    },
+                    "recall_pct": {
+                      "0": 45.833333333333336,
+                      "1": 48.611111111111114,
+                      "2": 69.44444444444444,
+                      "3": 41.666666666666664
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  },
+                  "M4": {
+                    "brier": 0.6103118954988455,
+                    "confusion": [
+                      [
+                        53,
+                        35,
+                        54,
+                        2
+                      ],
+                      [
+                        10,
+                        82,
+                        48,
+                        4
+                      ],
+                      [
+                        7,
+                        25,
+                        104,
+                        8
+                      ],
+                      [
+                        6,
+                        38,
+                        47,
+                        53
+                      ]
+                    ],
+                    "correct": 292,
+                    "counts": [
+                      76,
+                      180,
+                      253,
+                      67
+                    ],
+                    "denominator": 576,
+                    "macro_f1_pct": 50.35725401508865,
+                    "minimum_count_errors": 145,
+                    "nll": 1.098403595071542,
+                    "pairwise_auc": {
+                      "0-1": 0.8392650462962963,
+                      "0-2": 0.8167920524691358,
+                      "0-3": 0.9318094135802469,
+                      "1-2": 0.8255690586419753,
+                      "1-3": 0.8578800154320988,
+                      "2-3": 0.8639081790123457
+                    },
+                    "recall_pct": {
+                      "0": 36.80555555555556,
+                      "1": 56.94444444444444,
+                      "2": 72.22222222222223,
+                      "3": 36.80555555555556
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  },
+                  "P": {
+                    "brier": 0.624744079002145,
+                    "confusion": [
+                      [
+                        36,
+                        18,
+                        82,
+                        8
+                      ],
+                      [
+                        6,
+                        74,
+                        59,
+                        5
+                      ],
+                      [
+                        7,
+                        7,
+                        118,
+                        12
+                      ],
+                      [
+                        0,
+                        22,
+                        51,
+                        71
+                      ]
+                    ],
+                    "correct": 299,
+                    "counts": [
+                      49,
+                      121,
+                      310,
+                      96
+                    ],
+                    "denominator": 576,
+                    "macro_f1_pct": 51.075950401732776,
+                    "minimum_count_errors": 166,
+                    "nll": 1.1282872683876657,
+                    "pairwise_auc": {
+                      "0-1": 0.8376253858024691,
+                      "0-2": 0.7958622685185185,
+                      "0-3": 0.9339795524691358,
+                      "1-2": 0.8462094907407407,
+                      "1-3": 0.9011381172839507,
+                      "2-3": 0.8446180555555556
+                    },
+                    "recall_pct": {
+                      "0": 25.0,
+                      "1": 51.388888888888886,
+                      "2": 81.94444444444444,
+                      "3": 49.30555555555556
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  },
+                  "R1": {
+                    "brier": 0.6037371021188559,
+                    "confusion": [
+                      [
+                        72,
+                        23,
+                        48,
+                        1
+                      ],
+                      [
+                        21,
+                        74,
+                        46,
+                        3
+                      ],
+                      [
+                        19,
+                        20,
+                        98,
+                        7
+                      ],
+                      [
+                        13,
+                        28,
+                        42,
+                        61
+                      ]
+                    ],
+                    "correct": 305,
+                    "counts": [
+                      125,
+                      145,
+                      234,
+                      72
+                    ],
+                    "denominator": 576,
+                    "macro_f1_pct": 53.269001127676084,
+                    "minimum_count_errors": 91,
+                    "nll": 1.0880077416455483,
+                    "pairwise_auc": {
+                      "0-1": 0.8305362654320988,
+                      "0-2": 0.8049286265432098,
+                      "0-3": 0.9284818672839507,
+                      "1-2": 0.8169849537037037,
+                      "1-3": 0.8715277777777778,
+                      "2-3": 0.8729745370370371
+                    },
+                    "recall_pct": {
+                      "0": 50.0,
+                      "1": 51.388888888888886,
+                      "2": 68.05555555555556,
+                      "3": 42.361111111111114
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  }
+                },
+                "seed1-outer4": {
+                  "C": {
+                    "brier": 0.6234234963405809,
+                    "confusion": [
+                      [
+                        130,
                         14,
+                        0,
+                        0
+                      ],
+                      [
+                        9,
+                        133,
+                        1,
+                        1
+                      ],
+                      [
+                        49,
+                        63,
+                        31,
+                        1
+                      ],
+                      [
+                        56,
+                        83,
+                        1,
+                        4
+                      ]
+                    ],
+                    "correct": 298,
+                    "counts": [
+                      244,
+                      293,
+                      33,
+                      6
+                    ],
+                    "denominator": 576,
+                    "macro_f1_pct": 42.060364104161444,
+                    "minimum_count_errors": 249,
+                    "nll": 1.2126781857759183,
+                    "pairwise_auc": {
+                      "0-1": 0.9557773919753086,
+                      "0-2": 0.9338348765432098,
+                      "0-3": 0.8564814814814815,
+                      "1-2": 0.9166666666666666,
+                      "1-3": 0.8104745370370371,
+                      "2-3": 0.9035011574074074
+                    },
+                    "recall_pct": {
+                      "0": 90.27777777777777,
+                      "1": 92.36111111111111,
+                      "2": 21.52777777777778,
+                      "3": 2.7777777777777777
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  },
+                  "M4": {
+                    "brier": 0.6188332410692791,
+                    "confusion": [
+                      [
+                        127,
+                        14,
+                        2,
+                        1
+                      ],
+                      [
+                        9,
+                        133,
+                        1,
+                        1
+                      ],
+                      [
+                        49,
+                        65,
+                        29,
+                        1
+                      ],
+                      [
+                        50,
+                        90,
+                        1,
+                        3
+                      ]
+                    ],
+                    "correct": 292,
+                    "counts": [
+                      235,
+                      302,
+                      33,
+                      6
+                    ],
+                    "denominator": 576,
+                    "macro_f1_pct": 40.857021711073536,
+                    "minimum_count_errors": 249,
+                    "nll": 1.2105366413446628,
+                    "pairwise_auc": {
+                      "0-1": 0.9630111882716049,
+                      "0-2": 0.935522762345679,
+                      "0-3": 0.8611111111111112,
+                      "1-2": 0.9148823302469136,
+                      "1-3": 0.802758487654321,
+                      "2-3": 0.9041763117283951
+                    },
+                    "recall_pct": {
+                      "0": 88.19444444444444,
+                      "1": 92.36111111111111,
+                      "2": 20.13888888888889,
+                      "3": 2.0833333333333335
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  },
+                  "P": {
+                    "brier": 0.6586495124265591,
+                    "confusion": [
+                      [
+                        134,
+                        9,
+                        1,
+                        0
+                      ],
+                      [
+                        31,
+                        112,
+                        0,
+                        1
+                      ],
+                      [
+                        80,
+                        42,
+                        22,
+                        0
+                      ],
+                      [
+                        101,
+                        42,
+                        0,
+                        1
+                      ]
+                    ],
+                    "correct": 269,
+                    "counts": [
+                      346,
+                      205,
+                      23,
+                      2
+                    ],
+                    "denominator": 576,
+                    "macro_f1_pct": 36.64860676069146,
+                    "minimum_count_errors": 263,
+                    "nll": 1.258929245625646,
+                    "pairwise_auc": {
+                      "0-1": 0.9445408950617284,
+                      "0-2": 0.9298804012345679,
+                      "0-3": 0.8244116512345679,
+                      "1-2": 0.9106385030864198,
+                      "1-3": 0.8056520061728395,
+                      "2-3": 0.9157503858024691
+                    },
+                    "recall_pct": {
+                      "0": 93.05555555555556,
+                      "1": 77.77777777777777,
+                      "2": 15.277777777777779,
+                      "3": 0.6944444444444444
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  },
+                  "R1": {
+                    "brier": 0.6220334798493088,
+                    "confusion": [
+                      [
+                        126,
+                        16,
+                        0,
+                        2
+                      ],
+                      [
+                        8,
+                        134,
+                        0,
+                        2
+                      ],
+                      [
+                        48,
+                        68,
+                        26,
+                        2
+                      ],
+                      [
+                        46,
+                        91,
+                        0,
+                        7
+                      ]
+                    ],
+                    "correct": 293,
+                    "counts": [
+                      228,
+                      309,
+                      26,
+                      13
+                    ],
+                    "denominator": 576,
+                    "macro_f1_pct": 41.602129033271915,
+                    "minimum_count_errors": 249,
+                    "nll": 1.1843091794609946,
+                    "pairwise_auc": {
+                      "0-1": 0.9565972222222222,
+                      "0-2": 0.9465663580246914,
+                      "0-3": 0.8481385030864198,
+                      "1-2": 0.9151234567901234,
+                      "1-3": 0.7959104938271605,
+                      "2-3": 0.9125675154320988
+                    },
+                    "recall_pct": {
+                      "0": 87.5,
+                      "1": 93.05555555555556,
+                      "2": 18.055555555555557,
+                      "3": 4.861111111111111
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  }
+                },
+                "seed1-outer5": {
+                  "C": {
+                    "brier": 0.7921209701488805,
+                    "confusion": [
+                      [
+                        46,
+                        9,
+                        38,
+                        51
+                      ],
+                      [
+                        7,
+                        30,
+                        48,
+                        59
+                      ],
+                      [
+                        6,
+                        5,
+                        105,
+                        28
+                      ],
+                      [
+                        8,
+                        2,
+                        34,
+                        100
+                      ]
+                    ],
+                    "correct": 281,
+                    "counts": [
+                      67,
+                      46,
+                      225,
+                      238
+                    ],
+                    "denominator": 576,
+                    "macro_f1_pct": 46.111858287779405,
+                    "minimum_count_errors": 175,
+                    "nll": 2.1132151849436607,
+                    "pairwise_auc": {
+                      "0-1": 0.8558545524691358,
+                      "0-2": 0.8628472222222222,
+                      "0-3": 0.8361786265432098,
+                      "1-2": 0.8089313271604939,
+                      "1-3": 0.7813946759259259,
+                      "2-3": 0.8243634259259259
+                    },
+                    "recall_pct": {
+                      "0": 31.944444444444443,
+                      "1": 20.833333333333332,
+                      "2": 72.91666666666667,
+                      "3": 69.44444444444444
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  },
+                  "M4": {
+                    "brier": 0.7826323276460377,
+                    "confusion": [
+                      [
+                        45,
+                        9,
+                        39,
+                        51
+                      ],
+                      [
+                        7,
+                        33,
+                        45,
+                        59
+                      ],
+                      [
+                        7,
+                        3,
+                        105,
+                        29
+                      ],
+                      [
+                        8,
+                        3,
+                        27,
+                        106
+                      ]
+                    ],
+                    "correct": 289,
+                    "counts": [
+                      67,
+                      48,
+                      216,
+                      245
+                    ],
+                    "denominator": 576,
+                    "macro_f1_pct": 47.46526910557714,
+                    "minimum_count_errors": 173,
+                    "nll": 2.112667693378496,
+                    "pairwise_auc": {
+                      "0-1": 0.8497781635802469,
+                      "0-2": 0.8619309413580247,
+                      "0-3": 0.8364679783950617,
+                      "1-2": 0.8059413580246914,
+                      "1-3": 0.7853009259259259,
+                      "2-3": 0.8255208333333334
+                    },
+                    "recall_pct": {
+                      "0": 31.25,
+                      "1": 22.916666666666668,
+                      "2": 72.91666666666667,
+                      "3": 73.61111111111111
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  },
+                  "P": {
+                    "brier": 0.820510537369694,
+                    "confusion": [
+                      [
+                        24,
+                        7,
+                        40,
+                        73
+                      ],
+                      [
+                        4,
+                        29,
+                        42,
+                        69
+                      ],
+                      [
+                        3,
+                        2,
+                        95,
+                        44
+                      ],
+                      [
+                        4,
+                        3,
+                        26,
+                        111
+                      ]
+                    ],
+                    "correct": 259,
+                    "counts": [
+                      35,
+                      41,
+                      203,
+                      297
+                    ],
+                    "denominator": 576,
+                    "macro_f1_pct": 40.815543272884845,
+                    "minimum_count_errors": 212,
+                    "nll": 2.0141550961264887,
+                    "pairwise_auc": {
+                      "0-1": 0.8780864197530864,
+                      "0-2": 0.9025848765432098,
+                      "0-3": 0.8427372685185185,
+                      "1-2": 0.8655478395061729,
+                      "1-3": 0.8188657407407407,
+                      "2-3": 0.8095100308641975
+                    },
+                    "recall_pct": {
+                      "0": 16.666666666666668,
+                      "1": 20.13888888888889,
+                      "2": 65.97222222222223,
+                      "3": 77.08333333333333
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  },
+                  "R1": {
+                    "brier": 0.8004868415010136,
+                    "confusion": [
+                      [
+                        35,
+                        11,
+                        37,
+                        61
+                      ],
+                      [
+                        9,
+                        33,
+                        41,
+                        61
+                      ],
+                      [
+                        4,
+                        8,
+                        91,
+                        41
+                      ],
+                      [
+                        8,
+                        5,
+                        26,
+                        105
+                      ]
+                    ],
+                    "correct": 264,
+                    "counts": [
+                      56,
+                      57,
+                      195,
+                      268
+                    ],
+                    "denominator": 576,
+                    "macro_f1_pct": 43.12350257903711,
+                    "minimum_count_errors": 175,
+                    "nll": 1.922338778455577,
+                    "pairwise_auc": {
+                      "0-1": 0.8693094135802469,
+                      "0-2": 0.8573495370370371,
+                      "0-3": 0.8296682098765432,
+                      "1-2": 0.8086902006172839,
+                      "1-3": 0.7961033950617284,
+                      "2-3": 0.8153452932098766
+                    },
+                    "recall_pct": {
+                      "0": 24.305555555555557,
+                      "1": 22.916666666666668,
+                      "2": 63.19444444444444,
+                      "3": 72.91666666666667
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  }
+                },
+                "seed1-outer6": {
+                  "C": {
+                    "brier": 0.43516612716117703,
+                    "confusion": [
+                      [
+                        116,
+                        14,
+                        8,
+                        6
+                      ],
+                      [
+                        15,
+                        112,
+                        4,
+                        13
+                      ],
+                      [
+                        36,
+                        24,
+                        77,
+                        7
+                      ],
+                      [
+                        18,
+                        29,
+                        3,
+                        94
+                      ]
+                    ],
+                    "correct": 399,
+                    "counts": [
+                      185,
+                      179,
+                      92,
+                      120
+                    ],
+                    "denominator": 576,
+                    "macro_f1_pct": 69.08323025668079,
+                    "minimum_count_errors": 76,
+                    "nll": 0.818173380932595,
+                    "pairwise_auc": {
+                      "0-1": 0.9468074845679012,
+                      "0-2": 0.90625,
+                      "0-3": 0.9410204475308642,
+                      "1-2": 0.9541377314814815,
+                      "1-3": 0.9112654320987654,
+                      "2-3": 0.951147762345679
+                    },
+                    "recall_pct": {
+                      "0": 80.55555555555556,
+                      "1": 77.77777777777777,
+                      "2": 53.47222222222222,
+                      "3": 65.27777777777777
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  },
+                  "M4": {
+                    "brier": 0.4402313958069435,
+                    "confusion": [
+                      [
+                        115,
+                        12,
+                        10,
+                        7
+                      ],
+                      [
+                        13,
+                        104,
+                        5,
+                        22
+                      ],
+                      [
+                        33,
+                        20,
+                        83,
+                        8
+                      ],
+                      [
+                        20,
+                        23,
+                        5,
+                        96
+                      ]
+                    ],
+                    "correct": 398,
+                    "counts": [
+                      181,
+                      159,
+                      103,
+                      133
+                    ],
+                    "denominator": 576,
+                    "macro_f1_pct": 68.9841631527189,
+                    "minimum_count_errors": 52,
+                    "nll": 0.8236382689421687,
+                    "pairwise_auc": {
+                      "0-1": 0.941454475308642,
+                      "0-2": 0.8874903549382716,
+                      "0-3": 0.9349922839506173,
+                      "1-2": 0.9325810185185185,
+                      "1-3": 0.8941936728395061,
+                      "2-3": 0.9585262345679012
+                    },
+                    "recall_pct": {
+                      "0": 79.86111111111111,
+                      "1": 72.22222222222223,
+                      "2": 57.638888888888886,
+                      "3": 66.66666666666667
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  },
+                  "P": {
+                    "brier": 0.4986261641982394,
+                    "confusion": [
+                      [
+                        121,
+                        13,
+                        7,
+                        3
+                      ],
+                      [
+                        15,
+                        122,
+                        2,
+                        5
+                      ],
+                      [
+                        51,
+                        27,
+                        65,
+                        1
+                      ],
+                      [
+                        46,
+                        40,
+                        4,
+                        54
+                      ]
+                    ],
+                    "correct": 362,
+                    "counts": [
+                      233,
+                      202,
+                      78,
+                      63
+                    ],
+                    "denominator": 576,
+                    "macro_f1_pct": 61.3609210620676,
+                    "minimum_count_errors": 147,
+                    "nll": 0.9250323846980523,
+                    "pairwise_auc": {
+                      "0-1": 0.9578510802469136,
+                      "0-2": 0.8757716049382716,
+                      "0-3": 0.9160879629629629,
+                      "1-2": 0.927710262345679,
+                      "1-3": 0.9303626543209876,
+                      "2-3": 0.9475308641975309
+                    },
+                    "recall_pct": {
+                      "0": 84.02777777777777,
+                      "1": 84.72222222222223,
+                      "2": 45.138888888888886,
+                      "3": 37.5
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  },
+                  "R1": {
+                    "brier": 0.4457219989604913,
+                    "confusion": [
+                      [
+                        120,
+                        7,
+                        10,
+                        7
+                      ],
+                      [
+                        26,
+                        92,
+                        4,
+                        22
+                      ],
+                      [
+                        37,
+                        15,
+                        85,
+                        7
+                      ],
+                      [
+                        25,
+                        16,
+                        5,
+                        98
+                      ]
+                    ],
+                    "correct": 395,
+                    "counts": [
+                      208,
+                      130,
+                      104,
+                      134
+                    ],
+                    "denominator": 576,
+                    "macro_f1_pct": 68.59677176810685,
+                    "minimum_count_errors": 64,
+                    "nll": 0.840690337552204,
+                    "pairwise_auc": {
+                      "0-1": 0.9347029320987654,
+                      "0-2": 0.8937114197530864,
+                      "0-3": 0.9315682870370371,
+                      "1-2": 0.9267939814814815,
+                      "1-3": 0.8807388117283951,
+                      "2-3": 0.9599247685185185
+                    },
+                    "recall_pct": {
+                      "0": 83.33333333333333,
+                      "1": 63.888888888888886,
+                      "2": 59.02777777777778,
+                      "3": 68.05555555555556
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  }
+                },
+                "seed1-outer7": {
+                  "C": {
+                    "brier": 0.4075291836782272,
+                    "confusion": [
+                      [
+                        84,
+                        11,
+                        18,
+                        31
+                      ],
+                      [
+                        1,
+                        122,
+                        6,
+                        15
+                      ],
+                      [
+                        6,
+                        40,
+                        69,
+                        29
+                      ],
+                      [
+                        1,
+                        10,
+                        11,
                         122
                       ]
                     ],
-                    "correct": 365,
+                    "correct": 397,
                     "counts": [
-                      101,
-                      161,
-                      122,
-                      192
+                      92,
+                      183,
+                      104,
+                      197
                     ],
                     "denominator": 576,
-                    "group": {
-                      "abs_hand_bias_pp": 4.513888888888889,
-                      "feet_tongue_direct": 77.77777777777777,
-                      "group_accuracy": 81.59722222222223,
-                      "group_errors": 106,
-                      "hand_pred_pct": 45.486111111111114,
-                      "nll_group": 0.6352040561196047,
-                      "nll_within": 0.5980587171368904,
-                      "true_hand_direct": 77.77777777777777,
-                      "within_blocked": 83,
-                      "within_correct": 448
-                    },
-                    "macro_f1_pct": 63.15000763031702,
-                    "minimum_count_errors": 65,
-                    "nll": 1.2332627732564951,
+                    "macro_f1_pct": 68.25089779269007,
+                    "minimum_count_errors": 92,
+                    "nll": 0.7590503867390315,
                     "pairwise_auc": {
-                      "0-1": 0.9154610339506173,
-                      "0-2": 0.9558738425925926,
-                      "0-3": 0.9968171296296297,
-                      "1-2": 0.8285108024691358,
-                      "1-3": 0.9470968364197531,
-                      "2-3": 0.8814139660493827
+                      "0-1": 0.9821566358024691,
+                      "0-2": 0.9271797839506173,
+                      "0-3": 0.9780092592592593,
+                      "1-2": 0.9446855709876543,
+                      "1-3": 0.9626253858024691,
+                      "2-3": 0.917920524691358
                     },
                     "recall_pct": {
-                      "0": 59.72222222222222,
-                      "1": 59.72222222222222,
-                      "2": 49.30555555555556,
+                      "0": 58.333333333333336,
+                      "1": 84.72222222222223,
+                      "2": 47.916666666666664,
+                      "3": 84.72222222222223
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  },
+                  "M4": {
+                    "brier": 0.4197845992028537,
+                    "confusion": [
+                      [
+                        83,
+                        12,
+                        19,
+                        30
+                      ],
+                      [
+                        1,
+                        120,
+                        5,
+                        18
+                      ],
+                      [
+                        7,
+                        38,
+                        67,
+                        32
+                      ],
+                      [
+                        1,
+                        10,
+                        11,
+                        122
+                      ]
+                    ],
+                    "correct": 392,
+                    "counts": [
+                      92,
+                      180,
+                      102,
+                      202
+                    ],
+                    "denominator": 576,
+                    "macro_f1_pct": 67.35120826356038,
+                    "minimum_count_errors": 94,
+                    "nll": 0.780125616694224,
+                    "pairwise_auc": {
+                      "0-1": 0.9827353395061729,
+                      "0-2": 0.9221161265432098,
+                      "0-3": 0.978491512345679,
+                      "1-2": 0.9419849537037037,
+                      "1-3": 0.9599247685185185,
+                      "2-3": 0.9073591820987654
+                    },
+                    "recall_pct": {
+                      "0": 57.638888888888886,
+                      "1": 83.33333333333333,
+                      "2": 46.52777777777778,
                       "3": 84.72222222222223
                     },
                     "truth": [
@@ -3111,141 +3862,57 @@
                     ]
                   },
                   "P": {
-                    "brier": 0.45805647503122215,
+                    "brier": 0.35693226242394416,
                     "confusion": [
                       [
                         111,
-                        28,
-                        3,
-                        2
-                      ],
-                      [
-                        4,
-                        82,
-                        26,
-                        32
-                      ],
-                      [
-                        14,
-                        17,
-                        83,
-                        30
-                      ],
-                      [
-                        3,
-                        1,
-                        17,
-                        123
-                      ]
-                    ],
-                    "correct": 399,
-                    "counts": [
-                      132,
-                      128,
-                      129,
-                      187
-                    ],
-                    "denominator": 576,
-                    "group": {
-                      "abs_hand_bias_pp": 4.861111111111111,
-                      "feet_tongue_direct": 82.29166666666667,
-                      "group_accuracy": 82.98611111111111,
-                      "group_errors": 98,
-                      "hand_pred_pct": 45.138888888888886,
-                      "nll_group": 0.5828453869011186,
-                      "nll_within": 0.47448392468714207,
-                      "true_hand_direct": 83.68055555555556,
-                      "within_blocked": 79,
-                      "within_correct": 478
-                    },
-                    "macro_f1_pct": 68.96375068836456,
-                    "minimum_count_errors": 43,
-                    "nll": 1.0573293115882607,
-                    "pairwise_auc": {
-                      "0-1": 0.9127121913580247,
-                      "0-2": 0.970727237654321,
-                      "0-3": 0.9956597222222222,
-                      "1-2": 0.8599537037037037,
-                      "1-3": 0.9538483796296297,
-                      "2-3": 0.9103009259259259
-                    },
-                    "recall_pct": {
-                      "0": 77.08333333333333,
-                      "1": 56.94444444444444,
-                      "2": 57.638888888888886,
-                      "3": 85.41666666666667
-                    },
-                    "truth": [
-                      144,
-                      144,
-                      144,
-                      144
-                    ]
-                  },
-                  "Q": {
-                    "brier": 0.5383820191279111,
-                    "confusion": [
-                      [
-                        80,
-                        58,
-                        5,
-                        1
+                        10,
+                        6,
+                        17
                       ],
                       [
                         2,
-                        96,
-                        31,
-                        15
+                        129,
+                        2,
+                        11
                       ],
                       [
-                        9,
-                        28,
-                        81,
-                        26
+                        8,
+                        44,
+                        69,
+                        23
                       ],
                       [
-                        3,
-                        4,
-                        26,
-                        111
+                        0,
+                        13,
+                        7,
+                        124
                       ]
                     ],
-                    "correct": 368,
+                    "correct": 433,
                     "counts": [
-                      94,
-                      186,
-                      143,
-                      153
+                      121,
+                      196,
+                      84,
+                      175
                     ],
                     "denominator": 576,
-                    "group": {
-                      "abs_hand_bias_pp": 1.3888888888888888,
-                      "feet_tongue_direct": 79.16666666666667,
-                      "group_accuracy": 83.33333333333333,
-                      "group_errors": 96,
-                      "hand_pred_pct": 48.611111111111114,
-                      "nll_group": 0.5643760187640718,
-                      "nll_within": 0.5642640713312921,
-                      "true_hand_direct": 76.73611111111111,
-                      "within_blocked": 81,
-                      "within_correct": 449
-                    },
-                    "macro_f1_pct": 64.1505441792386,
-                    "minimum_count_errors": 51,
-                    "nll": 1.128640090095364,
+                    "macro_f1_pct": 74.48130008619363,
+                    "minimum_count_errors": 83,
+                    "nll": 0.6711208360692947,
                     "pairwise_auc": {
-                      "0-1": 0.9380304783950617,
-                      "0-2": 0.9608410493827161,
-                      "0-3": 0.9970582561728395,
-                      "1-2": 0.8385416666666666,
-                      "1-3": 0.9510995370370371,
-                      "2-3": 0.8833429783950617
+                      "0-1": 0.9841338734567902,
+                      "0-2": 0.9438175154320988,
+                      "0-3": 0.9735725308641975,
+                      "1-2": 0.9431423611111112,
+                      "1-3": 0.9613233024691358,
+                      "2-3": 0.9417438271604939
                     },
                     "recall_pct": {
-                      "0": 55.55555555555556,
-                      "1": 66.66666666666667,
-                      "2": 56.25,
-                      "3": 77.08333333333333
+                      "0": 77.08333333333333,
+                      "1": 89.58333333333333,
+                      "2": 47.916666666666664,
+                      "3": 86.11111111111111
                     },
                     "truth": [
                       144,
@@ -3254,70 +3921,2478 @@
                       144
                     ]
                   },
-                  "X": {
-                    "brier": 0.5102997547720226,
+                  "R1": {
+                    "brier": 0.39860259059237935,
+                    "confusion": [
+                      [
+                        87,
+                        12,
+                        20,
+                        25
+                      ],
+                      [
+                        1,
+                        116,
+                        7,
+                        20
+                      ],
+                      [
+                        4,
+                        33,
+                        82,
+                        25
+                      ],
+                      [
+                        0,
+                        10,
+                        14,
+                        120
+                      ]
+                    ],
+                    "correct": 405,
+                    "counts": [
+                      92,
+                      171,
+                      123,
+                      190
+                    ],
+                    "denominator": 576,
+                    "macro_f1_pct": 70.16477890226204,
+                    "minimum_count_errors": 73,
+                    "nll": 0.748978706195596,
+                    "pairwise_auc": {
+                      "0-1": 0.9771412037037037,
+                      "0-2": 0.9287229938271605,
+                      "0-3": 0.9723186728395061,
+                      "1-2": 0.9310860339506173,
+                      "1-3": 0.9556327160493827,
+                      "2-3": 0.9200424382716049
+                    },
+                    "recall_pct": {
+                      "0": 60.416666666666664,
+                      "1": 80.55555555555556,
+                      "2": 56.94444444444444,
+                      "3": 83.33333333333333
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  }
+                },
+                "seed1-outer8": {
+                  "C": {
+                    "brier": 0.5233840682808917,
                     "confusion": [
                       [
                         85,
-                        53,
-                        5,
+                        49,
+                        9,
                         1
                       ],
                       [
                         2,
                         87,
-                        34,
-                        21
+                        41,
+                        14
                       ],
                       [
-                        9,
+                        12,
+                        25,
+                        85,
+                        22
+                      ],
+                      [
+                        2,
+                        3,
                         26,
-                        82,
-                        27
-                      ],
-                      [
-                        4,
-                        1,
-                        11,
-                        128
+                        113
                       ]
                     ],
-                    "correct": 382,
+                    "correct": 370,
                     "counts": [
-                      100,
-                      167,
-                      132,
-                      177
+                      101,
+                      164,
+                      161,
+                      150
                     ],
                     "denominator": 576,
-                    "group": {
-                      "abs_hand_bias_pp": 3.6458333333333335,
-                      "feet_tongue_direct": 85.76388888888889,
-                      "group_accuracy": 82.46527777777777,
-                      "group_errors": 101,
-                      "hand_pred_pct": 46.354166666666664,
-                      "nll_group": 0.6349981141509823,
-                      "nll_within": 0.5300377859066924,
-                      "true_hand_direct": 76.73611111111111,
-                      "within_blocked": 86,
-                      "within_correct": 468
-                    },
-                    "macro_f1_pct": 66.1979382183688,
-                    "minimum_count_errors": 56,
-                    "nll": 1.1650359000576747,
+                    "macro_f1_pct": 64.62242870322495,
+                    "minimum_count_errors": 43,
+                    "nll": 1.1436691445339138,
                     "pairwise_auc": {
-                      "0-1": 0.9165219907407407,
-                      "0-2": 0.9697627314814815,
-                      "0-3": 0.9976369598765432,
-                      "1-2": 0.8305362654320988,
-                      "1-3": 0.9518229166666666,
-                      "2-3": 0.9178722993827161
+                      "0-1": 0.9032118055555556,
+                      "0-2": 0.9526909722222222,
+                      "0-3": 0.9958043981481481,
+                      "1-2": 0.8197820216049383,
+                      "1-3": 0.945360725308642,
+                      "2-3": 0.8932291666666666
                     },
                     "recall_pct": {
                       "0": 59.02777777777778,
                       "1": 60.416666666666664,
-                      "2": 56.94444444444444,
-                      "3": 88.88888888888889
+                      "2": 59.02777777777778,
+                      "3": 78.47222222222223
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  },
+                  "M4": {
+                    "brier": 0.5360011785357783,
+                    "confusion": [
+                      [
+                        80,
+                        55,
+                        8,
+                        1
+                      ],
+                      [
+                        2,
+                        88,
+                        38,
+                        16
+                      ],
+                      [
+                        11,
+                        24,
+                        85,
+                        24
+                      ],
+                      [
+                        2,
+                        3,
+                        26,
+                        113
+                      ]
+                    ],
+                    "correct": 366,
+                    "counts": [
+                      95,
+                      170,
+                      157,
+                      154
+                    ],
+                    "denominator": 576,
+                    "macro_f1_pct": 63.82847339967116,
+                    "minimum_count_errors": 49,
+                    "nll": 1.1687705104976516,
+                    "pairwise_auc": {
+                      "0-1": 0.9091435185185185,
+                      "0-2": 0.9515817901234568,
+                      "0-3": 0.9956114969135802,
+                      "1-2": 0.8182870370370371,
+                      "1-3": 0.9462770061728395,
+                      "2-3": 0.8822820216049383
+                    },
+                    "recall_pct": {
+                      "0": 55.55555555555556,
+                      "1": 61.111111111111114,
+                      "2": 59.02777777777778,
+                      "3": 78.47222222222223
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  },
+                  "P": {
+                    "brier": 0.4673269156138881,
+                    "confusion": [
+                      [
+                        97,
+                        41,
+                        5,
+                        1
+                      ],
+                      [
+                        3,
+                        92,
+                        33,
+                        16
+                      ],
+                      [
+                        9,
+                        25,
+                        84,
+                        26
+                      ],
+                      [
+                        4,
+                        2,
+                        13,
+                        125
+                      ]
+                    ],
+                    "correct": 398,
+                    "counts": [
+                      113,
+                      160,
+                      135,
+                      168
+                    ],
+                    "denominator": 576,
+                    "macro_f1_pct": 69.0889890010192,
+                    "minimum_count_errors": 40,
+                    "nll": 1.01752782746132,
+                    "pairwise_auc": {
+                      "0-1": 0.917920524691358,
+                      "0-2": 0.9633969907407407,
+                      "0-3": 0.9948398919753086,
+                      "1-2": 0.8482831790123457,
+                      "1-3": 0.9525462962962963,
+                      "2-3": 0.9201871141975309
+                    },
+                    "recall_pct": {
+                      "0": 67.36111111111111,
+                      "1": 63.888888888888886,
+                      "2": 58.333333333333336,
+                      "3": 86.80555555555556
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  },
+                  "R1": {
+                    "brier": 0.5978652566074101,
+                    "confusion": [
+                      [
+                        72,
+                        63,
+                        7,
+                        2
+                      ],
+                      [
+                        1,
+                        90,
+                        30,
+                        23
+                      ],
+                      [
+                        10,
+                        33,
+                        59,
+                        42
+                      ],
+                      [
+                        2,
+                        6,
+                        20,
+                        116
+                      ]
+                    ],
+                    "correct": 337,
+                    "counts": [
+                      85,
+                      192,
+                      116,
+                      183
+                    ],
+                    "denominator": 576,
+                    "macro_f1_pct": 58.196538064582214,
+                    "minimum_count_errors": 87,
+                    "nll": 1.2219402239401809,
+                    "pairwise_auc": {
+                      "0-1": 0.9106867283950617,
+                      "0-2": 0.9465663580246914,
+                      "0-3": 0.9966724537037037,
+                      "1-2": 0.7937403549382716,
+                      "1-3": 0.9386574074074074,
+                      "2-3": 0.8479456018518519
+                    },
+                    "recall_pct": {
+                      "0": 50.0,
+                      "1": 62.5,
+                      "2": 40.97222222222222,
+                      "3": 80.55555555555556
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  }
+                },
+                "seed2-outer0": {
+                  "C": {
+                    "brier": 0.5069483783382835,
+                    "confusion": [
+                      [
+                        100,
+                        9,
+                        24,
+                        11
+                      ],
+                      [
+                        47,
+                        73,
+                        15,
+                        9
+                      ],
+                      [
+                        9,
+                        6,
+                        105,
+                        24
+                      ],
+                      [
+                        16,
+                        1,
+                        49,
+                        78
+                      ]
+                    ],
+                    "correct": 356,
+                    "counts": [
+                      172,
+                      89,
+                      193,
+                      122
+                    ],
+                    "denominator": 576,
+                    "macro_f1_pct": 61.72831001180386,
+                    "minimum_count_errors": 77,
+                    "nll": 0.9114299052408489,
+                    "pairwise_auc": {
+                      "0-1": 0.8423514660493827,
+                      "0-2": 0.9504243827160493,
+                      "0-3": 0.9264564043209876,
+                      "1-2": 0.9575135030864198,
+                      "1-3": 0.9762249228395061,
+                      "2-3": 0.7845293209876543
+                    },
+                    "recall_pct": {
+                      "0": 69.44444444444444,
+                      "1": 50.69444444444444,
+                      "2": 72.91666666666667,
+                      "3": 54.166666666666664
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  },
+                  "M4": {
+                    "brier": 0.507366919113111,
+                    "confusion": [
+                      [
+                        104,
+                        14,
+                        19,
+                        7
+                      ],
+                      [
+                        49,
+                        76,
+                        13,
+                        6
+                      ],
+                      [
+                        10,
+                        9,
+                        102,
+                        23
+                      ],
+                      [
+                        22,
+                        2,
+                        48,
+                        72
+                      ]
+                    ],
+                    "correct": 354,
+                    "counts": [
+                      185,
+                      101,
+                      182,
+                      108
+                    ],
+                    "denominator": 576,
+                    "macro_f1_pct": 61.245561271108095,
+                    "minimum_count_errors": 79,
+                    "nll": 0.91278341917992,
+                    "pairwise_auc": {
+                      "0-1": 0.8390721450617284,
+                      "0-2": 0.9504243827160493,
+                      "0-3": 0.9220196759259259,
+                      "1-2": 0.9509548611111112,
+                      "1-3": 0.9736689814814815,
+                      "2-3": 0.7841917438271605
+                    },
+                    "recall_pct": {
+                      "0": 72.22222222222223,
+                      "1": 52.77777777777778,
+                      "2": 70.83333333333333,
+                      "3": 50.0
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  },
+                  "P": {
+                    "brier": 0.4868174249944945,
+                    "confusion": [
+                      [
+                        108,
+                        18,
+                        16,
+                        2
+                      ],
+                      [
+                        32,
+                        104,
+                        6,
+                        2
+                      ],
+                      [
+                        6,
+                        12,
+                        105,
+                        21
+                      ],
+                      [
+                        20,
+                        5,
+                        57,
+                        62
+                      ]
+                    ],
+                    "correct": 379,
+                    "counts": [
+                      166,
+                      139,
+                      184,
+                      87
+                    ],
+                    "denominator": 576,
+                    "macro_f1_pct": 65.21992412348563,
+                    "minimum_count_errors": 62,
+                    "nll": 0.8955573726907229,
+                    "pairwise_auc": {
+                      "0-1": 0.9024884259259259,
+                      "0-2": 0.9558738425925926,
+                      "0-3": 0.9385609567901234,
+                      "1-2": 0.9535108024691358,
+                      "1-3": 0.9722704475308642,
+                      "2-3": 0.7797067901234568
+                    },
+                    "recall_pct": {
+                      "0": 75.0,
+                      "1": 72.22222222222223,
+                      "2": 72.91666666666667,
+                      "3": 43.05555555555556
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  },
+                  "R1": {
+                    "brier": 0.5121868228157455,
+                    "confusion": [
+                      [
+                        97,
+                        15,
+                        24,
+                        8
+                      ],
+                      [
+                        51,
+                        72,
+                        17,
+                        4
+                      ],
+                      [
+                        11,
+                        4,
+                        105,
+                        24
+                      ],
+                      [
+                        18,
+                        2,
+                        47,
+                        77
+                      ]
+                    ],
+                    "correct": 351,
+                    "counts": [
+                      177,
+                      93,
+                      193,
+                      113
+                    ],
+                    "denominator": 576,
+                    "macro_f1_pct": 60.8580874475528,
+                    "minimum_count_errors": 82,
+                    "nll": 0.9240502277671409,
+                    "pairwise_auc": {
+                      "0-1": 0.8268711419753086,
+                      "0-2": 0.9369695216049383,
+                      "0-3": 0.9285783179012346,
+                      "1-2": 0.9577546296296297,
+                      "1-3": 0.9673996913580247,
+                      "2-3": 0.7862172067901234
+                    },
+                    "recall_pct": {
+                      "0": 67.36111111111111,
+                      "1": 50.0,
+                      "2": 72.91666666666667,
+                      "3": 53.47222222222222
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  }
+                },
+                "seed2-outer1": {
+                  "C": {
+                    "brier": 0.7065898352288583,
+                    "confusion": [
+                      [
+                        22,
+                        19,
+                        70,
+                        33
+                      ],
+                      [
+                        7,
+                        50,
+                        60,
+                        27
+                      ],
+                      [
+                        4,
+                        10,
+                        110,
+                        20
+                      ],
+                      [
+                        6,
+                        30,
+                        35,
+                        73
+                      ]
+                    ],
+                    "correct": 255,
+                    "counts": [
+                      39,
+                      109,
+                      275,
+                      153
+                    ],
+                    "denominator": 576,
+                    "macro_f1_pct": 41.30840582299015,
+                    "minimum_count_errors": 140,
+                    "nll": 1.3517942840972899,
+                    "pairwise_auc": {
+                      "0-1": 0.7195216049382716,
+                      "0-2": 0.7562692901234568,
+                      "0-3": 0.7486014660493827,
+                      "1-2": 0.7541956018518519,
+                      "1-3": 0.6949266975308642,
+                      "2-3": 0.8370949074074074
+                    },
+                    "recall_pct": {
+                      "0": 15.277777777777779,
+                      "1": 34.72222222222222,
+                      "2": 76.38888888888889,
+                      "3": 50.69444444444444
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  },
+                  "M4": {
+                    "brier": 0.6673294987171212,
+                    "confusion": [
+                      [
+                        43,
+                        17,
+                        46,
+                        38
+                      ],
+                      [
+                        18,
+                        54,
+                        44,
+                        28
+                      ],
+                      [
+                        12,
+                        18,
+                        87,
+                        27
+                      ],
+                      [
+                        16,
+                        29,
+                        23,
+                        76
+                      ]
+                    ],
+                    "correct": 260,
+                    "counts": [
+                      89,
+                      118,
+                      200,
+                      169
+                    ],
+                    "denominator": 576,
+                    "macro_f1_pct": 44.31873523969069,
+                    "minimum_count_errors": 81,
+                    "nll": 1.2497669596789098,
+                    "pairwise_auc": {
+                      "0-1": 0.7428626543209876,
+                      "0-2": 0.7472511574074074,
+                      "0-3": 0.7493730709876543,
+                      "1-2": 0.7719425154320988,
+                      "1-3": 0.7039930555555556,
+                      "2-3": 0.8152006172839507
+                    },
+                    "recall_pct": {
+                      "0": 29.86111111111111,
+                      "1": 37.5,
+                      "2": 60.416666666666664,
+                      "3": 52.77777777777778
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  },
+                  "P": {
+                    "brier": 0.6942451460714795,
+                    "confusion": [
+                      [
+                        19,
+                        25,
+                        61,
+                        39
+                      ],
+                      [
+                        3,
+                        46,
+                        44,
+                        51
+                      ],
+                      [
+                        3,
+                        15,
+                        93,
+                        33
+                      ],
+                      [
+                        9,
+                        30,
+                        21,
+                        84
+                      ]
+                    ],
+                    "correct": 242,
+                    "counts": [
+                      34,
+                      116,
+                      219,
+                      207
+                    ],
+                    "denominator": 576,
+                    "macro_f1_pct": 38.95896181902311,
+                    "minimum_count_errors": 138,
+                    "nll": 1.3054314402014144,
+                    "pairwise_auc": {
+                      "0-1": 0.7503858024691358,
+                      "0-2": 0.7242959104938271,
+                      "0-3": 0.6854745370370371,
+                      "1-2": 0.7908468364197531,
+                      "1-3": 0.6986400462962963,
+                      "2-3": 0.8369984567901234
+                    },
+                    "recall_pct": {
+                      "0": 13.194444444444445,
+                      "1": 31.944444444444443,
+                      "2": 64.58333333333333,
+                      "3": 58.333333333333336
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  },
+                  "R1": {
+                    "brier": 0.6695088524194703,
+                    "confusion": [
+                      [
+                        36,
+                        18,
+                        57,
+                        33
+                      ],
+                      [
+                        14,
+                        41,
+                        50,
+                        39
+                      ],
+                      [
+                        9,
+                        11,
+                        101,
+                        23
+                      ],
+                      [
+                        7,
+                        30,
+                        25,
+                        82
+                      ]
+                    ],
+                    "correct": 260,
+                    "counts": [
+                      66,
+                      100,
+                      233,
+                      177
+                    ],
+                    "denominator": 576,
+                    "macro_f1_pct": 43.14087904966378,
+                    "minimum_count_errors": 122,
+                    "nll": 1.255823310597643,
+                    "pairwise_auc": {
+                      "0-1": 0.7437307098765432,
+                      "0-2": 0.7562210648148148,
+                      "0-3": 0.7731481481481481,
+                      "1-2": 0.7803819444444444,
+                      "1-3": 0.7110339506172839,
+                      "2-3": 0.8482349537037037
+                    },
+                    "recall_pct": {
+                      "0": 25.0,
+                      "1": 28.47222222222222,
+                      "2": 70.13888888888889,
+                      "3": 56.94444444444444
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  }
+                },
+                "seed2-outer2": {
+                  "C": {
+                    "brier": 0.32825386101407555,
+                    "confusion": [
+                      [
+                        124,
+                        5,
+                        6,
+                        9
+                      ],
+                      [
+                        25,
+                        93,
+                        22,
+                        4
+                      ],
+                      [
+                        13,
+                        3,
+                        120,
+                        8
+                      ],
+                      [
+                        4,
+                        8,
+                        11,
+                        121
+                      ]
+                    ],
+                    "correct": 458,
+                    "counts": [
+                      166,
+                      109,
+                      159,
+                      142
+                    ],
+                    "denominator": 576,
+                    "macro_f1_pct": 79.33527299218215,
+                    "minimum_count_errors": 37,
+                    "nll": 0.6326936262929538,
+                    "pairwise_auc": {
+                      "0-1": 0.9364872685185185,
+                      "0-2": 0.9733796296296297,
+                      "0-3": 0.9747781635802469,
+                      "1-2": 0.9697627314814815,
+                      "1-3": 0.970679012345679,
+                      "2-3": 0.968798225308642
+                    },
+                    "recall_pct": {
+                      "0": 86.11111111111111,
+                      "1": 64.58333333333333,
+                      "2": 83.33333333333333,
+                      "3": 84.02777777777777
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  },
+                  "M4": {
+                    "brier": 0.3341402581153695,
+                    "confusion": [
+                      [
+                        130,
+                        4,
+                        4,
+                        6
+                      ],
+                      [
+                        34,
+                        83,
+                        20,
+                        7
+                      ],
+                      [
+                        17,
+                        3,
+                        118,
+                        6
+                      ],
+                      [
+                        6,
+                        6,
+                        11,
+                        121
+                      ]
+                    ],
+                    "correct": 452,
+                    "counts": [
+                      187,
+                      96,
+                      153,
+                      140
+                    ],
+                    "denominator": 576,
+                    "macro_f1_pct": 78.09726566904452,
+                    "minimum_count_errors": 52,
+                    "nll": 0.6351072406250301,
+                    "pairwise_auc": {
+                      "0-1": 0.9430459104938271,
+                      "0-2": 0.9789255401234568,
+                      "0-3": 0.9791666666666666,
+                      "1-2": 0.9733314043209876,
+                      "1-3": 0.9744405864197531,
+                      "2-3": 0.9717881944444444
+                    },
+                    "recall_pct": {
+                      "0": 90.27777777777777,
+                      "1": 57.638888888888886,
+                      "2": 81.94444444444444,
+                      "3": 84.02777777777777
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  },
+                  "P": {
+                    "brier": 0.3215170315786759,
+                    "confusion": [
+                      [
+                        104,
+                        6,
+                        26,
+                        8
+                      ],
+                      [
+                        19,
+                        91,
+                        21,
+                        13
+                      ],
+                      [
+                        6,
+                        1,
+                        131,
+                        6
+                      ],
+                      [
+                        5,
+                        2,
+                        16,
+                        121
+                      ]
+                    ],
+                    "correct": 447,
+                    "counts": [
+                      134,
+                      100,
+                      194,
+                      148
+                    ],
+                    "denominator": 576,
+                    "macro_f1_pct": 77.45045326187343,
+                    "minimum_count_errors": 54,
+                    "nll": 0.6072296254542285,
+                    "pairwise_auc": {
+                      "0-1": 0.97265625,
+                      "0-2": 0.9722222222222222,
+                      "0-3": 0.9739101080246914,
+                      "1-2": 0.9904996141975309,
+                      "1-3": 0.9817226080246914,
+                      "2-3": 0.9731867283950617
+                    },
+                    "recall_pct": {
+                      "0": 72.22222222222223,
+                      "1": 63.19444444444444,
+                      "2": 90.97222222222223,
+                      "3": 84.02777777777777
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  },
+                  "R1": {
+                    "brier": 0.34702276209557836,
+                    "confusion": [
+                      [
+                        123,
+                        4,
+                        6,
+                        11
+                      ],
+                      [
+                        37,
+                        84,
+                        16,
+                        7
+                      ],
+                      [
+                        14,
+                        3,
+                        117,
+                        10
+                      ],
+                      [
+                        7,
+                        6,
+                        12,
+                        119
+                      ]
+                    ],
+                    "correct": 443,
+                    "counts": [
+                      181,
+                      97,
+                      151,
+                      147
+                    ],
+                    "denominator": 576,
+                    "macro_f1_pct": 76.62770668495837,
+                    "minimum_count_errors": 47,
+                    "nll": 0.6535254454075528,
+                    "pairwise_auc": {
+                      "0-1": 0.9406828703703703,
+                      "0-2": 0.9764660493827161,
+                      "0-3": 0.9692322530864198,
+                      "1-2": 0.9814814814814815,
+                      "1-3": 0.9618055555555556,
+                      "2-3": 0.9650848765432098
+                    },
+                    "recall_pct": {
+                      "0": 85.41666666666667,
+                      "1": 58.333333333333336,
+                      "2": 81.25,
+                      "3": 82.63888888888889
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  }
+                },
+                "seed2-outer3": {
+                  "C": {
+                    "brier": 0.6086317780262251,
+                    "confusion": [
+                      [
+                        72,
+                        39,
+                        32,
+                        1
+                      ],
+                      [
+                        15,
+                        102,
+                        26,
+                        1
+                      ],
+                      [
+                        15,
+                        37,
+                        85,
+                        7
+                      ],
+                      [
+                        9,
+                        65,
+                        29,
+                        41
+                      ]
+                    ],
+                    "correct": 300,
+                    "counts": [
+                      111,
+                      243,
+                      172,
+                      50
+                    ],
+                    "denominator": 576,
+                    "macro_f1_pct": 51.31231903035288,
+                    "minimum_count_errors": 127,
+                    "nll": 1.107285478364397,
+                    "pairwise_auc": {
+                      "0-1": 0.8422550154320988,
+                      "0-2": 0.8250868055555556,
+                      "0-3": 0.9299286265432098,
+                      "1-2": 0.8268229166666666,
+                      "1-3": 0.8722993827160493,
+                      "2-3": 0.8676215277777778
+                    },
+                    "recall_pct": {
+                      "0": 50.0,
+                      "1": 70.83333333333333,
+                      "2": 59.02777777777778,
+                      "3": 28.47222222222222
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  },
+                  "M4": {
+                    "brier": 0.6174273749465722,
+                    "confusion": [
+                      [
+                        64,
+                        38,
+                        41,
+                        1
+                      ],
+                      [
+                        12,
+                        97,
+                        34,
+                        1
+                      ],
+                      [
+                        15,
+                        33,
+                        89,
+                        7
+                      ],
+                      [
+                        10,
+                        57,
+                        34,
+                        43
+                      ]
+                    ],
+                    "correct": 293,
+                    "counts": [
+                      101,
+                      225,
+                      198,
+                      52
+                    ],
+                    "denominator": 576,
+                    "macro_f1_pct": 50.18593958764508,
+                    "minimum_count_errors": 135,
+                    "nll": 1.1256003519238769,
+                    "pairwise_auc": {
+                      "0-1": 0.837866512345679,
+                      "0-2": 0.8256655092592593,
+                      "0-3": 0.9210069444444444,
+                      "1-2": 0.8184799382716049,
+                      "1-3": 0.8709008487654321,
+                      "2-3": 0.8662229938271605
+                    },
+                    "recall_pct": {
+                      "0": 44.44444444444444,
+                      "1": 67.36111111111111,
+                      "2": 61.80555555555556,
+                      "3": 29.86111111111111
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  },
+                  "P": {
+                    "brier": 0.6215072307134275,
+                    "confusion": [
+                      [
+                        43,
+                        30,
+                        66,
+                        5
+                      ],
+                      [
+                        8,
+                        95,
+                        39,
+                        2
+                      ],
+                      [
+                        11,
+                        21,
+                        101,
+                        11
+                      ],
+                      [
+                        6,
+                        40,
+                        49,
+                        49
+                      ]
+                    ],
+                    "correct": 288,
+                    "counts": [
+                      68,
+                      186,
+                      255,
+                      67
+                    ],
+                    "denominator": 576,
+                    "macro_f1_pct": 48.80346483949462,
+                    "minimum_count_errors": 153,
+                    "nll": 1.123110162159958,
+                    "pairwise_auc": {
+                      "0-1": 0.8626543209876543,
+                      "0-2": 0.7723765432098766,
+                      "0-3": 0.9165702160493827,
+                      "1-2": 0.8329957561728395,
+                      "1-3": 0.8890817901234568,
+                      "2-3": 0.8353587962962963
+                    },
+                    "recall_pct": {
+                      "0": 29.86111111111111,
+                      "1": 65.97222222222223,
+                      "2": 70.13888888888889,
+                      "3": 34.02777777777778
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  },
+                  "R1": {
+                    "brier": 0.6142907742600785,
+                    "confusion": [
+                      [
+                        70,
+                        28,
+                        46,
+                        0
+                      ],
+                      [
+                        17,
+                        85,
+                        39,
+                        3
+                      ],
+                      [
+                        21,
+                        22,
+                        94,
+                        7
+                      ],
+                      [
+                        10,
+                        43,
+                        39,
+                        52
+                      ]
+                    ],
+                    "correct": 301,
+                    "counts": [
+                      118,
+                      178,
+                      218,
+                      62
+                    ],
+                    "denominator": 576,
+                    "macro_f1_pct": 52.16232102759497,
+                    "minimum_count_errors": 108,
+                    "nll": 1.1136218645155387,
+                    "pairwise_auc": {
+                      "0-1": 0.8212770061728395,
+                      "0-2": 0.7932581018518519,
+                      "0-3": 0.9290123456790124,
+                      "1-2": 0.8162615740740741,
+                      "1-3": 0.8545524691358025,
+                      "2-3": 0.8579764660493827
+                    },
+                    "recall_pct": {
+                      "0": 48.611111111111114,
+                      "1": 59.02777777777778,
+                      "2": 65.27777777777777,
+                      "3": 36.111111111111114
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  }
+                },
+                "seed2-outer4": {
+                  "C": {
+                    "brier": 0.6657696545415871,
+                    "confusion": [
+                      [
+                        137,
+                        6,
+                        0,
+                        1
+                      ],
+                      [
+                        33,
+                        108,
+                        1,
+                        2
+                      ],
+                      [
+                        82,
+                        39,
+                        22,
+                        1
+                      ],
+                      [
+                        87,
+                        55,
+                        0,
+                        2
+                      ]
+                    ],
+                    "correct": 269,
+                    "counts": [
+                      339,
+                      208,
+                      23,
+                      6
+                    ],
+                    "denominator": 576,
+                    "macro_f1_pct": 36.776596721858375,
+                    "minimum_count_errors": 259,
+                    "nll": 1.2857901542457952,
+                    "pairwise_auc": {
+                      "0-1": 0.9529320987654321,
+                      "0-2": 0.9385609567901234,
+                      "0-3": 0.8396026234567902,
+                      "1-2": 0.9117476851851852,
+                      "1-3": 0.7971161265432098,
+                      "2-3": 0.90234375
+                    },
+                    "recall_pct": {
+                      "0": 95.13888888888889,
+                      "1": 75.0,
+                      "2": 15.277777777777779,
+                      "3": 1.3888888888888888
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  },
+                  "M4": {
+                    "brier": 0.6837569439287908,
+                    "confusion": [
+                      [
+                        137,
+                        7,
+                        0,
+                        0
+                      ],
+                      [
+                        42,
+                        102,
+                        0,
+                        0
+                      ],
+                      [
+                        94,
+                        37,
+                        12,
+                        1
+                      ],
+                      [
+                        98,
+                        43,
+                        0,
+                        3
+                      ]
+                    ],
+                    "correct": 254,
+                    "counts": [
+                      371,
+                      189,
+                      12,
+                      4
+                    ],
+                    "denominator": 576,
+                    "macro_f1_pct": 33.475953548769084,
+                    "minimum_count_errors": 272,
+                    "nll": 1.3092973269619377,
+                    "pairwise_auc": {
+                      "0-1": 0.9462287808641975,
+                      "0-2": 0.9410686728395061,
+                      "0-3": 0.8454861111111112,
+                      "1-2": 0.9132426697530864,
+                      "1-3": 0.8225308641975309,
+                      "2-3": 0.8987268518518519
+                    },
+                    "recall_pct": {
+                      "0": 95.13888888888889,
+                      "1": 70.83333333333333,
+                      "2": 8.333333333333334,
+                      "3": 2.0833333333333335
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  },
+                  "P": {
+                    "brier": 0.720311960668294,
+                    "confusion": [
+                      [
+                        141,
+                        3,
+                        0,
+                        0
+                      ],
+                      [
+                        52,
+                        92,
+                        0,
+                        0
+                      ],
+                      [
+                        111,
+                        23,
+                        10,
+                        0
+                      ],
+                      [
+                        127,
+                        17,
+                        0,
+                        0
+                      ]
+                    ],
+                    "correct": 243,
+                    "counts": [
+                      431,
+                      135,
+                      10,
+                      0
+                    ],
+                    "denominator": 576,
+                    "macro_f1_pct": 31.995078009103256,
+                    "minimum_count_errors": 287,
+                    "nll": 1.3658054495962175,
+                    "pairwise_auc": {
+                      "0-1": 0.9441068672839507,
+                      "0-2": 0.9339795524691358,
+                      "0-3": 0.8501639660493827,
+                      "1-2": 0.9108314043209876,
+                      "1-3": 0.8324652777777778,
+                      "2-3": 0.9161361882716049
+                    },
+                    "recall_pct": {
+                      "0": 97.91666666666667,
+                      "1": 63.888888888888886,
+                      "2": 6.944444444444445,
+                      "3": 0.0
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  },
+                  "R1": {
+                    "brier": 0.6524878493185763,
+                    "confusion": [
+                      [
+                        131,
+                        12,
+                        0,
+                        1
+                      ],
+                      [
+                        32,
+                        109,
+                        0,
+                        3
+                      ],
+                      [
+                        74,
+                        46,
+                        23,
+                        1
+                      ],
+                      [
+                        76,
+                        60,
+                        0,
+                        8
+                      ]
+                    ],
+                    "correct": 271,
+                    "counts": [
+                      313,
+                      227,
+                      23,
+                      13
+                    ],
+                    "denominator": 576,
+                    "macro_f1_pct": 38.456629138455874,
+                    "minimum_count_errors": 252,
+                    "nll": 1.2402069396882138,
+                    "pairwise_auc": {
+                      "0-1": 0.9381751543209876,
+                      "0-2": 0.9263117283950617,
+                      "0-3": 0.8567708333333334,
+                      "1-2": 0.9003182870370371,
+                      "1-3": 0.7815393518518519,
+                      "2-3": 0.9051408179012346
+                    },
+                    "recall_pct": {
+                      "0": 90.97222222222223,
+                      "1": 75.69444444444444,
+                      "2": 15.972222222222221,
+                      "3": 5.555555555555555
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  }
+                },
+                "seed2-outer5": {
+                  "C": {
+                    "brier": 0.819599988756258,
+                    "confusion": [
+                      [
+                        34,
+                        7,
+                        46,
+                        57
+                      ],
+                      [
+                        6,
+                        25,
+                        51,
+                        62
+                      ],
+                      [
+                        4,
+                        3,
+                        95,
+                        42
+                      ],
+                      [
+                        8,
+                        3,
+                        24,
+                        109
+                      ]
+                    ],
+                    "correct": 263,
+                    "counts": [
+                      52,
+                      38,
+                      216,
+                      270
+                    ],
+                    "denominator": 576,
+                    "macro_f1_pct": 41.90029690806089,
+                    "minimum_count_errors": 198,
+                    "nll": 2.0809393128679274,
+                    "pairwise_auc": {
+                      "0-1": 0.8699845679012346,
+                      "0-2": 0.8737461419753086,
+                      "0-3": 0.8355034722222222,
+                      "1-2": 0.8256655092592593,
+                      "1-3": 0.8012635030864198,
+                      "2-3": 0.8246527777777778
+                    },
+                    "recall_pct": {
+                      "0": 23.61111111111111,
+                      "1": 17.36111111111111,
+                      "2": 65.97222222222223,
+                      "3": 75.69444444444444
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  },
+                  "M4": {
+                    "brier": 0.820002459176811,
+                    "confusion": [
+                      [
+                        33,
+                        10,
+                        38,
+                        63
+                      ],
+                      [
+                        5,
+                        30,
+                        48,
+                        61
+                      ],
+                      [
+                        5,
+                        3,
+                        101,
+                        35
+                      ],
+                      [
+                        6,
+                        2,
+                        28,
+                        108
+                      ]
+                    ],
+                    "correct": 272,
+                    "counts": [
+                      49,
+                      45,
+                      215,
+                      267
+                    ],
+                    "denominator": 576,
+                    "macro_f1_pct": 43.69126923351028,
+                    "minimum_count_errors": 194,
+                    "nll": 2.1653060252400937,
+                    "pairwise_auc": {
+                      "0-1": 0.8645833333333334,
+                      "0-2": 0.8656925154320988,
+                      "0-3": 0.8304398148148148,
+                      "1-2": 0.8190104166666666,
+                      "1-3": 0.7899787808641975,
+                      "2-3": 0.822241512345679
+                    },
+                    "recall_pct": {
+                      "0": 22.916666666666668,
+                      "1": 20.833333333333332,
+                      "2": 70.13888888888889,
+                      "3": 75.0
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  },
+                  "P": {
+                    "brier": 0.8487053757313553,
+                    "confusion": [
+                      [
+                        15,
+                        11,
+                        57,
+                        61
+                      ],
+                      [
+                        3,
+                        23,
+                        56,
+                        62
+                      ],
+                      [
+                        3,
+                        1,
+                        106,
+                        34
+                      ],
+                      [
+                        3,
+                        3,
+                        40,
+                        98
+                      ]
+                    ],
+                    "correct": 242,
+                    "counts": [
+                      24,
+                      38,
+                      259,
+                      255
+                    ],
+                    "denominator": 576,
+                    "macro_f1_pct": 36.21503355162099,
+                    "minimum_count_errors": 226,
+                    "nll": 2.2274698972071834,
+                    "pairwise_auc": {
+                      "0-1": 0.8678626543209876,
+                      "0-2": 0.8948688271604939,
+                      "0-3": 0.8362268518518519,
+                      "1-2": 0.8537326388888888,
+                      "1-3": 0.7937403549382716,
+                      "2-3": 0.8095100308641975
+                    },
+                    "recall_pct": {
+                      "0": 10.416666666666666,
+                      "1": 15.972222222222221,
+                      "2": 73.61111111111111,
+                      "3": 68.05555555555556
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  },
+                  "R1": {
+                    "brier": 0.8423763559110146,
+                    "confusion": [
+                      [
+                        25,
+                        6,
+                        63,
+                        50
+                      ],
+                      [
+                        4,
+                        24,
+                        65,
+                        51
+                      ],
+                      [
+                        2,
+                        3,
+                        114,
+                        25
+                      ],
+                      [
+                        7,
+                        5,
+                        39,
+                        93
+                      ]
+                    ],
+                    "correct": 256,
+                    "counts": [
+                      38,
+                      38,
+                      281,
+                      219
+                    ],
+                    "denominator": 576,
+                    "macro_f1_pct": 39.683220522792716,
+                    "minimum_count_errors": 212,
+                    "nll": 2.158345809689368,
+                    "pairwise_auc": {
+                      "0-1": 0.8471739969135802,
+                      "0-2": 0.8795331790123457,
+                      "0-3": 0.8324652777777778,
+                      "1-2": 0.8372878086419753,
+                      "1-3": 0.8031442901234568,
+                      "2-3": 0.8337191358024691
+                    },
+                    "recall_pct": {
+                      "0": 17.36111111111111,
+                      "1": 16.666666666666668,
+                      "2": 79.16666666666667,
+                      "3": 64.58333333333333
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  }
+                },
+                "seed2-outer6": {
+                  "C": {
+                    "brier": 0.4449183099565172,
+                    "confusion": [
+                      [
+                        126,
+                        6,
+                        10,
+                        2
+                      ],
+                      [
+                        24,
+                        101,
+                        7,
+                        12
+                      ],
+                      [
+                        35,
+                        17,
+                        89,
+                        3
+                      ],
+                      [
+                        33,
+                        26,
+                        9,
+                        76
+                      ]
+                    ],
+                    "correct": 392,
+                    "counts": [
+                      218,
+                      150,
+                      115,
+                      93
+                    ],
+                    "denominator": 576,
+                    "macro_f1_pct": 67.79540812115518,
+                    "minimum_count_errors": 80,
+                    "nll": 0.8290114482740566,
+                    "pairwise_auc": {
+                      "0-1": 0.9576099537037037,
+                      "0-2": 0.9012827932098766,
+                      "0-3": 0.9424672067901234,
+                      "1-2": 0.9402970679012346,
+                      "1-3": 0.8987268518518519,
+                      "2-3": 0.9506172839506173
+                    },
+                    "recall_pct": {
+                      "0": 87.5,
+                      "1": 70.13888888888889,
+                      "2": 61.80555555555556,
+                      "3": 52.77777777777778
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  },
+                  "M4": {
+                    "brier": 0.43591695171364736,
+                    "confusion": [
+                      [
+                        126,
+                        6,
+                        9,
+                        3
+                      ],
+                      [
+                        22,
+                        105,
+                        5,
+                        12
+                      ],
+                      [
+                        38,
+                        22,
+                        81,
+                        3
+                      ],
+                      [
+                        22,
+                        24,
+                        5,
+                        93
+                      ]
+                    ],
+                    "correct": 405,
+                    "counts": [
+                      208,
+                      157,
+                      100,
+                      111
+                    ],
+                    "denominator": 576,
+                    "macro_f1_pct": 70.17324251122832,
+                    "minimum_count_errors": 77,
+                    "nll": 0.8171968000193464,
+                    "pairwise_auc": {
+                      "0-1": 0.953125,
+                      "0-2": 0.9005111882716049,
+                      "0-3": 0.9467110339506173,
+                      "1-2": 0.9321952160493827,
+                      "1-3": 0.9097704475308642,
+                      "2-3": 0.9536554783950617
+                    },
+                    "recall_pct": {
+                      "0": 87.5,
+                      "1": 72.91666666666667,
+                      "2": 56.25,
+                      "3": 64.58333333333333
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  },
+                  "P": {
+                    "brier": 0.5238703865292889,
+                    "confusion": [
+                      [
+                        127,
+                        12,
+                        5,
+                        0
+                      ],
+                      [
+                        17,
+                        121,
+                        3,
+                        3
+                      ],
+                      [
+                        54,
+                        32,
+                        56,
+                        2
+                      ],
+                      [
+                        54,
+                        42,
+                        10,
+                        38
+                      ]
+                    ],
+                    "correct": 342,
+                    "counts": [
+                      252,
+                      207,
+                      74,
+                      43
+                    ],
+                    "denominator": 576,
+                    "macro_f1_pct": 56.27628527655511,
+                    "minimum_count_errors": 171,
+                    "nll": 0.9741278136687472,
+                    "pairwise_auc": {
+                      "0-1": 0.9583333333333334,
+                      "0-2": 0.8741801697530864,
+                      "0-3": 0.9209587191358025,
+                      "1-2": 0.9009452160493827,
+                      "1-3": 0.9288676697530864,
+                      "2-3": 0.9352334104938271
+                    },
+                    "recall_pct": {
+                      "0": 88.19444444444444,
+                      "1": 84.02777777777777,
+                      "2": 38.888888888888886,
+                      "3": 26.38888888888889
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  },
+                  "R1": {
+                    "brier": 0.4472758784384059,
+                    "confusion": [
+                      [
+                        126,
+                        5,
+                        8,
+                        5
+                      ],
+                      [
+                        24,
+                        98,
+                        5,
+                        17
+                      ],
+                      [
+                        45,
+                        11,
+                        83,
+                        5
+                      ],
+                      [
+                        33,
+                        16,
+                        11,
+                        84
+                      ]
+                    ],
+                    "correct": 391,
+                    "counts": [
+                      228,
+                      130,
+                      107,
+                      111
+                    ],
+                    "denominator": 576,
+                    "macro_f1_pct": 67.82314832692664,
+                    "minimum_count_errors": 84,
+                    "nll": 0.828849627367172,
+                    "pairwise_auc": {
+                      "0-1": 0.9556327160493827,
+                      "0-2": 0.9070216049382716,
+                      "0-3": 0.943383487654321,
+                      "1-2": 0.9425636574074074,
+                      "1-3": 0.9002218364197531,
+                      "2-3": 0.9467110339506173
+                    },
+                    "recall_pct": {
+                      "0": 87.5,
+                      "1": 68.05555555555556,
+                      "2": 57.638888888888886,
+                      "3": 58.333333333333336
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  }
+                },
+                "seed2-outer7": {
+                  "C": {
+                    "brier": 0.42677901549388175,
+                    "confusion": [
+                      [
+                        81,
+                        11,
+                        19,
+                        33
+                      ],
+                      [
+                        2,
+                        115,
+                        7,
+                        20
+                      ],
+                      [
+                        9,
+                        36,
+                        67,
+                        32
+                      ],
+                      [
+                        1,
+                        10,
+                        9,
+                        124
+                      ]
+                    ],
+                    "correct": 387,
+                    "counts": [
+                      93,
+                      172,
+                      102,
+                      209
+                    ],
+                    "denominator": 576,
+                    "macro_f1_pct": 66.4664356822146,
+                    "minimum_count_errors": 93,
+                    "nll": 0.8047070262623062,
+                    "pairwise_auc": {
+                      "0-1": 0.9698591820987654,
+                      "0-2": 0.9093846450617284,
+                      "0-3": 0.9711130401234568,
+                      "1-2": 0.9337384259259259,
+                      "1-3": 0.9569347993827161,
+                      "2-3": 0.9347511574074074
+                    },
+                    "recall_pct": {
+                      "0": 56.25,
+                      "1": 79.86111111111111,
+                      "2": 46.52777777777778,
+                      "3": 86.11111111111111
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  },
+                  "M4": {
+                    "brier": 0.39996316096801693,
+                    "confusion": [
+                      [
+                        77,
+                        14,
+                        25,
+                        28
+                      ],
+                      [
+                        1,
+                        116,
+                        9,
+                        18
+                      ],
+                      [
+                        4,
+                        33,
+                        88,
+                        19
+                      ],
+                      [
+                        0,
+                        11,
+                        12,
+                        121
+                      ]
+                    ],
+                    "correct": 402,
+                    "counts": [
+                      82,
+                      174,
+                      134,
+                      186
+                    ],
+                    "denominator": 576,
+                    "macro_f1_pct": 69.43506340361006,
+                    "minimum_count_errors": 72,
+                    "nll": 0.7574673325482775,
+                    "pairwise_auc": {
+                      "0-1": 0.9719810956790124,
+                      "0-2": 0.9243827160493827,
+                      "0-3": 0.9752121913580247,
+                      "1-2": 0.9411168981481481,
+                      "1-3": 0.9588638117283951,
+                      "2-3": 0.9347993827160493
+                    },
+                    "recall_pct": {
+                      "0": 53.47222222222222,
+                      "1": 80.55555555555556,
+                      "2": 61.111111111111114,
+                      "3": 84.02777777777777
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  },
+                  "P": {
+                    "brier": 0.3489151240159239,
+                    "confusion": [
+                      [
+                        104,
+                        5,
+                        21,
+                        14
+                      ],
+                      [
+                        1,
+                        116,
+                        6,
+                        21
+                      ],
+                      [
+                        14,
+                        23,
+                        85,
+                        22
+                      ],
+                      [
+                        2,
+                        5,
+                        6,
+                        131
+                      ]
+                    ],
+                    "correct": 436,
+                    "counts": [
+                      121,
+                      149,
+                      118,
+                      188
+                    ],
+                    "denominator": 576,
+                    "macro_f1_pct": 75.36815306088951,
+                    "minimum_count_errors": 49,
+                    "nll": 0.6587890618035174,
+                    "pairwise_auc": {
+                      "0-1": 0.9836998456790124,
+                      "0-2": 0.9181616512345679,
+                      "0-3": 0.9759837962962963,
+                      "1-2": 0.9439621913580247,
+                      "1-3": 0.9710165895061729,
+                      "2-3": 0.9554880401234568
+                    },
+                    "recall_pct": {
+                      "0": 72.22222222222223,
+                      "1": 80.55555555555556,
+                      "2": 59.02777777777778,
+                      "3": 90.97222222222223
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  },
+                  "R1": {
+                    "brier": 0.4152642795317546,
+                    "confusion": [
+                      [
+                        80,
+                        5,
+                        23,
+                        36
+                      ],
+                      [
+                        1,
+                        114,
+                        9,
+                        20
+                      ],
+                      [
+                        8,
+                        32,
+                        77,
+                        27
+                      ],
+                      [
+                        0,
+                        10,
+                        13,
+                        121
+                      ]
+                    ],
+                    "correct": 392,
+                    "counts": [
+                      89,
+                      161,
+                      122,
+                      204
+                    ],
+                    "denominator": 576,
+                    "macro_f1_pct": 67.71464824620355,
+                    "minimum_count_errors": 77,
+                    "nll": 0.774834944144732,
+                    "pairwise_auc": {
+                      "0-1": 0.9737172067901234,
+                      "0-2": 0.9176793981481481,
+                      "0-3": 0.9750192901234568,
+                      "1-2": 0.9306520061728395,
+                      "1-3": 0.9620466820987654,
+                      "2-3": 0.9293499228395061
+                    },
+                    "recall_pct": {
+                      "0": 55.55555555555556,
+                      "1": 79.16666666666667,
+                      "2": 53.47222222222222,
+                      "3": 84.02777777777777
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  }
+                },
+                "seed2-outer8": {
+                  "C": {
+                    "brier": 0.5392215289470985,
+                    "confusion": [
+                      [
+                        82,
+                        55,
+                        6,
+                        1
+                      ],
+                      [
+                        1,
+                        93,
+                        39,
+                        11
+                      ],
+                      [
+                        6,
+                        29,
+                        89,
+                        20
+                      ],
+                      [
+                        2,
+                        6,
+                        29,
+                        107
+                      ]
+                    ],
+                    "correct": 371,
+                    "counts": [
+                      91,
+                      183,
+                      163,
+                      139
+                    ],
+                    "denominator": 576,
+                    "macro_f1_pct": 65.06669964296746,
+                    "minimum_count_errors": 58,
+                    "nll": 1.1405982342978505,
+                    "pairwise_auc": {
+                      "0-1": 0.923804012345679,
+                      "0-2": 0.9646508487654321,
+                      "0-3": 0.9942611882716049,
+                      "1-2": 0.8191068672839507,
+                      "1-3": 0.9420814043209876,
+                      "2-3": 0.8801118827160493
+                    },
+                    "recall_pct": {
+                      "0": 56.94444444444444,
+                      "1": 64.58333333333333,
+                      "2": 61.80555555555556,
+                      "3": 74.30555555555556
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  },
+                  "M4": {
+                    "brier": 0.5461086608623607,
+                    "confusion": [
+                      [
+                        82,
+                        49,
+                        13,
+                        0
+                      ],
+                      [
+                        2,
+                        83,
+                        50,
+                        9
+                      ],
+                      [
+                        5,
+                        21,
+                        101,
+                        17
+                      ],
+                      [
+                        3,
+                        1,
+                        30,
+                        110
+                      ]
+                    ],
+                    "correct": 376,
+                    "counts": [
+                      92,
+                      154,
+                      194,
+                      136
+                    ],
+                    "denominator": 576,
+                    "macro_f1_pct": 65.8827413978005,
+                    "minimum_count_errors": 60,
+                    "nll": 1.2226310783659027,
+                    "pairwise_auc": {
+                      "0-1": 0.9171971450617284,
+                      "0-2": 0.9637827932098766,
+                      "0-3": 0.9970100308641975,
+                      "1-2": 0.8159722222222222,
+                      "1-3": 0.9471450617283951,
+                      "2-3": 0.8939525462962963
+                    },
+                    "recall_pct": {
+                      "0": 56.94444444444444,
+                      "1": 57.638888888888886,
+                      "2": 70.13888888888889,
+                      "3": 76.38888888888889
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  },
+                  "P": {
+                    "brier": 0.48791174919084007,
+                    "confusion": [
+                      [
+                        93,
+                        44,
+                        6,
+                        1
+                      ],
+                      [
+                        2,
+                        85,
+                        51,
+                        6
+                      ],
+                      [
+                        7,
+                        18,
+                        108,
+                        11
+                      ],
+                      [
+                        4,
+                        2,
+                        34,
+                        104
+                      ]
+                    ],
+                    "correct": 390,
+                    "counts": [
+                      106,
+                      149,
+                      199,
+                      122
+                    ],
+                    "denominator": 576,
+                    "macro_f1_pct": 68.39743186761218,
+                    "minimum_count_errors": 60,
+                    "nll": 1.1008519591851444,
+                    "pairwise_auc": {
+                      "0-1": 0.9142071759259259,
+                      "0-2": 0.9699074074074074,
+                      "0-3": 0.9952739197530864,
+                      "1-2": 0.8502121913580247,
+                      "1-3": 0.9459394290123457,
+                      "2-3": 0.9216338734567902
+                    },
+                    "recall_pct": {
+                      "0": 64.58333333333333,
+                      "1": 59.02777777777778,
+                      "2": 75.0,
+                      "3": 72.22222222222223
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  },
+                  "R1": {
+                    "brier": 0.5649391921558612,
+                    "confusion": [
+                      [
+                        76,
+                        56,
+                        10,
+                        2
+                      ],
+                      [
+                        2,
+                        80,
+                        43,
+                        19
+                      ],
+                      [
+                        9,
+                        28,
+                        75,
+                        32
+                      ],
+                      [
+                        3,
+                        2,
+                        15,
+                        124
+                      ]
+                    ],
+                    "correct": 355,
+                    "counts": [
+                      90,
+                      166,
+                      143,
+                      177
+                    ],
+                    "denominator": 576,
+                    "macro_f1_pct": 61.52338588090848,
+                    "minimum_count_errors": 55,
+                    "nll": 1.273297683649036,
+                    "pairwise_auc": {
+                      "0-1": 0.8880690586419753,
+                      "0-2": 0.9451195987654321,
+                      "0-3": 0.996045524691358,
+                      "1-2": 0.7865547839506173,
+                      "1-3": 0.9456983024691358,
+                      "2-3": 0.8880690586419753
+                    },
+                    "recall_pct": {
+                      "0": 52.77777777777778,
+                      "1": 55.55555555555556,
+                      "2": 52.083333333333336,
+                      "3": 86.11111111111111
                     },
                     "truth": [
                       144,
@@ -3329,605 +6404,172 @@
                 }
               },
               "gates": {
-                "X-M4": false,
-                "X-P": true,
-                "X-Q": false
-              },
-              "interpretation": {
-                "both_direction_predictions": false,
-                "distinct_from_simple_offsets": false,
-                "increment_vs_Q": false,
-                "raw_conjunction": false,
-                "replacement_vs_P": true,
-                "specific_support": false,
-                "whole_vs_M4": false
+                "C-M4": false,
+                "C-R1": false,
+                "M4-R1": false,
+                "P-C": false,
+                "P-M4": false,
+                "P-R1": false
               },
               "outcome": "NO_SIGNAL",
               "peak_mib": {
-                "M4": 1333,
-                "P": 1593,
-                "Q": 1593,
-                "X": 1593
+                "C": 1569,
+                "M4": 1329,
+                "P": 1589,
+                "R1": 1327
               },
-              "secondary_differences": {
-                "abs_hand_bias_pp_X-M4": {
-                  "both_positive": false,
-                  "by_person": {
-                    "0": -0.4340277777777778,
-                    "1": -7.899305555555555,
-                    "2": 3.90625,
-                    "3": 5.034722222222222,
-                    "4": 1.1284722222222223,
-                    "5": 3.90625,
-                    "6": 8.506944444444445,
-                    "7": -0.08680555555555555,
-                    "8": -2.0833333333333335
-                  },
-                  "by_seed": {
-                    "3": -0.46296296296296297,
-                    "5": 3.125
-                  },
-                  "mean": 1.3310185185185186
-                },
-                "abs_hand_bias_pp_X-P": {
-                  "both_positive": false,
-                  "by_person": {
-                    "0": -1.2152777777777777,
-                    "1": -11.024305555555555,
-                    "2": 3.4722222222222223,
-                    "3": -2.34375,
-                    "4": -0.3472222222222222,
-                    "5": -3.4722222222222223,
-                    "6": -3.732638888888889,
-                    "7": -2.951388888888889,
-                    "8": -0.6076388888888888
-                  },
-                  "by_seed": {
-                    "3": -4.128086419753086,
-                    "5": -0.8101851851851852
-                  },
-                  "mean": -2.4691358024691357
-                },
-                "abs_hand_bias_pp_X-Q": {
-                  "both_positive": false,
-                  "by_person": {
-                    "0": 0.0,
-                    "1": -9.375,
-                    "2": 3.5590277777777777,
-                    "3": 3.8194444444444446,
-                    "4": 0.4340277777777778,
-                    "5": 4.079861111111111,
-                    "6": 5.295138888888889,
-                    "7": -2.6041666666666665,
-                    "8": -0.08680555555555555
-                  },
-                  "by_seed": {
-                    "3": -0.5208333333333334,
-                    "5": 1.6589506172839505
-                  },
-                  "mean": 0.5690586419753086
-                },
-                "feet_tongue_direct_X-M4": {
-                  "both_positive": false,
-                  "by_person": {
-                    "0": -2.6041666666666665,
-                    "1": 1.7361111111111112,
-                    "2": 0.1736111111111111,
-                    "3": 2.7777777777777777,
-                    "4": 2.951388888888889,
-                    "5": 0.0,
-                    "6": -1.9097222222222223,
-                    "7": -1.9097222222222223,
-                    "8": 4.340277777777778
-                  },
-                  "by_seed": {
-                    "3": -0.3472222222222222,
-                    "5": 1.5817901234567902
-                  },
-                  "mean": 0.6172839506172839
-                },
-                "feet_tongue_direct_X-P": {
-                  "both_positive": false,
-                  "by_person": {
-                    "0": -3.8194444444444446,
-                    "1": 0.6944444444444444,
-                    "2": 0.6944444444444444,
-                    "3": -0.8680555555555556,
-                    "4": 4.340277777777778,
-                    "5": 1.7361111111111112,
-                    "6": 0.0,
-                    "7": -1.7361111111111112,
-                    "8": -2.7777777777777777
-                  },
-                  "by_seed": {
-                    "3": -1.7746913580246915,
-                    "5": 1.3888888888888888
-                  },
-                  "mean": -0.19290123456790123
-                },
-                "feet_tongue_direct_X-Q": {
-                  "both_positive": false,
-                  "by_person": {
-                    "0": -2.6041666666666665,
-                    "1": 2.0833333333333335,
-                    "2": -1.3888888888888888,
-                    "3": -2.2569444444444446,
-                    "4": 2.4305555555555554,
-                    "5": -1.5625,
-                    "6": -1.5625,
-                    "7": -0.8680555555555556,
-                    "8": 1.2152777777777777
-                  },
-                  "by_seed": {
-                    "3": -1.4274691358024691,
-                    "5": 0.4243827160493827
-                  },
-                  "mean": -0.5015432098765432
-                },
-                "group_accuracy_X-M4": {
-                  "both_positive": false,
-                  "by_person": {
-                    "0": 0.6076388888888888,
-                    "1": 2.6909722222222223,
-                    "2": -0.6076388888888888,
-                    "3": -0.6944444444444444,
-                    "4": -0.6076388888888888,
-                    "5": -2.8645833333333335,
-                    "6": -3.9930555555555554,
-                    "7": -1.1284722222222223,
-                    "8": 0.6944444444444444
-                  },
-                  "by_seed": {
-                    "3": 0.4243827160493827,
-                    "5": -1.7361111111111112
-                  },
-                  "mean": -0.6558641975308642
-                },
-                "group_accuracy_X-P": {
-                  "both_positive": false,
-                  "by_person": {
-                    "0": -1.9097222222222223,
-                    "1": 4.947916666666667,
-                    "2": -1.7361111111111112,
-                    "3": 0.6076388888888888,
-                    "4": 1.0416666666666667,
-                    "5": 1.0416666666666667,
-                    "6": 3.3854166666666665,
-                    "7": 0.3472222222222222,
-                    "8": -1.6493055555555556
-                  },
-                  "by_seed": {
-                    "3": 1.6975308641975309,
-                    "5": -0.3472222222222222
-                  },
-                  "mean": 0.6751543209876543
-                },
-                "group_accuracy_X-Q": {
-                  "both_positive": false,
-                  "by_person": {
-                    "0": -0.3472222222222222,
-                    "1": 3.4722222222222223,
-                    "2": -1.8229166666666667,
-                    "3": -1.0416666666666667,
-                    "4": -0.2604166666666667,
-                    "5": -2.517361111111111,
-                    "6": -2.6909722222222223,
-                    "7": -0.1736111111111111,
-                    "8": -0.9548611111111112
-                  },
-                  "by_seed": {
-                    "3": -0.09645061728395062,
-                    "5": -1.3117283950617284
-                  },
-                  "mean": -0.7040895061728395
-                },
-                "nll_group_X-M4": {
-                  "both_positive": false,
-                  "by_person": {
-                    "0": -0.013287174080837488,
-                    "1": -0.029695335499220044,
-                    "2": -0.0005901062229206611,
-                    "3": 0.005567087818876437,
-                    "4": -0.009083143022880158,
-                    "5": -0.024177449059109235,
-                    "6": 0.05953103727092757,
-                    "7": 0.015640825412601506,
-                    "8": -0.028515456788470228
-                  },
-                  "by_seed": {
-                    "3": -0.020395083039238864,
-                    "5": 0.014926257667898353
-                  },
-                  "mean": -0.002734412685670256
-                },
-                "nll_group_X-P": {
-                  "both_positive": false,
-                  "by_person": {
-                    "0": -0.020242588040451898,
-                    "1": -0.05968246050009385,
-                    "2": 0.004620690740877148,
-                    "3": -0.020632672827985254,
-                    "4": -0.010949156230906698,
-                    "5": -0.1153316165058963,
-                    "6": -0.03338784523155491,
-                    "7": 0.0105832566105164,
-                    "8": 0.06698759343012378
-                  },
-                  "by_seed": {
-                    "3": -0.03180417215049556,
-                    "5": -0.0077591164173647885
-                  },
-                  "mean": -0.019781644283930176
-                },
-                "nll_group_X-Q": {
-                  "both_positive": true,
-                  "by_person": {
-                    "0": -0.004810011309107354,
-                    "1": -0.052278949993709134,
-                    "2": 0.01705668719020098,
-                    "3": 0.0014982918543158807,
-                    "4": -0.0037059434596190544,
-                    "5": 0.20628004760251217,
-                    "6": 0.03809929121966893,
-                    "7": 0.012089645327194337,
-                    "8": 0.04128112238253717
-                  },
-                  "by_seed": {
-                    "3": 0.016795816099527135,
-                    "5": 0.0399842240813604
-                  },
-                  "mean": 0.028390020090443766
-                },
-                "nll_within_X-M4": {
-                  "both_positive": false,
-                  "by_person": {
-                    "0": -0.023253883364441785,
-                    "1": 0.006544652213638424,
-                    "2": -0.03579115277689218,
-                    "3": -0.0016641328513287146,
-                    "4": 0.008806638029141445,
-                    "5": -0.13382849364143756,
-                    "6": 0.03846045452393998,
-                    "7": 0.0094273407610789,
-                    "8": -0.0446849330392457
-                  },
-                  "by_seed": {
-                    "3": -0.014676892516292462,
-                    "5": -0.024430554182718025
-                  },
-                  "mean": -0.019553723349505243
-                },
-                "nll_within_X-P": {
-                  "both_positive": false,
-                  "by_person": {
-                    "0": 0.05267791359905527,
-                    "1": -0.015027677415096252,
-                    "2": -0.001236536319630166,
-                    "3": -0.011597556778355,
-                    "4": -0.062015154406841105,
-                    "5": -0.025226970557606976,
-                    "6": -0.006948212052062641,
-                    "7": 0.03853453832119924,
-                    "8": 0.05780932011583961
-                  },
-                  "by_seed": {
-                    "3": 0.007206368334497553,
-                    "5": -0.00121310955527489
-                  },
-                  "mean": 0.0029966293896113317
-                },
-                "nll_within_X-Q": {
-                  "both_positive": true,
-                  "by_person": {
-                    "0": 0.027851696716995056,
-                    "1": -0.0002634167531184173,
-                    "2": -0.00024502868148965073,
-                    "3": 0.018029349498425218,
-                    "4": 0.003968040993525684,
-                    "5": -0.032845871200532506,
-                    "6": 0.03431953014578987,
-                    "7": 0.01278981303600496,
-                    "8": -0.029702316621140867
-                  },
-                  "by_seed": {
-                    "3": 0.004640762144452853,
-                    "5": 0.002892970552093668
-                  },
-                  "mean": 0.0037668663482732603
-                },
-                "true_hand_direct_X-M4": {
-                  "both_positive": true,
-                  "by_person": {
-                    "0": 5.555555555555555,
-                    "1": -1.2152777777777777,
-                    "2": 6.25,
-                    "3": -0.8680555555555556,
-                    "4": -1.5625,
-                    "5": 2.6041666666666665,
-                    "6": -1.3888888888888888,
-                    "7": -0.8680555555555556,
-                    "8": 1.2152777777777777
-                  },
-                  "by_seed": {
-                    "3": 1.8132716049382716,
-                    "5": 0.3472222222222222
-                  },
-                  "mean": 1.0802469135802468
-                },
-                "true_hand_direct_X-P": {
-                  "both_positive": true,
-                  "by_person": {
-                    "0": -1.5625,
-                    "1": 1.2152777777777777,
-                    "2": -0.6944444444444444,
-                    "3": 3.9930555555555554,
-                    "4": 7.118055555555555,
-                    "5": 2.7777777777777777,
-                    "6": -0.8680555555555556,
-                    "7": -1.3888888888888888,
-                    "8": -1.5625
-                  },
-                  "by_seed": {
-                    "3": 1.9290123456790123,
-                    "5": 0.07716049382716049
-                  },
-                  "mean": 1.0030864197530864
-                },
-                "true_hand_direct_X-Q": {
-                  "both_positive": false,
-                  "by_person": {
-                    "0": 0.3472222222222222,
-                    "1": 0.5208333333333334,
-                    "2": 1.3888888888888888,
-                    "3": 0.0,
-                    "4": -1.3888888888888888,
-                    "5": 2.4305555555555554,
-                    "6": -2.4305555555555554,
-                    "7": -0.8680555555555556,
-                    "8": 1.9097222222222223
-                  },
-                  "by_seed": {
-                    "3": 0.8487654320987654,
-                    "5": -0.4243827160493827
-                  },
-                  "mean": 0.21219135802469136
-                }
-              },
-              "selection_or_promotion": false,
-              "source_offset_checks": {
-                "P": {
-                  "by_person": {
-                    "0": -3.90625,
-                    "1": 2.0833333333333335,
-                    "2": -2.0833333333333335,
-                    "3": 0.1736111111111111,
-                    "4": 5.815972222222222,
-                    "5": 0.9548611111111112,
-                    "6": 6.857638888888889,
-                    "7": -1.3888888888888888,
-                    "8": -3.732638888888889
-                  },
-                  "by_seed": {
-                    "3": 1.1381172839506173,
-                    "5": -0.07716049382716049
-                  },
-                  "cleared": false,
-                  "largest_gain_person": 6,
-                  "mean": 0.5304783950617284,
-                  "mean_excluding_largest_gain_person": -0.2604166666666667,
-                  "minimum_pp": 0.6,
-                  "new_correct": 726,
-                  "new_wrong": 671,
-                  "offset_accuracy_pct": 58.72878086419753,
-                  "source_intercepts": {
-                    "seed3-outer0": -0.1656526267515881,
-                    "seed3-outer1": -0.40939244915953965,
-                    "seed3-outer2": -0.013525797412528393,
-                    "seed3-outer3": -0.09661387574109853,
-                    "seed3-outer4": -0.38256076802499595,
-                    "seed3-outer5": -0.5096913451045428,
-                    "seed3-outer6": -0.3882418501241457,
-                    "seed3-outer7": -0.19615482437960885,
-                    "seed3-outer8": 0.014696905323628183,
-                    "seed5-outer0": -0.20256912423216775,
-                    "seed5-outer1": -0.12882478894949279,
-                    "seed5-outer2": -0.21762495300993218,
-                    "seed5-outer3": -0.15779710051947796,
-                    "seed5-outer4": -0.35368370036797026,
-                    "seed5-outer5": -0.32734138084190856,
-                    "seed5-outer6": -0.22816584870148374,
-                    "seed5-outer7": -0.006093667448073152,
-                    "seed5-outer8": -0.3211777715381924
-                  }
-                },
-                "Q": {
-                  "by_person": {
-                    "0": -1.3020833333333333,
-                    "1": -0.08680555555555555,
-                    "2": -2.0833333333333335,
-                    "3": -1.0416666666666667,
-                    "4": 0.3472222222222222,
-                    "5": -3.125,
-                    "6": -2.517361111111111,
-                    "7": -0.78125,
-                    "8": 0.8680555555555556
-                  },
-                  "by_seed": {
-                    "3": -0.44367283950617287,
-                    "5": -1.716820987654321
-                  },
-                  "cleared": false,
-                  "largest_gain_person": 8,
-                  "mean": -1.0802469135802468,
-                  "mean_excluding_largest_gain_person": -1.3237847222222223,
-                  "minimum_pp": 0.6,
-                  "new_correct": 521,
-                  "new_wrong": 633,
-                  "offset_accuracy_pct": 60.339506172839506,
-                  "source_intercepts": {
-                    "seed3-outer0": 0.08547139056735549,
-                    "seed3-outer1": -0.1605352174986721,
-                    "seed3-outer2": -0.06081671891632773,
-                    "seed3-outer3": -0.08543661235598846,
-                    "seed3-outer4": -0.19881790735272936,
-                    "seed3-outer5": -0.22363842814229426,
-                    "seed3-outer6": -0.32647987711445786,
-                    "seed3-outer7": 0.07794943444997726,
-                    "seed3-outer8": -0.26741541850319855,
-                    "seed5-outer0": -0.035436918356698814,
-                    "seed5-outer1": -0.26375302361304187,
-                    "seed5-outer2": -0.22944033843991546,
-                    "seed5-outer3": -0.10194762615365503,
-                    "seed5-outer4": -0.29646821839066795,
-                    "seed5-outer5": -0.17698748610906165,
-                    "seed5-outer6": -0.14409131920572527,
-                    "seed5-outer7": -0.4073318360504978,
-                    "seed5-outer8": -0.12866331593123378
-                  }
-                }
-              }
+              "selection_or_promotion": false
             }
           },
           "fit_count": 72,
-          "fit_seal_sha256": "1fae2fb81745b64b46d15529aa91622bf7b8ea945b55893652c04b8c4e71293e",
-          "hosts_sha256": "6109428d4bebaf3435b8efc7832a2b9517312c3570801f80a4d4113adad9d14a",
+          "fit_seal_sha256": "c35c9ba0e17d08f22dc44efd14bbd59a6736d58bde4412246bdc60308b5f2f3e",
+          "hosts_sha256": "9017439ec36498597e0adfd248c9f3c8e42e6004f7075abfe0189a20e04ff77d",
           "intake_proof": {
-            "analysis_receipt_sha256": "c227c1f456eeab64644f1cd1a134514b81ecccddb6623840e4c170377b44d472",
-            "artifact_manifest_sha256": "61f8f50389bf6f44af5a3d94877b153fc2fd9abcda626b23da641d6f07a52214",
-            "contract_sha256": "add4cdb4507a7bdb78543ed510dd1d002ac90d30a4589f9dd1bb8088f861deaa",
+            "analysis_receipt_sha256": "463eebdbe57af5c8e1497c6460c58df4769c7d7024a1a182195f155430d349a4",
+            "artifact_manifest_sha256": "1150e1ed7d78f1c729030fd1c6d0e733032da02ab623c6ab461502314608441a",
+            "contract_sha256": "ef7bbfb377b60009816fe2b396993daab91819d8ce3a95fadc30a7b9816e9065",
             "full_payload_local": false,
             "intake_scope": "analysis_v1",
-            "run_id": "2026-12-20_mvcnet_decision_supervision_001_lab10-full-w1",
-            "transaction_id": "2026-12-20_mvcnet_decision_supervision_001_lab10-tx",
-            "transfer_bytes": 22947003,
+            "run_id": "2026-12-20_mvcnet_raw_supervision_001_lab10-full-w1",
+            "transaction_id": "2026-12-20_mvcnet_raw_supervision_001_lab10-tx",
+            "transfer_bytes": 22206137,
             "verified": true
           },
           "next_training_authorized": false,
           "outcome": "NO_SIGNAL",
-          "round_id": "mvcnet-decision-supervision-001-v1",
-          "run_id": "2026-12-20_mvcnet_decision_supervision_001_lab10-full-w1",
-          "source_only_weighted_ce_selection_changes": [
-            {
-              "arm": "X",
-              "outer": 7,
-              "primary_acc_ties": 5,
-              "primary_ce_tiebreaks": 3,
-              "primary_epoch": 91,
-              "seed": 5,
-              "source_only_shadow_epoch": 96,
-              "task_id": "fit-X-BNCI2014001-seed5-outer7"
-            }
-          ],
-          "transaction_id": "2026-12-20_mvcnet_decision_supervision_001_lab10-tx"
+          "round_id": "mvcnet-raw-supervision-001-v1",
+          "run_id": "2026-12-20_mvcnet_raw_supervision_001_lab10-full-w1",
+          "source_only_weighted_ce_selection_changes": [],
+          "transaction_id": "2026-12-20_mvcnet_raw_supervision_001_lab10-tx"
         },
         "next_training_authorized": false,
-        "reason": "STOP_NO_WHOLE_UTILITY",
-        "round_id": "mvcnet-decision-supervision-001-v1",
+        "reason": "NO_CONJUNCTION_PASSED",
+        "round_id": "mvcnet-raw-supervision-001-v1",
         "run_action": "STOP"
       },
-      "decision_record": "ai4s/programs/mvcnet/research/mvcnet-decision-supervision-001-v1_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-decision-supervision-001-v1",
-      "round_id": "mvcnet-decision-supervision-001-v1",
+      "decision_record": "ai4s/programs/mvcnet/research/mvcnet-raw-supervision-001-v1_decision.yaml",
+      "evidence_id": "AI4S-MVCNET-mvcnet-raw-supervision-001-v1",
+      "round_id": "mvcnet-raw-supervision-001-v1",
       "run": {
-        "bundle_id": "2026-12-20_mvcnet_decision_supervision_001_lab10-bundle",
+        "bundle_id": "2026-12-20_mvcnet_raw_supervision_001_lab10-bundle",
         "dispatch_status": "REMOTE_ACCEPTED",
         "estimated_training_hours": 18.0,
         "execution_mode": "user_managed",
         "executor_id": "lab10",
         "planned_units": 148,
-        "recorded_at": "2026-12-20T07:16:49.312925+00:00",
-        "round_id": "mvcnet-decision-supervision-001-v1",
-        "run_prefix": "2026-12-20_mvcnet_decision_supervision_001_lab10",
+        "recorded_at": "2026-12-19T19:35:55.871143+00:00",
+        "round_id": "mvcnet-raw-supervision-001-v1",
+        "run_prefix": "2026-12-20_mvcnet_raw_supervision_001_lab10",
         "transaction_operations": [
           {
             "operation": "upload",
-            "recorded_at": "2026-12-20T07:18:26.278338+00:00",
+            "recorded_at": "2026-12-19T19:37:23.634489+00:00",
             "result": {
               "action": "UPLOADED",
               "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-12-20_mvcnet_decision_supervision_001_lab10-full-w1"
+              "run_id": "2026-12-20_mvcnet_raw_supervision_001_lab10-full-w1"
             }
           },
           {
             "operation": "launch",
-            "recorded_at": "2026-12-20T07:18:39.952603+00:00",
+            "recorded_at": "2026-12-19T19:37:35.429802+00:00",
             "result": {
               "action": "SUBMISSION_SENT_NOT_VERIFIED",
               "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-12-20_mvcnet_decision_supervision_001_lab10-full-w1"
+              "run_id": "2026-12-20_mvcnet_raw_supervision_001_lab10-full-w1"
             }
           },
           {
             "operation": "probe",
-            "recorded_at": "2026-12-20T07:19:10.437360+00:00",
+            "recorded_at": "2026-12-19T19:38:01.187790+00:00",
             "result": {
               "action": "RECONCILE_SAME_NODE",
               "node_id": "qualification",
-              "run_id": "2026-12-20_mvcnet_decision_supervision_001_lab10-full-w1",
+              "run_id": "2026-12-20_mvcnet_raw_supervision_001_lab10-full-w1",
               "status": "RUNNING",
               "timing": {
-                "contract_sha256": "add4cdb4507a7bdb78543ed510dd1d002ac90d30a4589f9dd1bb8088f861deaa",
-                "execution_seconds": 28.08231282234192,
-                "queue_seconds": 0.961904764175415,
+                "contract_sha256": "ef7bbfb377b60009816fe2b396993daab91819d8ce3a95fadc30a7b9816e9065",
+                "execution_seconds": 23.44489073753357,
+                "queue_seconds": 0.9428863525390625,
                 "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-12-20_mvcnet_decision_supervision_001_lab10-full-w1",
-                "transaction_id": "2026-12-20_mvcnet_decision_supervision_001_lab10-tx",
+                "run_id": "2026-12-20_mvcnet_raw_supervision_001_lab10-full-w1",
+                "transaction_id": "2026-12-20_mvcnet_raw_supervision_001_lab10-tx",
                 "waiting_for_resources": false,
-                "wall_seconds": 29.044217586517334
+                "wall_seconds": 24.387777090072632
               }
             }
           },
           {
             "operation": "probe",
-            "recorded_at": "2026-12-20T07:19:47.843400+00:00",
+            "recorded_at": "2026-12-19T19:38:28.503727+00:00",
+            "result": {
+              "action": "RECONCILE_SAME_NODE",
+              "node_id": "qualification",
+              "run_id": "2026-12-20_mvcnet_raw_supervision_001_lab10-full-w1",
+              "status": "RUNNING",
+              "timing": {
+                "contract_sha256": "ef7bbfb377b60009816fe2b396993daab91819d8ce3a95fadc30a7b9816e9065",
+                "execution_seconds": 50.76241898536682,
+                "queue_seconds": 0.9428863525390625,
+                "queue_time_policy": "exclude_resource_wait",
+                "run_id": "2026-12-20_mvcnet_raw_supervision_001_lab10-full-w1",
+                "transaction_id": "2026-12-20_mvcnet_raw_supervision_001_lab10-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 51.705305337905884
+              }
+            }
+          },
+          {
+            "operation": "probe",
+            "recorded_at": "2026-12-19T19:39:08.583349+00:00",
             "result": {
               "action": "RECONCILE_SAME_NODE",
               "node_id": "science",
-              "run_id": "2026-12-20_mvcnet_decision_supervision_001_lab10-full-w1",
+              "run_id": "2026-12-20_mvcnet_raw_supervision_001_lab10-full-w1",
               "status": "RUNNING",
               "timing": {
-                "contract_sha256": "add4cdb4507a7bdb78543ed510dd1d002ac90d30a4589f9dd1bb8088f861deaa",
-                "execution_seconds": 64.54618263244629,
-                "queue_seconds": 1.8975825309753418,
+                "contract_sha256": "ef7bbfb377b60009816fe2b396993daab91819d8ce3a95fadc30a7b9816e9065",
+                "execution_seconds": 89.8749258518219,
+                "queue_seconds": 1.914686918258667,
                 "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-12-20_mvcnet_decision_supervision_001_lab10-full-w1",
-                "transaction_id": "2026-12-20_mvcnet_decision_supervision_001_lab10-tx",
+                "run_id": "2026-12-20_mvcnet_raw_supervision_001_lab10-full-w1",
+                "transaction_id": "2026-12-20_mvcnet_raw_supervision_001_lab10-tx",
                 "waiting_for_resources": false,
-                "wall_seconds": 66.44376516342163
+                "wall_seconds": 91.78961277008057
               }
             }
           },
           {
             "operation": "probe",
-            "recorded_at": "2026-12-20T10:05:27.900893+00:00",
+            "recorded_at": "2026-12-20T04:39:33.824138+00:00",
             "result": {
               "action": "FETCH_VERIFY_INTAKE",
-              "run_id": "2026-12-20_mvcnet_decision_supervision_001_lab10-full-w1",
+              "run_id": "2026-12-20_mvcnet_raw_supervision_001_lab10-full-w1",
               "scientific_stop_boundary": "NEXT_SCIENTIFIC_DECISION",
               "timing": {
-                "contract_sha256": "add4cdb4507a7bdb78543ed510dd1d002ac90d30a4589f9dd1bb8088f861deaa",
-                "execution_seconds": 3650.682745218277,
-                "queue_seconds": 2.8298051357269287,
+                "contract_sha256": "ef7bbfb377b60009816fe2b396993daab91819d8ce3a95fadc30a7b9816e9065",
+                "execution_seconds": 2815.420254945755,
+                "queue_seconds": 2.862416982650757,
                 "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-12-20_mvcnet_decision_supervision_001_lab10-full-w1",
-                "transaction_id": "2026-12-20_mvcnet_decision_supervision_001_lab10-tx",
+                "run_id": "2026-12-20_mvcnet_raw_supervision_001_lab10-full-w1",
+                "transaction_id": "2026-12-20_mvcnet_raw_supervision_001_lab10-tx",
                 "waiting_for_resources": false,
-                "wall_seconds": 3653.512550354004
+                "wall_seconds": 2818.2826719284058
               }
             }
           },
           {
             "operation": "fetch",
-            "recorded_at": "2026-12-20T10:08:59.830377+00:00",
+            "recorded_at": "2026-12-20T04:44:21.119092+00:00",
             "result": {
-              "analysis_receipt_sha256": "c227c1f456eeab64644f1cd1a134514b81ecccddb6623840e4c170377b44d472",
-              "artifact_manifest_sha256": "61f8f50389bf6f44af5a3d94877b153fc2fd9abcda626b23da641d6f07a52214",
-              "contract_sha256": "add4cdb4507a7bdb78543ed510dd1d002ac90d30a4589f9dd1bb8088f861deaa",
+              "analysis_receipt_sha256": "463eebdbe57af5c8e1497c6460c58df4769c7d7024a1a182195f155430d349a4",
+              "artifact_manifest_sha256": "1150e1ed7d78f1c729030fd1c6d0e733032da02ab623c6ab461502314608441a",
+              "contract_sha256": "ef7bbfb377b60009816fe2b396993daab91819d8ce3a95fadc30a7b9816e9065",
               "full_payload_local": false,
               "intake_scope": "analysis_v1",
-              "run_id": "2026-12-20_mvcnet_decision_supervision_001_lab10-full-w1",
-              "transaction_id": "2026-12-20_mvcnet_decision_supervision_001_lab10-tx",
-              "transfer_bytes": 22947003,
+              "run_id": "2026-12-20_mvcnet_raw_supervision_001_lab10-full-w1",
+              "transaction_id": "2026-12-20_mvcnet_raw_supervision_001_lab10-tx",
+              "transfer_bytes": 22206137,
               "verified": true
             }
           }
@@ -3938,133 +6580,39 @@
       "decision": {
         "claim_status": "no_paper_claim",
         "decision": "NO_SIGNAL",
-        "mvcnet_mixture_supervision_analysis": {
+        "mvcnet_decision_supervision_analysis": {
           "arm_pass": {
-            "Q": false
+            "X": false
           },
           "check_count": 72,
-          "contract_sha256": "bb714d2add1d45e806a533439e6e06432404eccfd68912410a9528ac78ee0bca",
+          "contract_sha256": "add4cdb4507a7bdb78543ed510dd1d002ac90d30a4589f9dd1bb8088f861deaa",
           "datasets": {
             "BNCI2014001": {
               "arm_accuracy_pct": {
-                "M4": 59.84760802469136,
-                "P": 59.69328703703704,
-                "Q": 60.19483024691358,
-                "W": 60.49382716049383
+                "M4": 59.635416666666664,
+                "P": 58.998842592592595,
+                "Q": 60.25270061728395,
+                "X": 59.25925925925926
               },
               "arm_pass": {
-                "Q": false
+                "X": false
               },
               "contrasts_pp": {
-                "Q-M4": {
+                "X-M4": {
                   "by_person": {
-                    "0": 1.1284722222222223,
-                    "1": 0.1736111111111111,
-                    "2": 1.5625,
-                    "3": 0.8680555555555556,
-                    "4": -2.34375,
+                    "0": 1.0416666666666667,
+                    "1": 0.9548611111111112,
+                    "2": 1.9097222222222223,
+                    "3": 0.78125,
+                    "4": -1.3888888888888888,
                     "5": -1.9097222222222223,
-                    "6": 0.1736111111111111,
-                    "7": 1.3020833333333333,
-                    "8": 2.170138888888889
+                    "6": -5.46875,
+                    "7": -1.5625,
+                    "8": 2.2569444444444446
                   },
                   "by_seed": {
-                    "6": 0.28935185185185186,
-                    "7": 0.4050925925925926
-                  },
-                  "checks": {
-                    "harm_guard": true,
-                    "loo_positive": true,
-                    "minimum": false,
-                    "seed_positive": true,
-                    "severe_guard": true
-                  },
-                  "largest_gain_person": 8,
-                  "leave_one_out_pp": {
-                    "0": 0.2495659722222222,
-                    "1": 0.3689236111111111,
-                    "2": 0.1953125,
-                    "3": 0.2821180555555556,
-                    "4": 0.68359375,
-                    "5": 0.6293402777777778,
-                    "6": 0.3689236111111111,
-                    "7": 0.22786458333333334,
-                    "8": 0.1193576388888889
-                  },
-                  "mean": 0.3472222222222222,
-                  "mean_excluding_largest_gain_person": 0.1193576388888889,
-                  "new_correct": 606,
-                  "new_wrong": 570,
-                  "people_harmed_10": [],
-                  "people_harmed_5": [],
-                  "person_bootstrap95": [
-                    -0.6462191358024691,
-                    1.2345679012345678
-                  ],
-                  "threshold_pp": 1.0
-                },
-                "Q-P": {
-                  "by_person": {
-                    "0": -1.9965277777777777,
-                    "1": 0.8680555555555556,
-                    "2": -1.8229166666666667,
-                    "3": 1.7361111111111112,
-                    "4": 2.951388888888889,
-                    "5": 1.5625,
-                    "6": 4.253472222222222,
-                    "7": -1.4756944444444444,
-                    "8": -1.5625
-                  },
-                  "by_seed": {
-                    "6": 0.8873456790123457,
-                    "7": 0.11574074074074074
-                  },
-                  "checks": {
-                    "harm_guard": true,
-                    "loo_positive": true,
-                    "minimum": true,
-                    "seed_positive": true,
-                    "severe_guard": true
-                  },
-                  "largest_gain_person": 6,
-                  "leave_one_out_pp": {
-                    "0": 0.8138020833333334,
-                    "1": 0.4557291666666667,
-                    "2": 0.7921006944444444,
-                    "3": 0.3472222222222222,
-                    "4": 0.1953125,
-                    "5": 0.3689236111111111,
-                    "6": 0.032552083333333336,
-                    "7": 0.7486979166666666,
-                    "8": 0.7595486111111112
-                  },
-                  "mean": 0.5015432098765432,
-                  "mean_excluding_largest_gain_person": 0.032552083333333336,
-                  "new_correct": 646,
-                  "new_wrong": 594,
-                  "people_harmed_10": [],
-                  "people_harmed_5": [],
-                  "person_bootstrap95": [
-                    -0.8777006172839505,
-                    1.9579475308641976
-                  ],
-                  "threshold_pp": 0.0
-                },
-                "Q-W": {
-                  "by_person": {
-                    "0": 0.2604166666666667,
-                    "1": -1.7361111111111112,
-                    "2": -0.4340277777777778,
-                    "3": 1.3888888888888888,
-                    "4": -2.4305555555555554,
-                    "5": 0.0,
-                    "6": -1.6493055555555556,
-                    "7": -1.2152777777777777,
-                    "8": 3.125
-                  },
-                  "by_seed": {
-                    "6": 0.46296296296296297,
-                    "7": -1.060956790123457
+                    "3": 0.36651234567901236,
+                    "5": -1.1188271604938271
                   },
                   "checks": {
                     "harm_guard": true,
@@ -4075,140 +6623,140 @@
                   },
                   "largest_gain_person": 8,
                   "leave_one_out_pp": {
-                    "0": -0.3689236111111111,
-                    "1": -0.1193576388888889,
-                    "2": -0.2821180555555556,
-                    "3": -0.5099826388888888,
-                    "4": -0.032552083333333336,
-                    "5": -0.3363715277777778,
-                    "6": -0.13020833333333334,
-                    "7": -0.18446180555555555,
-                    "8": -0.7269965277777778
-                  },
-                  "mean": -0.29899691358024694,
-                  "mean_excluding_largest_gain_person": -0.7269965277777778,
-                  "new_correct": 494,
-                  "new_wrong": 525,
-                  "people_harmed_10": [],
-                  "people_harmed_5": [],
-                  "person_bootstrap95": [
-                    -1.282793209876543,
-                    0.8487654320987654
-                  ],
-                  "threshold_pp": 0.6
-                },
-                "W-M4": {
-                  "by_person": {
-                    "0": 0.8680555555555556,
-                    "1": 1.9097222222222223,
-                    "2": 1.9965277777777777,
+                    "0": -0.5533854166666666,
+                    "1": -0.5425347222222222,
+                    "2": -0.6618923611111112,
                     "3": -0.5208333333333334,
-                    "4": 0.08680555555555555,
-                    "5": -1.9097222222222223,
-                    "6": 1.8229166666666667,
-                    "7": 2.517361111111111,
-                    "8": -0.9548611111111112
+                    "4": -0.2495659722222222,
+                    "5": -0.18446180555555555,
+                    "6": 0.2604166666666667,
+                    "7": -0.22786458333333334,
+                    "8": -0.7052951388888888
+                  },
+                  "mean": -0.3761574074074074,
+                  "mean_excluding_largest_gain_person": -0.7052951388888888,
+                  "new_correct": 682,
+                  "new_wrong": 721,
+                  "people_harmed_10": [],
+                  "people_harmed_5": [
+                    6
+                  ],
+                  "person_bootstrap95": [
+                    -1.9772376543209877,
+                    1.0129726080246706
+                  ],
+                  "threshold_pp": 1.0
+                },
+                "X-P": {
+                  "by_person": {
+                    "0": -4.253472222222222,
+                    "1": 3.125,
+                    "2": -1.3020833333333333,
+                    "3": 0.08680555555555555,
+                    "4": 4.340277777777778,
+                    "5": 2.4305555555555554,
+                    "6": 2.951388888888889,
+                    "7": -1.3020833333333333,
+                    "8": -3.732638888888889
                   },
                   "by_seed": {
-                    "6": -0.1736111111111111,
-                    "7": 1.4660493827160495
+                    "3": 0.9452160493827161,
+                    "5": -0.4243827160493827
                   },
                   "checks": {
                     "harm_guard": true,
-                    "loo_positive": true,
+                    "minimum": true,
+                    "severe_guard": true
+                  },
+                  "largest_gain_person": 4,
+                  "leave_one_out_pp": {
+                    "0": 0.8246527777777778,
+                    "1": -0.09765625,
+                    "2": 0.4557291666666667,
+                    "3": 0.2821180555555556,
+                    "4": -0.2495659722222222,
+                    "5": -0.010850694444444444,
+                    "6": -0.0759548611111111,
+                    "7": 0.4557291666666667,
+                    "8": 0.7595486111111112
+                  },
+                  "mean": 0.2604166666666667,
+                  "mean_excluding_largest_gain_person": -0.2495659722222222,
+                  "new_correct": 702,
+                  "new_wrong": 675,
+                  "people_harmed_10": [],
+                  "people_harmed_5": [],
+                  "person_bootstrap95": [
+                    -1.6881269290123455,
+                    2.1219135802469133
+                  ],
+                  "threshold_pp": 0.0
+                },
+                "X-Q": {
+                  "by_person": {
+                    "0": -1.3020833333333333,
+                    "1": 1.8229166666666667,
+                    "2": -1.5625,
+                    "3": -1.1284722222222223,
+                    "4": -0.8680555555555556,
+                    "5": -2.6041666666666665,
+                    "6": -4.166666666666667,
+                    "7": -0.1736111111111111,
+                    "8": 1.0416666666666667
+                  },
+                  "by_seed": {
+                    "3": -0.5208333333333334,
+                    "5": -1.4660493827160495
+                  },
+                  "checks": {
+                    "harm_guard": true,
+                    "loo_positive": false,
                     "minimum": false,
                     "seed_positive": false,
                     "severe_guard": true
                   },
-                  "largest_gain_person": 7,
+                  "largest_gain_person": 1,
                   "leave_one_out_pp": {
-                    "0": 0.6184895833333334,
-                    "1": 0.48828125,
-                    "2": 0.4774305555555556,
-                    "3": 0.7921006944444444,
-                    "4": 0.7161458333333334,
-                    "5": 0.9657118055555556,
-                    "6": 0.4991319444444444,
-                    "7": 0.4123263888888889,
-                    "8": 0.8463541666666666
+                    "0": -0.9548611111111112,
+                    "1": -1.3454861111111112,
+                    "2": -0.9223090277777778,
+                    "3": -0.9765625,
+                    "4": -1.0091145833333333,
+                    "5": -0.7921006944444444,
+                    "6": -0.5967881944444444,
+                    "7": -1.0959201388888888,
+                    "8": -1.2478298611111112
                   },
-                  "mean": 0.6462191358024691,
-                  "mean_excluding_largest_gain_person": 0.4123263888888889,
-                  "new_correct": 636,
-                  "new_wrong": 569,
+                  "mean": -0.9934413580246914,
+                  "mean_excluding_largest_gain_person": -1.3454861111111112,
+                  "new_correct": 550,
+                  "new_wrong": 653,
                   "people_harmed_10": [],
                   "people_harmed_5": [],
                   "person_bootstrap95": [
-                    -0.30864197530864207,
-                    1.5528549382716053
+                    -2.1122685185185186,
+                    0.0964506172839507
                   ],
-                  "threshold_pp": 1.0
-                },
-                "W-P": {
-                  "by_person": {
-                    "0": -2.2569444444444446,
-                    "1": 2.6041666666666665,
-                    "2": -1.3888888888888888,
-                    "3": 0.3472222222222222,
-                    "4": 5.381944444444445,
-                    "5": 1.5625,
-                    "6": 5.902777777777778,
-                    "7": -0.2604166666666667,
-                    "8": -4.6875
-                  },
-                  "by_seed": {
-                    "6": 0.4243827160493827,
-                    "7": 1.1766975308641976
-                  },
-                  "checks": {
-                    "harm_guard": true,
-                    "loo_positive": true,
-                    "minimum": true,
-                    "seed_positive": true,
-                    "severe_guard": true
-                  },
-                  "largest_gain_person": 6,
-                  "leave_one_out_pp": {
-                    "0": 1.1827256944444444,
-                    "1": 0.5750868055555556,
-                    "2": 1.07421875,
-                    "3": 0.8572048611111112,
-                    "4": 0.22786458333333334,
-                    "5": 0.7052951388888888,
-                    "6": 0.16276041666666666,
-                    "7": 0.9331597222222222,
-                    "8": 1.4865451388888888
-                  },
-                  "mean": 0.8005401234567902,
-                  "mean_excluding_largest_gain_person": 0.16276041666666666,
-                  "new_correct": 685,
-                  "new_wrong": 602,
-                  "people_harmed_10": [],
-                  "people_harmed_5": [],
-                  "person_bootstrap95": [
-                    -1.3310185185185186,
-                    2.951388888888889
-                  ],
-                  "threshold_pp": 0.0
+                  "threshold_pp": 0.6
                 }
               },
               "dataset": "BNCI2014001",
               "descriptive_timing": {
                 "M4": {
-                  "median_seconds": 978.9169999999999,
+                  "median_seconds": 147.226,
                   "observed_without_contention": 0
                 },
                 "P": {
-                  "median_seconds": 4553.8775000000005,
+                  "median_seconds": 655.236,
                   "observed_without_contention": 0
                 },
                 "Q": {
-                  "median_seconds": 4862.8245,
+                  "median_seconds": 634.95,
                   "observed_without_contention": 0
                 },
-                "W": {
-                  "median_seconds": 4777.5015,
-                  "observed_without_contention": 0
+                "X": {
+                  "median_seconds": 658.6610000000001,
+                  "observed_without_contention": 1
                 }
               },
               "development_review": {
@@ -4216,7 +6764,7 @@
                 "scope": "CURRENT_ONLY",
                 "single_class": [],
                 "source_probes": {
-                  "fit-M4-BNCI2014001-seed6-outer0": [
+                  "fit-M4-BNCI2014001-seed3-outer0": [
                     {
                       "affine_l2": [],
                       "epoch": 1,
@@ -4226,28 +6774,28 @@
                         0.0
                       ],
                       "group_within_grad_l2": [
-                        5.439854143876962,
-                        2.2118261544494326,
-                        11.119992446104156,
-                        2.534585438438539
+                        6.262929625889252,
+                        3.637033324327367,
+                        7.740408177124456,
+                        2.444235392334579
                       ],
                       "head_grad_cos": [
-                        0.3758513151524791,
-                        0.3921710572575494,
-                        0.3992767512192722
+                        0.5754239519166933,
+                        0.596794014492254,
+                        0.5513097267728261
                       ],
                       "loss_by_route": [
-                        1.3930108547210693,
-                        1.4069819450378418,
-                        1.3738181591033936,
-                        1.4167325496673584
+                        1.3516530990600586,
+                        1.3737965822219849,
+                        1.3514468669891357,
+                        1.3595744371414185
                       ],
-                      "reconstructed_loss_error": 4.76837158203125e-07,
+                      "reconstructed_loss_error": 0.0,
                       "route_common_abs": [
-                        0.009791720425710082,
-                        0.009865670697763562,
-                        0.010106237838044763,
-                        0.011155071668326855
+                        0.011449883109889925,
+                        0.010216021910309792,
+                        0.009962309151887894,
+                        0.01107270095963031
                       ]
                     },
                     {
@@ -4259,28 +6807,28 @@
                         0.0
                       ],
                       "group_within_grad_l2": [
-                        6.46284637948414,
-                        2.616754300388725,
-                        6.753612142022368,
-                        2.7348132709001693
+                        6.221203565123963,
+                        2.441387283117663,
+                        12.522349717099143,
+                        5.08124337702477
                       ],
                       "head_grad_cos": [
-                        0.4229643945979594,
-                        0.4260617594056134,
-                        0.4241468803013605
+                        0.6948224178842852,
+                        0.6652727522067599,
+                        0.703717439868563
                       ],
                       "loss_by_route": [
-                        1.0451492071151733,
-                        1.0684720277786255,
-                        1.0845568180084229,
-                        1.05539870262146
+                        1.1202518939971924,
+                        1.1806604862213135,
+                        1.1405490636825562,
+                        1.149025797843933
                       ],
-                      "reconstructed_loss_error": 4.76837158203125e-07,
+                      "reconstructed_loss_error": 0.0,
                       "route_common_abs": [
-                        0.01239746855571866,
-                        0.01305770972976461,
-                        0.012922656896989793,
-                        0.011384216602891684
+                        0.011159674439113587,
+                        0.010894279112108052,
+                        0.010795103618875146,
+                        0.012636670609936118
                       ]
                     },
                     {
@@ -4292,65 +6840,199 @@
                         0.0
                       ],
                       "group_within_grad_l2": [
-                        11.646578360520767,
-                        2.0188928065957326,
-                        9.493935051831029,
-                        1.8427752617729745
+                        9.3025802009026,
+                        1.752811319892631,
+                        16.25374333329852,
+                        2.125705201155746
                       ],
                       "head_grad_cos": [
-                        0.4020620723294408,
-                        0.3382889581107778,
-                        0.35409890650588466
+                        0.48190506530863714,
+                        0.4826928480003887,
+                        0.49531891997911837
                       ],
                       "loss_by_route": [
-                        0.9362442493438721,
-                        0.7952711582183838,
-                        0.8840032815933228,
-                        0.801646888256073
+                        0.7588225603103638,
+                        0.9074743986129761,
+                        0.768589198589325,
+                        0.7359088659286499
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.013879503356292844,
+                        0.01446371671045199,
+                        0.014438252343097702,
+                        0.014765562140382826
+                      ]
+                    },
+                    {
+                      "affine_l2": [],
+                      "epoch": 100,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "group_within_grad_l2": [
+                        6.028099787440184,
+                        1.1997551604338759,
+                        5.467495838918741,
+                        0.777534850486025
+                      ],
+                      "head_grad_cos": [
+                        0.2813318830121263,
+                        0.32563746707248664,
+                        0.32338515109539623
+                      ],
+                      "loss_by_route": [
+                        0.6328227519989014,
+                        0.5972228646278381,
+                        0.7209650278091431,
+                        0.6080066561698914
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.013444981781503884,
+                        0.013703622644243296,
+                        0.013918467656367284,
+                        0.013068452783045359
+                      ]
+                    }
+                  ],
+                  "fit-M4-BNCI2014001-seed3-outer1": [
+                    {
+                      "affine_l2": [],
+                      "epoch": 1,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "group_within_grad_l2": [
+                        5.871600360273492,
+                        3.622539034074107,
+                        8.0012497478927,
+                        2.4211518031403045
+                      ],
+                      "head_grad_cos": [
+                        0.5524983258557505,
+                        0.5780224022638544,
+                        0.5368522493341599
+                      ],
+                      "loss_by_route": [
+                        1.3631389141082764,
+                        1.378239631652832,
+                        1.3606308698654175,
+                        1.3698651790618896
+                      ],
+                      "reconstructed_loss_error": 4.76837158203125e-07,
+                      "route_common_abs": [
+                        0.009828274371102452,
+                        0.010462903883308172,
+                        0.01011169538833201,
+                        0.011258110404014587
+                      ]
+                    },
+                    {
+                      "affine_l2": [],
+                      "epoch": 5,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "group_within_grad_l2": [
+                        4.604820079066417,
+                        2.1052612563690793,
+                        10.235197339957981,
+                        4.318480680970799
+                      ],
+                      "head_grad_cos": [
+                        0.6081837570308612,
+                        0.6260397198666235,
+                        0.6436369021832644
+                      ],
+                      "loss_by_route": [
+                        1.0819532871246338,
+                        1.0934983491897583,
+                        1.0785542726516724,
+                        1.0945793390274048
+                      ],
+                      "reconstructed_loss_error": 4.76837158203125e-07,
+                      "route_common_abs": [
+                        0.010985117405653,
+                        0.010583081049844623,
+                        0.01177051616832614,
+                        0.012349820113740861
+                      ]
+                    },
+                    {
+                      "affine_l2": [],
+                      "epoch": 50,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "group_within_grad_l2": [
+                        9.005600786683624,
+                        1.6076496970533996,
+                        18.00050373058234,
+                        1.9635052354080984
+                      ],
+                      "head_grad_cos": [
+                        0.32702284797273096,
+                        0.171213259450797,
+                        0.3577870304929911
+                      ],
+                      "loss_by_route": [
+                        0.66825270652771,
+                        0.7974845767021179,
+                        0.7713122963905334,
+                        0.5854462385177612
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.014939700486138463,
+                        0.015017949743196368,
+                        0.015300516155548394,
+                        0.011329419910907745
+                      ]
+                    },
+                    {
+                      "affine_l2": [],
+                      "epoch": 100,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "group_within_grad_l2": [
+                        8.55052381598391,
+                        1.5513411764392049,
+                        6.945748549231905,
+                        0.8709917775483981
+                      ],
+                      "head_grad_cos": [
+                        0.19476129151365565,
+                        0.21642214892440334,
+                        0.21575096902928786
+                      ],
+                      "loss_by_route": [
+                        0.6118286848068237,
+                        0.5953404307365417,
+                        0.6069995164871216,
+                        0.5474679470062256
                       ],
                       "reconstructed_loss_error": 2.384185791015625e-07,
                       "route_common_abs": [
-                        0.014625549782067537,
-                        0.013825298267875041,
-                        0.014816898712055604,
-                        0.012088859919458628
-                      ]
-                    },
-                    {
-                      "affine_l2": [],
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_within_grad_l2": [
-                        8.938113103717628,
-                        1.2417643689248192,
-                        7.544273283604535,
-                        1.1930636461985193
-                      ],
-                      "head_grad_cos": [
-                        0.44320202984611706,
-                        0.19603455063450242,
-                        0.24393909408121872
-                      ],
-                      "loss_by_route": [
-                        0.6674180626869202,
-                        0.6468150615692139,
-                        0.6184115409851074,
-                        0.8419115543365479
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.014267734251916409,
-                        0.012590110069140792,
-                        0.012605097668711096,
-                        0.015595823933836073
+                        0.01312410132959485,
+                        0.013911140500567853,
+                        0.015082891855854541,
+                        0.014785342413233593
                       ]
                     }
                   ],
-                  "fit-M4-BNCI2014001-seed6-outer1": [
+                  "fit-M4-BNCI2014001-seed3-outer2": [
                     {
                       "affine_l2": [],
                       "epoch": 1,
@@ -4360,28 +7042,28 @@
                         0.0
                       ],
                       "group_within_grad_l2": [
-                        5.680443155471071,
-                        2.024454672077864,
-                        12.369065062836887,
-                        3.331215862768586
+                        6.125090761453899,
+                        3.869320973746517,
+                        8.909067494842255,
+                        2.3378640347852997
                       ],
                       "head_grad_cos": [
-                        0.41693391637575383,
-                        0.4227264250846458,
-                        0.4130211300550983
+                        0.5845966417738275,
+                        0.6072205257619508,
+                        0.5746044313646554
                       ],
                       "loss_by_route": [
-                        1.3769147396087646,
-                        1.4258050918579102,
-                        1.3739240169525146,
-                        1.4329640865325928
+                        1.365362524986267,
+                        1.3801026344299316,
+                        1.364791989326477,
+                        1.3726651668548584
                       ],
-                      "reconstructed_loss_error": 4.76837158203125e-07,
+                      "reconstructed_loss_error": 0.0,
                       "route_common_abs": [
-                        0.009680805029347539,
-                        0.009770090691745281,
-                        0.0099783381447196,
-                        0.01102137635461986
+                        0.009873288916423917,
+                        0.010360862594097853,
+                        0.010111023671925068,
+                        0.011240222258493304
                       ]
                     },
                     {
@@ -4393,28 +7075,28 @@
                         0.0
                       ],
                       "group_within_grad_l2": [
-                        7.286396063868154,
-                        2.3750129672128377,
-                        11.015272999139308,
-                        3.122538615860067
+                        6.144903249836447,
+                        2.1253754268916256,
+                        7.782718021358115,
+                        4.472656899191585
                       ],
                       "head_grad_cos": [
-                        0.2972272149781813,
-                        0.36696295213000846,
-                        0.35982266662082435
+                        0.5798473638778707,
+                        0.5945007425755746,
+                        0.6126164465363982
                       ],
                       "loss_by_route": [
-                        1.0843747854232788,
-                        1.0870864391326904,
-                        1.074055552482605,
-                        1.044154405593872
+                        1.1758928298950195,
+                        1.1904529333114624,
+                        1.1534569263458252,
+                        1.2029340267181396
                       ],
-                      "reconstructed_loss_error": 0.0,
+                      "reconstructed_loss_error": 4.76837158203125e-07,
                       "route_common_abs": [
-                        0.013956481561763212,
-                        0.013326390588190407,
-                        0.012824015226215124,
-                        0.012576356064528227
+                        0.011339117772877216,
+                        0.012067936593666673,
+                        0.01236060680821538,
+                        0.012923166621476412
                       ]
                     },
                     {
@@ -4426,28 +7108,28 @@
                         0.0
                       ],
                       "group_within_grad_l2": [
-                        10.99020240133807,
-                        1.9269022525780002,
-                        10.943785678595463,
-                        2.2848127933409543
+                        8.308312975117609,
+                        1.9307585313370548,
+                        13.524268292439126,
+                        2.102306253344188
                       ],
                       "head_grad_cos": [
-                        0.4350440251052456,
-                        0.5097744996696952,
-                        0.4550496301754241
+                        0.3195726600274733,
+                        0.4046887590813446,
+                        0.3413932063071795
                       ],
                       "loss_by_route": [
-                        0.8807010054588318,
-                        0.9115726351737976,
-                        0.8567544221878052,
-                        0.8650778532028198
+                        0.8969687819480896,
+                        0.9258421659469604,
+                        0.8794354200363159,
+                        0.8555793762207031
                       ],
                       "reconstructed_loss_error": 0.0,
                       "route_common_abs": [
-                        0.013772544451057911,
-                        0.014905481635651086,
-                        0.01386115629975393,
-                        0.013967702994705178
+                        0.014752964343642816,
+                        0.014858829032164067,
+                        0.014906597702065483,
+                        0.014450704329647124
                       ]
                     },
                     {
@@ -4459,166 +7141,32 @@
                         0.0
                       ],
                       "group_within_grad_l2": [
-                        9.403239912444912,
-                        1.1147940004329433,
-                        5.947120168718729,
-                        0.8682179864764797
+                        9.052857375494783,
+                        1.1374430082057916,
+                        6.950187747025011,
+                        1.0052630447451907
                       ],
                       "head_grad_cos": [
-                        0.3003213662362522,
-                        0.3549952444788578,
-                        0.28978682495046865
+                        0.3409695328816766,
+                        0.5315403912177614,
+                        0.5422058664368572
                       ],
                       "loss_by_route": [
-                        0.5708101987838745,
-                        0.597815752029419,
-                        0.4664831757545471,
-                        0.6173034906387329
-                      ],
-                      "reconstructed_loss_error": 4.76837158203125e-07,
-                      "route_common_abs": [
-                        0.014479629346169531,
-                        0.013789325254037976,
-                        0.013143943273462355,
-                        0.014783972525037825
-                      ]
-                    }
-                  ],
-                  "fit-M4-BNCI2014001-seed6-outer2": [
-                    {
-                      "affine_l2": [],
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_within_grad_l2": [
-                        5.860955106242564,
-                        2.026104877129421,
-                        12.972801264570181,
-                        3.1974144938958577
-                      ],
-                      "head_grad_cos": [
-                        0.39665251419834335,
-                        0.40561253598243224,
-                        0.39506960903226995
-                      ],
-                      "loss_by_route": [
-                        1.3786455392837524,
-                        1.4313795566558838,
-                        1.383140206336975,
-                        1.4438526630401611
-                      ],
-                      "reconstructed_loss_error": 4.76837158203125e-07,
-                      "route_common_abs": [
-                        0.010719532612711191,
-                        0.009800523519515991,
-                        0.009968695230782032,
-                        0.011067930608987808
-                      ]
-                    },
-                    {
-                      "affine_l2": [],
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_within_grad_l2": [
-                        7.7274362882664835,
-                        2.6911459205503827,
-                        7.357944665241371,
-                        3.285412742182422
-                      ],
-                      "head_grad_cos": [
-                        0.4532554775175229,
-                        0.44939854848422534,
-                        0.45561206685344846
-                      ],
-                      "loss_by_route": [
-                        1.093360185623169,
-                        1.102590560913086,
-                        1.0913357734680176,
-                        1.083817481994629
-                      ],
-                      "reconstructed_loss_error": 4.76837158203125e-07,
-                      "route_common_abs": [
-                        0.012686492991633713,
-                        0.012731727270875126,
-                        0.012675082427449524,
-                        0.012544255994725972
-                      ]
-                    },
-                    {
-                      "affine_l2": [],
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_within_grad_l2": [
-                        10.546900829171578,
-                        2.1722734056720037,
-                        10.60124228898646,
-                        1.816175133920091
-                      ],
-                      "head_grad_cos": [
-                        0.43022210739543765,
-                        0.43465273654926584,
-                        0.40958813842164554
-                      ],
-                      "loss_by_route": [
-                        0.8878755569458008,
-                        0.8688466548919678,
-                        0.8806161880493164,
-                        0.9349077939987183
-                      ],
-                      "reconstructed_loss_error": 4.76837158203125e-07,
-                      "route_common_abs": [
-                        0.0137516800314188,
-                        0.013099046889692545,
-                        0.012690441682934761,
-                        0.013663546182215214
-                      ]
-                    },
-                    {
-                      "affine_l2": [],
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_within_grad_l2": [
-                        9.314956812723086,
-                        1.2400990081264829,
-                        12.729266029422773,
-                        1.470458776436376
-                      ],
-                      "head_grad_cos": [
-                        0.4244606321778849,
-                        0.33300186098480455,
-                        0.24970661405258288
-                      ],
-                      "loss_by_route": [
-                        0.7811943888664246,
-                        0.7394934892654419,
-                        0.6198958158493042,
-                        0.8083531856536865
+                        0.6575335264205933,
+                        0.8015404939651489,
+                        0.7103589177131653,
+                        0.6855735778808594
                       ],
                       "reconstructed_loss_error": 2.384185791015625e-07,
                       "route_common_abs": [
-                        0.014520471740979701,
-                        0.014251626678742468,
-                        0.01302503771148622,
-                        0.015174719912465662
+                        0.012515455309767276,
+                        0.014338621986098588,
+                        0.013156248023733497,
+                        0.013038321456406265
                       ]
                     }
                   ],
-                  "fit-M4-BNCI2014001-seed6-outer3": [
+                  "fit-M4-BNCI2014001-seed3-outer3": [
                     {
                       "affine_l2": [],
                       "epoch": 1,
@@ -4628,28 +7176,28 @@
                         0.0
                       ],
                       "group_within_grad_l2": [
-                        4.891713892029643,
-                        2.2235696161816847,
-                        12.011876388460536,
-                        3.3403059539958466
+                        6.187510802000297,
+                        3.739523637936077,
+                        8.813560196503628,
+                        2.3657436644773266
                       ],
                       "head_grad_cos": [
-                        0.45063266607335667,
-                        0.4484715713279844,
-                        0.43194043634128665
+                        0.5690296885261653,
+                        0.5971857542073273,
+                        0.560354944357502
                       ],
                       "loss_by_route": [
-                        1.3890279531478882,
-                        1.4359209537506104,
-                        1.3816401958465576,
-                        1.4707074165344238
+                        1.365863561630249,
+                        1.3750072717666626,
+                        1.3579431772232056,
+                        1.3681190013885498
                       ],
-                      "reconstructed_loss_error": 4.76837158203125e-07,
+                      "reconstructed_loss_error": 0.0,
                       "route_common_abs": [
-                        0.010669054929167032,
-                        0.009749684715643525,
-                        0.009968498488888144,
-                        0.011073018191382289
+                        0.009835299686528742,
+                        0.0103316071908921,
+                        0.010077908402308822,
+                        0.011201804620213807
                       ]
                     },
                     {
@@ -4661,28 +7209,28 @@
                         0.0
                       ],
                       "group_within_grad_l2": [
-                        5.83013947635904,
-                        2.1312776839967054,
-                        7.975449295542615,
-                        3.294303306552149
+                        6.599458034297948,
+                        2.386418107707542,
+                        11.542248152361385,
+                        4.709844571919893
                       ],
                       "head_grad_cos": [
-                        0.4437687226871895,
-                        0.43632363216929393,
-                        0.41477552746849367
+                        0.6136021534279054,
+                        0.5998880456359181,
+                        0.6347074493154747
                       ],
                       "loss_by_route": [
-                        1.0899080038070679,
-                        1.1018702983856201,
-                        1.060357928276062,
-                        1.0582321882247925
+                        1.1236536502838135,
+                        1.1277060508728027,
+                        1.167677879333496,
+                        1.14230477809906
                       ],
                       "reconstructed_loss_error": 0.0,
                       "route_common_abs": [
-                        0.012692790944129229,
-                        0.013203962240368128,
-                        0.012610711855813861,
-                        0.01181923842523247
+                        0.011919254087843001,
+                        0.009910208871588111,
+                        0.010504570207558572,
+                        0.011522341053932905
                       ]
                     },
                     {
@@ -4694,296 +7242,28 @@
                         0.0
                       ],
                       "group_within_grad_l2": [
-                        12.168117011695163,
-                        1.651970608782148,
-                        7.769760022259962,
-                        1.491438329579311
+                        8.567039598779532,
+                        2.074689478842948,
+                        15.945323902298126,
+                        2.148715400895566
                       ],
                       "head_grad_cos": [
-                        0.32562811568393724,
-                        0.32909382760292594,
-                        0.4024507823403122
+                        0.477588865473262,
+                        0.40845941058822327,
+                        0.45289966872422394
                       ],
                       "loss_by_route": [
-                        0.67103111743927,
-                        0.7534549236297607,
-                        0.7890223860740662,
-                        0.7431890964508057
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.012966661481186748,
-                        0.01326045993482694,
-                        0.013864566339179873,
-                        0.014293583575636148
-                      ]
-                    },
-                    {
-                      "affine_l2": [],
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_within_grad_l2": [
-                        7.763770382553391,
-                        1.027343334855269,
-                        9.548654244026205,
-                        1.1395104104004772
-                      ],
-                      "head_grad_cos": [
-                        0.1735990712275306,
-                        0.13481223042651932,
-                        0.19890030034941114
-                      ],
-                      "loss_by_route": [
-                        0.6044216156005859,
-                        0.609408974647522,
-                        0.4781372547149658,
-                        0.6211616396903992
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.014197385013403618,
-                        0.011898851371370256,
-                        0.01355775201227516,
-                        0.01462621258724539
-                      ]
-                    }
-                  ],
-                  "fit-M4-BNCI2014001-seed6-outer4": [
-                    {
-                      "affine_l2": [],
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_within_grad_l2": [
-                        5.039232828761861,
-                        2.1976614856251544,
-                        11.561368312746097,
-                        3.3313854343006093
-                      ],
-                      "head_grad_cos": [
-                        0.4585298861667358,
-                        0.44771196152632764,
-                        0.4322136774573881
-                      ],
-                      "loss_by_route": [
-                        1.3904385566711426,
-                        1.431001901626587,
-                        1.3748679161071777,
-                        1.4726264476776123
-                      ],
-                      "reconstructed_loss_error": 4.76837158203125e-07,
-                      "route_common_abs": [
-                        0.010671199299395084,
-                        0.009743124712258577,
-                        0.009969164850190282,
-                        0.011063514743000269
-                      ]
-                    },
-                    {
-                      "affine_l2": [],
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_within_grad_l2": [
-                        5.856915248379455,
-                        2.4585536870429183,
-                        7.272328260632592,
-                        2.766537540332587
-                      ],
-                      "head_grad_cos": [
-                        0.4274683440268462,
-                        0.4787830329727103,
-                        0.42131286758476005
-                      ],
-                      "loss_by_route": [
-                        1.085707426071167,
-                        1.0881870985031128,
-                        1.0723601579666138,
-                        1.0723307132720947
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.012550553772598505,
-                        0.013168824254535139,
-                        0.012919555039843544,
-                        0.0121909249573946
-                      ]
-                    },
-                    {
-                      "affine_l2": [],
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_within_grad_l2": [
-                        10.490762119383284,
-                        1.5509556857570457,
-                        7.789515791936642,
-                        1.6035312964918642
-                      ],
-                      "head_grad_cos": [
-                        0.33982612819126296,
-                        0.4422153048437167,
-                        0.41361311959097913
-                      ],
-                      "loss_by_route": [
-                        0.8382025957107544,
-                        0.7769796848297119,
-                        0.7341125011444092,
-                        0.7454149723052979
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.014715997313032858,
-                        0.01446611808205489,
-                        0.012500056764110923,
-                        0.01370801730081439
-                      ]
-                    },
-                    {
-                      "affine_l2": [],
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_within_grad_l2": [
-                        6.82663728157911,
-                        1.1205933927850928,
-                        11.39254216714143,
-                        1.3315042419253966
-                      ],
-                      "head_grad_cos": [
-                        0.4877559652847764,
-                        0.4188218441295086,
-                        0.418022928141976
-                      ],
-                      "loss_by_route": [
-                        0.6918691396713257,
-                        0.5727139115333557,
-                        0.4940861463546753,
-                        0.7961757779121399
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.01524232653900981,
-                        0.010912684025242925,
-                        0.011176289059221745,
-                        0.015555798352338002
-                      ]
-                    }
-                  ],
-                  "fit-M4-BNCI2014001-seed6-outer5": [
-                    {
-                      "affine_l2": [],
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_within_grad_l2": [
-                        5.029146382599686,
-                        2.043562180337746,
-                        11.161883119392105,
-                        3.176172777779488
-                      ],
-                      "head_grad_cos": [
-                        0.42939466868831655,
-                        0.42300598490202734,
-                        0.386424397284021
-                      ],
-                      "loss_by_route": [
-                        1.3845994472503662,
-                        1.4305109977722168,
-                        1.3761160373687744,
-                        1.4649444818496704
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.010755515191704035,
-                        0.009809549897909164,
-                        0.009323797188699245,
-                        0.011195934377610683
-                      ]
-                    },
-                    {
-                      "affine_l2": [],
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_within_grad_l2": [
-                        7.800704181105167,
-                        2.5381256618508012,
-                        7.394258953683595,
-                        2.7066244849714436
-                      ],
-                      "head_grad_cos": [
-                        0.34247008797961526,
-                        0.43348368800387665,
-                        0.48949080580209503
-                      ],
-                      "loss_by_route": [
-                        1.0734877586364746,
-                        1.1142610311508179,
-                        1.118390440940857,
-                        1.0877134799957275
-                      ],
-                      "reconstructed_loss_error": 4.76837158203125e-07,
-                      "route_common_abs": [
-                        0.012805408448912203,
-                        0.013036119053140283,
-                        0.012969134957529604,
-                        0.012597116525284946
-                      ]
-                    },
-                    {
-                      "affine_l2": [],
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_within_grad_l2": [
-                        11.187367817570927,
-                        1.951601672822239,
-                        8.233039892594146,
-                        1.5744666015998932
-                      ],
-                      "head_grad_cos": [
-                        0.41811349382071267,
-                        0.41303668414118844,
-                        0.24465502811524978
-                      ],
-                      "loss_by_route": [
-                        0.736869215965271,
-                        0.776905357837677,
-                        0.7150343656539917,
-                        0.7634804248809814
+                        0.9518141746520996,
+                        0.8868234753608704,
+                        0.9222979545593262,
+                        0.8542078733444214
                       ],
                       "reconstructed_loss_error": 2.384185791015625e-07,
                       "route_common_abs": [
-                        0.013593584961199667,
-                        0.01486725127324462,
-                        0.011075616086600348,
-                        0.013064342085272074
+                        0.015320122271077707,
+                        0.015044165036670165,
+                        0.014531861117575318,
+                        0.014865158416796476
                       ]
                     },
                     {
@@ -4995,32 +7275,32 @@
                         0.0
                       ],
                       "group_within_grad_l2": [
-                        10.329568660573479,
-                        1.3387542847554206,
-                        11.43449918800925,
-                        1.0724897585920978
+                        7.550605348569659,
+                        1.3248042817171277,
+                        5.561014105595115,
+                        0.9305143002775641
                       ],
                       "head_grad_cos": [
-                        0.3923878115241256,
-                        0.2640176124057887,
-                        0.24628095539525297
+                        0.4556779287213857,
+                        0.5919606381008561,
+                        0.4548133322015061
                       ],
                       "loss_by_route": [
-                        0.6151692867279053,
-                        0.5844470262527466,
-                        0.6476205587387085,
-                        0.6392050981521606
+                        0.6173386573791504,
+                        0.6336744427680969,
+                        0.6351813077926636,
+                        0.6136456727981567
                       ],
                       "reconstructed_loss_error": 2.384185791015625e-07,
                       "route_common_abs": [
-                        0.014360213710460812,
-                        0.011863287189044058,
-                        0.015215620443832734,
-                        0.015559613047723464
+                        0.01292613975238055,
+                        0.012339266948401928,
+                        0.013551542957429774,
+                        0.013388390623731539
                       ]
                     }
                   ],
-                  "fit-M4-BNCI2014001-seed6-outer6": [
+                  "fit-M4-BNCI2014001-seed3-outer4": [
                     {
                       "affine_l2": [],
                       "epoch": 1,
@@ -5030,966 +7310,28 @@
                         0.0
                       ],
                       "group_within_grad_l2": [
-                        5.07182586793707,
-                        2.3275895163792013,
-                        11.189174385711516,
-                        3.202036706669188
+                        5.9313859724057725,
+                        3.6870018795825175,
+                        9.783246760379969,
+                        2.4048254606278565
                       ],
                       "head_grad_cos": [
-                        0.4632555687598277,
-                        0.45167849625012024,
-                        0.42203442889742104
+                        0.5773451336902868,
+                        0.6018495822486026,
+                        0.5602036011690674
                       ],
                       "loss_by_route": [
-                        1.3846588134765625,
-                        1.4299628734588623,
-                        1.372795581817627,
-                        1.4705381393432617
-                      ],
-                      "reconstructed_loss_error": 4.76837158203125e-07,
-                      "route_common_abs": [
-                        0.011119993519969285,
-                        0.011187682393938303,
-                        0.009789918549358845,
-                        0.011107292026281357
-                      ]
-                    },
-                    {
-                      "affine_l2": [],
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_within_grad_l2": [
-                        5.985624002986195,
-                        2.5168181833998595,
-                        6.579271817372873,
-                        3.2655550653876624
-                      ],
-                      "head_grad_cos": [
-                        0.42431918634213556,
-                        0.3955310257222766,
-                        0.4701913399005454
-                      ],
-                      "loss_by_route": [
-                        1.0964999198913574,
-                        1.1515876054763794,
-                        1.1615958213806152,
-                        1.1685471534729004
-                      ],
-                      "reconstructed_loss_error": 4.76837158203125e-07,
-                      "route_common_abs": [
-                        0.011985290329903364,
-                        0.011125077377073467,
-                        0.011512176133692265,
-                        0.011506026377901435
-                      ]
-                    },
-                    {
-                      "affine_l2": [],
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_within_grad_l2": [
-                        9.790645063718083,
-                        1.9158792912992124,
-                        7.120384129772027,
-                        1.445567263280283
-                      ],
-                      "head_grad_cos": [
-                        0.25950465671840983,
-                        0.5099115240262386,
-                        0.3667579133575517
-                      ],
-                      "loss_by_route": [
-                        0.7362821102142334,
-                        0.734920859336853,
-                        0.7115057706832886,
-                        0.7948912382125854
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.015368603635579348,
-                        0.015370404347777367,
-                        0.015441388823091984,
-                        0.01553658745251596
-                      ]
-                    },
-                    {
-                      "affine_l2": [],
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_within_grad_l2": [
-                        8.425358269881993,
-                        1.3184156615587244,
-                        11.995102189081027,
-                        1.3864957576343107
-                      ],
-                      "head_grad_cos": [
-                        0.32547803048053464,
-                        0.28698989644782913,
-                        0.34172163740653283
-                      ],
-                      "loss_by_route": [
-                        0.7297288179397583,
-                        0.6711199283599854,
-                        0.6447069048881531,
-                        0.7248135805130005
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.014998244645539671,
-                        0.01525056327227503,
-                        0.014813564324867912,
-                        0.014935724204406142
-                      ]
-                    }
-                  ],
-                  "fit-M4-BNCI2014001-seed6-outer7": [
-                    {
-                      "affine_l2": [],
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_within_grad_l2": [
-                        5.321537707005759,
-                        2.5804140033705587,
-                        11.131248070508875,
-                        3.368304311069301
-                      ],
-                      "head_grad_cos": [
-                        0.4889643636172893,
-                        0.4705769553511352,
-                        0.45012308552366936
-                      ],
-                      "loss_by_route": [
-                        1.3851118087768555,
-                        1.4294047355651855,
-                        1.3711271286010742,
-                        1.4782311916351318
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.011190649005584419,
-                        0.011298478697426617,
-                        0.00983627955429256,
-                        0.011187848402187228
-                      ]
-                    },
-                    {
-                      "affine_l2": [],
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_within_grad_l2": [
-                        6.58210965347016,
-                        2.3463485059360383,
-                        7.333121146438226,
-                        3.558537349196314
-                      ],
-                      "head_grad_cos": [
-                        0.3656177700291582,
-                        0.41587698329308176,
-                        0.5098532987347797
-                      ],
-                      "loss_by_route": [
-                        1.1128652095794678,
-                        1.1358356475830078,
-                        1.1686958074569702,
-                        1.1703330278396606
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.011782618006691337,
-                        0.01129874773323536,
-                        0.012716689729131758,
-                        0.012789026601240039
-                      ]
-                    },
-                    {
-                      "affine_l2": [],
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_within_grad_l2": [
-                        8.960417563351417,
-                        1.9151076736647699,
-                        8.203688360998555,
-                        1.3870962335401233
-                      ],
-                      "head_grad_cos": [
-                        0.26656661419052086,
-                        0.45364257301987543,
-                        0.38372064446823206
-                      ],
-                      "loss_by_route": [
-                        0.7694459557533264,
-                        0.8227719664573669,
-                        0.7806835174560547,
-                        0.8004511594772339
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.014897787128575146,
-                        0.01550999004393816,
-                        0.01546730389941331,
-                        0.015518373344093561
-                      ]
-                    },
-                    {
-                      "affine_l2": [],
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_within_grad_l2": [
-                        8.595615017014406,
-                        1.0155843422644477,
-                        15.121062221060308,
-                        1.5130707756966402
-                      ],
-                      "head_grad_cos": [
-                        0.3184589583798343,
-                        0.3504448114711969,
-                        0.3408283424206147
-                      ],
-                      "loss_by_route": [
-                        0.7596048712730408,
-                        0.6957340836524963,
-                        0.6364010572433472,
-                        0.7751402258872986
-                      ],
-                      "reconstructed_loss_error": 2.384185791015625e-07,
-                      "route_common_abs": [
-                        0.014737757854163647,
-                        0.014337589675051277,
-                        0.012456932323402725,
-                        0.013492351165041327
-                      ]
-                    }
-                  ],
-                  "fit-M4-BNCI2014001-seed6-outer8": [
-                    {
-                      "affine_l2": [],
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_within_grad_l2": [
-                        6.528149785774047,
-                        2.4524053195394973,
-                        10.480857891812382,
-                        3.270981011444068
-                      ],
-                      "head_grad_cos": [
-                        0.46057173049077926,
-                        0.44878342924616715,
-                        0.40661588990276887
-                      ],
-                      "loss_by_route": [
-                        1.3709685802459717,
-                        1.4353680610656738,
-                        1.3736340999603271,
-                        1.4752249717712402
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.011354095302522182,
-                        0.01152188261039555,
-                        0.010005015879869461,
-                        0.011718404479324818
-                      ]
-                    },
-                    {
-                      "affine_l2": [],
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_within_grad_l2": [
-                        5.639319532722016,
-                        2.2861515329612545,
-                        7.473421079259897,
-                        2.860280798375237
-                      ],
-                      "head_grad_cos": [
-                        0.3371827423564653,
-                        0.3324092608295388,
-                        0.3836735699447631
-                      ],
-                      "loss_by_route": [
-                        1.147061824798584,
-                        1.2467701435089111,
-                        1.2092992067337036,
-                        1.2125177383422852
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.011152259539812803,
-                        0.011167414719238877,
-                        0.01211223448626697,
-                        0.010946289403364062
-                      ]
-                    },
-                    {
-                      "affine_l2": [],
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_within_grad_l2": [
-                        8.461578245743034,
-                        2.2011001507075205,
-                        7.057284533525235,
-                        1.542249832778732
-                      ],
-                      "head_grad_cos": [
-                        0.5314445350147938,
-                        0.537792288708038,
-                        0.5556689215196857
-                      ],
-                      "loss_by_route": [
-                        0.7672709226608276,
-                        0.7934322357177734,
-                        0.7617850303649902,
-                        0.7872539758682251
-                      ],
-                      "reconstructed_loss_error": 4.76837158203125e-07,
-                      "route_common_abs": [
-                        0.014926164411008358,
-                        0.01538957073353231,
-                        0.01548619195818901,
-                        0.015493991144467145
-                      ]
-                    },
-                    {
-                      "affine_l2": [],
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_within_grad_l2": [
-                        8.795954784147295,
-                        1.1790908458529157,
-                        12.366521141557907,
-                        1.20659715411717
-                      ],
-                      "head_grad_cos": [
-                        0.4023109358973214,
-                        0.32447913239653675,
-                        0.3165274578727363
-                      ],
-                      "loss_by_route": [
-                        0.6003894805908203,
-                        0.6873090267181396,
-                        0.6780366897583008,
-                        0.644188404083252
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.01448147196060745,
-                        0.015258042054938414,
-                        0.013920567434979603,
-                        0.012820941046584267
-                      ]
-                    }
-                  ],
-                  "fit-M4-BNCI2014001-seed7-outer0": [
-                    {
-                      "affine_l2": [],
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_within_grad_l2": [
-                        5.917243827817165,
-                        2.920521671219951,
-                        6.647394556733077,
-                        2.577722153410394
-                      ],
-                      "head_grad_cos": [
-                        0.44940524782791846,
-                        0.4733213433089512,
-                        0.48184208477476576
-                      ],
-                      "loss_by_route": [
-                        1.4219756126403809,
-                        1.4216127395629883,
-                        1.4641203880310059,
-                        1.4022927284240723
-                      ],
-                      "reconstructed_loss_error": 4.76837158203125e-07,
-                      "route_common_abs": [
-                        0.011235540499910712,
-                        0.01074264058843255,
-                        0.011101205833256245,
-                        0.010094867087900639
-                      ]
-                    },
-                    {
-                      "affine_l2": [],
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_within_grad_l2": [
-                        6.186996874701517,
-                        2.7895336982924293,
-                        9.438872924637694,
-                        2.904159918342077
-                      ],
-                      "head_grad_cos": [
-                        0.4090461604549469,
-                        0.372359616679932,
-                        0.37138035063694885
-                      ],
-                      "loss_by_route": [
-                        1.025659441947937,
-                        1.0463910102844238,
-                        1.0222392082214355,
-                        0.9938878417015076
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.011024859035387635,
-                        0.010322176618501544,
-                        0.010522116906940937,
-                        0.01325601409189403
-                      ]
-                    },
-                    {
-                      "affine_l2": [],
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_within_grad_l2": [
-                        7.316581608275847,
-                        1.7124574415522313,
-                        7.041575223788622,
-                        1.5494198255552913
-                      ],
-                      "head_grad_cos": [
-                        0.5007596978457179,
-                        0.41952773074741134,
-                        0.4650934461606205
-                      ],
-                      "loss_by_route": [
-                        0.5193938612937927,
-                        0.57779860496521,
-                        0.6190428733825684,
-                        0.6528092622756958
-                      ],
-                      "reconstructed_loss_error": 2.384185791015625e-07,
-                      "route_common_abs": [
-                        0.011828135547261809,
-                        0.011535200930666178,
-                        0.012148926849476993,
-                        0.01469036970965476
-                      ]
-                    },
-                    {
-                      "affine_l2": [],
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_within_grad_l2": [
-                        7.232625942679459,
-                        1.4128399703220846,
-                        9.252435527389043,
-                        1.184844204028917
-                      ],
-                      "head_grad_cos": [
-                        0.22329100186926215,
-                        0.34283738194378355,
-                        0.32983723320461633
-                      ],
-                      "loss_by_route": [
-                        0.6152639985084534,
-                        0.6822888851165771,
-                        0.6972835659980774,
-                        0.7143157124519348
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.014898319554049522,
-                        0.015333183342590928,
-                        0.014993942972068908,
-                        0.014838275571491977
-                      ]
-                    }
-                  ],
-                  "fit-M4-BNCI2014001-seed7-outer1": [
-                    {
-                      "affine_l2": [],
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_within_grad_l2": [
-                        5.899640742542437,
-                        3.048730215656671,
-                        6.8213546521775195,
-                        2.7044585560853465
-                      ],
-                      "head_grad_cos": [
-                        0.47456949682792005,
-                        0.5065430829518792,
-                        0.5097125707419026
-                      ],
-                      "loss_by_route": [
-                        1.434046983718872,
-                        1.4156196117401123,
-                        1.470055341720581,
-                        1.406074047088623
-                      ],
-                      "reconstructed_loss_error": 4.76837158203125e-07,
-                      "route_common_abs": [
-                        0.011152968276292086,
-                        0.010706072906032205,
-                        0.011068849358707666,
-                        0.010052390862256289
-                      ]
-                    },
-                    {
-                      "affine_l2": [],
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_within_grad_l2": [
-                        6.282298717925809,
-                        2.581613444404993,
-                        12.357971972065794,
-                        2.777294440785707
-                      ],
-                      "head_grad_cos": [
-                        0.40657922798835283,
-                        0.3779751384610963,
-                        0.39798514300713794
-                      ],
-                      "loss_by_route": [
-                        0.9765775203704834,
-                        1.0164976119995117,
-                        1.0230157375335693,
-                        1.0011186599731445
-                      ],
-                      "reconstructed_loss_error": 4.76837158203125e-07,
-                      "route_common_abs": [
-                        0.011256089725065976,
-                        0.011520743602886796,
-                        0.012109991628676653,
-                        0.0122814797796309
-                      ]
-                    },
-                    {
-                      "affine_l2": [],
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_within_grad_l2": [
-                        7.239237260937856,
-                        1.656711303780816,
-                        8.196853122146571,
-                        2.153925059133192
-                      ],
-                      "head_grad_cos": [
-                        0.48265409996093406,
-                        0.5051776214563347,
-                        0.4047332214446934
-                      ],
-                      "loss_by_route": [
-                        0.5979506969451904,
-                        0.5756927728652954,
-                        0.728361189365387,
-                        0.6394054889678955
-                      ],
-                      "reconstructed_loss_error": 2.384185791015625e-07,
-                      "route_common_abs": [
-                        0.013273139018565416,
-                        0.011477694381028414,
-                        0.014727354981005192,
-                        0.015454500291525619
-                      ]
-                    },
-                    {
-                      "affine_l2": [],
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_within_grad_l2": [
-                        7.208259878105387,
-                        1.2504357648394733,
-                        7.310752903787004,
-                        1.0901024632298353
-                      ],
-                      "head_grad_cos": [
-                        0.3437735707849312,
-                        0.39206466733093254,
-                        0.32583231467332385
-                      ],
-                      "loss_by_route": [
-                        0.5692502856254578,
-                        0.639198899269104,
-                        0.558355450630188,
-                        0.6040478944778442
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.01545421907940181,
-                        0.015566607953587663,
-                        0.012927573348861188,
-                        0.013851702884494443
-                      ]
-                    }
-                  ],
-                  "fit-M4-BNCI2014001-seed7-outer2": [
-                    {
-                      "affine_l2": [],
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_within_grad_l2": [
-                        5.374409591987799,
-                        2.891392217293982,
-                        7.071702969640204,
-                        2.7698324580510856
-                      ],
-                      "head_grad_cos": [
-                        0.4531984931525743,
-                        0.49301252291705266,
-                        0.4911074424798987
-                      ],
-                      "loss_by_route": [
-                        1.440030813217163,
-                        1.4104892015457153,
-                        1.4725873470306396,
-                        1.4075231552124023
-                      ],
-                      "reconstructed_loss_error": 4.76837158203125e-07,
-                      "route_common_abs": [
-                        0.011196563951671124,
-                        0.010753296315670013,
-                        0.011135581880807877,
-                        0.010097111808136106
-                      ]
-                    },
-                    {
-                      "affine_l2": [],
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_within_grad_l2": [
-                        6.50906143681166,
-                        2.4064274491384756,
-                        9.629162052151653,
-                        2.6062973898792907
-                      ],
-                      "head_grad_cos": [
-                        0.36653535269030857,
-                        0.3534099694725795,
-                        0.29335673563611697
-                      ],
-                      "loss_by_route": [
-                        1.0269783735275269,
-                        1.0716166496276855,
-                        1.087611436843872,
-                        1.0516276359558105
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.009821643587201834,
-                        0.011304631945677102,
-                        0.011770345096010715,
-                        0.013550007250159979
-                      ]
-                    },
-                    {
-                      "affine_l2": [],
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_within_grad_l2": [
-                        8.033080785724179,
-                        1.8729822120584751,
-                        8.191759246514291,
-                        1.7455530299429125
-                      ],
-                      "head_grad_cos": [
-                        0.3762160376046698,
-                        0.3725022811892582,
-                        0.3887889047419042
-                      ],
-                      "loss_by_route": [
-                        0.6840688586235046,
-                        0.6881065368652344,
-                        0.7987892627716064,
-                        0.8732166290283203
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.012737243960145861,
-                        0.012724798114504665,
-                        0.013450586004182696,
-                        0.015563163193291984
-                      ]
-                    },
-                    {
-                      "affine_l2": [],
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_within_grad_l2": [
-                        6.723723647670357,
-                        1.2279237892803876,
-                        9.13251122875221,
-                        0.9864947204659008
-                      ],
-                      "head_grad_cos": [
-                        0.1613805872015676,
-                        0.30273930488774725,
-                        0.2935709456493521
-                      ],
-                      "loss_by_route": [
-                        0.718962550163269,
-                        0.7192404270172119,
-                        0.7972816228866577,
-                        0.6110520362854004
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.014095006277784705,
-                        0.015017522528069094,
-                        0.014040252746781334,
-                        0.013997711008414626
-                      ]
-                    }
-                  ],
-                  "fit-M4-BNCI2014001-seed7-outer3": [
-                    {
-                      "affine_l2": [],
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_within_grad_l2": [
-                        5.686789900454956,
-                        3.1146932213442424,
-                        7.066286866540006,
-                        2.889568592355819
-                      ],
-                      "head_grad_cos": [
-                        0.49078384616505977,
-                        0.5232250983321174,
-                        0.5276609755990391
-                      ],
-                      "loss_by_route": [
-                        1.4375441074371338,
-                        1.4098643064498901,
-                        1.4719548225402832,
-                        1.4141576290130615
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.011158811626955867,
-                        0.010690592462196946,
-                        0.011061730328947306,
-                        0.010043683461844921
-                      ]
-                    },
-                    {
-                      "affine_l2": [],
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_within_grad_l2": [
-                        6.365577861464254,
-                        2.3574982257296906,
-                        9.802030251152653,
-                        2.821138249483547
-                      ],
-                      "head_grad_cos": [
-                        0.40350887526862994,
-                        0.40732130899261887,
-                        0.35071503270955146
-                      ],
-                      "loss_by_route": [
-                        0.9967426061630249,
-                        1.0454977750778198,
-                        1.062504768371582,
-                        1.073652982711792
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.010430059395730495,
-                        0.012358065461739898,
-                        0.012267684563994408,
-                        0.01322237472049892
-                      ]
-                    },
-                    {
-                      "affine_l2": [],
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_within_grad_l2": [
-                        6.730311699937877,
-                        1.3387923547204317,
-                        8.982878639868755,
-                        2.2556575553237397
-                      ],
-                      "head_grad_cos": [
-                        0.39463483387945075,
-                        0.5328721321576931,
-                        0.38704410601835404
-                      ],
-                      "loss_by_route": [
-                        0.6877166032791138,
-                        0.6848907470703125,
-                        0.8674150705337524,
-                        0.7584814429283142
-                      ],
-                      "reconstructed_loss_error": 2.384185791015625e-07,
-                      "route_common_abs": [
-                        0.012241967837326229,
-                        0.013581649458501488,
-                        0.013600136328022927,
-                        0.01505877380259335
-                      ]
-                    },
-                    {
-                      "affine_l2": [],
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_within_grad_l2": [
-                        8.965814050539553,
-                        1.4296318293631936,
-                        9.12912933085969,
-                        1.0843641549112342
-                      ],
-                      "head_grad_cos": [
-                        0.3029803154685675,
-                        0.3460673664009749,
-                        0.3177865129698141
-                      ],
-                      "loss_by_route": [
-                        0.7424643039703369,
-                        0.7322680354118347,
-                        0.7365963459014893,
-                        0.7404792308807373
-                      ],
-                      "reconstructed_loss_error": 2.384185791015625e-07,
-                      "route_common_abs": [
-                        0.013611539267003536,
-                        0.01551157864741981,
-                        0.015316544314515568,
-                        0.013032165821641684
-                      ]
-                    }
-                  ],
-                  "fit-M4-BNCI2014001-seed7-outer4": [
-                    {
-                      "affine_l2": [],
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_within_grad_l2": [
-                        6.082116955350663,
-                        2.9616119104759298,
-                        7.599088410433817,
-                        2.831437571566295
-                      ],
-                      "head_grad_cos": [
-                        0.49123223895639684,
-                        0.4954504028743747,
-                        0.5134922948166452
-                      ],
-                      "loss_by_route": [
-                        1.4237549304962158,
-                        1.4002373218536377,
-                        1.4497264623641968,
-                        1.413407564163208
+                        1.3673222064971924,
+                        1.3821003437042236,
+                        1.3685946464538574,
+                        1.3741921186447144
                       ],
                       "reconstructed_loss_error": 9.5367431640625e-07,
                       "route_common_abs": [
-                        0.011007037246599793,
-                        0.010605128481984138,
-                        0.011010540882125497,
-                        0.009961972944438457
+                        0.009829419082961977,
+                        0.010361755732446909,
+                        0.010032200952991843,
+                        0.011190014076419175
                       ]
                     },
                     {
@@ -6001,162 +7343,296 @@
                         0.0
                       ],
                       "group_within_grad_l2": [
-                        4.6516732001229535,
-                        2.0473278305296994,
-                        6.637426709590499,
-                        2.5385496170208004
+                        4.595671116284097,
+                        2.3105228110927776,
+                        9.172577294786302,
+                        4.349494268789282
                       ],
                       "head_grad_cos": [
-                        0.38956693614543986,
-                        0.3492970992724213,
-                        0.3672056206833527
+                        0.6721960577709762,
+                        0.6067560549639399,
+                        0.6367604123281456
                       ],
                       "loss_by_route": [
-                        1.0341265201568604,
-                        1.0194791555404663,
-                        1.038356900215149,
-                        1.058684229850769
+                        1.1075670719146729,
+                        1.0646733045578003,
+                        1.108757495880127,
+                        1.1322776079177856
+                      ],
+                      "reconstructed_loss_error": 4.76837158203125e-07,
+                      "route_common_abs": [
+                        0.011636383831501007,
+                        0.011448106030002236,
+                        0.011518011800944805,
+                        0.012439781334251165
+                      ]
+                    },
+                    {
+                      "affine_l2": [],
+                      "epoch": 50,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "group_within_grad_l2": [
+                        10.277639564926329,
+                        2.261151850802824,
+                        12.673101766303706,
+                        2.0898334503760463
+                      ],
+                      "head_grad_cos": [
+                        0.4808603659429641,
+                        0.41934192319012065,
+                        0.4697396211653843
+                      ],
+                      "loss_by_route": [
+                        0.7844322323799133,
+                        0.8360289335250854,
+                        0.8877148628234863,
+                        0.8308952450752258
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.013455047737807035,
+                        0.014507972984574735,
+                        0.01508008420933038,
+                        0.014292905922047794
+                      ]
+                    },
+                    {
+                      "affine_l2": [],
+                      "epoch": 100,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "group_within_grad_l2": [
+                        8.261698767854005,
+                        1.1652307846596277,
+                        6.090937954697035,
+                        0.9418032001991724
+                      ],
+                      "head_grad_cos": [
+                        0.46998641496855875,
+                        0.4873214154526984,
+                        0.4635483682172133
+                      ],
+                      "loss_by_route": [
+                        0.6193422079086304,
+                        0.6535754203796387,
+                        0.6816139221191406,
+                        0.5963106155395508
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.014392159006092697,
+                        0.013313665054738522,
+                        0.014995827397797257,
+                        0.011628969456069171
+                      ]
+                    }
+                  ],
+                  "fit-M4-BNCI2014001-seed3-outer5": [
+                    {
+                      "affine_l2": [],
+                      "epoch": 1,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "group_within_grad_l2": [
+                        6.233946783591036,
+                        3.916214635475849,
+                        9.982150367623856,
+                        2.567329590932589
+                      ],
+                      "head_grad_cos": [
+                        0.6033907349198415,
+                        0.6347191980096001,
+                        0.5852629837953329
+                      ],
+                      "loss_by_route": [
+                        1.375028371810913,
+                        1.3829479217529297,
+                        1.3788156509399414,
+                        1.385562539100647
+                      ],
+                      "reconstructed_loss_error": 4.76837158203125e-07,
+                      "route_common_abs": [
+                        0.009935556445270777,
+                        0.010450511937960982,
+                        0.010195233626291156,
+                        0.01134950970299542
+                      ]
+                    },
+                    {
+                      "affine_l2": [],
+                      "epoch": 5,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "group_within_grad_l2": [
+                        5.110362920878217,
+                        2.262246346849948,
+                        8.817919760833377,
+                        3.7237377404040846
+                      ],
+                      "head_grad_cos": [
+                        0.6069166141073759,
+                        0.5506005573150129,
+                        0.625494358115829
+                      ],
+                      "loss_by_route": [
+                        1.038604736328125,
+                        1.050779938697815,
+                        1.029740333557129,
+                        1.0152192115783691
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.012606503441929817,
+                        0.012283963849768043,
+                        0.011749871773645282,
+                        0.012445594416931272
+                      ]
+                    },
+                    {
+                      "affine_l2": [],
+                      "epoch": 50,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "group_within_grad_l2": [
+                        9.150537936985968,
+                        1.5375545137168474,
+                        17.585048957246247,
+                        2.065567683680285
+                      ],
+                      "head_grad_cos": [
+                        0.33033481223209715,
+                        0.21731461336284907,
+                        0.4159166753548925
+                      ],
+                      "loss_by_route": [
+                        0.7617680430412292,
+                        0.8212029933929443,
+                        0.7637618780136108,
+                        0.7776986360549927
+                      ],
+                      "reconstructed_loss_error": 2.384185791015625e-07,
+                      "route_common_abs": [
+                        0.013132652034983039,
+                        0.013633876573294401,
+                        0.014111875148955733,
+                        0.013375555397942662
+                      ]
+                    },
+                    {
+                      "affine_l2": [],
+                      "epoch": 100,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "group_within_grad_l2": [
+                        15.58672027806312,
+                        1.2579701534091432,
+                        8.881635524811253,
+                        0.8591470164031393
+                      ],
+                      "head_grad_cos": [
+                        0.47125866373254655,
+                        0.4228897677735092,
+                        0.5034896790906008
+                      ],
+                      "loss_by_route": [
+                        0.641852617263794,
+                        0.5658061504364014,
+                        0.6343345642089844,
+                        0.66472989320755
+                      ],
+                      "reconstructed_loss_error": 2.384185791015625e-07,
+                      "route_common_abs": [
+                        0.014133472519461066,
+                        0.013702270807698369,
+                        0.0142549172511508,
+                        0.013912287657149136
+                      ]
+                    }
+                  ],
+                  "fit-M4-BNCI2014001-seed3-outer6": [
+                    {
+                      "affine_l2": [],
+                      "epoch": 1,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "group_within_grad_l2": [
+                        6.090643878862234,
+                        3.8593036711027615,
+                        9.93683580181464,
+                        2.4398068233243118
+                      ],
+                      "head_grad_cos": [
+                        0.5925293805271648,
+                        0.6213582502892299,
+                        0.5699347771382769
+                      ],
+                      "loss_by_route": [
+                        1.381305456161499,
+                        1.3866888284683228,
+                        1.3805828094482422,
+                        1.3908357620239258
                       ],
                       "reconstructed_loss_error": 9.5367431640625e-07,
                       "route_common_abs": [
-                        0.01257563685066998,
-                        0.012078482657670975,
-                        0.012084857793524861,
-                        0.012177573516964912
+                        0.009916423121467233,
+                        0.010422989493235946,
+                        0.010176315670832992,
+                        0.011307516368106008
                       ]
                     },
                     {
                       "affine_l2": [],
-                      "epoch": 50,
+                      "epoch": 5,
                       "feature_rel_l2": [
                         0.0,
                         0.0,
                         0.0
                       ],
                       "group_within_grad_l2": [
-                        6.707208709442843,
-                        1.5881533798153977,
-                        12.041636893889143,
-                        2.688159261655637
+                        4.703321339541486,
+                        1.9203848427593944,
+                        6.326729312742752,
+                        3.4505932062150384
                       ],
                       "head_grad_cos": [
-                        0.46099244097377207,
-                        0.47665559012622105,
-                        0.5701658943243508
+                        0.5469267111171461,
+                        0.5456131542251352,
+                        0.5310510329102668
                       ],
                       "loss_by_route": [
-                        0.6844198703765869,
-                        0.6534505486488342,
-                        0.7661479711532593,
-                        0.7698279023170471
-                      ],
-                      "reconstructed_loss_error": 2.384185791015625e-07,
-                      "route_common_abs": [
-                        0.012623153743334115,
-                        0.014187525492161512,
-                        0.01391622211667709,
-                        0.014389099320396781
-                      ]
-                    },
-                    {
-                      "affine_l2": [],
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_within_grad_l2": [
-                        8.749204063524385,
-                        1.1448802153648434,
-                        7.833045985132141,
-                        1.0230331648262874
-                      ],
-                      "head_grad_cos": [
-                        0.2645978236494735,
-                        0.429973358667702,
-                        0.3662302611668009
-                      ],
-                      "loss_by_route": [
-                        0.6021815538406372,
-                        0.7502396106719971,
-                        0.627648651599884,
-                        0.607153594493866
-                      ],
-                      "reconstructed_loss_error": 2.384185791015625e-07,
-                      "route_common_abs": [
-                        0.01345692272298038,
-                        0.01548316296248231,
-                        0.014159390702843666,
-                        0.013734067740346134
-                      ]
-                    }
-                  ],
-                  "fit-M4-BNCI2014001-seed7-outer5": [
-                    {
-                      "affine_l2": [],
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_within_grad_l2": [
-                        6.143352372503449,
-                        2.9720005220625034,
-                        7.625934040189204,
-                        2.852982165955526
-                      ],
-                      "head_grad_cos": [
-                        0.488187413388118,
-                        0.4910911047606738,
-                        0.5116070120944384
-                      ],
-                      "loss_by_route": [
-                        1.4272446632385254,
-                        1.4078326225280762,
-                        1.4589965343475342,
-                        1.4201464653015137
+                        1.0695812702178955,
+                        1.0712807178497314,
+                        1.0595430135726929,
+                        1.138087511062622
                       ],
                       "reconstructed_loss_error": 4.76837158203125e-07,
                       "route_common_abs": [
-                        0.011171301594004035,
-                        0.010662763379514217,
-                        0.011143174022436142,
-                        0.010034982115030289
-                      ]
-                    },
-                    {
-                      "affine_l2": [],
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_within_grad_l2": [
-                        5.571420195764553,
-                        2.260588289543139,
-                        8.701036848067439,
-                        2.726020318160372
-                      ],
-                      "head_grad_cos": [
-                        0.3947523579128973,
-                        0.3876718300336067,
-                        0.387773678790898
-                      ],
-                      "loss_by_route": [
-                        1.0917060375213623,
-                        1.0840054750442505,
-                        1.0952732563018799,
-                        1.0486314296722412
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.012745868181809783,
-                        0.011652086861431599,
-                        0.012016774853691459,
-                        0.012801739387214184
+                        0.012126768473535776,
+                        0.013204307178966701,
+                        0.012387965805828571,
+                        0.013810009695589542
                       ]
                     },
                     {
@@ -6168,199 +7644,65 @@
                         0.0
                       ],
                       "group_within_grad_l2": [
-                        6.612302085253107,
-                        1.2842965646167646,
-                        8.319878139803906,
-                        2.0376984894801025
+                        6.50127315863739,
+                        1.6949879906053262,
+                        10.937129541883564,
+                        2.0959591218817897
                       ],
                       "head_grad_cos": [
-                        0.5082115147511044,
-                        0.45343823419265716,
-                        0.40831487019346385
+                        0.3900944128952457,
+                        0.38558898158737664,
+                        0.41613961838228575
                       ],
                       "loss_by_route": [
-                        0.6839419007301331,
-                        0.6206376552581787,
-                        0.6824048757553101,
-                        0.6557396650314331
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.01305261068046093,
-                        0.013138384092599154,
-                        0.014038018329301849,
-                        0.012776923831552267
-                      ]
-                    },
-                    {
-                      "affine_l2": [],
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_within_grad_l2": [
-                        8.699085495154822,
-                        1.3814406328536888,
-                        8.083114551875301,
-                        1.2511738596997775
-                      ],
-                      "head_grad_cos": [
-                        0.24340620798373833,
-                        0.40801798931105804,
-                        0.4640199562693099
-                      ],
-                      "loss_by_route": [
-                        0.5647711157798767,
-                        0.6126216650009155,
-                        0.6718804836273193,
-                        0.6188061237335205
-                      ],
-                      "reconstructed_loss_error": 2.384185791015625e-07,
-                      "route_common_abs": [
-                        0.014604975382098928,
-                        0.014613168954383582,
-                        0.013438197143841535,
-                        0.014776713331229985
-                      ]
-                    }
-                  ],
-                  "fit-M4-BNCI2014001-seed7-outer6": [
-                    {
-                      "affine_l2": [],
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_within_grad_l2": [
-                        5.84967571959077,
-                        2.9125786742132536,
-                        7.777484767274926,
-                        2.7450838206407853
-                      ],
-                      "head_grad_cos": [
-                        0.47914176820409987,
-                        0.4773273511908685,
-                        0.5061485161749458
-                      ],
-                      "loss_by_route": [
-                        1.4318742752075195,
-                        1.4052636623382568,
-                        1.461571455001831,
-                        1.424141526222229
+                        0.7724832892417908,
+                        0.8365792036056519,
+                        0.8259981870651245,
+                        0.8057209253311157
                       ],
                       "reconstructed_loss_error": 4.76837158203125e-07,
                       "route_common_abs": [
-                        0.011127894278615713,
-                        0.010670400457456708,
-                        0.011115281376987696,
-                        0.01001222850754857
+                        0.014534977090079337,
+                        0.014716120553202927,
+                        0.01469481544336304,
+                        0.014706563772051595
                       ]
                     },
                     {
                       "affine_l2": [],
-                      "epoch": 5,
+                      "epoch": 100,
                       "feature_rel_l2": [
                         0.0,
                         0.0,
                         0.0
                       ],
                       "group_within_grad_l2": [
-                        4.233314394864777,
-                        2.07216788486607,
-                        7.039052835804684,
-                        2.8942445196352535
+                        7.451235316648696,
+                        1.274175537592149,
+                        6.4419864043312565,
+                        1.0184846984532523
                       ],
                       "head_grad_cos": [
-                        0.43525536094240325,
-                        0.3678884270573891,
-                        0.43453270526835164
+                        0.515952215548672,
+                        0.5603125865355301,
+                        0.5017800391737464
                       ],
                       "loss_by_route": [
-                        1.108880877494812,
-                        1.0874302387237549,
-                        1.0866224765777588,
-                        1.1289485692977905
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.012028609402477741,
-                        0.011323403101414442,
-                        0.01215855943155475,
-                        0.013006298337131739
-                      ]
-                    },
-                    {
-                      "affine_l2": [],
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_within_grad_l2": [
-                        9.224665870823925,
-                        1.6083104567736017,
-                        10.07919068112883,
-                        2.5280338162229503
-                      ],
-                      "head_grad_cos": [
-                        0.477225111967548,
-                        0.45542876671456783,
-                        0.45913135772711205
-                      ],
-                      "loss_by_route": [
-                        0.8191182613372803,
-                        0.8062697649002075,
-                        0.8792480826377869,
-                        0.8043227195739746
+                        0.681349515914917,
+                        0.6566266417503357,
+                        0.6735122203826904,
+                        0.6453171372413635
                       ],
                       "reconstructed_loss_error": 2.384185791015625e-07,
                       "route_common_abs": [
-                        0.014131463598459959,
-                        0.015481171942155925,
-                        0.014897886314429343,
-                        0.014584856573492289
-                      ]
-                    },
-                    {
-                      "affine_l2": [],
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_within_grad_l2": [
-                        6.950489493793458,
-                        1.3520278351263861,
-                        6.796114874027195,
-                        0.9949510478983062
-                      ],
-                      "head_grad_cos": [
-                        0.3494097958685162,
-                        0.36679018950605036,
-                        0.4270716730786393
-                      ],
-                      "loss_by_route": [
-                        0.6464858055114746,
-                        0.7053370475769043,
-                        0.6544525623321533,
-                        0.6847617030143738
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.013734794057882027,
-                        0.01554065803065896,
-                        0.01294235186651349,
-                        0.015098372953190164
+                        0.014466402179095894,
+                        0.012372855911962688,
+                        0.01353750890120864,
+                        0.013236938277259469
                       ]
                     }
                   ],
-                  "fit-M4-BNCI2014001-seed7-outer7": [
+                  "fit-M4-BNCI2014001-seed3-outer7": [
                     {
                       "affine_l2": [],
                       "epoch": 1,
@@ -6370,28 +7712,28 @@
                         0.0
                       ],
                       "group_within_grad_l2": [
-                        5.532293935876433,
-                        3.101436359904154,
-                        8.447431341384105,
-                        2.6056360238968366
+                        6.606268745123987,
+                        4.068288384729247,
+                        10.111474668264783,
+                        2.5181542217332784
                       ],
                       "head_grad_cos": [
-                        0.4889554121003846,
-                        0.4860697295042917,
-                        0.5166130472084358
+                        0.6169167255537724,
+                        0.6404295229653412,
+                        0.582352419485276
                       ],
                       "loss_by_route": [
-                        1.4290821552276611,
-                        1.386966586112976,
-                        1.4574627876281738,
-                        1.429027795791626
+                        1.3963572978973389,
+                        1.3947786092758179,
+                        1.3941316604614258,
+                        1.4108843803405762
                       ],
                       "reconstructed_loss_error": 4.76837158203125e-07,
                       "route_common_abs": [
-                        0.011249396484345198,
-                        0.010802754666656256,
-                        0.01135546830482781,
-                        0.0101060108281672
+                        0.010214551817625761,
+                        0.010471117217093706,
+                        0.010240913601592183,
+                        0.011385707650333643
                       ]
                     },
                     {
@@ -6403,28 +7745,28 @@
                         0.0
                       ],
                       "group_within_grad_l2": [
-                        5.260378857576009,
-                        2.2189043131413753,
-                        8.972535463411777,
-                        2.683375802258742
+                        5.477155220284009,
+                        2.19548045732432,
+                        7.08244639445301,
+                        3.466095138340033
                       ],
                       "head_grad_cos": [
-                        0.33033664489078907,
-                        0.3123619347968549,
-                        0.39282365150996584
+                        0.5397337007717412,
+                        0.49018675409629675,
+                        0.4689609022748389
                       ],
                       "loss_by_route": [
-                        1.1195898056030273,
-                        1.1429563760757446,
-                        1.126673936843872,
-                        1.0742460489273071
+                        1.0899450778961182,
+                        1.1131161451339722,
+                        1.0891133546829224,
+                        1.1495736837387085
                       ],
                       "reconstructed_loss_error": 0.0,
                       "route_common_abs": [
-                        0.011856458149850368,
-                        0.011696008499711752,
-                        0.011960981413722038,
-                        0.011571811977773905
+                        0.012084153946489096,
+                        0.01274430938065052,
+                        0.011975319474004209,
+                        0.013054834678769112
                       ]
                     },
                     {
@@ -6436,28 +7778,296 @@
                         0.0
                       ],
                       "group_within_grad_l2": [
-                        10.105827850603022,
-                        1.5563733346390591,
-                        10.59061305404556,
-                        2.5757256657466803
+                        7.253242894146046,
+                        1.8303603994860436,
+                        11.940526386216957,
+                        2.015923372958685
                       ],
                       "head_grad_cos": [
-                        0.5476763445617889,
-                        0.4893001599581238,
-                        0.526120735609616
+                        0.4347934266863967,
+                        0.4513074756775575,
+                        0.4883177919271096
                       ],
                       "loss_by_route": [
-                        0.7665562629699707,
-                        0.9392929077148438,
-                        1.1488128900527954,
-                        0.9044086933135986
+                        0.7892230749130249,
+                        0.8349473476409912,
+                        0.8170775175094604,
+                        0.8264200687408447
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.01121222460642457,
+                        0.013941070879809558,
+                        0.013029180932790041,
+                        0.013277547433972359
+                      ]
+                    },
+                    {
+                      "affine_l2": [],
+                      "epoch": 100,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "group_within_grad_l2": [
+                        10.176428332232772,
+                        1.0313145909416932,
+                        7.195380650738986,
+                        1.2292030908165958
+                      ],
+                      "head_grad_cos": [
+                        0.4552550047407378,
+                        0.0040628104317465275,
+                        0.469513676767926
+                      ],
+                      "loss_by_route": [
+                        0.6874039173126221,
+                        0.5973398089408875,
+                        0.6231334209442139,
+                        0.6370140910148621
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.012550524552352726,
+                        0.012566941324621439,
+                        0.013127422775141895,
+                        0.013674027664819732
+                      ]
+                    }
+                  ],
+                  "fit-M4-BNCI2014001-seed3-outer8": [
+                    {
+                      "affine_l2": [],
+                      "epoch": 1,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "group_within_grad_l2": [
+                        6.838053975051093,
+                        3.785859039500657,
+                        9.6880812156994,
+                        2.671167301217952
+                      ],
+                      "head_grad_cos": [
+                        0.5962548250388908,
+                        0.6330535113435695,
+                        0.5982262881558778
+                      ],
+                      "loss_by_route": [
+                        1.4003270864486694,
+                        1.3864144086837769,
+                        1.3891403675079346,
+                        1.4142982959747314
+                      ],
+                      "reconstructed_loss_error": 4.76837158203125e-07,
+                      "route_common_abs": [
+                        0.010220374912023544,
+                        0.011085473001003265,
+                        0.009958745213225484,
+                        0.009922898607328534
+                      ]
+                    },
+                    {
+                      "affine_l2": [],
+                      "epoch": 5,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "group_within_grad_l2": [
+                        5.430094701302821,
+                        2.600245652509159,
+                        11.552760965304246,
+                        3.5849517988994193
+                      ],
+                      "head_grad_cos": [
+                        0.5752512913430377,
+                        0.5735164700599323,
+                        0.5395914951104381
+                      ],
+                      "loss_by_route": [
+                        1.1167868375778198,
+                        1.141772985458374,
+                        1.0551080703735352,
+                        1.1297152042388916
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.011969092185609043,
+                        0.012609768891707063,
+                        0.012545085046440363,
+                        0.01268437464023009
+                      ]
+                    },
+                    {
+                      "affine_l2": [],
+                      "epoch": 50,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "group_within_grad_l2": [
+                        10.149420899833826,
+                        2.1838973401914283,
+                        11.743765001157431,
+                        1.8120611742457249
+                      ],
+                      "head_grad_cos": [
+                        0.4657186919231973,
+                        0.37675428710004133,
+                        0.39521632990160993
+                      ],
+                      "loss_by_route": [
+                        0.6964048147201538,
+                        0.8101611733436584,
+                        0.8690730333328247,
+                        0.8982049226760864
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.013535255002352642,
+                        0.014592359773814678,
+                        0.015072965295985341,
+                        0.014548048027791083
+                      ]
+                    },
+                    {
+                      "affine_l2": [],
+                      "epoch": 100,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "group_within_grad_l2": [
+                        6.261712069081162,
+                        1.0506100314214464,
+                        7.5170155079441585,
+                        1.040279154388953
+                      ],
+                      "head_grad_cos": [
+                        0.32892669659487533,
+                        0.4137558157404201,
+                        0.32342962155824734
+                      ],
+                      "loss_by_route": [
+                        0.7516377568244934,
+                        0.6229878664016724,
+                        0.5958367586135864,
+                        0.6303544044494629
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.014758085467292403,
+                        0.01339715055655688,
+                        0.01330965428496711,
+                        0.012323632836341858
+                      ]
+                    }
+                  ],
+                  "fit-M4-BNCI2014001-seed5-outer0": [
+                    {
+                      "affine_l2": [],
+                      "epoch": 1,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "group_within_grad_l2": [
+                        6.948327666656787,
+                        2.945010360251032,
+                        8.699370258415238,
+                        2.7723518281853012
+                      ],
+                      "head_grad_cos": [
+                        0.5105489904989268,
+                        0.51500682696777,
+                        0.5220894421219435
+                      ],
+                      "loss_by_route": [
+                        1.4456391334533691,
+                        1.4024485349655151,
+                        1.4217334985733032,
+                        1.4377301931381226
+                      ],
+                      "reconstructed_loss_error": 4.76837158203125e-07,
+                      "route_common_abs": [
+                        0.010035064537078142,
+                        0.010149009758606553,
+                        0.010471852961927652,
+                        0.009989604819566011
+                      ]
+                    },
+                    {
+                      "affine_l2": [],
+                      "epoch": 5,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "group_within_grad_l2": [
+                        8.542963176541306,
+                        2.6644203792523444,
+                        13.31601411355713,
+                        2.94488219868677
+                      ],
+                      "head_grad_cos": [
+                        0.3944281140241591,
+                        0.36919140174098175,
+                        0.35791232404732065
+                      ],
+                      "loss_by_route": [
+                        1.0468618869781494,
+                        0.9913346767425537,
+                        1.0285520553588867,
+                        1.0183857679367065
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.012275248009245843,
+                        0.013242128232377581,
+                        0.011374983936548233,
+                        0.013398206792771816
+                      ]
+                    },
+                    {
+                      "affine_l2": [],
+                      "epoch": 50,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "group_within_grad_l2": [
+                        6.715761014095809,
+                        1.5823752926973604,
+                        11.75635596999248,
+                        2.0523125527854322
+                      ],
+                      "head_grad_cos": [
+                        0.3824295834370793,
+                        0.4878433975463702,
+                        0.4556175323750189
+                      ],
+                      "loss_by_route": [
+                        0.780698299407959,
+                        0.7824230194091797,
+                        0.8372516632080078,
+                        0.7811740636825562
                       ],
                       "reconstructed_loss_error": 2.384185791015625e-07,
                       "route_common_abs": [
-                        0.014373539248481393,
-                        0.015600750155499554,
-                        0.01549522697678185,
-                        0.015103613113751635
+                        0.014243559546230244,
+                        0.014272782835178077,
+                        0.014533527195453644,
+                        0.013409844366833568
                       ]
                     },
                     {
@@ -6469,32 +8079,32 @@
                         0.0
                       ],
                       "group_within_grad_l2": [
-                        5.7789348597938694,
-                        0.9494112695593545,
-                        6.520972673043624,
-                        0.6600846885944883
+                        8.547797756949656,
+                        1.456252055306099,
+                        8.155299865253513,
+                        1.0774775047565495
                       ],
                       "head_grad_cos": [
-                        0.31454293339757194,
-                        0.2555269756989871,
-                        0.24451220063180562
+                        0.3981329091952932,
+                        0.3263271183413619,
+                        0.30532535997911425
                       ],
                       "loss_by_route": [
-                        0.5469156503677368,
-                        0.6000915765762329,
-                        0.6230001449584961,
-                        0.5153996348381042
+                        0.6781876087188721,
+                        0.6442763805389404,
+                        0.6754505634307861,
+                        0.6757320165634155
                       ],
                       "reconstructed_loss_error": 0.0,
                       "route_common_abs": [
-                        0.014964771398808807,
-                        0.014119668921921402,
-                        0.013274576311232522,
-                        0.015437743160873652
+                        0.01503074011998251,
+                        0.012778107251506299,
+                        0.012984286498976871,
+                        0.015583757662170683
                       ]
                     }
                   ],
-                  "fit-M4-BNCI2014001-seed7-outer8": [
+                  "fit-M4-BNCI2014001-seed5-outer1": [
                     {
                       "affine_l2": [],
                       "epoch": 1,
@@ -6504,28 +8114,28 @@
                         0.0
                       ],
                       "group_within_grad_l2": [
-                        5.720202846413587,
-                        3.0382500393374094,
-                        7.97996378819509,
-                        2.6050586588115885
+                        7.61659831815062,
+                        2.8836722480090433,
+                        8.673824418073751,
+                        2.7809344240074414
                       ],
                       "head_grad_cos": [
-                        0.49593225096113897,
-                        0.5024325124904374,
-                        0.5498059274248304
+                        0.5076858761814538,
+                        0.5014643043103231,
+                        0.5168381872661414
                       ],
                       "loss_by_route": [
-                        1.4219794273376465,
-                        1.3852897882461548,
-                        1.4457051753997803,
-                        1.4340386390686035
+                        1.4521205425262451,
+                        1.4147250652313232,
+                        1.4244858026504517,
+                        1.4319097995758057
                       ],
                       "reconstructed_loss_error": 0.0,
                       "route_common_abs": [
-                        0.01016076747328043,
-                        0.01009432366117835,
-                        0.009899210650473833,
-                        0.0098302629776299
+                        0.010005977470427752,
+                        0.01010204991325736,
+                        0.01043887622654438,
+                        0.00995885580778122
                       ]
                     },
                     {
@@ -6537,28 +8147,28 @@
                         0.0
                       ],
                       "group_within_grad_l2": [
-                        5.875328917290727,
-                        2.1275285137246076,
-                        9.992474125911865,
-                        2.4470351023200876
+                        9.802574065578293,
+                        2.2461017290698306,
+                        9.98548805289256,
+                        2.555607759466526
                       ],
                       "head_grad_cos": [
-                        0.3149415053972942,
-                        0.3060470159851187,
-                        0.3014856357741853
+                        0.4463314755516816,
+                        0.3980834609466486,
+                        0.4587306545512798
                       ],
                       "loss_by_route": [
-                        1.088612675666809,
-                        1.0968921184539795,
-                        1.124273657798767,
-                        1.05416738986969
+                        1.0301437377929688,
+                        0.9816898107528687,
+                        1.0214325189590454,
+                        0.9695931673049927
                       ],
-                      "reconstructed_loss_error": 0.0,
+                      "reconstructed_loss_error": 4.76837158203125e-07,
                       "route_common_abs": [
-                        0.012361310422420502,
-                        0.012245052261278033,
-                        0.012079809792339802,
-                        0.011545011540874839
+                        0.011952354107052088,
+                        0.012737054072204046,
+                        0.012854713306296617,
+                        0.011919191107153893
                       ]
                     },
                     {
@@ -6570,28 +8180,28 @@
                         0.0
                       ],
                       "group_within_grad_l2": [
-                        9.303040389172114,
-                        1.6849512710013421,
-                        10.207861872641553,
-                        2.7144372240108314
+                        6.041176256957927,
+                        1.3386746386533268,
+                        9.516941381532495,
+                        1.6812721209529924
                       ],
                       "head_grad_cos": [
-                        0.6306360444615668,
-                        0.4854412452954624,
-                        0.6025513813897585
+                        0.47227080411416794,
+                        0.507964864408343,
+                        0.4960070369209558
                       ],
                       "loss_by_route": [
-                        0.850002110004425,
-                        0.8154349327087402,
-                        0.9267764091491699,
-                        0.7675972580909729
+                        0.6222289800643921,
+                        0.613020122051239,
+                        0.637073278427124,
+                        0.6228271126747131
                       ],
                       "reconstructed_loss_error": 2.384185791015625e-07,
                       "route_common_abs": [
-                        0.015589017275488004,
-                        0.015549612595350482,
-                        0.015494441304326756,
-                        0.015016311808722094
+                        0.015037976787425578,
+                        0.015299840946681798,
+                        0.015584091412165435,
+                        0.015586651366902515
                       ]
                     },
                     {
@@ -6603,332 +8213,970 @@
                         0.0
                       ],
                       "group_within_grad_l2": [
-                        5.798103640777347,
-                        1.0162055833986277,
-                        8.101357985149097,
-                        0.9164355155718078
+                        7.1626238383141905,
+                        1.1244538957742256,
+                        10.74288582867775,
+                        1.2662575474370654
                       ],
                       "head_grad_cos": [
-                        0.36579814789724474,
-                        0.3495104810472315,
-                        0.3973886542775036
+                        0.308917193525476,
+                        0.1673689254734832,
+                        0.3074408851135585
                       ],
                       "loss_by_route": [
-                        0.5818774104118347,
-                        0.5646024346351624,
-                        0.5624014139175415,
-                        0.4858158826828003
+                        0.7630767822265625,
+                        0.6591527462005615,
+                        0.7814704179763794,
+                        0.6712950468063354
                       ],
-                      "reconstructed_loss_error": 0.0,
+                      "reconstructed_loss_error": 2.384185791015625e-07,
                       "route_common_abs": [
-                        0.014474468189291656,
-                        0.015161114321358582,
-                        0.011226827977225184,
-                        0.014655261649750173
+                        0.01450482875588932,
+                        0.013398330309428275,
+                        0.01422074563743081,
+                        0.013265067856991664
                       ]
                     }
                   ],
-                  "fit-P-BNCI2014001-seed6-outer0": [
+                  "fit-M4-BNCI2014001-seed5-outer2": [
                     {
-                      "affine_l2": [
+                      "affine_l2": [],
+                      "epoch": 1,
+                      "feature_rel_l2": [
                         0.0,
                         0.0,
                         0.0
                       ],
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.823297917842865,
-                        0.4438791573047638,
-                        0.33963730931282043
-                      ],
                       "group_within_grad_l2": [
-                        4.139287930239703,
-                        1.9088621448893133,
-                        6.63698590395185,
-                        1.8564474128193433
+                        7.6629946477758235,
+                        2.980074398888251,
+                        11.211353970219776,
+                        2.859236523287322
                       ],
                       "head_grad_cos": [
-                        0.11019357936100642,
-                        0.2963346208331474,
-                        2.3019159529227493e-05
+                        0.5299192026160522,
+                        0.5164039356551826,
+                        0.5478493637427695
                       ],
                       "loss_by_route": [
-                        1.3930108547210693,
-                        1.3999844789505005,
-                        1.3675134181976318,
-                        1.4783742427825928
+                        1.4468998908996582,
+                        1.4064322710037231,
+                        1.4233930110931396,
+                        1.4362056255340576
                       ],
-                      "reconstructed_loss_error": 1.430511474609375e-06,
+                      "reconstructed_loss_error": 0.0,
                       "route_common_abs": [
-                        0.009791720425710082,
-                        0.010498135117813945,
-                        0.009692901279777288,
-                        0.010088607436046004
+                        0.010007691103965044,
+                        0.010105572873726487,
+                        0.010444790590554476,
+                        0.009936914313584566
                       ]
                     },
                     {
-                      "affine_l2": [
-                        0.5389468669891357,
-                        0.5334217548370361,
-                        0.36412855982780457
-                      ],
+                      "affine_l2": [],
                       "epoch": 5,
                       "feature_rel_l2": [
-                        1.0164772272109985,
-                        0.5767430067062378,
-                        0.39309412240982056
+                        0.0,
+                        0.0,
+                        0.0
                       ],
                       "group_within_grad_l2": [
-                        3.008427674451498,
-                        1.7368661399243097,
-                        5.398577820730379,
-                        2.4335268874847373
+                        6.969634498332504,
+                        2.4538617849132818,
+                        9.320934131150523,
+                        2.2425717118384187
                       ],
                       "head_grad_cos": [
-                        0.15884983715971102,
-                        0.2762477779164431,
-                        0.10208343078195153
+                        0.33882521665190646,
+                        0.3506789016797244,
+                        0.33191509412345377
                       ],
                       "loss_by_route": [
-                        1.2283334732055664,
-                        1.2997775077819824,
-                        1.1909687519073486,
-                        1.2408970594406128
+                        1.0777287483215332,
+                        1.0649031400680542,
+                        1.1116933822631836,
+                        1.0225746631622314
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.011372468899935484,
+                        0.012215785216540098,
+                        0.012586186203407124,
+                        0.011371370870620012
+                      ]
+                    },
+                    {
+                      "affine_l2": [],
+                      "epoch": 50,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "group_within_grad_l2": [
+                        6.457457433999013,
+                        1.4392854701903788,
+                        10.25551801726538,
+                        1.5329548772930863
+                      ],
+                      "head_grad_cos": [
+                        0.3471954132287094,
+                        0.40476664786111594,
+                        0.4323616897360877
+                      ],
+                      "loss_by_route": [
+                        0.6384178400039673,
+                        0.7467974424362183,
+                        0.7052308320999146,
+                        0.6686964631080627
+                      ],
+                      "reconstructed_loss_error": 2.384185791015625e-07,
+                      "route_common_abs": [
+                        0.011999291309621185,
+                        0.011707265279255807,
+                        0.01424470605343231,
+                        0.014873722830088809
+                      ]
+                    },
+                    {
+                      "affine_l2": [],
+                      "epoch": 100,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "group_within_grad_l2": [
+                        8.049784033221929,
+                        1.3133459378634431,
+                        11.59933388986312,
+                        1.5926040755571194
+                      ],
+                      "head_grad_cos": [
+                        0.20712680138210507,
+                        0.34524495137896055,
+                        0.32133749918809595
+                      ],
+                      "loss_by_route": [
+                        0.8727809190750122,
+                        0.8531535863876343,
+                        0.8785746097564697,
+                        0.911502480506897
+                      ],
+                      "reconstructed_loss_error": 2.384185791015625e-07,
+                      "route_common_abs": [
+                        0.015415413619052742,
+                        0.01373518286163744,
+                        0.015246333496179432,
+                        0.015173887199125602
+                      ]
+                    }
+                  ],
+                  "fit-M4-BNCI2014001-seed5-outer3": [
+                    {
+                      "affine_l2": [],
+                      "epoch": 1,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "group_within_grad_l2": [
+                        7.327477980523702,
+                        3.061948883562472,
+                        11.271643720317961,
+                        2.9386544342425744
+                      ],
+                      "head_grad_cos": [
+                        0.5382061250929653,
+                        0.5310640168440091,
+                        0.5632068589339118
+                      ],
+                      "loss_by_route": [
+                        1.4459764957427979,
+                        1.405848741531372,
+                        1.428463101387024,
+                        1.4378297328948975
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.010072155855596066,
+                        0.010094971861690283,
+                        0.010439270175993443,
+                        0.009919256204739213
+                      ]
+                    },
+                    {
+                      "affine_l2": [],
+                      "epoch": 5,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "group_within_grad_l2": [
+                        20.24696290917837,
+                        3.9017583108177387,
+                        6.9558666553253286,
+                        2.3362611213752333
+                      ],
+                      "head_grad_cos": [
+                        0.3481014279938564,
+                        0.49068512319242497,
+                        0.2719055835214653
+                      ],
+                      "loss_by_route": [
+                        0.9659906625747681,
+                        1.0329675674438477,
+                        1.0354535579681396,
+                        1.1050751209259033
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.009975199354812503,
+                        0.014738946410943754,
+                        0.014557376489392482,
+                        0.015554089361103252
+                      ]
+                    },
+                    {
+                      "affine_l2": [],
+                      "epoch": 50,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "group_within_grad_l2": [
+                        7.1214769522760095,
+                        1.321390658786964,
+                        8.179857751605997,
+                        1.2651181161978986
+                      ],
+                      "head_grad_cos": [
+                        0.31692310212110175,
+                        0.37298564343646795,
+                        0.34897745505357847
+                      ],
+                      "loss_by_route": [
+                        0.5644329786300659,
+                        0.5916447639465332,
+                        0.6099404096603394,
+                        0.46452561020851135
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.012085002614185214,
+                        0.01526753564394312,
+                        0.015017390018329024,
+                        0.014633985032560304
+                      ]
+                    },
+                    {
+                      "affine_l2": [],
+                      "epoch": 100,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "group_within_grad_l2": [
+                        8.444278922366209,
+                        1.3187462092026094,
+                        12.72865138826362,
+                        1.498264953792806
+                      ],
+                      "head_grad_cos": [
+                        0.16014065973517827,
+                        0.3636177943852801,
+                        0.34451245929963853
+                      ],
+                      "loss_by_route": [
+                        0.8795247673988342,
+                        0.8662799000740051,
+                        0.7928702235221863,
+                        0.8447133898735046
+                      ],
+                      "reconstructed_loss_error": 2.384185791015625e-07,
+                      "route_common_abs": [
+                        0.015025717904304514,
+                        0.01484346087090671,
+                        0.014733912622606038,
+                        0.015193317900411785
+                      ]
+                    }
+                  ],
+                  "fit-M4-BNCI2014001-seed5-outer4": [
+                    {
+                      "affine_l2": [],
+                      "epoch": 1,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "group_within_grad_l2": [
+                        7.179457935267076,
+                        3.110999794366304,
+                        11.64767616323718,
+                        2.973196628798021
+                      ],
+                      "head_grad_cos": [
+                        0.5541775894374555,
+                        0.5287682226148941,
+                        0.5880197319902436
+                      ],
+                      "loss_by_route": [
+                        1.4476745128631592,
+                        1.4092450141906738,
+                        1.431645393371582,
+                        1.4395558834075928
                       ],
                       "reconstructed_loss_error": 4.76837158203125e-07,
                       "route_common_abs": [
-                        0.01267950568581,
-                        0.01391876398702152,
-                        0.013356587733142078,
-                        0.011693299282342196
+                        0.010064747650176287,
+                        0.010092964628711343,
+                        0.01040217257104814,
+                        0.009909716434776783
                       ]
                     },
                     {
-                      "affine_l2": [
-                        5.077537536621094,
-                        4.303515434265137,
-                        2.544013738632202
-                      ],
-                      "epoch": 50,
+                      "affine_l2": [],
+                      "epoch": 5,
                       "feature_rel_l2": [
-                        0.9171392917633057,
-                        0.7395469546318054,
-                        0.6601698994636536
-                      ],
-                      "group_within_grad_l2": [
-                        7.496257097503102,
-                        1.4051651002411887,
-                        7.674370641606632,
-                        1.6109205918777572
-                      ],
-                      "head_grad_cos": [
-                        0.1936964240644279,
-                        0.10775662536974598,
-                        0.2629771227207139
-                      ],
-                      "loss_by_route": [
-                        1.0161116123199463,
-                        0.9855238199234009,
-                        1.0008293390274048,
-                        1.0462652444839478
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.013970129773952067,
-                        0.014176719320062148,
-                        0.013870868571387973,
-                        0.013757933105807751
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        6.570680618286133,
-                        5.848618507385254,
-                        4.14188289642334
-                      ],
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.8476618528366089,
-                        0.6895152926445007,
-                        0.7341066002845764
-                      ],
-                      "group_within_grad_l2": [
-                        5.2293440611670565,
-                        0.8420929519782197,
-                        4.521569942660169,
-                        1.354195116663317
-                      ],
-                      "head_grad_cos": [
-                        0.42278962203377346,
-                        0.04211239454571595,
-                        0.059812845837558616
-                      ],
-                      "loss_by_route": [
-                        0.6387844681739807,
-                        0.7073311805725098,
-                        0.7160161137580872,
-                        0.7620666027069092
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.013607705943286419,
-                        0.014594947278965265,
-                        0.014346680894959718,
-                        0.015375135815702379
-                      ]
-                    }
-                  ],
-                  "fit-P-BNCI2014001-seed6-outer1": [
-                    {
-                      "affine_l2": [
                         0.0,
                         0.0,
                         0.0
                       ],
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.935835599899292,
-                        0.49735525250434875,
-                        0.3688472807407379
-                      ],
                       "group_within_grad_l2": [
-                        4.825991493691524,
-                        1.7584821075505073,
-                        6.276486752943314,
-                        1.8202544777796776
+                        10.752106193509483,
+                        2.2495256525366503,
+                        6.550397367886428,
+                        2.1791454503122183
                       ],
                       "head_grad_cos": [
-                        0.13836371865780397,
-                        0.34471197001065806,
-                        -0.1365008978612155
+                        0.3826337553852782,
+                        0.2487936487008165,
+                        0.2690818243454784
                       ],
                       "loss_by_route": [
-                        1.3769147396087646,
-                        1.4066169261932373,
-                        1.3683464527130127,
-                        1.4629765748977661
+                        1.004619836807251,
+                        1.0084898471832275,
+                        1.0547130107879639,
+                        1.0643593072891235
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.010956053854897618,
+                        0.012760407786117867,
+                        0.011986583936959505,
+                        0.01240690576378256
+                      ]
+                    },
+                    {
+                      "affine_l2": [],
+                      "epoch": 50,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "group_within_grad_l2": [
+                        6.187783743681771,
+                        1.5214402378008882,
+                        7.39662133776897,
+                        1.4434650821713038
+                      ],
+                      "head_grad_cos": [
+                        0.3717015948522354,
+                        0.5069510112530745,
+                        0.4876631716626927
+                      ],
+                      "loss_by_route": [
+                        0.515591025352478,
+                        0.5905137658119202,
+                        0.6610103845596313,
+                        0.5162533521652222
                       ],
                       "reconstructed_loss_error": 4.76837158203125e-07,
                       "route_common_abs": [
-                        0.009680805029347539,
-                        0.011378574650734663,
-                        0.009568952023983002,
-                        0.009994407650083303
+                        0.011723280884325504,
+                        0.01512815715977922,
+                        0.015275114768883213,
+                        0.015412469394505024
                       ]
                     },
                     {
-                      "affine_l2": [
-                        0.6149222254753113,
-                        0.5646214485168457,
-                        0.3192792236804962
-                      ],
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        1.0283128023147583,
-                        0.5510604381561279,
-                        0.4400460720062256
-                      ],
-                      "group_within_grad_l2": [
-                        4.279017174049264,
-                        1.7567904641150822,
-                        4.505248461120643,
-                        2.285621107051121
-                      ],
-                      "head_grad_cos": [
-                        0.15419467825671945,
-                        0.27982239547353893,
-                        0.09291605606030034
-                      ],
-                      "loss_by_route": [
-                        1.1985282897949219,
-                        1.2552862167358398,
-                        1.1504247188568115,
-                        1.1811227798461914
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.014321937749627978,
-                        0.014111468568444252,
-                        0.013475084910169244,
-                        0.013493901351466775
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        5.474154949188232,
-                        4.730493068695068,
-                        2.3781630992889404
-                      ],
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.9827215075492859,
-                        0.7509976625442505,
-                        0.6918200850486755
-                      ],
-                      "group_within_grad_l2": [
-                        7.386349676517713,
-                        1.279675009978874,
-                        7.151992209888791,
-                        1.3950020641916059
-                      ],
-                      "head_grad_cos": [
-                        0.19997591371887796,
-                        0.1183353786130158,
-                        0.07828229860711547
-                      ],
-                      "loss_by_route": [
-                        0.9328018426895142,
-                        1.029606819152832,
-                        0.8692935705184937,
-                        0.9929552674293518
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.014559466326318216,
-                        0.014217238142236965,
-                        0.013822614215314388,
-                        0.014904469018802047
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        6.794948577880859,
-                        6.072186470031738,
-                        3.7219324111938477
-                      ],
+                      "affine_l2": [],
                       "epoch": 100,
                       "feature_rel_l2": [
-                        0.9098613858222961,
-                        0.7149638533592224,
-                        0.7557297945022583
+                        0.0,
+                        0.0,
+                        0.0
                       ],
                       "group_within_grad_l2": [
-                        6.411580226450899,
-                        1.0179017898758393,
-                        4.989649594579451,
-                        0.7897388604318664
+                        6.855603242653249,
+                        1.1495423898144628,
+                        9.86372740312191,
+                        1.1933715852557203
                       ],
                       "head_grad_cos": [
-                        0.06183800445944118,
-                        0.11029995696578604,
-                        0.015977705647561364
+                        0.3292136811229817,
+                        0.3086107081309041,
+                        0.3862569460748542
                       ],
                       "loss_by_route": [
-                        0.564029335975647,
-                        0.7514289617538452,
-                        0.679690420627594,
-                        0.837963342666626
+                        0.6801484227180481,
+                        0.6526745557785034,
+                        0.705588161945343,
+                        0.7160181999206543
                       ],
                       "reconstructed_loss_error": 0.0,
                       "route_common_abs": [
-                        0.01521596828388283,
-                        0.0155478126835078,
-                        0.01515635028044926,
-                        0.015618100063875318
+                        0.012819098574254895,
+                        0.012785965576767921,
+                        0.013444244861602783,
+                        0.014681878987175878
                       ]
                     }
                   ],
-                  "fit-P-BNCI2014001-seed6-outer2": [
+                  "fit-M4-BNCI2014001-seed5-outer5": [
+                    {
+                      "affine_l2": [],
+                      "epoch": 1,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "group_within_grad_l2": [
+                        6.661503346171944,
+                        3.336602190876097,
+                        12.142943017290044,
+                        3.2934994422933634
+                      ],
+                      "head_grad_cos": [
+                        0.5914825720971317,
+                        0.5745830441595858,
+                        0.632256521564273
+                      ],
+                      "loss_by_route": [
+                        1.4510188102722168,
+                        1.412222981452942,
+                        1.4280662536621094,
+                        1.4476960897445679
+                      ],
+                      "reconstructed_loss_error": 4.76837158203125e-07,
+                      "route_common_abs": [
+                        0.010119996964931488,
+                        0.010151644935831428,
+                        0.010512589011341333,
+                        0.009976505301892757
+                      ]
+                    },
+                    {
+                      "affine_l2": [],
+                      "epoch": 5,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "group_within_grad_l2": [
+                        23.48639671771821,
+                        3.5221532587463695,
+                        7.2484885753097945,
+                        2.4151409892316638
+                      ],
+                      "head_grad_cos": [
+                        0.2692010012145929,
+                        0.30788143964620085,
+                        0.3529587541907553
+                      ],
+                      "loss_by_route": [
+                        1.0094088315963745,
+                        1.037251591682434,
+                        1.0406461954116821,
+                        1.0617061853408813
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.011491270735859871,
+                        0.01475837382008649,
+                        0.013247969676996263,
+                        0.014207565458491445
+                      ]
+                    },
+                    {
+                      "affine_l2": [],
+                      "epoch": 50,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "group_within_grad_l2": [
+                        6.517838798721197,
+                        1.0433636960135426,
+                        6.7543856240265265,
+                        1.4503342466473768
+                      ],
+                      "head_grad_cos": [
+                        0.23636831443822398,
+                        0.4356075532008618,
+                        0.4537479526540805
+                      ],
+                      "loss_by_route": [
+                        0.547552764415741,
+                        0.5346901416778564,
+                        0.49778029322624207,
+                        0.4950030446052551
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.014015821432039388,
+                        0.012092506745830178,
+                        0.012057204497978091,
+                        0.011014523915946484
+                      ]
+                    },
+                    {
+                      "affine_l2": [],
+                      "epoch": 100,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "group_within_grad_l2": [
+                        8.526856672929473,
+                        1.3083042003258694,
+                        8.240199611278266,
+                        1.326371524142339
+                      ],
+                      "head_grad_cos": [
+                        0.31037455642203843,
+                        0.4067500750758928,
+                        0.24730461849701635
+                      ],
+                      "loss_by_route": [
+                        0.7869689464569092,
+                        0.782524824142456,
+                        0.8119287490844727,
+                        0.8282194137573242
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.015187579765797043,
+                        0.015220245288219303,
+                        0.013555197569075972,
+                        0.012593057079357095
+                      ]
+                    }
+                  ],
+                  "fit-M4-BNCI2014001-seed5-outer6": [
+                    {
+                      "affine_l2": [],
+                      "epoch": 1,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "group_within_grad_l2": [
+                        6.930893074012874,
+                        3.546792424463223,
+                        11.476114562136367,
+                        3.2379749490744136
+                      ],
+                      "head_grad_cos": [
+                        0.6052819588146716,
+                        0.5913481977540196,
+                        0.6386772695087879
+                      ],
+                      "loss_by_route": [
+                        1.4485087394714355,
+                        1.417044758796692,
+                        1.4169588088989258,
+                        1.4440853595733643
+                      ],
+                      "reconstructed_loss_error": 4.76837158203125e-07,
+                      "route_common_abs": [
+                        0.01038832007907331,
+                        0.010008794721215963,
+                        0.010366701986640692,
+                        0.009858093224465847
+                      ]
+                    },
+                    {
+                      "affine_l2": [],
+                      "epoch": 5,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "group_within_grad_l2": [
+                        15.590488450033924,
+                        3.119513275459562,
+                        9.814200186545687,
+                        2.717418085450287
+                      ],
+                      "head_grad_cos": [
+                        0.39070136665876937,
+                        0.34592452364191073,
+                        0.43570341774572713
+                      ],
+                      "loss_by_route": [
+                        1.0677564144134521,
+                        1.06680166721344,
+                        1.0856044292449951,
+                        1.051609754562378
+                      ],
+                      "reconstructed_loss_error": 4.76837158203125e-07,
+                      "route_common_abs": [
+                        0.012201575096696615,
+                        0.011833322467282414,
+                        0.01507315519546637,
+                        0.011935050133615732
+                      ]
+                    },
+                    {
+                      "affine_l2": [],
+                      "epoch": 50,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "group_within_grad_l2": [
+                        7.650077617907775,
+                        1.1620959936532413,
+                        6.511290490102948,
+                        1.5038023021434772
+                      ],
+                      "head_grad_cos": [
+                        0.3634981430470068,
+                        0.4229165820003772,
+                        0.38406655131133804
+                      ],
+                      "loss_by_route": [
+                        0.5707036852836609,
+                        0.5205107927322388,
+                        0.6029831171035767,
+                        0.5507136583328247
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.012849368283923468,
+                        0.01155204582028091,
+                        0.013722630683332682,
+                        0.012505960301496089
+                      ]
+                    },
+                    {
+                      "affine_l2": [],
+                      "epoch": 100,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "group_within_grad_l2": [
+                        6.9279663794626645,
+                        1.1194716584125985,
+                        11.266749601608115,
+                        1.6448342452749842
+                      ],
+                      "head_grad_cos": [
+                        0.35555357284933264,
+                        0.42524164150067123,
+                        0.35140912357087734
+                      ],
+                      "loss_by_route": [
+                        0.7576431035995483,
+                        0.8857625722885132,
+                        0.8925430774688721,
+                        0.7849535346031189
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.012801603064872324,
+                        0.011718494817614555,
+                        0.012758028184180148,
+                        0.013304850261192769
+                      ]
+                    }
+                  ],
+                  "fit-M4-BNCI2014001-seed5-outer7": [
+                    {
+                      "affine_l2": [],
+                      "epoch": 1,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "group_within_grad_l2": [
+                        8.213062773541843,
+                        3.362914217535585,
+                        11.380757179345268,
+                        3.0326134140698544
+                      ],
+                      "head_grad_cos": [
+                        0.5729450872426376,
+                        0.5521343645667719,
+                        0.613198037994094
+                      ],
+                      "loss_by_route": [
+                        1.4533967971801758,
+                        1.423950433731079,
+                        1.4204366207122803,
+                        1.44118070602417
+                      ],
+                      "reconstructed_loss_error": 4.76837158203125e-07,
+                      "route_common_abs": [
+                        0.010637766099534929,
+                        0.010082528460770845,
+                        0.009650085587054491,
+                        0.00997295486740768
+                      ]
+                    },
+                    {
+                      "affine_l2": [],
+                      "epoch": 5,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "group_within_grad_l2": [
+                        10.621290417263879,
+                        2.55485751181782,
+                        6.305657712208685,
+                        2.6751868571112722
+                      ],
+                      "head_grad_cos": [
+                        0.2635527521516284,
+                        0.23153904959964727,
+                        0.4954014881761758
+                      ],
+                      "loss_by_route": [
+                        1.0946791172027588,
+                        1.1174010038375854,
+                        1.1186513900756836,
+                        1.0433995723724365
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.012684437911957502,
+                        0.011834327386168297,
+                        0.014508805383229628,
+                        0.012225990649312735
+                      ]
+                    },
+                    {
+                      "affine_l2": [],
+                      "epoch": 50,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "group_within_grad_l2": [
+                        6.540815460885254,
+                        1.2485504378993784,
+                        6.417330426744182,
+                        1.3644228844145583
+                      ],
+                      "head_grad_cos": [
+                        0.1925013421976629,
+                        0.3068201017093599,
+                        0.4440657302275174
+                      ],
+                      "loss_by_route": [
+                        0.6111028790473938,
+                        0.5416030883789062,
+                        0.5561318397521973,
+                        0.582446277141571
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.012612215068656951,
+                        0.013881766062695533,
+                        0.00994205684401095,
+                        0.009429960249690339
+                      ]
+                    },
+                    {
+                      "affine_l2": [],
+                      "epoch": 100,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "group_within_grad_l2": [
+                        8.172741762522802,
+                        1.0097335698429608,
+                        14.12442157595119,
+                        1.992775052627771
+                      ],
+                      "head_grad_cos": [
+                        0.497085116835679,
+                        0.5521159949493114,
+                        0.3742919954153438
+                      ],
+                      "loss_by_route": [
+                        0.9224777221679688,
+                        0.8729814887046814,
+                        0.9255622029304504,
+                        0.888522744178772
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.012950776959769428,
+                        0.013609184883534908,
+                        0.014277543853674888,
+                        0.012053392827510834
+                      ]
+                    }
+                  ],
+                  "fit-M4-BNCI2014001-seed5-outer8": [
+                    {
+                      "affine_l2": [],
+                      "epoch": 1,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "group_within_grad_l2": [
+                        7.775791658043792,
+                        3.5817822975000237,
+                        11.567151242675683,
+                        3.0759768039382496
+                      ],
+                      "head_grad_cos": [
+                        0.6000056436683062,
+                        0.5755973405981367,
+                        0.6375944667111474
+                      ],
+                      "loss_by_route": [
+                        1.4591909646987915,
+                        1.4374206066131592,
+                        1.4214160442352295,
+                        1.4399278163909912
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.010776173323392868,
+                        0.010195726994425058,
+                        0.009677400812506676,
+                        0.010218952782452106
+                      ]
+                    },
+                    {
+                      "affine_l2": [],
+                      "epoch": 5,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "group_within_grad_l2": [
+                        7.753362775483416,
+                        2.2060171058133444,
+                        13.343403142622387,
+                        3.54182280924228
+                      ],
+                      "head_grad_cos": [
+                        0.41276933739890637,
+                        0.42062763331707265,
+                        0.3136821680523755
+                      ],
+                      "loss_by_route": [
+                        1.1095280647277832,
+                        1.081621766090393,
+                        1.1128886938095093,
+                        1.0571695566177368
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.013894533040001988,
+                        0.013391720042875477,
+                        0.01190706598572433,
+                        0.010504788253456354
+                      ]
+                    },
+                    {
+                      "affine_l2": [],
+                      "epoch": 50,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "group_within_grad_l2": [
+                        6.072638147223535,
+                        1.2970178984488991,
+                        8.087474252935646,
+                        1.3853339590636895
+                      ],
+                      "head_grad_cos": [
+                        0.3921707719825729,
+                        0.3404222016230463,
+                        0.4338389124439768
+                      ],
+                      "loss_by_route": [
+                        0.5676699876785278,
+                        0.5037901401519775,
+                        0.5965667963027954,
+                        0.5526143312454224
+                      ],
+                      "reconstructed_loss_error": 2.384185791015625e-07,
+                      "route_common_abs": [
+                        0.012116681260522455,
+                        0.012912517529912293,
+                        0.0126334380456683,
+                        0.01242422079667449
+                      ]
+                    },
+                    {
+                      "affine_l2": [],
+                      "epoch": 100,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "group_within_grad_l2": [
+                        8.915891741775377,
+                        0.9990750413232723,
+                        16.428239971706905,
+                        2.183600796540626
+                      ],
+                      "head_grad_cos": [
+                        0.48190791969134145,
+                        0.605776408270738,
+                        0.4998335885261587
+                      ],
+                      "loss_by_route": [
+                        0.9146852493286133,
+                        0.9063910245895386,
+                        0.9010561108589172,
+                        0.812364935874939
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.013427660334855318,
+                        0.014423617394641042,
+                        0.01350950263440609,
+                        0.0116184348880779
+                      ]
+                    }
+                  ],
+                  "fit-P-BNCI2014001-seed3-outer0": [
                     {
                       "affine_l2": [
                         0.0,
@@ -6937,298 +9185,298 @@
                       ],
                       "epoch": 1,
                       "feature_rel_l2": [
-                        0.9240154027938843,
-                        0.4952661991119385,
-                        0.369554728269577
+                        0.8208068609237671,
+                        0.4614543616771698,
+                        0.31196728348731995
                       ],
                       "group_within_grad_l2": [
-                        4.787584307341493,
-                        1.7348680556696128,
-                        6.2587503624664045,
-                        1.8741026326026284
+                        5.341366253751547,
+                        3.5080301288407783,
+                        6.139061773992276,
+                        2.2673600222577197
                       ],
                       "head_grad_cos": [
-                        0.0760360743957292,
-                        0.3315653820849722,
-                        -0.04731440650102209
+                        0.46067705005302767,
+                        0.5498652595199758,
+                        0.40961386739654637
                       ],
                       "loss_by_route": [
-                        1.3786455392837524,
-                        1.4025936126708984,
-                        1.3791909217834473,
-                        1.4596129655838013
+                        1.3516530990600586,
+                        1.362202763557434,
+                        1.3379285335540771,
+                        1.389280080795288
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.011449883109889925,
+                        0.010394993238151073,
+                        0.01003317884169519,
+                        0.011468197917565703
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        0.6604750752449036,
+                        0.5560757517814636,
+                        0.3383634388446808
+                      ],
+                      "epoch": 5,
+                      "feature_rel_l2": [
+                        1.0143784284591675,
+                        0.5710136294364929,
+                        0.4719570279121399
+                      ],
+                      "group_within_grad_l2": [
+                        2.34000426323452,
+                        1.9860760688925916,
+                        4.646678485641844,
+                        2.3044606985070573
+                      ],
+                      "head_grad_cos": [
+                        0.34335390436551927,
+                        0.5039170167084674,
+                        -0.32273723522464814
+                      ],
+                      "loss_by_route": [
+                        1.1541087627410889,
+                        1.1655590534210205,
+                        1.142226219177246,
+                        1.2077369689941406
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.010609090328216553,
+                        0.010223757475614548,
+                        0.012862378149293363,
+                        0.013037793280091137
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        6.048130989074707,
+                        4.424180030822754,
+                        2.972918748855591
+                      ],
+                      "epoch": 50,
+                      "feature_rel_l2": [
+                        0.9449920654296875,
+                        0.7682939767837524,
+                        0.6590413451194763
+                      ],
+                      "group_within_grad_l2": [
+                        6.262932180620778,
+                        1.3069854625821036,
+                        7.463673008168615,
+                        1.5111004781474804
+                      ],
+                      "head_grad_cos": [
+                        0.13339453265527815,
+                        0.19194534239219663,
+                        0.1768232840870191
+                      ],
+                      "loss_by_route": [
+                        0.8272089958190918,
+                        0.9309449195861816,
+                        0.8294640183448792,
+                        0.8786513805389404
+                      ],
+                      "reconstructed_loss_error": 4.76837158203125e-07,
+                      "route_common_abs": [
+                        0.014456171949859709,
+                        0.014977631653891876,
+                        0.014307526362244971,
+                        0.014583146268705605
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        7.773558139801025,
+                        6.116789817810059,
+                        4.831573963165283
+                      ],
+                      "epoch": 100,
+                      "feature_rel_l2": [
+                        0.9616185426712036,
+                        0.5799478888511658,
+                        0.6033244132995605
+                      ],
+                      "group_within_grad_l2": [
+                        4.558736822546097,
+                        0.8930374187350765,
+                        6.297420742688888,
+                        0.871910701354165
+                      ],
+                      "head_grad_cos": [
+                        0.28290875214865213,
+                        0.33728404543464613,
+                        -0.008293695505043297
+                      ],
+                      "loss_by_route": [
+                        0.7651134133338928,
+                        0.8424732685089111,
+                        0.6933375000953674,
+                        1.0068554878234863
+                      ],
+                      "reconstructed_loss_error": 2.384185791015625e-07,
+                      "route_common_abs": [
+                        0.014455037075094879,
+                        0.013132962572854012,
+                        0.013922243379056454,
+                        0.01380555955984164
+                      ]
+                    }
+                  ],
+                  "fit-P-BNCI2014001-seed3-outer1": [
+                    {
+                      "affine_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "epoch": 1,
+                      "feature_rel_l2": [
+                        0.855262815952301,
+                        0.48662909865379333,
+                        0.3195597231388092
+                      ],
+                      "group_within_grad_l2": [
+                        4.719614905535373,
+                        3.5062284084033326,
+                        5.985935436463529,
+                        2.2036427630855373
+                      ],
+                      "head_grad_cos": [
+                        0.41438317825603194,
+                        0.5236625889493404,
+                        0.43346010372687677
+                      ],
+                      "loss_by_route": [
+                        1.3631389141082764,
+                        1.3694605827331543,
+                        1.339129090309143,
+                        1.3868389129638672
+                      ],
+                      "reconstructed_loss_error": 4.76837158203125e-07,
+                      "route_common_abs": [
+                        0.009828274371102452,
+                        0.010467474814504385,
+                        0.010147648630663753,
+                        0.01165659911930561
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        0.6698927283287048,
+                        0.5216963291168213,
+                        0.3143833577632904
+                      ],
+                      "epoch": 5,
+                      "feature_rel_l2": [
+                        0.9584436416625977,
+                        0.5518314838409424,
+                        0.4734323024749756
+                      ],
+                      "group_within_grad_l2": [
+                        3.024912545968449,
+                        2.008316425465833,
+                        4.658738641693813,
+                        2.374574663808506
+                      ],
+                      "head_grad_cos": [
+                        0.3652654847827569,
+                        0.5517382706782489,
+                        -0.3355263030738458
+                      ],
+                      "loss_by_route": [
+                        1.1223808526992798,
+                        1.159419059753418,
+                        1.1031229496002197,
+                        1.1390258073806763
                       ],
                       "reconstructed_loss_error": 9.5367431640625e-07,
                       "route_common_abs": [
-                        0.010719532612711191,
-                        0.011387012898921967,
-                        0.00955915474332869,
-                        0.009969390230253339
+                        0.011780672241002321,
+                        0.01128339720889926,
+                        0.012760845478624105,
+                        0.013358153402805328
                       ]
                     },
                     {
                       "affine_l2": [
-                        0.6294631361961365,
-                        0.5438206195831299,
-                        0.3094779849052429
-                      ],
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        1.0909335613250732,
-                        0.5766301155090332,
-                        0.45027461647987366
-                      ],
-                      "group_within_grad_l2": [
-                        3.931335757678527,
-                        1.727265875683135,
-                        4.426378681623594,
-                        2.542647430355182
-                      ],
-                      "head_grad_cos": [
-                        0.10316554453783473,
-                        0.30101802334958905,
-                        0.023333785025177897
-                      ],
-                      "loss_by_route": [
-                        1.2309844493865967,
-                        1.293910026550293,
-                        1.1637697219848633,
-                        1.2010443210601807
-                      ],
-                      "reconstructed_loss_error": 4.76837158203125e-07,
-                      "route_common_abs": [
-                        0.012292530853301287,
-                        0.014267839025706053,
-                        0.013570377079304308,
-                        0.012532548047602177
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        4.861110687255859,
-                        4.641465663909912,
-                        2.414527654647827
+                        5.149925231933594,
+                        4.179657936096191,
+                        2.405999183654785
                       ],
                       "epoch": 50,
                       "feature_rel_l2": [
-                        0.9132686853408813,
-                        0.8321687579154968,
-                        0.6702616214752197
+                        0.8146247267723083,
+                        0.7148427963256836,
+                        0.6518529653549194
                       ],
                       "group_within_grad_l2": [
-                        7.636283208539071,
-                        1.3770160080798195,
-                        6.901755570268341,
-                        1.4908684887365784
+                        6.784239865915513,
+                        1.5202494972683411,
+                        9.529958354885835,
+                        1.6103883693534229
                       ],
                       "head_grad_cos": [
-                        0.13176247234232608,
-                        0.27752606637478117,
-                        0.19773791446139274
+                        0.24933442956339225,
+                        0.2614246374689474,
+                        0.21891836264470385
                       ],
                       "loss_by_route": [
-                        0.840640664100647,
-                        0.9968280792236328,
-                        0.8640518188476562,
-                        1.070094108581543
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.012562317308038473,
-                        0.014997868674981873,
-                        0.012839843984693289,
-                        0.012915692059323192
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        6.273986339569092,
-                        6.242912769317627,
-                        3.762855291366577
-                      ],
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.8677156567573547,
-                        0.8009006977081299,
-                        0.7310078144073486
-                      ],
-                      "group_within_grad_l2": [
-                        5.589815917304523,
-                        1.0423050896347594,
-                        9.544678809832101,
-                        1.2002204401130865
-                      ],
-                      "head_grad_cos": [
-                        0.3438324600366708,
-                        0.3549679442212634,
-                        0.13252254408172076
-                      ],
-                      "loss_by_route": [
-                        0.6836205720901489,
-                        0.7738155126571655,
-                        0.7836931943893433,
-                        0.8034842014312744
+                        0.756609320640564,
+                        0.9099206328392029,
+                        0.8186595439910889,
+                        0.9036461114883423
                       ],
                       "reconstructed_loss_error": 2.384185791015625e-07,
                       "route_common_abs": [
-                        0.014416528400033712,
-                        0.014179431484080851,
-                        0.014993368778959848,
-                        0.013306953012943268
-                      ]
-                    }
-                  ],
-                  "fit-P-BNCI2014001-seed6-outer3": [
-                    {
-                      "affine_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.9225925207138062,
-                        0.4973829686641693,
-                        0.37567201256752014
-                      ],
-                      "group_within_grad_l2": [
-                        3.9048271651759006,
-                        1.9224195964710278,
-                        5.5725920591841644,
-                        1.8803942836881566
-                      ],
-                      "head_grad_cos": [
-                        0.15312750739464848,
-                        0.371426720525151,
-                        -0.058134276408039864
-                      ],
-                      "loss_by_route": [
-                        1.3890279531478882,
-                        1.3953008651733398,
-                        1.378015160560608,
-                        1.4840734004974365
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.010669054929167032,
-                        0.011238651582971215,
-                        0.009574993513524532,
-                        0.009943944634869695
+                        0.012811792956199497,
+                        0.014925239083822817,
+                        0.015125091988011263,
+                        0.015500816687563201
                       ]
                     },
                     {
                       "affine_l2": [
-                        0.6229453086853027,
-                        0.5066606998443604,
-                        0.3490460216999054
-                      ],
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        1.0888680219650269,
-                        0.5839700698852539,
-                        0.47309136390686035
-                      ],
-                      "group_within_grad_l2": [
-                        3.9601620855362523,
-                        1.7577745820700845,
-                        5.285970112082028,
-                        2.32530952424687
-                      ],
-                      "head_grad_cos": [
-                        0.12799008834192946,
-                        0.28893618546853683,
-                        -0.024918029666087423
-                      ],
-                      "loss_by_route": [
-                        1.1815389394760132,
-                        1.2334473133087158,
-                        1.1763821840286255,
-                        1.215682029724121
-                      ],
-                      "reconstructed_loss_error": 4.76837158203125e-07,
-                      "route_common_abs": [
-                        0.014041871472727507,
-                        0.012820671778172255,
-                        0.012400565203279257,
-                        0.012199955177493393
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        5.132133483886719,
-                        4.125549793243408,
-                        2.767730236053467
-                      ],
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.824681282043457,
-                        0.7346789240837097,
-                        0.6573784351348877
-                      ],
-                      "group_within_grad_l2": [
-                        13.633154281190818,
-                        1.3609860136889866,
-                        6.758963894927084,
-                        1.221475530121937
-                      ],
-                      "head_grad_cos": [
-                        0.23112303744461382,
-                        0.2903981915734079,
-                        0.11272928664525886
-                      ],
-                      "loss_by_route": [
-                        0.8137825727462769,
-                        0.8532000184059143,
-                        0.7756539583206177,
-                        0.9312908053398132
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.011907103005796671,
-                        0.014084128837566823,
-                        0.012615355313755572,
-                        0.015514587556026527
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        6.583677768707275,
-                        5.248386859893799,
-                        4.3099470138549805
+                        6.684355735778809,
+                        5.936272621154785,
+                        3.9943490028381348
                       ],
                       "epoch": 100,
                       "feature_rel_l2": [
-                        0.8447547554969788,
-                        0.744500458240509,
-                        0.7674878239631653
+                        0.8761119842529297,
+                        0.5339375138282776,
+                        0.6136661767959595
                       ],
                       "group_within_grad_l2": [
-                        5.394526858840684,
-                        0.9962546939652582,
-                        10.434916355272549,
-                        1.1599859596209174
+                        5.717963196947683,
+                        1.1949245323311455,
+                        7.339331513070156,
+                        1.0247020992291138
                       ],
                       "head_grad_cos": [
-                        0.20311426418926487,
-                        0.2362779152597655,
-                        0.06736786693269434
+                        0.4635653990691051,
+                        0.44393872493040654,
+                        -0.02934146960101498
                       ],
                       "loss_by_route": [
-                        0.6119770407676697,
-                        0.7889053821563721,
-                        0.6214709281921387,
-                        0.7785515189170837
+                        0.8164384365081787,
+                        0.6325293779373169,
+                        0.6889333128929138,
+                        0.9041079878807068
                       ],
-                      "reconstructed_loss_error": 0.0,
+                      "reconstructed_loss_error": 2.384185791015625e-07,
                       "route_common_abs": [
-                        0.01559648955026205,
-                        0.01479752795813738,
-                        0.01523508431364462,
-                        0.015620776975993067
+                        0.01550766928237124,
+                        0.012073290185071528,
+                        0.014207830652594566,
+                        0.013985241937916726
                       ]
                     }
                   ],
-                  "fit-P-BNCI2014001-seed6-outer4": [
+                  "fit-P-BNCI2014001-seed3-outer2": [
                     {
                       "affine_l2": [
                         0.0,
@@ -7237,148 +9485,148 @@
                       ],
                       "epoch": 1,
                       "feature_rel_l2": [
-                        0.9269362092018127,
-                        0.4969273507595062,
-                        0.37242791056632996
+                        0.8327701091766357,
+                        0.47388720512390137,
+                        0.3154623806476593
                       ],
                       "group_within_grad_l2": [
-                        4.1087593772559465,
-                        1.865685817741136,
-                        5.717793805245486,
-                        1.8573439523592743
+                        5.139728432948523,
+                        3.7062750356018044,
+                        6.823368761374586,
+                        2.1287250481198834
                       ],
                       "head_grad_cos": [
-                        0.13713548212059365,
-                        0.36133573935543195,
-                        -0.0850563442437608
+                        0.450314996642424,
+                        0.5541441337996195,
+                        0.46020933869059577
                       ],
                       "loss_by_route": [
-                        1.3904385566711426,
-                        1.398219108581543,
-                        1.3795299530029297,
-                        1.4813456535339355
+                        1.365362524986267,
+                        1.3763172626495361,
+                        1.3537466526031494,
+                        1.392728328704834
                       ],
                       "reconstructed_loss_error": 4.76837158203125e-07,
                       "route_common_abs": [
-                        0.010671199299395084,
-                        0.011245339177548885,
-                        0.009582814760506153,
-                        0.009952581720426679
+                        0.009873288916423917,
+                        0.010383524699136615,
+                        0.010160078527405858,
+                        0.01163317495957017
                       ]
                     },
                     {
                       "affine_l2": [
-                        0.620823323726654,
-                        0.5578044652938843,
-                        0.32918837666511536
+                        0.7182703018188477,
+                        0.536787211894989,
+                        0.3204379081726074
                       ],
                       "epoch": 5,
                       "feature_rel_l2": [
-                        1.053154468536377,
-                        0.5614675283432007,
-                        0.4171748459339142
+                        0.9910928606987,
+                        0.5671912431716919,
+                        0.48114296793937683
                       ],
                       "group_within_grad_l2": [
-                        4.305172744741364,
-                        1.73591363966948,
-                        4.58989938871745,
-                        2.6383652651549263
+                        3.0753037852555303,
+                        2.083295401363926,
+                        3.69022216043263,
+                        2.4206716452241164
                       ],
                       "head_grad_cos": [
-                        0.24722324460830147,
-                        0.3734877574384697,
-                        0.051387750522578636
+                        0.35362873405987105,
+                        0.5483352030704851,
+                        -0.26891894170835806
                       ],
                       "loss_by_route": [
-                        1.1496152877807617,
-                        1.2356953620910645,
-                        1.1334487199783325,
-                        1.1899268627166748
+                        1.1846387386322021,
+                        1.2117512226104736,
+                        1.207162618637085,
+                        1.1845519542694092
                       ],
                       "reconstructed_loss_error": 4.76837158203125e-07,
                       "route_common_abs": [
-                        0.0134199935127981,
-                        0.014303126721642911,
-                        0.012469194829463959,
-                        0.013338836841285229
+                        0.01174385379999876,
+                        0.010189172811806202,
+                        0.012296752538532019,
+                        0.011590400012210011
                       ]
                     },
                     {
                       "affine_l2": [
-                        4.940457820892334,
-                        4.242744445800781,
-                        2.6090924739837646
+                        6.205586910247803,
+                        4.677805423736572,
+                        2.710758686065674
                       ],
                       "epoch": 50,
                       "feature_rel_l2": [
-                        0.854732871055603,
-                        0.7533029317855835,
-                        0.6415149569511414
+                        0.9514474868774414,
+                        0.7397083640098572,
+                        0.6611229181289673
                       ],
                       "group_within_grad_l2": [
-                        9.70780588969687,
-                        1.3407244531411668,
-                        6.102472846810656,
-                        1.1976773660002746
+                        6.273310515248063,
+                        1.5150672230928188,
+                        8.337070673917001,
+                        1.7169058478419306
                       ],
                       "head_grad_cos": [
-                        0.19702905979439064,
-                        0.23378086154279493,
-                        0.06703566197562501
+                        0.19802173946098567,
+                        0.2702023343358913,
+                        0.14992279114720564
                       ],
                       "loss_by_route": [
-                        0.8415799736976624,
-                        0.8204735517501831,
-                        0.8920333385467529,
-                        0.9770867824554443
+                        0.9505008459091187,
+                        0.9631522297859192,
+                        0.9400928616523743,
+                        0.9454163312911987
                       ],
-                      "reconstructed_loss_error": 0.0,
+                      "reconstructed_loss_error": 2.384185791015625e-07,
                       "route_common_abs": [
-                        0.014473908879153896,
-                        0.014783044309297111,
-                        0.013442320821923204,
-                        0.014505538041703403
+                        0.014714777935296297,
+                        0.014613583669415675,
+                        0.015491839196329238,
+                        0.014160444792651106
                       ]
                     },
                     {
                       "affine_l2": [
-                        6.351468563079834,
-                        5.6144232749938965,
-                        4.123575210571289
+                        7.719987869262695,
+                        6.40873908996582,
+                        4.062140941619873
                       ],
                       "epoch": 100,
                       "feature_rel_l2": [
-                        0.8415259122848511,
-                        0.7038065791130066,
-                        0.754120945930481
+                        0.9613077640533447,
+                        0.5663621425628662,
+                        0.6243037581443787
                       ],
                       "group_within_grad_l2": [
-                        4.714600750157637,
-                        1.0093194216504384,
-                        11.024260444529569,
-                        0.8630025648540168
+                        6.026545047674752,
+                        0.9247325376646458,
+                        7.1618810776345,
+                        0.9983435041719785
                       ],
                       "head_grad_cos": [
-                        0.12319331111368481,
-                        0.2061777201569705,
-                        -0.02725567155753446
+                        0.3422501304659431,
+                        0.45935836150564535,
+                        0.052965978276749245
                       ],
                       "loss_by_route": [
-                        0.6497096419334412,
-                        0.715415358543396,
-                        0.6665347814559937,
-                        0.7319914698600769
+                        0.7306912541389465,
+                        0.8647514581680298,
+                        0.7850574254989624,
+                        0.9072468876838684
                       ],
-                      "reconstructed_loss_error": 0.0,
+                      "reconstructed_loss_error": 2.384185791015625e-07,
                       "route_common_abs": [
-                        0.015110770182218403,
-                        0.015410840151048433,
-                        0.014775939635001123,
-                        0.01557806134223938
+                        0.012359387474134564,
+                        0.013522435678169131,
+                        0.01360297406790778,
+                        0.0133648653900309
                       ]
                     }
                   ],
-                  "fit-P-BNCI2014001-seed6-outer5": [
+                  "fit-P-BNCI2014001-seed3-outer3": [
                     {
                       "affine_l2": [
                         0.0,
@@ -7387,148 +9635,898 @@
                       ],
                       "epoch": 1,
                       "feature_rel_l2": [
-                        0.9304338097572327,
-                        0.4872407913208008,
-                        0.37575533986091614
+                        0.835452139377594,
+                        0.46602341532707214,
+                        0.31520217657089233
                       ],
                       "group_within_grad_l2": [
-                        4.241973684767644,
-                        1.7516648476882675,
-                        5.439442832884662,
-                        1.7672624751938204
+                        4.784351683847475,
+                        3.57499636270095,
+                        6.800477943253627,
+                        2.124741624838247
                       ],
                       "head_grad_cos": [
-                        0.12309332919428916,
-                        0.3503070711235209,
-                        -0.11779059534566524
+                        0.4255106110134075,
+                        0.5399106820941937,
+                        0.4562568118455182
                       ],
                       "loss_by_route": [
-                        1.3845994472503662,
-                        1.4063775539398193,
-                        1.3796941041946411,
-                        1.4703367948532104
+                        1.365863561630249,
+                        1.3742830753326416,
+                        1.3401575088500977,
+                        1.3876186609268188
+                      ],
+                      "reconstructed_loss_error": 4.76837158203125e-07,
+                      "route_common_abs": [
+                        0.009835299686528742,
+                        0.010338583728298545,
+                        0.010127604240551591,
+                        0.011589791858568788
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        0.653616726398468,
+                        0.5010813474655151,
+                        0.31026411056518555
+                      ],
+                      "epoch": 5,
+                      "feature_rel_l2": [
+                        0.961818277835846,
+                        0.5449719429016113,
+                        0.46533581614494324
+                      ],
+                      "group_within_grad_l2": [
+                        3.6530087543158354,
+                        1.992826184143789,
+                        4.3862051614843,
+                        2.392512636554864
+                      ],
+                      "head_grad_cos": [
+                        0.38547956653631027,
+                        0.5547308757958146,
+                        -0.27096980687335187
+                      ],
+                      "loss_by_route": [
+                        1.1236745119094849,
+                        1.1647984981536865,
+                        1.1490542888641357,
+                        1.1479750871658325
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.01151397341163829,
+                        0.01111389766447246,
+                        0.011815378908067942,
+                        0.012847467325627804
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        6.145561218261719,
+                        4.806478977203369,
+                        2.8059773445129395
+                      ],
+                      "epoch": 50,
+                      "feature_rel_l2": [
+                        0.9530521035194397,
+                        0.7658326625823975,
+                        0.628125786781311
+                      ],
+                      "group_within_grad_l2": [
+                        7.190498155177981,
+                        1.716022817065466,
+                        8.63579301708016,
+                        1.5025599035594035
+                      ],
+                      "head_grad_cos": [
+                        0.16449441010892868,
+                        0.30516172249724866,
+                        0.3454266488369495
+                      ],
+                      "loss_by_route": [
+                        0.855618953704834,
+                        1.0385689735412598,
+                        0.8774120807647705,
+                        1.0135549306869507
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.01520665385760367,
+                        0.015086956904269755,
+                        0.01451911927870242,
+                        0.013599972538941074
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        7.67712926864624,
+                        6.272111892700195,
+                        4.232632637023926
+                      ],
+                      "epoch": 100,
+                      "feature_rel_l2": [
+                        1.006716012954712,
+                        0.5565934181213379,
+                        0.5899892449378967
+                      ],
+                      "group_within_grad_l2": [
+                        5.049349129941413,
+                        0.9712997951292925,
+                        5.368390689994574,
+                        1.0119748123727423
+                      ],
+                      "head_grad_cos": [
+                        0.28253406416774035,
+                        0.4859824942336136,
+                        0.023849478809272677
+                      ],
+                      "loss_by_route": [
+                        0.6914540529251099,
+                        0.7415595054626465,
+                        0.6718218326568604,
+                        0.8347055912017822
+                      ],
+                      "reconstructed_loss_error": 2.384185791015625e-07,
+                      "route_common_abs": [
+                        0.01416507680551149,
+                        0.011976568726822734,
+                        0.01333811860968126,
+                        0.013720833696424961
+                      ]
+                    }
+                  ],
+                  "fit-P-BNCI2014001-seed3-outer4": [
+                    {
+                      "affine_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "epoch": 1,
+                      "feature_rel_l2": [
+                        0.837482750415802,
+                        0.4733112156391144,
+                        0.31079044938087463
+                      ],
+                      "group_within_grad_l2": [
+                        4.945431946988366,
+                        3.5475834000868907,
+                        6.616730692811481,
+                        2.141570367445715
+                      ],
+                      "head_grad_cos": [
+                        0.4365868707778918,
+                        0.5406184665397589,
+                        0.4552024492150806
+                      ],
+                      "loss_by_route": [
+                        1.3673222064971924,
+                        1.3669859170913696,
+                        1.3518977165222168,
+                        1.3878226280212402
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.009829419082961977,
+                        0.010363812791183591,
+                        0.010089697083458304,
+                        0.01157258334569633
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        0.5925928950309753,
+                        0.5022004842758179,
+                        0.31130096316337585
+                      ],
+                      "epoch": 5,
+                      "feature_rel_l2": [
+                        0.9404968023300171,
+                        0.5462475419044495,
+                        0.3987967371940613
+                      ],
+                      "group_within_grad_l2": [
+                        3.57338603134702,
+                        2.176318726879319,
+                        4.534843591007959,
+                        2.525019991123535
+                      ],
+                      "head_grad_cos": [
+                        0.40835674653765425,
+                        0.519025280152903,
+                        -0.16174977197002244
+                      ],
+                      "loss_by_route": [
+                        1.1437002420425415,
+                        1.1982438564300537,
+                        1.156860113143921,
+                        1.187687873840332
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.010854643769562244,
+                        0.011469869408756495,
+                        0.012318451423197985,
+                        0.01194421760737896
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        4.591200351715088,
+                        3.831291675567627,
+                        2.4097208976745605
+                      ],
+                      "epoch": 50,
+                      "feature_rel_l2": [
+                        0.7808697819709778,
+                        0.6725257635116577,
+                        0.6357598900794983
+                      ],
+                      "group_within_grad_l2": [
+                        6.605904511431256,
+                        1.4376174489889308,
+                        6.931146359295592,
+                        1.6108219324925508
+                      ],
+                      "head_grad_cos": [
+                        0.23643995273736615,
+                        0.40222331010527596,
+                        0.2054091324865367
+                      ],
+                      "loss_by_route": [
+                        0.8413304090499878,
+                        0.9827442169189453,
+                        0.8267087936401367,
+                        0.8753008842468262
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.015246651455527171,
+                        0.014118554070591927,
+                        0.014536047383444384,
+                        0.015133435605093837
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        6.038971424102783,
+                        5.4622955322265625,
+                        3.8850202560424805
+                      ],
+                      "epoch": 100,
+                      "feature_rel_l2": [
+                        0.8593408465385437,
+                        0.5393469929695129,
+                        0.6287376284599304
+                      ],
+                      "group_within_grad_l2": [
+                        5.2837751787771285,
+                        0.944072361303975,
+                        5.541148288924339,
+                        0.9223508445035122
+                      ],
+                      "head_grad_cos": [
+                        0.3194514785511602,
+                        0.4825050381496549,
+                        -0.035382790122974905
+                      ],
+                      "loss_by_route": [
+                        0.7222601175308228,
+                        0.6885585784912109,
+                        0.679206132888794,
+                        0.8150992393493652
+                      ],
+                      "reconstructed_loss_error": 2.384185791015625e-07,
+                      "route_common_abs": [
+                        0.01440587779507041,
+                        0.014022748684510589,
+                        0.014355567778693512,
+                        0.01333931041881442
+                      ]
+                    }
+                  ],
+                  "fit-P-BNCI2014001-seed3-outer5": [
+                    {
+                      "affine_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "epoch": 1,
+                      "feature_rel_l2": [
+                        0.835284948348999,
+                        0.4621058404445648,
+                        0.31799811124801636
+                      ],
+                      "group_within_grad_l2": [
+                        5.438811963767078,
+                        3.7334844819901574,
+                        6.294139585133788,
+                        2.284053075424157
+                      ],
+                      "head_grad_cos": [
+                        0.4561061949455648,
+                        0.5769425505860897,
+                        0.4723254597315869
+                      ],
+                      "loss_by_route": [
+                        1.375028371810913,
+                        1.3607521057128906,
+                        1.35884690284729,
+                        1.384714126586914
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.009935556445270777,
+                        0.011172524187713861,
+                        0.010246860329061747,
+                        0.0117540352512151
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        0.5568355917930603,
+                        0.45414188504219055,
+                        0.3211856484413147
+                      ],
+                      "epoch": 5,
+                      "feature_rel_l2": [
+                        0.9666452407836914,
+                        0.5401571393013,
+                        0.44175273180007935
+                      ],
+                      "group_within_grad_l2": [
+                        3.6328492660729585,
+                        1.9464019603028622,
+                        3.764893993437814,
+                        2.2372770305415934
+                      ],
+                      "head_grad_cos": [
+                        0.2993642482061346,
+                        0.5126027346787989,
+                        -0.11835039334208489
+                      ],
+                      "loss_by_route": [
+                        1.1215124130249023,
+                        1.1679335832595825,
+                        1.1142017841339111,
+                        1.1570897102355957
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.011895942036062479,
+                        0.010796816786751151,
+                        0.01182651286944747,
+                        0.013339146971702576
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        5.737489223480225,
+                        4.992166519165039,
+                        2.33902907371521
+                      ],
+                      "epoch": 50,
+                      "feature_rel_l2": [
+                        0.8488315939903259,
+                        0.7301162481307983,
+                        0.6931732296943665
+                      ],
+                      "group_within_grad_l2": [
+                        7.095576849132839,
+                        1.3571509178633534,
+                        10.397917649691935,
+                        1.5464912259911878
+                      ],
+                      "head_grad_cos": [
+                        0.11433127685882262,
+                        0.25312664649924976,
+                        0.13107912958146492
+                      ],
+                      "loss_by_route": [
+                        0.702968955039978,
+                        1.0082820653915405,
+                        0.836035430431366,
+                        0.8452050685882568
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.01241160836070776,
+                        0.015569152135384456,
+                        0.012900760280899704,
+                        0.013054955343250185
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        7.628266334533691,
+                        6.517208099365234,
+                        3.8003783226013184
+                      ],
+                      "epoch": 100,
+                      "feature_rel_l2": [
+                        0.8859638571739197,
+                        0.5580344796180725,
+                        0.6100931763648987
+                      ],
+                      "group_within_grad_l2": [
+                        10.780485323756128,
+                        0.901001840222294,
+                        7.996932208776129,
+                        0.9484359904008296
+                      ],
+                      "head_grad_cos": [
+                        0.29532113901037416,
+                        0.30648900239274574,
+                        0.08585595381111868
+                      ],
+                      "loss_by_route": [
+                        0.655518114566803,
+                        0.6509900689125061,
+                        0.7106997966766357,
+                        0.8406060934066772
+                      ],
+                      "reconstructed_loss_error": 2.384185791015625e-07,
+                      "route_common_abs": [
+                        0.012452929746359587,
+                        0.013748537050560117,
+                        0.0131364117260091,
+                        0.013540028361603618
+                      ]
+                    }
+                  ],
+                  "fit-P-BNCI2014001-seed3-outer6": [
+                    {
+                      "affine_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "epoch": 1,
+                      "feature_rel_l2": [
+                        0.8328083753585815,
+                        0.46232128143310547,
+                        0.3165031969547272
+                      ],
+                      "group_within_grad_l2": [
+                        5.17512858704364,
+                        3.667148872345149,
+                        6.2467714380100405,
+                        2.1209641360886504
+                      ],
+                      "head_grad_cos": [
+                        0.4357129790934223,
+                        0.5635012031818559,
+                        0.445595284088686
+                      ],
+                      "loss_by_route": [
+                        1.381305456161499,
+                        1.368018388748169,
+                        1.364219069480896,
+                        1.389501929283142
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.009916423121467233,
+                        0.011149537283927202,
+                        0.010425444692373276,
+                        0.011702741263434291
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        0.620269775390625,
+                        0.4506654143333435,
+                        0.31100741028785706
+                      ],
+                      "epoch": 5,
+                      "feature_rel_l2": [
+                        1.007763147354126,
+                        0.5681989192962646,
+                        0.4151661694049835
+                      ],
+                      "group_within_grad_l2": [
+                        3.140594255745322,
+                        1.7707740545185706,
+                        5.083709891302827,
+                        2.288862359579725
+                      ],
+                      "head_grad_cos": [
+                        0.18138321196609836,
+                        0.46333935748687366,
+                        -0.056024015953059315
+                      ],
+                      "loss_by_route": [
+                        1.1179451942443848,
+                        1.1943087577819824,
+                        1.1587822437286377,
+                        1.1702643632888794
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.011051067616790533,
+                        0.01129230484366417,
+                        0.012265761848539114,
+                        0.012959751911694184
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        4.812244892120361,
+                        4.453035354614258,
+                        2.486293077468872
+                      ],
+                      "epoch": 50,
+                      "feature_rel_l2": [
+                        0.8072164058685303,
+                        0.7534565925598145,
+                        0.6728044748306274
+                      ],
+                      "group_within_grad_l2": [
+                        4.9198511405578556,
+                        1.2969223701464287,
+                        7.0469699112439,
+                        1.545174352688039
+                      ],
+                      "head_grad_cos": [
+                        0.2867554738972477,
+                        0.27516154613770194,
+                        0.15738086216200733
+                      ],
+                      "loss_by_route": [
+                        0.7952297925949097,
+                        0.9885193705558777,
+                        0.8328598737716675,
+                        0.8306959271430969
+                      ],
+                      "reconstructed_loss_error": 4.76837158203125e-07,
+                      "route_common_abs": [
+                        0.014638977707363665,
+                        0.014773000730201602,
+                        0.01314574759453535,
+                        0.011804224457591772
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        6.0268874168396,
+                        5.963197708129883,
+                        4.232988357543945
+                      ],
+                      "epoch": 100,
+                      "feature_rel_l2": [
+                        0.9414349794387817,
+                        0.5479621887207031,
+                        0.6033573150634766
+                      ],
+                      "group_within_grad_l2": [
+                        4.304557424057673,
+                        1.1863255725016812,
+                        5.836358990673512,
+                        0.9565628951627441
+                      ],
+                      "head_grad_cos": [
+                        0.39585495279686844,
+                        0.522387080361373,
+                        -0.11443847237252042
+                      ],
+                      "loss_by_route": [
+                        0.7748863697052002,
+                        0.7458919286727905,
+                        0.7735267877578735,
+                        0.9106175303459167
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.012535174610093236,
+                        0.01385152674629353,
+                        0.013797768391668797,
+                        0.014040375361219049
+                      ]
+                    }
+                  ],
+                  "fit-P-BNCI2014001-seed3-outer7": [
+                    {
+                      "affine_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "epoch": 1,
+                      "feature_rel_l2": [
+                        0.8689377307891846,
+                        0.46233442425727844,
+                        0.31240004301071167
+                      ],
+                      "group_within_grad_l2": [
+                        5.691582115956643,
+                        3.844830263180129,
+                        6.513385299641009,
+                        2.145068374810812
+                      ],
+                      "head_grad_cos": [
+                        0.4595926623105767,
+                        0.5814896503749571,
+                        0.4451995594900836
+                      ],
+                      "loss_by_route": [
+                        1.3963572978973389,
+                        1.3692119121551514,
+                        1.3800022602081299,
+                        1.412528157234192
+                      ],
+                      "reconstructed_loss_error": 4.76837158203125e-07,
+                      "route_common_abs": [
+                        0.010214551817625761,
+                        0.011183146852999926,
+                        0.010448080720379949,
+                        0.011770296143367887
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        0.7095200419425964,
+                        0.5375936627388,
+                        0.34550681710243225
+                      ],
+                      "epoch": 5,
+                      "feature_rel_l2": [
+                        1.0034074783325195,
+                        0.5946457386016846,
+                        0.4096394181251526
+                      ],
+                      "group_within_grad_l2": [
+                        3.524720225885156,
+                        1.9230145187811898,
+                        4.4181475532521155,
+                        2.533808561191811
+                      ],
+                      "head_grad_cos": [
+                        0.14546762443557945,
+                        0.4198745968161171,
+                        0.0047977075000700704
+                      ],
+                      "loss_by_route": [
+                        1.193353533744812,
+                        1.2528674602508545,
+                        1.2067055702209473,
+                        1.2838759422302246
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.013189570046961308,
+                        0.010553010739386082,
+                        0.011173082748427987,
+                        0.013769048266112804
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        5.665889739990234,
+                        4.574717044830322,
+                        2.4758431911468506
+                      ],
+                      "epoch": 50,
+                      "feature_rel_l2": [
+                        0.8943220973014832,
+                        0.7792104482650757,
+                        0.6784376502037048
+                      ],
+                      "group_within_grad_l2": [
+                        4.921783723627844,
+                        1.0510668317547236,
+                        7.975862695875745,
+                        1.427631073151451
+                      ],
+                      "head_grad_cos": [
+                        0.10358032590536502,
+                        0.26436156205706624,
+                        0.04006124303268965
+                      ],
+                      "loss_by_route": [
+                        0.7575164437294006,
+                        1.0012531280517578,
+                        0.9073100090026855,
+                        0.9546817541122437
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.013053799280896783,
+                        0.014998062106315047,
+                        0.015044386498630047,
+                        0.014313983905594796
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        7.149624824523926,
+                        6.221135139465332,
+                        3.7996203899383545
+                      ],
+                      "epoch": 100,
+                      "feature_rel_l2": [
+                        0.9873337745666504,
+                        0.6101357936859131,
+                        0.6032857298851013
+                      ],
+                      "group_within_grad_l2": [
+                        6.764455788568096,
+                        1.0664354223102828,
+                        5.784895173035815,
+                        0.7718776824333342
+                      ],
+                      "head_grad_cos": [
+                        0.2804334761161743,
+                        0.401679879057418,
+                        -0.09447939592951306
+                      ],
+                      "loss_by_route": [
+                        0.7221124172210693,
+                        0.7633113861083984,
+                        0.7154046297073364,
+                        0.8474917411804199
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.011817570310086012,
+                        0.013542152009904385,
+                        0.012407700531184673,
+                        0.014022811821632786
+                      ]
+                    }
+                  ],
+                  "fit-P-BNCI2014001-seed3-outer8": [
+                    {
+                      "affine_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "epoch": 1,
+                      "feature_rel_l2": [
+                        0.8790855407714844,
+                        0.45963791012763977,
+                        0.316680908203125
+                      ],
+                      "group_within_grad_l2": [
+                        6.36006422809688,
+                        3.6667436693143665,
+                        6.186323520715686,
+                        2.3088990652851002
+                      ],
+                      "head_grad_cos": [
+                        0.47151710262594465,
+                        0.5908971464819498,
+                        0.42418686032615455
+                      ],
+                      "loss_by_route": [
+                        1.4003270864486694,
+                        1.3735228776931763,
+                        1.3766489028930664,
+                        1.4177861213684082
                       ],
                       "reconstructed_loss_error": 9.5367431640625e-07,
                       "route_common_abs": [
-                        0.010755515191704035,
-                        0.011305723339319229,
-                        0.009077863534912467,
-                        0.009901558747515082
+                        0.010220374912023544,
+                        0.011249390779994428,
+                        0.01068248925730586,
+                        0.010209998115897179
                       ]
                     },
                     {
                       "affine_l2": [
-                        0.7025176882743835,
-                        0.5665341019630432,
-                        0.29837051033973694
+                        0.6757097244262695,
+                        0.5802883505821228,
+                        0.312253475189209
                       ],
                       "epoch": 5,
                       "feature_rel_l2": [
-                        1.0739792585372925,
-                        0.5690957903862,
-                        0.5014872550964355
+                        1.0737817287445068,
+                        0.6018161773681641,
+                        0.45661041140556335
                       ],
                       "group_within_grad_l2": [
-                        4.652421920700864,
-                        1.9009426125253723,
-                        4.910924121570452,
-                        3.055561902787232
+                        2.772581358680932,
+                        2.083987892129558,
+                        4.720485676299019,
+                        2.423064964065995
                       ],
                       "head_grad_cos": [
-                        0.26055077432254253,
-                        0.4116261508013096,
-                        0.2697539546534164
+                        0.15296594720149506,
+                        0.4265972042472528,
+                        -0.05878172478929993
                       ],
                       "loss_by_route": [
-                        1.1588363647460938,
-                        1.210587978363037,
-                        1.1915994882583618,
-                        1.1787346601486206
-                      ],
-                      "reconstructed_loss_error": 4.76837158203125e-07,
-                      "route_common_abs": [
-                        0.011809638934209943,
-                        0.013055405870545655,
-                        0.012958843261003494,
-                        0.013927932639489882
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        6.072389602661133,
-                        4.8897624015808105,
-                        2.65517258644104
-                      ],
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.8612377047538757,
-                        0.7685557007789612,
-                        0.701910138130188
-                      ],
-                      "group_within_grad_l2": [
-                        12.014198005866588,
-                        1.247320908051839,
-                        4.941388157652852,
-                        1.2375971788936801
-                      ],
-                      "head_grad_cos": [
-                        0.20204898227878665,
-                        0.11151702712882729,
-                        0.17400201460991738
-                      ],
-                      "loss_by_route": [
-                        0.7309093475341797,
-                        0.8237711191177368,
-                        0.8021625280380249,
-                        0.9237245321273804
-                      ],
-                      "reconstructed_loss_error": 2.384185791015625e-07,
-                      "route_common_abs": [
-                        0.014430223440285772,
-                        0.012776501243934035,
-                        0.013189197808969766,
-                        0.015508811018662527
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        7.68604040145874,
-                        6.625758647918701,
-                        3.9847230911254883
-                      ],
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.8220736384391785,
-                        0.7197551131248474,
-                        0.7681551575660706
-                      ],
-                      "group_within_grad_l2": [
-                        6.644874663273613,
-                        1.0715115886417375,
-                        8.35570689572854,
-                        0.9546739837745406
-                      ],
-                      "head_grad_cos": [
-                        0.2322213163169617,
-                        0.15397939590164833,
-                        0.011244213046317605
-                      ],
-                      "loss_by_route": [
-                        0.5575329661369324,
-                        0.6609059572219849,
-                        0.6288956999778748,
-                        0.7266634702682495
+                        1.1659703254699707,
+                        1.2632129192352295,
+                        1.1938031911849976,
+                        1.2443370819091797
                       ],
                       "reconstructed_loss_error": 0.0,
                       "route_common_abs": [
-                        0.015326546064898139,
-                        0.01509813277516514,
-                        0.013592945761047304,
-                        0.01562245306558907
+                        0.012646292801946402,
+                        0.011764780152589083,
+                        0.01058392389677465,
+                        0.013142226031050086
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        5.2899370193481445,
+                        4.415813446044922,
+                        2.4546706676483154
+                      ],
+                      "epoch": 50,
+                      "feature_rel_l2": [
+                        0.9905899167060852,
+                        0.7875747680664062,
+                        0.7059618234634399
+                      ],
+                      "group_within_grad_l2": [
+                        5.4985566073574486,
+                        1.3865902995298818,
+                        7.03497934127736,
+                        1.2082778350924281
+                      ],
+                      "head_grad_cos": [
+                        0.033856418252787644,
+                        0.27169214725426233,
+                        0.14627843551077024
+                      ],
+                      "loss_by_route": [
+                        0.8431143760681152,
+                        0.9760744571685791,
+                        0.942109227180481,
+                        0.906000018119812
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.01299812935758382,
+                        0.014883294687024318,
+                        0.015242844048771076,
+                        0.013608592649688944
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        6.76596736907959,
+                        5.777591705322266,
+                        3.806015968322754
+                      ],
+                      "epoch": 100,
+                      "feature_rel_l2": [
+                        0.9568686485290527,
+                        0.7911557555198669,
+                        0.7203130722045898
+                      ],
+                      "group_within_grad_l2": [
+                        4.964604526261042,
+                        1.0950192094417597,
+                        6.037954823418911,
+                        0.8148607466716339
+                      ],
+                      "head_grad_cos": [
+                        0.16039664094526448,
+                        0.31945702843019486,
+                        -0.13448768625784185
+                      ],
+                      "loss_by_route": [
+                        0.7709704041481018,
+                        0.7547101378440857,
+                        0.7570813894271851,
+                        0.8197365403175354
+                      ],
+                      "reconstructed_loss_error": 2.384185791015625e-07,
+                      "route_common_abs": [
+                        0.013501864075806225,
+                        0.012967434373422293,
+                        0.015107821091078222,
+                        0.014558549737557769
                       ]
                     }
                   ],
-                  "fit-P-BNCI2014001-seed6-outer6": [
+                  "fit-P-BNCI2014001-seed5-outer0": [
                     {
                       "affine_l2": [
                         0.0,
@@ -7537,148 +10535,148 @@
                       ],
                       "epoch": 1,
                       "feature_rel_l2": [
-                        0.9207320809364319,
-                        0.4997577667236328,
-                        0.3753167986869812
+                        0.8790112137794495,
+                        0.4578417241573334,
+                        0.35768210887908936
                       ],
                       "group_within_grad_l2": [
-                        4.211989755475676,
-                        1.9970958429068113,
-                        5.908313110263468,
-                        1.7536083298055414
+                        4.273862147935409,
+                        2.5533381395704757,
+                        6.5175928249489665,
+                        2.3366097669895822
                       ],
                       "head_grad_cos": [
-                        0.14200792987302077,
-                        0.3809008144509659,
-                        -0.07688129911779992
+                        0.27771253506232274,
+                        0.4398662800795078,
+                        0.38063018425722295
                       ],
                       "loss_by_route": [
-                        1.3846588134765625,
-                        1.4085233211517334,
-                        1.3782191276550293,
-                        1.4712786674499512
+                        1.4456391334533691,
+                        1.4065967798233032,
+                        1.4108998775482178,
+                        1.4191367626190186
                       ],
                       "reconstructed_loss_error": 4.76837158203125e-07,
                       "route_common_abs": [
-                        0.011119993519969285,
-                        0.01127140992321074,
-                        0.009310349356383085,
-                        0.009976642671972513
+                        0.010035064537078142,
+                        0.010505471844226122,
+                        0.010145819280296564,
+                        0.010042928624898195
                       ]
                     },
                     {
                       "affine_l2": [
-                        0.6829080581665039,
-                        0.5243982076644897,
-                        0.32079052925109863
+                        0.643451988697052,
+                        0.5635700225830078,
+                        0.278232604265213
                       ],
                       "epoch": 5,
                       "feature_rel_l2": [
-                        1.0693038702011108,
-                        0.5753995180130005,
-                        0.40979278087615967
+                        1.0531200170516968,
+                        0.6229846477508545,
+                        0.4414830505847931
                       ],
                       "group_within_grad_l2": [
-                        3.9133537472171565,
-                        1.8852372632066652,
-                        4.306519255336277,
-                        2.579273734568229
+                        2.920694659082292,
+                        2.2410391076712375,
+                        4.833148661602835,
+                        1.7032389036660847
                       ],
                       "head_grad_cos": [
-                        0.25954924560636855,
-                        0.36918272247596245,
-                        0.2557289919440146
+                        0.1012639786921116,
+                        0.32841817164595927,
+                        0.33262512320610205
                       ],
                       "loss_by_route": [
-                        1.115155577659607,
-                        1.1648564338684082,
-                        1.1670175790786743,
-                        1.164982557296753
+                        1.143690586090088,
+                        1.1174757480621338,
+                        1.0963959693908691,
+                        1.1579256057739258
                       ],
                       "reconstructed_loss_error": 0.0,
                       "route_common_abs": [
-                        0.01249298790935427,
-                        0.013660235388670117,
-                        0.01226912485435605,
-                        0.012820441101212054
+                        0.011023007333278656,
+                        0.010561243165284395,
+                        0.01193777285516262,
+                        0.012557366862893105
                       ]
                     },
                     {
                       "affine_l2": [
-                        4.837520122528076,
-                        3.9705209732055664,
-                        2.4204037189483643
+                        5.619059085845947,
+                        4.411396026611328,
+                        2.723419666290283
                       ],
                       "epoch": 50,
                       "feature_rel_l2": [
-                        0.7948229312896729,
-                        0.7167128324508667,
-                        0.695652186870575
+                        0.8927978873252869,
+                        0.7415265440940857,
+                        0.6686991453170776
                       ],
                       "group_within_grad_l2": [
-                        9.566494807969715,
-                        1.4308102423579947,
-                        5.042727062915068,
-                        1.1314118693038484
+                        4.696610892143872,
+                        1.0805518624646253,
+                        8.27008623069643,
+                        1.5236878625382235
                       ],
                       "head_grad_cos": [
-                        0.18139428567673788,
-                        0.21975189506756762,
-                        0.05908715094308614
+                        0.23534745703236903,
+                        0.22928882319459665,
+                        0.1647182212655624
                       ],
                       "loss_by_route": [
-                        0.8730190992355347,
-                        0.9582753777503967,
-                        0.870816171169281,
-                        0.9519423246383667
+                        0.8926919102668762,
+                        0.9846054315567017,
+                        0.9751416444778442,
+                        0.8812280893325806
                       ],
                       "reconstructed_loss_error": 2.384185791015625e-07,
                       "route_common_abs": [
-                        0.015353282913565636,
-                        0.015485423187783454,
-                        0.015556507285509724,
-                        0.015435892157256603
+                        0.015071589965373278,
+                        0.01555162062868476,
+                        0.015582452157104854,
+                        0.013853142969310284
                       ]
                     },
                     {
                       "affine_l2": [
-                        5.643862247467041,
-                        5.419772624969482,
-                        3.6674444675445557
+                        6.9851765632629395,
+                        5.829427242279053,
+                        4.168766498565674
                       ],
                       "epoch": 100,
                       "feature_rel_l2": [
-                        0.7318112850189209,
-                        0.7306528687477112,
-                        0.7528918385505676
+                        0.836344301700592,
+                        0.7387053370475769,
+                        0.7550668120384216
                       ],
                       "group_within_grad_l2": [
-                        5.894325886338673,
-                        1.0214277686631281,
-                        8.047525321930314,
-                        1.2826821285394325
+                        5.579143772592668,
+                        0.977014945575774,
+                        8.568289767858058,
+                        1.2542306599328088
                       ],
                       "head_grad_cos": [
-                        0.2725940241120637,
-                        0.2262974174380294,
-                        0.07759011788430914
+                        0.11296941634990904,
+                        0.1768114593186062,
+                        0.0015196573858783091
                       ],
                       "loss_by_route": [
-                        0.7418062686920166,
-                        0.8883031606674194,
-                        0.8295960426330566,
-                        0.9663337469100952
+                        0.8062130212783813,
+                        0.914840042591095,
+                        0.7574588060379028,
+                        1.0346970558166504
                       ],
-                      "reconstructed_loss_error": 0.0,
+                      "reconstructed_loss_error": 2.384185791015625e-07,
                       "route_common_abs": [
-                        0.015076307579874992,
-                        0.015140651958063245,
-                        0.015308680420275778,
-                        0.015450902108568698
+                        0.014911105070495978,
+                        0.014307560108136386,
+                        0.013964146608486772,
+                        0.015553059805824887
                       ]
                     }
                   ],
-                  "fit-P-BNCI2014001-seed6-outer7": [
+                  "fit-P-BNCI2014001-seed5-outer1": [
                     {
                       "affine_l2": [
                         0.0,
@@ -7687,5356 +10685,2294 @@
                       ],
                       "epoch": 1,
                       "feature_rel_l2": [
-                        0.9325749278068542,
-                        0.507468581199646,
-                        0.37765297293663025
+                        0.8905062675476074,
+                        0.47527074813842773,
+                        0.3560071587562561
                       ],
                       "group_within_grad_l2": [
-                        4.526329928945471,
-                        2.221895154609868,
-                        6.23032273965148,
-                        1.7942003749145987
+                        4.614521821103952,
+                        2.4759649341210954,
+                        6.590979507666485,
+                        2.3569472594493766
                       ],
                       "head_grad_cos": [
-                        0.19510196093038934,
-                        0.4068938644039109,
-                        -0.050719980525570016
+                        0.25792619411500617,
+                        0.41514013670041244,
+                        0.374938511982954
                       ],
                       "loss_by_route": [
-                        1.3851118087768555,
-                        1.405846357345581,
-                        1.3836288452148438,
-                        1.4742860794067383
+                        1.4521205425262451,
+                        1.4000674486160278,
+                        1.4177241325378418,
+                        1.4191539287567139
                       ],
-                      "reconstructed_loss_error": 4.76837158203125e-07,
+                      "reconstructed_loss_error": 0.0,
                       "route_common_abs": [
-                        0.011190649005584419,
-                        0.011343587189912796,
-                        0.009340967983007431,
-                        0.010017573367804289
+                        0.010005977470427752,
+                        0.010479569202288985,
+                        0.010112701682373881,
+                        0.010017326567322016
                       ]
                     },
                     {
                       "affine_l2": [
-                        0.7134015560150146,
-                        0.536810040473938,
-                        0.33159101009368896
+                        0.6362671852111816,
+                        0.5146202445030212,
+                        0.28567197918891907
                       ],
                       "epoch": 5,
                       "feature_rel_l2": [
-                        1.1231666803359985,
-                        0.5946852564811707,
-                        0.4043830633163452
+                        0.9382372498512268,
+                        0.5724321007728577,
+                        0.44248518347740173
                       ],
                       "group_within_grad_l2": [
-                        3.6079798395871383,
-                        1.624379174156724,
-                        3.6879294427918485,
-                        2.6516710904238696
+                        2.5978639783541766,
+                        2.012538536835407,
+                        5.536018753957804,
+                        1.6887481461309022
                       ],
                       "head_grad_cos": [
-                        0.14517604954872182,
-                        0.29889588013407753,
-                        0.29721512670446154
+                        0.16136988211075146,
+                        0.3056477703202397,
+                        0.25682851388754224
                       ],
                       "loss_by_route": [
-                        1.120982050895691,
-                        1.2512285709381104,
-                        1.215660810470581,
-                        1.1978367567062378
+                        1.0969126224517822,
+                        1.0739542245864868,
+                        1.0509727001190186,
+                        1.0836116075515747
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.010586446151137352,
+                        0.010948660550639033,
+                        0.011820947751402855,
+                        0.012405040441080928
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        4.8402557373046875,
+                        3.8253443241119385,
+                        2.4022727012634277
+                      ],
+                      "epoch": 50,
+                      "feature_rel_l2": [
+                        0.7323501706123352,
+                        0.6299782991409302,
+                        0.6931865811347961
+                      ],
+                      "group_within_grad_l2": [
+                        5.0252167394016265,
+                        0.9996305627899966,
+                        6.909576424981953,
+                        1.1701426062549558
+                      ],
+                      "head_grad_cos": [
+                        0.14104834460557442,
+                        0.1955383092833275,
+                        0.024677971361962148
+                      ],
+                      "loss_by_route": [
+                        0.7227542400360107,
+                        0.7466082572937012,
+                        0.8131701946258545,
+                        0.7873299717903137
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.015071603935211897,
+                        0.015403291705297306,
+                        0.015600215860104072,
+                        0.015543420193353086
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        5.845207214355469,
+                        5.108649253845215,
+                        3.840888261795044
+                      ],
+                      "epoch": 100,
+                      "feature_rel_l2": [
+                        0.6758155226707458,
+                        0.6222299337387085,
+                        0.7823765277862549
+                      ],
+                      "group_within_grad_l2": [
+                        6.199660204666502,
+                        0.8851312757871361,
+                        10.152559061581051,
+                        1.3715746881701578
+                      ],
+                      "head_grad_cos": [
+                        0.35341633737309586,
+                        0.34265917073238683,
+                        0.12147911190810062
+                      ],
+                      "loss_by_route": [
+                        0.8552792072296143,
+                        0.8535469770431519,
+                        0.7875422835350037,
+                        0.875619649887085
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.014330851729027927,
+                        0.014207818021532148,
+                        0.013452863786369562,
+                        0.014814701862633228
+                      ]
+                    }
+                  ],
+                  "fit-P-BNCI2014001-seed5-outer2": [
+                    {
+                      "affine_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "epoch": 1,
+                      "feature_rel_l2": [
+                        0.8884322643280029,
+                        0.47461163997650146,
+                        0.35481858253479004
+                      ],
+                      "group_within_grad_l2": [
+                        5.110233051574434,
+                        2.600181535698526,
+                        7.872390757778919,
+                        2.302960441080576
+                      ],
+                      "head_grad_cos": [
+                        0.27509530636244056,
+                        0.43884030649700567,
+                        0.3560848685957653
+                      ],
+                      "loss_by_route": [
+                        1.4468998908996582,
+                        1.3965237140655518,
+                        1.4190056324005127,
+                        1.4050586223602295
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.010007691103965044,
+                        0.010130969574674964,
+                        0.010110351722687483,
+                        0.010000025853514671
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        0.6102057099342346,
+                        0.4689733386039734,
+                        0.2737157344818115
+                      ],
+                      "epoch": 5,
+                      "feature_rel_l2": [
+                        1.0635708570480347,
+                        0.6486600041389465,
+                        0.5203275680541992
+                      ],
+                      "group_within_grad_l2": [
+                        2.46114478189702,
+                        1.597750336342009,
+                        3.9978173842979774,
+                        1.685470338138326
+                      ],
+                      "head_grad_cos": [
+                        0.02197510568457882,
+                        0.1776726144277015,
+                        0.08814273761475043
+                      ],
+                      "loss_by_route": [
+                        1.1359951496124268,
+                        1.12599515914917,
+                        1.079969882965088,
+                        1.1202651262283325
+                      ],
+                      "reconstructed_loss_error": 4.76837158203125e-07,
+                      "route_common_abs": [
+                        0.010719526733737439,
+                        0.010273198829963803,
+                        0.011362236924469471,
+                        0.011249239323660731
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        5.031074047088623,
+                        4.134058475494385,
+                        2.594978094100952
+                      ],
+                      "epoch": 50,
+                      "feature_rel_l2": [
+                        0.85117107629776,
+                        0.7288278341293335,
+                        0.7277786135673523
+                      ],
+                      "group_within_grad_l2": [
+                        5.8048019586323285,
+                        0.9312504707141254,
+                        8.038463127475218,
+                        1.7225132907725158
+                      ],
+                      "head_grad_cos": [
+                        0.23251193098146228,
+                        0.27215442717196064,
+                        0.202135469769682
+                      ],
+                      "loss_by_route": [
+                        0.7580342888832092,
+                        0.8912700414657593,
+                        0.8313555717468262,
+                        0.957566499710083
+                      ],
+                      "reconstructed_loss_error": 2.384185791015625e-07,
+                      "route_common_abs": [
+                        0.013008592184633017,
+                        0.01524621807038784,
+                        0.01525624173518736,
+                        0.014982027933001518
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        6.3358917236328125,
+                        5.664638519287109,
+                        3.939572334289551
+                      ],
+                      "epoch": 100,
+                      "feature_rel_l2": [
+                        0.8101069331169128,
+                        0.7166266441345215,
+                        0.7702485918998718
+                      ],
+                      "group_within_grad_l2": [
+                        6.331241677279704,
+                        0.8079441548445423,
+                        7.914266063228456,
+                        1.1915537786731076
+                      ],
+                      "head_grad_cos": [
+                        0.1658008815633839,
+                        0.21588132872076482,
+                        0.04981027940459046
+                      ],
+                      "loss_by_route": [
+                        0.9640822410583496,
+                        0.9532079100608826,
+                        0.9615237712860107,
+                        1.0151129961013794
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.015123073870199732,
+                        0.013719919137656689,
+                        0.014421328844036907,
+                        0.015159698930801824
+                      ]
+                    }
+                  ],
+                  "fit-P-BNCI2014001-seed5-outer3": [
+                    {
+                      "affine_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "epoch": 1,
+                      "feature_rel_l2": [
+                        0.8939937353134155,
+                        0.46950745582580566,
+                        0.35196587443351746
+                      ],
+                      "group_within_grad_l2": [
+                        5.495643852845879,
+                        2.6943655802432644,
+                        7.967732202422126,
+                        2.3670055621148283
+                      ],
+                      "head_grad_cos": [
+                        0.3394731719519465,
+                        0.4552332504592005,
+                        0.3634625277200052
+                      ],
+                      "loss_by_route": [
+                        1.4459764957427979,
+                        1.4049605131149292,
+                        1.4257915019989014,
+                        1.4046051502227783
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.010072155855596066,
+                        0.010100719518959522,
+                        0.010107727721333504,
+                        0.00998663972131908
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        0.5794384479522705,
+                        0.469463050365448,
+                        0.26607373356819153
+                      ],
+                      "epoch": 5,
+                      "feature_rel_l2": [
+                        1.0269712209701538,
+                        0.7701102495193481,
+                        0.45390063524246216
+                      ],
+                      "group_within_grad_l2": [
+                        6.470967098510716,
+                        2.203774782915824,
+                        6.43455973418798,
+                        1.9069182696550668
+                      ],
+                      "head_grad_cos": [
+                        0.018279388178325882,
+                        0.12295009751975379,
+                        0.08526200143166655
+                      ],
+                      "loss_by_route": [
+                        1.083660364151001,
+                        1.1070550680160522,
+                        1.0535203218460083,
+                        1.1413602828979492
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.011379814008250833,
+                        0.01354931710739038,
+                        0.011818207612122933,
+                        0.010456757619976997
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        5.964805603027344,
+                        4.392452716827393,
+                        2.838772773742676
+                      ],
+                      "epoch": 50,
+                      "feature_rel_l2": [
+                        0.9022674560546875,
+                        0.7239183783531189,
+                        0.6395487785339355
+                      ],
+                      "group_within_grad_l2": [
+                        4.850594387283324,
+                        0.9007037881473107,
+                        6.613663120999939,
+                        1.426530104340535
+                      ],
+                      "head_grad_cos": [
+                        0.1714712417086663,
+                        0.2829192200659965,
+                        0.23891687998518385
+                      ],
+                      "loss_by_route": [
+                        0.779909074306488,
+                        0.8305597901344299,
+                        0.8830527067184448,
+                        0.8014140129089355
+                      ],
+                      "reconstructed_loss_error": 4.76837158203125e-07,
+                      "route_common_abs": [
+                        0.014724542968906462,
+                        0.015449861995875835,
+                        0.01548564137192443,
+                        0.015394181478768587
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        7.232222080230713,
+                        5.749368190765381,
+                        4.265364170074463
+                      ],
+                      "epoch": 100,
+                      "feature_rel_l2": [
+                        0.8326798677444458,
+                        0.6660446524620056,
+                        0.6989150047302246
+                      ],
+                      "group_within_grad_l2": [
+                        5.870008863675759,
+                        0.9620247311802615,
+                        8.870739487517445,
+                        1.2106471465550597
+                      ],
+                      "head_grad_cos": [
+                        0.19267298507902206,
+                        0.35762533975372657,
+                        0.003977388709392661
+                      ],
+                      "loss_by_route": [
+                        1.0098145008087158,
+                        0.7776660323143005,
+                        0.8106193542480469,
+                        1.0136058330535889
+                      ],
+                      "reconstructed_loss_error": 2.384185791015625e-07,
+                      "route_common_abs": [
+                        0.014341878879349679,
+                        0.013472876860760152,
+                        0.012623494723811746,
+                        0.014643641443399247
+                      ]
+                    }
+                  ],
+                  "fit-P-BNCI2014001-seed5-outer4": [
+                    {
+                      "affine_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "epoch": 1,
+                      "feature_rel_l2": [
+                        0.9021996855735779,
+                        0.4695127010345459,
+                        0.34894368052482605
+                      ],
+                      "group_within_grad_l2": [
+                        5.101338964373685,
+                        2.7471046654697275,
+                        8.209187728644459,
+                        2.394246018604136
+                      ],
+                      "head_grad_cos": [
+                        0.3347659314392142,
+                        0.44578886850175076,
+                        0.387537196213662
+                      ],
+                      "loss_by_route": [
+                        1.4476745128631592,
+                        1.4044694900512695,
+                        1.4269133806228638,
+                        1.4146616458892822
+                      ],
+                      "reconstructed_loss_error": 4.76837158203125e-07,
+                      "route_common_abs": [
+                        0.010064747650176287,
+                        0.010087424190714955,
+                        0.010085942689329386,
+                        0.00996809802018106
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        0.5578635931015015,
+                        0.4837837219238281,
+                        0.29127511382102966
+                      ],
+                      "epoch": 5,
+                      "feature_rel_l2": [
+                        0.9660634994506836,
+                        0.7028453350067139,
+                        0.4540337920188904
+                      ],
+                      "group_within_grad_l2": [
+                        13.742868309548284,
+                        2.0025012691766775,
+                        6.416897412835444,
+                        1.5623968178574157
+                      ],
+                      "head_grad_cos": [
+                        0.040129660972815596,
+                        0.10152831050619734,
+                        0.1285721488250156
+                      ],
+                      "loss_by_route": [
+                        1.115685224533081,
+                        1.0640764236450195,
+                        1.0473456382751465,
+                        1.094287633895874
+                      ],
+                      "reconstructed_loss_error": 4.76837158203125e-07,
+                      "route_common_abs": [
+                        0.015195719643088523,
+                        0.01163688360247761,
+                        0.01130008464679122,
+                        0.013754800980677828
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        4.638772010803223,
+                        3.8459277153015137,
+                        2.4546103477478027
+                      ],
+                      "epoch": 50,
+                      "feature_rel_l2": [
+                        0.7904618382453918,
+                        0.6662919521331787,
+                        0.6841611862182617
+                      ],
+                      "group_within_grad_l2": [
+                        5.189042287850731,
+                        0.8830741429372546,
+                        8.272815401006476,
+                        1.630726010594118
+                      ],
+                      "head_grad_cos": [
+                        0.3604197248126292,
+                        0.285971561762563,
+                        0.37334747935336854
+                      ],
+                      "loss_by_route": [
+                        0.6668314933776855,
+                        0.7992210984230042,
+                        0.7296676635742188,
+                        0.7669217586517334
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.013944425736553967,
+                        0.015438774673384614,
+                        0.015579983126372099,
+                        0.013419838389381766
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        5.827904224395752,
+                        5.101192474365234,
+                        3.8054699897766113
+                      ],
+                      "epoch": 100,
+                      "feature_rel_l2": [
+                        0.7470741271972656,
+                        0.633345901966095,
+                        0.7479506134986877
+                      ],
+                      "group_within_grad_l2": [
+                        6.134824408652245,
+                        0.8029213412378579,
+                        7.921315631877875,
+                        1.3354980331863027
+                      ],
+                      "head_grad_cos": [
+                        0.29796923395387076,
+                        0.3325998334584582,
+                        0.10842766479863157
+                      ],
+                      "loss_by_route": [
+                        0.865497350692749,
+                        0.9266395568847656,
+                        0.7993147969245911,
+                        0.8564293384552002
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.013897865894250572,
+                        0.014776154304854572,
+                        0.013058727490715683,
+                        0.013519622152671218
+                      ]
+                    }
+                  ],
+                  "fit-P-BNCI2014001-seed5-outer5": [
+                    {
+                      "affine_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "epoch": 1,
+                      "feature_rel_l2": [
+                        0.91090989112854,
+                        0.4659363925457001,
+                        0.35201147198677063
+                      ],
+                      "group_within_grad_l2": [
+                        4.786724361407624,
+                        2.951962993975698,
+                        8.082335570093104,
+                        2.699069634171282
+                      ],
+                      "head_grad_cos": [
+                        0.38300592367163705,
+                        0.4845722167270342,
+                        0.42561352872244
+                      ],
+                      "loss_by_route": [
+                        1.4510188102722168,
+                        1.4108234643936157,
+                        1.426995873451233,
+                        1.424668312072754
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.010119996964931488,
+                        0.010184847516939044,
+                        0.010182034224271774,
+                        0.010046741459518671
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        0.6331632137298584,
+                        0.4923925995826721,
+                        0.30576515197753906
+                      ],
+                      "epoch": 5,
+                      "feature_rel_l2": [
+                        1.0060689449310303,
+                        0.7541504502296448,
+                        0.49151530861854553
+                      ],
+                      "group_within_grad_l2": [
+                        7.264117104720346,
+                        1.6607918873370096,
+                        6.842468194792544,
+                        1.6220590452680892
+                      ],
+                      "head_grad_cos": [
+                        -0.014493459924745444,
+                        0.1207897325972408,
+                        -0.014343114629484063
+                      ],
+                      "loss_by_route": [
+                        1.062666893005371,
+                        1.0563206672668457,
+                        1.0325562953948975,
+                        1.047913908958435
+                      ],
+                      "reconstructed_loss_error": 4.76837158203125e-07,
+                      "route_common_abs": [
+                        0.012364808178972453,
+                        0.009611250832676888,
+                        0.012588476529344916,
+                        0.01191025460138917
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        4.916069984436035,
+                        4.316246509552002,
+                        2.764078378677368
+                      ],
+                      "epoch": 50,
+                      "feature_rel_l2": [
+                        0.7130551934242249,
+                        0.6656209826469421,
+                        0.684198260307312
+                      ],
+                      "group_within_grad_l2": [
+                        5.28025843826078,
+                        0.775168037873368,
+                        5.774628566683217,
+                        0.9891111413287307
+                      ],
+                      "head_grad_cos": [
+                        0.162437616249578,
+                        0.24540267682380432,
+                        0.1313227182871592
+                      ],
+                      "loss_by_route": [
+                        0.6028158664703369,
+                        0.6476495265960693,
+                        0.6352290511131287,
+                        0.6333572864532471
+                      ],
+                      "reconstructed_loss_error": 2.384185791015625e-07,
+                      "route_common_abs": [
+                        0.012051450670696795,
+                        0.010979807877447456,
+                        0.012087626557331532,
+                        0.011802828405052423
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        6.371146202087402,
+                        5.8220109939575195,
+                        4.490240097045898
+                      ],
+                      "epoch": 100,
+                      "feature_rel_l2": [
+                        0.6546216011047363,
+                        0.5887059569358826,
+                        0.7520940899848938
+                      ],
+                      "group_within_grad_l2": [
+                        7.315804433449773,
+                        0.9299078854219891,
+                        7.949365316845298,
+                        1.4176520592974742
+                      ],
+                      "head_grad_cos": [
+                        0.20413654949573656,
+                        0.13120023339173528,
+                        0.08380595926156958
+                      ],
+                      "loss_by_route": [
+                        0.9335852265357971,
+                        0.9492091536521912,
+                        0.8011683821678162,
+                        1.0331180095672607
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.014280006987974048,
+                        0.015244638145190947,
+                        0.013934349526607548,
+                        0.014766192238312215
+                      ]
+                    }
+                  ],
+                  "fit-P-BNCI2014001-seed5-outer6": [
+                    {
+                      "affine_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "epoch": 1,
+                      "feature_rel_l2": [
+                        0.8951523303985596,
+                        0.47896912693977356,
+                        0.3489904999732971
+                      ],
+                      "group_within_grad_l2": [
+                        4.837121406922473,
+                        3.205327547162999,
+                        8.101466890988046,
+                        2.575482023037131
+                      ],
+                      "head_grad_cos": [
+                        0.41001860499038867,
+                        0.4968463586547602,
+                        0.45466708984184556
+                      ],
+                      "loss_by_route": [
+                        1.4485087394714355,
+                        1.4022321701049805,
+                        1.4168579578399658,
+                        1.4360564947128296
+                      ],
+                      "reconstructed_loss_error": 4.76837158203125e-07,
+                      "route_common_abs": [
+                        0.01038832007907331,
+                        0.010046582901850343,
+                        0.010035492945462465,
+                        0.009939673589542508
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        0.5686597228050232,
+                        0.4699900150299072,
+                        0.29684311151504517
+                      ],
+                      "epoch": 5,
+                      "feature_rel_l2": [
+                        1.0151729583740234,
+                        0.7768536806106567,
+                        0.43948739767074585
+                      ],
+                      "group_within_grad_l2": [
+                        6.942870926537106,
+                        1.7538185093180976,
+                        5.161780037629966,
+                        1.6038296082495227
+                      ],
+                      "head_grad_cos": [
+                        0.04024326932395991,
+                        0.10666329169540963,
+                        0.006021727563161987
+                      ],
+                      "loss_by_route": [
+                        1.0741583108901978,
+                        1.08591628074646,
+                        1.02712082862854,
+                        1.0751621723175049
+                      ],
+                      "reconstructed_loss_error": 4.76837158203125e-07,
+                      "route_common_abs": [
+                        0.01120517891831696,
+                        0.012261893600225449,
+                        0.014005902543431148,
+                        0.010776787530630827
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        5.451029300689697,
+                        4.136027812957764,
+                        2.5390875339508057
+                      ],
+                      "epoch": 50,
+                      "feature_rel_l2": [
+                        0.8469160795211792,
+                        0.662234902381897,
+                        0.6807296276092529
+                      ],
+                      "group_within_grad_l2": [
+                        4.619038048069769,
+                        0.9539058903675722,
+                        4.371318985943089,
+                        1.2987263402134146
+                      ],
+                      "head_grad_cos": [
+                        0.2919672647709299,
+                        0.2624301007131288,
+                        0.26247568712258085
+                      ],
+                      "loss_by_route": [
+                        0.6458985805511475,
+                        0.7383042573928833,
+                        0.6889359951019287,
+                        0.7236713171005249
+                      ],
+                      "reconstructed_loss_error": 2.384185791015625e-07,
+                      "route_common_abs": [
+                        0.012819553492590785,
+                        0.011514014680869877,
+                        0.014481367453299754,
+                        0.01226713228970766
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        6.982348918914795,
+                        5.632570743560791,
+                        4.188747882843018
+                      ],
+                      "epoch": 100,
+                      "feature_rel_l2": [
+                        0.7655916213989258,
+                        0.6113161444664001,
+                        0.7327035665512085
+                      ],
+                      "group_within_grad_l2": [
+                        5.540945510979644,
+                        0.8192943293193872,
+                        7.704154209451905,
+                        1.1486818092118571
+                      ],
+                      "head_grad_cos": [
+                        0.10884137890976212,
+                        0.1357916031052783,
+                        0.16416369004436077
+                      ],
+                      "loss_by_route": [
+                        1.0158687829971313,
+                        0.8279158473014832,
+                        0.9024598598480225,
+                        1.046164870262146
+                      ],
+                      "reconstructed_loss_error": 4.76837158203125e-07,
+                      "route_common_abs": [
+                        0.01389741085586138,
+                        0.013897793251089752,
+                        0.013763949275016785,
+                        0.01316757663153112
+                      ]
+                    }
+                  ],
+                  "fit-P-BNCI2014001-seed5-outer7": [
+                    {
+                      "affine_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "epoch": 1,
+                      "feature_rel_l2": [
+                        0.932154655456543,
+                        0.48899272084236145,
+                        0.3097388744354248
+                      ],
+                      "group_within_grad_l2": [
+                        5.1244979999253735,
+                        2.9574292753333338,
+                        7.5575756286996585,
+                        2.5680309183517336
+                      ],
+                      "head_grad_cos": [
+                        0.32913285954159455,
+                        0.4459775710332889,
+                        0.4889250158285448
+                      ],
+                      "loss_by_route": [
+                        1.4533967971801758,
+                        1.4031376838684082,
+                        1.4164535999298096,
+                        1.4401705265045166
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.010637766099534929,
+                        0.00972618698142469,
+                        0.009905510814860463,
+                        0.010189404478296638
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        0.5905723571777344,
+                        0.4963189959526062,
+                        0.27098286151885986
+                      ],
+                      "epoch": 5,
+                      "feature_rel_l2": [
+                        1.0901938676834106,
+                        0.783439040184021,
+                        0.495915025472641
+                      ],
+                      "group_within_grad_l2": [
+                        6.440200361667633,
+                        1.6794325941980373,
+                        8.933608800028678,
+                        2.1100000322518904
+                      ],
+                      "head_grad_cos": [
+                        0.041863033072837834,
+                        0.23060091381147288,
+                        0.05004625981358225
+                      ],
+                      "loss_by_route": [
+                        1.187290072441101,
+                        1.1779263019561768,
+                        1.135989785194397,
+                        1.1961363554000854
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.011515724821947515,
+                        0.011375669855624437,
+                        0.014695333782583475,
+                        0.010323860216885805
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        5.623100757598877,
+                        4.625038146972656,
+                        2.5990545749664307
+                      ],
+                      "epoch": 50,
+                      "feature_rel_l2": [
+                        0.940403401851654,
+                        0.8039646744728088,
+                        0.69222092628479
+                      ],
+                      "group_within_grad_l2": [
+                        4.603379463795997,
+                        0.907182829478557,
+                        5.935196545112173,
+                        1.3254338627103903
+                      ],
+                      "head_grad_cos": [
+                        0.13207262761075356,
+                        0.23530334370070366,
+                        0.14699028853143306
+                      ],
+                      "loss_by_route": [
+                        0.6697731614112854,
+                        0.7508734464645386,
+                        0.7801978588104248,
+                        0.8043035268783569
+                      ],
+                      "reconstructed_loss_error": 2.384185791015625e-07,
+                      "route_common_abs": [
+                        0.012594153871759772,
+                        0.014071935642277822,
+                        0.014259336167015135,
+                        0.011941971955820918
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        7.045364856719971,
+                        6.238473892211914,
+                        4.011700630187988
+                      ],
+                      "epoch": 100,
+                      "feature_rel_l2": [
+                        0.8834454417228699,
+                        0.7563084959983826,
+                        0.7277665138244629
+                      ],
+                      "group_within_grad_l2": [
+                        5.877064228885491,
+                        0.9408092662759341,
+                        10.510541655197123,
+                        1.3797514421713986
+                      ],
+                      "head_grad_cos": [
+                        0.16907898219961962,
+                        0.2993296750769683,
+                        0.11027548092495908
+                      ],
+                      "loss_by_route": [
+                        1.0487430095672607,
+                        0.97978675365448,
+                        1.0253474712371826,
+                        1.0692291259765625
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.013351848348975182,
+                        0.015161637262281147,
+                        0.01511647502775304,
+                        0.014943660252356494
+                      ]
+                    }
+                  ],
+                  "fit-P-BNCI2014001-seed5-outer8": [
+                    {
+                      "affine_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "epoch": 1,
+                      "feature_rel_l2": [
+                        0.961001455783844,
+                        0.5077380537986755,
+                        0.3160052001476288
+                      ],
+                      "group_within_grad_l2": [
+                        4.6958461127888285,
+                        3.1990523575464924,
+                        6.648373984599498,
+                        2.573708900533863
+                      ],
+                      "head_grad_cos": [
+                        0.36355462492942175,
+                        0.46892194564805856,
+                        0.5250380580720476
+                      ],
+                      "loss_by_route": [
+                        1.4591909646987915,
+                        1.393341064453125,
+                        1.4191539287567139,
+                        1.4461703300476074
+                      ],
+                      "reconstructed_loss_error": 4.76837158203125e-07,
+                      "route_common_abs": [
+                        0.010776173323392868,
+                        0.009811012540012598,
+                        0.009968926198780537,
+                        0.010225360747426748
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        0.6080374717712402,
+                        0.5228776335716248,
+                        0.2631881833076477
+                      ],
+                      "epoch": 5,
+                      "feature_rel_l2": [
+                        1.1101410388946533,
+                        0.8217167258262634,
+                        0.44977936148643494
+                      ],
+                      "group_within_grad_l2": [
+                        7.454205096720153,
+                        1.8918709918362844,
+                        8.405657904553093,
+                        2.132127414186308
+                      ],
+                      "head_grad_cos": [
+                        0.07327453337723,
+                        0.21222593242771937,
+                        0.10326142141489764
+                      ],
+                      "loss_by_route": [
+                        1.1215747594833374,
+                        1.1547518968582153,
+                        1.1117016077041626,
+                        1.1705610752105713
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.011857311241328716,
+                        0.011519726016558707,
+                        0.011563946623937227,
+                        0.012074909405782819
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        5.54244327545166,
+                        4.312678337097168,
+                        2.2812297344207764
+                      ],
+                      "epoch": 50,
+                      "feature_rel_l2": [
+                        0.9854670763015747,
+                        0.8297327160835266,
+                        0.7211025953292847
+                      ],
+                      "group_within_grad_l2": [
+                        4.412075384375585,
+                        0.950485088674908,
+                        5.480694076348553,
+                        1.093041149002222
+                      ],
+                      "head_grad_cos": [
+                        0.16508244367634073,
+                        0.2801396889604008,
+                        0.03704378271143574
+                      ],
+                      "loss_by_route": [
+                        0.678268551826477,
+                        0.6260484457015991,
+                        0.7388331294059753,
+                        0.6914907693862915
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.011687895748764277,
+                        0.012696568591309187,
+                        0.01315085287205875,
+                        0.01277525327168405
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        6.601234436035156,
+                        5.8937602043151855,
+                        3.730614185333252
+                      ],
+                      "epoch": 100,
+                      "feature_rel_l2": [
+                        0.9016388654708862,
+                        0.7457701563835144,
+                        0.7473433017730713
+                      ],
+                      "group_within_grad_l2": [
+                        6.397670145690128,
+                        0.7765844964059714,
+                        9.182694530330407,
+                        0.9672734083848412
+                      ],
+                      "head_grad_cos": [
+                        0.06907499056116978,
+                        0.20294292340388698,
+                        0.14335878112769648
+                      ],
+                      "loss_by_route": [
+                        1.0110599994659424,
+                        0.8659958839416504,
+                        0.9315105676651001,
+                        1.0225104093551636
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.01406779489479959,
+                        0.013640241231769323,
+                        0.012221184573718347,
+                        0.015079940290888771
+                      ]
+                    }
+                  ],
+                  "fit-Q-BNCI2014001-seed3-outer0": [
+                    {
+                      "affine_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "epoch": 1,
+                      "feature_rel_l2": [
+                        0.8208068609237671,
+                        0.4614543616771698,
+                        0.31196728348731995
+                      ],
+                      "group_within_grad_l2": [
+                        5.606652155839545,
+                        3.552139064641119,
+                        6.182171958440502,
+                        2.1955485290591854
+                      ],
+                      "head_grad_cos": [
+                        0.46067705005302767,
+                        0.5498652595199758,
+                        0.40961386739654637,
+                        0.5754239519166933,
+                        0.596794014492254,
+                        0.5513097267728261
+                      ],
+                      "loss_by_route": [
+                        1.3516530990600586,
+                        1.3679996728897095,
+                        1.3446877002716064,
+                        1.3744271993637085
+                      ],
+                      "reconstructed_loss_error": 4.76837158203125e-07,
+                      "route_common_abs": [
+                        0.011449883109889925,
+                        0.005197496619075537,
+                        0.005016589420847595,
+                        0.005734098958782852,
+                        0.005108010955154896,
+                        0.004981154575943947,
+                        0.005536350479815155
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        1.2523858547210693,
+                        0.7795860767364502,
+                        0.4172332286834717
+                      ],
+                      "epoch": 5,
+                      "feature_rel_l2": [
+                        0.978654682636261,
+                        0.5752360224723816,
+                        0.5243664979934692
+                      ],
+                      "group_within_grad_l2": [
+                        2.989115034824831,
+                        1.653188547770559,
+                        6.218756476387531,
+                        3.189383090659204
+                      ],
+                      "head_grad_cos": [
+                        0.2996903723532113,
+                        0.5487847836517425,
+                        -0.291110278705482,
+                        0.6561675361795741,
+                        0.6263145453479886,
+                        0.6426845920888561
+                      ],
+                      "loss_by_route": [
+                        1.1409432888031006,
+                        1.209761142730713,
+                        1.1621100902557373,
+                        1.1981509923934937
+                      ],
+                      "reconstructed_loss_error": 4.76837158203125e-07,
+                      "route_common_abs": [
+                        0.011082682409323752,
+                        0.0059923294465988874,
+                        0.006585495139006525,
+                        0.006573734892299399,
+                        0.005427201162092388,
+                        0.006528050405904651,
+                        0.006944095541257411
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        7.004981994628906,
+                        5.140347957611084,
+                        3.211721181869507
+                      ],
+                      "epoch": 50,
+                      "feature_rel_l2": [
+                        0.8911862373352051,
+                        0.7537282705307007,
+                        0.6818822622299194
+                      ],
+                      "group_within_grad_l2": [
+                        6.376437960422646,
+                        1.5444588757159394,
+                        10.979341112461356,
+                        1.7384558120628615
+                      ],
+                      "head_grad_cos": [
+                        0.1991419230025775,
+                        0.24791089524784063,
+                        0.20417360974494875,
+                        0.45234548399890984,
+                        0.40578275001362807,
+                        0.43348005497765674
+                      ],
+                      "loss_by_route": [
+                        0.8061802983283997,
+                        0.9327360987663269,
+                        0.8936550617218018,
+                        0.9024235010147095
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.014376791543327272,
+                        0.007661128998734057,
+                        0.007087781559675932,
+                        0.00709386432026804,
+                        0.0069981052074581385,
+                        0.007130365134798922,
+                        0.007793529069203942
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        8.11048412322998,
+                        6.696898937225342,
+                        5.051690578460693
+                      ],
+                      "epoch": 100,
+                      "feature_rel_l2": [
+                        0.9056527614593506,
+                        0.5452072024345398,
+                        0.6003767251968384
+                      ],
+                      "group_within_grad_l2": [
+                        5.681077269889342,
+                        1.058064729817196,
+                        5.350613735132889,
+                        0.7925353463267031
+                      ],
+                      "head_grad_cos": [
+                        0.3080977407981477,
+                        0.40258656572676793,
+                        0.00021019721482068432,
+                        0.5089464570114177,
+                        0.5312546767667795,
+                        0.44887429705720866
+                      ],
+                      "loss_by_route": [
+                        0.6444156169891357,
+                        0.6962405443191528,
+                        0.7106093168258667,
+                        0.850088357925415
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.015113133820705116,
+                        0.0053338531870394945,
+                        0.006600797700230032,
+                        0.007091937761288136,
+                        0.006213439686689526,
+                        0.007172736339271069,
+                        0.0069428687856998295
+                      ]
+                    }
+                  ],
+                  "fit-Q-BNCI2014001-seed3-outer1": [
+                    {
+                      "affine_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "epoch": 1,
+                      "feature_rel_l2": [
+                        0.855262815952301,
+                        0.48662909865379333,
+                        0.3195597231388092
+                      ],
+                      "group_within_grad_l2": [
+                        5.00016013839789,
+                        3.542574459868539,
+                        6.2516494005364285,
+                        2.136383462266387
+                      ],
+                      "head_grad_cos": [
+                        0.41438317825603194,
+                        0.5236625889493404,
+                        0.43346010372687677,
+                        0.5524983258557505,
+                        0.5780224022638544,
+                        0.5368522493341599
+                      ],
+                      "loss_by_route": [
+                        1.3631389141082764,
+                        1.3738501071929932,
+                        1.3498799800872803,
+                        1.378352165222168
+                      ],
+                      "reconstructed_loss_error": 4.76837158203125e-07,
+                      "route_common_abs": [
+                        0.009828274371102452,
+                        0.0052337374072521925,
+                        0.005073824315331876,
+                        0.005828299559652805,
+                        0.005231451941654086,
+                        0.005055847694166005,
+                        0.005629055202007294
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        1.3489903211593628,
+                        0.7955287098884583,
+                        0.3965735137462616
+                      ],
+                      "epoch": 5,
+                      "feature_rel_l2": [
+                        0.9542585015296936,
+                        0.5621161460876465,
+                        0.5787630081176758
+                      ],
+                      "group_within_grad_l2": [
+                        3.029715581501376,
+                        1.5688169694015663,
+                        5.733063651984978,
+                        2.988162073066143
+                      ],
+                      "head_grad_cos": [
+                        0.2732895941314456,
+                        0.5345550002429189,
+                        -0.3474618978962724,
+                        0.6369936758904386,
+                        0.619506601160952,
+                        0.6148268650786611
+                      ],
+                      "loss_by_route": [
+                        1.0712165832519531,
+                        1.1379413604736328,
+                        1.0734301805496216,
+                        1.1160603761672974
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.011864750646054745,
+                        0.0055998050374910235,
+                        0.006788754661101848,
+                        0.00691452412866056,
+                        0.005465814145281911,
+                        0.006155442446470261,
+                        0.007376889232546091
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        5.952111721038818,
+                        5.3155341148376465,
+                        3.2947821617126465
+                      ],
+                      "epoch": 50,
+                      "feature_rel_l2": [
+                        0.7156763672828674,
+                        0.7075728178024292,
+                        0.7136877775192261
+                      ],
+                      "group_within_grad_l2": [
+                        8.501544800502996,
+                        1.4577803120348403,
+                        12.576325776343518,
+                        2.023637829572201
+                      ],
+                      "head_grad_cos": [
+                        0.29465511155860136,
+                        0.35650202745042736,
+                        0.26493529180805175,
+                        0.4556669971422242,
+                        0.49511169465454546,
+                        0.502674699524986
+                      ],
+                      "loss_by_route": [
+                        0.6625158786773682,
+                        0.8674203157424927,
+                        0.8757768273353577,
+                        0.7769234776496887
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.01493751461384818,
+                        0.007282246719114482,
+                        0.007609502083141706,
+                        0.007217958733235719,
+                        0.007192792614659993,
+                        0.007745143952888611,
+                        0.007370950634140172
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        6.802072525024414,
+                        6.688239574432373,
+                        4.998346328735352
+                      ],
+                      "epoch": 100,
+                      "feature_rel_l2": [
+                        0.7839553952217102,
+                        0.5534852743148804,
+                        0.6299260258674622
+                      ],
+                      "group_within_grad_l2": [
+                        5.355077092300302,
+                        1.1304338301793357,
+                        8.05059392253727,
+                        1.04838100723716
+                      ],
+                      "head_grad_cos": [
+                        0.3495057070641181,
+                        0.4405293658105245,
+                        0.07448315933200948,
+                        0.4950768013892395,
+                        0.5126935112258422,
+                        0.42234197422682046
+                      ],
+                      "loss_by_route": [
+                        0.6162282228469849,
+                        0.6008175611495972,
+                        0.6811383962631226,
+                        0.7788325548171997
+                      ],
+                      "reconstructed_loss_error": 2.384185791015625e-07,
+                      "route_common_abs": [
+                        0.014658862390206195,
+                        0.006125225918367505,
+                        0.007273306953720748,
+                        0.0069818925112485886,
+                        0.005955403845291585,
+                        0.007448557116049415,
+                        0.007741423607512843
+                      ]
+                    }
+                  ],
+                  "fit-Q-BNCI2014001-seed3-outer2": [
+                    {
+                      "affine_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "epoch": 1,
+                      "feature_rel_l2": [
+                        0.8327701091766357,
+                        0.47388720512390137,
+                        0.3154623806476593
+                      ],
+                      "group_within_grad_l2": [
+                        5.392624074734229,
+                        3.7671631106186094,
+                        7.188481038803517,
+                        2.0629130443346586
+                      ],
+                      "head_grad_cos": [
+                        0.450314996642424,
+                        0.5541441337996195,
+                        0.46020933869059577,
+                        0.5845966417738275,
+                        0.6072205257619508,
+                        0.5746044313646554
+                      ],
+                      "loss_by_route": [
+                        1.365362524986267,
+                        1.3782098293304443,
+                        1.359269380569458,
+                        1.3826967477798462
+                      ],
+                      "reconstructed_loss_error": 4.76837158203125e-07,
+                      "route_common_abs": [
+                        0.009873288916423917,
+                        0.005191762349568307,
+                        0.005080039263702929,
+                        0.005816587479785085,
+                        0.005180431297048926,
+                        0.005055511835962534,
+                        0.005620111129246652
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        1.2887054681777954,
+                        0.7587906122207642,
+                        0.4178506135940552
+                      ],
+                      "epoch": 5,
+                      "feature_rel_l2": [
+                        1.0328158140182495,
+                        0.5981294512748718,
+                        0.567547619342804
+                      ],
+                      "group_within_grad_l2": [
+                        3.4244097689377435,
+                        1.9418981774332766,
+                        5.36038946121903,
+                        3.1173367379922405
+                      ],
+                      "head_grad_cos": [
+                        0.2520175666088982,
+                        0.5571953053576673,
+                        -0.30954057241018684,
+                        0.6374163950733387,
+                        0.6392013894241555,
+                        0.6419775823208282
+                      ],
+                      "loss_by_route": [
+                        1.1641128063201904,
+                        1.2225409746170044,
+                        1.1901605129241943,
+                        1.217592477798462
+                      ],
+                      "reconstructed_loss_error": 4.76837158203125e-07,
+                      "route_common_abs": [
+                        0.01142723299562931,
+                        0.005343922646716237,
+                        0.005699636472854763,
+                        0.006651299860095605,
+                        0.005522423190996051,
+                        0.005576315685175359,
+                        0.006361038191244006
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        6.96420431137085,
+                        5.337798118591309,
+                        3.327296495437622
+                      ],
+                      "epoch": 50,
+                      "feature_rel_l2": [
+                        0.8518859148025513,
+                        0.7522802352905273,
+                        0.7160207033157349
+                      ],
+                      "group_within_grad_l2": [
+                        5.978162634021583,
+                        1.554745132990248,
+                        10.264991679857978,
+                        1.792014630500606
+                      ],
+                      "head_grad_cos": [
+                        0.21113267487087306,
+                        0.28034972261348934,
+                        0.24620404360815284,
+                        0.49532206418908686,
+                        0.4621725927591006,
+                        0.4969218332915172
+                      ],
+                      "loss_by_route": [
+                        0.7680357694625854,
+                        1.0125126838684082,
+                        1.0147631168365479,
+                        0.9204162359237671
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.014227884646970779,
+                        0.007132421073038131,
+                        0.007601304210766102,
+                        0.006969929574552225,
+                        0.0070127649523783475,
+                        0.007584005496028112,
+                        0.007164607901358977
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        8.038335800170898,
+                        6.804718494415283,
+                        4.91975212097168
+                      ],
+                      "epoch": 100,
+                      "feature_rel_l2": [
+                        0.8665859699249268,
+                        0.5770313143730164,
+                        0.6576318740844727
+                      ],
+                      "group_within_grad_l2": [
+                        8.267131412489054,
+                        1.1143109110006337,
+                        8.229960166857207,
+                        1.0438300636544229
+                      ],
+                      "head_grad_cos": [
+                        0.3332383171890785,
+                        0.40494164577299796,
+                        0.07973411851204104,
+                        0.4989530295720962,
+                        0.599079894510674,
+                        0.6164371068837267
+                      ],
+                      "loss_by_route": [
+                        0.7566153407096863,
+                        0.8607760667800903,
+                        0.8504056930541992,
+                        0.8520973920822144
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.014574891712982208,
+                        0.007144732546294108,
+                        0.007088350830599666,
+                        0.006752318615326658,
+                        0.0066598186967894435,
+                        0.007225704146549106,
+                        0.006819410773459822
+                      ]
+                    }
+                  ],
+                  "fit-Q-BNCI2014001-seed3-outer3": [
+                    {
+                      "affine_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "epoch": 1,
+                      "feature_rel_l2": [
+                        0.835452139377594,
+                        0.46602341532707214,
+                        0.31520217657089233
+                      ],
+                      "group_within_grad_l2": [
+                        5.224789522435495,
+                        3.635001395957964,
+                        7.1394081644771115,
+                        2.077836351624448
+                      ],
+                      "head_grad_cos": [
+                        0.4255106110134075,
+                        0.5399106820941937,
+                        0.4562568118455182,
+                        0.5690296885261653,
+                        0.5971857542073273,
+                        0.560354944357502
+                      ],
+                      "loss_by_route": [
+                        1.365863561630249,
+                        1.3746452331542969,
+                        1.3490502834320068,
+                        1.3778687715530396
+                      ],
+                      "reconstructed_loss_error": 4.76837158203125e-07,
+                      "route_common_abs": [
+                        0.009835299686528742,
+                        0.0051692918641492724,
+                        0.0050638021202757955,
+                        0.005794895929284394,
+                        0.00516580359544605,
+                        0.005038954201154411,
+                        0.005600902310106903
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        1.3417524099349976,
+                        0.8370376825332642,
+                        0.38991501927375793
+                      ],
+                      "epoch": 5,
+                      "feature_rel_l2": [
+                        0.9672102332115173,
+                        0.5750774145126343,
+                        0.5534111857414246
+                      ],
+                      "group_within_grad_l2": [
+                        3.5162222790402304,
+                        1.6124246711324475,
+                        7.6532575828824765,
+                        3.197365668051007
+                      ],
+                      "head_grad_cos": [
+                        0.32243073120962784,
+                        0.5369173793138221,
+                        -0.24505205129549631,
+                        0.6497352282721631,
+                        0.6178787194802845,
+                        0.6623572431799019
+                      ],
+                      "loss_by_route": [
+                        1.0923614501953125,
+                        1.1535725593566895,
+                        1.1283866167068481,
+                        1.1441196203231812
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.011784091591835022,
+                        0.006055324105545878,
+                        0.00622754474170506,
+                        0.006792455475078896,
+                        0.005004912614822388,
+                        0.006059304083464667,
+                        0.006934989942237735
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        7.220603942871094,
+                        5.385977268218994,
+                        3.429032564163208
+                      ],
+                      "epoch": 50,
+                      "feature_rel_l2": [
+                        0.879571259021759,
+                        0.7527126669883728,
+                        0.6821077466011047
+                      ],
+                      "group_within_grad_l2": [
+                        7.888094069158514,
+                        1.838123655609224,
+                        10.730564127391897,
+                        1.427122000695734
+                      ],
+                      "head_grad_cos": [
+                        0.19939410473948505,
+                        0.27456506085045895,
+                        0.305468527192464,
+                        0.49574785344456246,
+                        0.42283703085923385,
+                        0.4822251385841437
+                      ],
+                      "loss_by_route": [
+                        0.8833380937576294,
+                        0.9702065587043762,
+                        0.989914059638977,
+                        0.8749150633811951
+                      ],
+                      "reconstructed_loss_error": 2.384185791015625e-07,
+                      "route_common_abs": [
+                        0.015470409965928411,
+                        0.007126563314159284,
+                        0.007541231574577978,
+                        0.0070602064952254295,
+                        0.007286360778380185,
+                        0.007769784221636655,
+                        0.007386504570604302
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        8.240355491638184,
+                        6.7974653244018555,
+                        4.757843971252441
+                      ],
+                      "epoch": 100,
+                      "feature_rel_l2": [
+                        0.8909226655960083,
+                        0.5515807867050171,
+                        0.6074534058570862
+                      ],
+                      "group_within_grad_l2": [
+                        4.724989174210379,
+                        1.1517516978765128,
+                        7.036487398700713,
+                        1.0200698983767997
+                      ],
+                      "head_grad_cos": [
+                        0.2519308545688107,
+                        0.4373640101777352,
+                        0.03531403528125456,
+                        0.4316942211184771,
+                        0.5518672781929415,
+                        0.5656825266870832
+                      ],
+                      "loss_by_route": [
+                        0.6824783086776733,
+                        0.7786906361579895,
+                        0.72688889503479,
+                        0.7890235185623169
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.013742138573434204,
+                        0.006361757812555879,
+                        0.007175042369908624,
+                        0.007670443465030985,
+                        0.006995675415964797,
+                        0.0074846247443929315,
+                        0.007692074403166771
+                      ]
+                    }
+                  ],
+                  "fit-Q-BNCI2014001-seed3-outer4": [
+                    {
+                      "affine_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "epoch": 1,
+                      "feature_rel_l2": [
+                        0.837482750415802,
+                        0.4733112156391144,
+                        0.31079044938087463
+                      ],
+                      "group_within_grad_l2": [
+                        5.176013204912368,
+                        3.595948952628355,
+                        7.362232763382865,
+                        2.102421171979269
+                      ],
+                      "head_grad_cos": [
+                        0.4365868707778918,
+                        0.5406184665397589,
+                        0.4552024492150806,
+                        0.5773451336902868,
+                        0.6018495822486026,
+                        0.5602036011690674
+                      ],
+                      "loss_by_route": [
+                        1.3673222064971924,
+                        1.3745431900024414,
+                        1.360246181488037,
+                        1.381007432937622
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.009829419082961977,
+                        0.0051819063955917954,
+                        0.005044848541729152,
+                        0.005786291672848165,
+                        0.0051808778662234545,
+                        0.005016100476495922,
+                        0.005595007038209587
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        1.128196120262146,
+                        0.6810756325721741,
+                        0.36245256662368774
+                      ],
+                      "epoch": 5,
+                      "feature_rel_l2": [
+                        0.958382785320282,
+                        0.5615296959877014,
+                        0.44924429059028625
+                      ],
+                      "group_within_grad_l2": [
+                        3.0325123560881737,
+                        1.5858619001976313,
+                        5.803160571311124,
+                        3.205662871085312
+                      ],
+                      "head_grad_cos": [
+                        0.37958672941192545,
+                        0.520980977245409,
+                        -0.31471397147889746,
+                        0.6237908736271958,
+                        0.6006830307692153,
+                        0.6353584349634936
+                      ],
+                      "loss_by_route": [
+                        1.112614631652832,
+                        1.1807259321212769,
+                        1.1416281461715698,
+                        1.1487927436828613
+                      ],
+                      "reconstructed_loss_error": 4.76837158203125e-07,
+                      "route_common_abs": [
+                        0.011929785716347396,
+                        0.005963040690403432,
+                        0.007076923036947846,
+                        0.006748071871697903,
+                        0.005261596757918596,
+                        0.006290317454840988,
+                        0.007227662834338844
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        6.235505104064941,
+                        4.830753326416016,
+                        3.2700610160827637
+                      ],
+                      "epoch": 50,
+                      "feature_rel_l2": [
+                        0.803514301776886,
+                        0.6858649253845215,
+                        0.67959064245224
+                      ],
+                      "group_within_grad_l2": [
+                        6.9359875517713085,
+                        1.7589969061579502,
+                        8.81349609906036,
+                        1.5443872493758257
+                      ],
+                      "head_grad_cos": [
+                        0.25224320194768535,
+                        0.40352180125601506,
+                        0.24165607817397505,
+                        0.4777239075600649,
+                        0.5156672105638009,
+                        0.49868930341307266
+                      ],
+                      "loss_by_route": [
+                        0.8261309862136841,
+                        0.9663875102996826,
+                        0.8681246042251587,
+                        0.9006207585334778
+                      ],
+                      "reconstructed_loss_error": 2.384185791015625e-07,
+                      "route_common_abs": [
+                        0.015076293610036373,
+                        0.00685001618694514,
+                        0.006177005016070325,
+                        0.0072749616811051965,
+                        0.007678959686018061,
+                        0.007423089351505041,
+                        0.0077415277623913425
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        7.195242881774902,
+                        6.404909610748291,
+                        4.713124752044678
+                      ],
+                      "epoch": 100,
+                      "feature_rel_l2": [
+                        0.8583817481994629,
+                        0.5061963200569153,
+                        0.6210326552391052
+                      ],
+                      "group_within_grad_l2": [
+                        5.9612001797428595,
+                        0.9816888869193479,
+                        5.636752279101581,
+                        0.8787233652260252
+                      ],
+                      "head_grad_cos": [
+                        0.3362313999459211,
+                        0.41492055856018906,
+                        0.16519183458430026,
+                        0.4967453442669297,
+                        0.5375578593028251,
+                        0.5297204305495582
+                      ],
+                      "loss_by_route": [
+                        0.5824860334396362,
+                        0.682005763053894,
+                        0.7278232574462891,
+                        0.7668427228927612
+                      ],
+                      "reconstructed_loss_error": 2.384185791015625e-07,
+                      "route_common_abs": [
+                        0.015007868390966905,
+                        0.007194884470663965,
+                        0.007462000357918441,
+                        0.007254654832649976,
+                        0.007309492561034858,
+                        0.007709734236414079,
+                        0.007575095034553669
+                      ]
+                    }
+                  ],
+                  "fit-Q-BNCI2014001-seed3-outer5": [
+                    {
+                      "affine_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "epoch": 1,
+                      "feature_rel_l2": [
+                        0.835284948348999,
+                        0.4621058404445648,
+                        0.31799811124801636
+                      ],
+                      "group_within_grad_l2": [
+                        5.576083887206708,
+                        3.803063746038597,
+                        7.128679880982266,
+                        2.2546357053706885
+                      ],
+                      "head_grad_cos": [
+                        0.4561061949455648,
+                        0.5769425505860897,
+                        0.4723254597315869,
+                        0.6033907349198415,
+                        0.6347191980096001,
+                        0.5852629837953329
+                      ],
+                      "loss_by_route": [
+                        1.375028371810913,
+                        1.3718500137329102,
+                        1.3688311576843262,
+                        1.3851382732391357
+                      ],
+                      "reconstructed_loss_error": 4.76837158203125e-07,
+                      "route_common_abs": [
+                        0.009935556445270777,
+                        0.005586262093856931,
+                        0.005123430164530873,
+                        0.00587701762560755,
+                        0.005225255968980491,
+                        0.005097616813145578,
+                        0.00567475485149771
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        1.307878017425537,
+                        0.7265607118606567,
+                        0.42752522230148315
+                      ],
+                      "epoch": 5,
+                      "feature_rel_l2": [
+                        0.9812235832214355,
+                        0.5643668174743652,
+                        0.5613460540771484
+                      ],
+                      "group_within_grad_l2": [
+                        4.085879655795072,
+                        1.878628797489994,
+                        6.100091232982296,
+                        2.6965492700984117
+                      ],
+                      "head_grad_cos": [
+                        0.2935034306821752,
+                        0.5117571159171683,
+                        -0.21135977249682208,
+                        0.595213402517726,
+                        0.5481258209759083,
+                        0.5894090622912703
+                      ],
+                      "loss_by_route": [
+                        1.0446045398712158,
+                        1.1843255758285522,
+                        1.1302883625030518,
+                        1.0845212936401367
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.011841288476716727,
+                        0.0061473120003938675,
+                        0.006417708704248071,
+                        0.006342739448882639,
+                        0.005763750872574747,
+                        0.006064834131393582,
+                        0.006077103724237531
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        6.70736026763916,
+                        5.291346549987793,
+                        3.201514959335327
+                      ],
+                      "epoch": 50,
+                      "feature_rel_l2": [
+                        0.7539995908737183,
+                        0.6702089905738831,
+                        0.6925985813140869
+                      ],
+                      "group_within_grad_l2": [
+                        8.196614812585093,
+                        1.3826765934595258,
+                        12.847935856257704,
+                        1.5741613645905725
+                      ],
+                      "head_grad_cos": [
+                        0.14552076625135396,
+                        0.20269148108804846,
+                        0.04620342289370606,
+                        0.34309902795367975,
+                        0.30687614574745115,
+                        0.3546706963812588
+                      ],
+                      "loss_by_route": [
+                        0.6768275499343872,
+                        0.885930061340332,
+                        0.8322802782058716,
+                        0.8655366897583008
+                      ],
+                      "reconstructed_loss_error": 2.384185791015625e-07,
+                      "route_common_abs": [
+                        0.01179548748768866,
+                        0.007181864406447858,
+                        0.007079423870891333,
+                        0.007019541575573385,
+                        0.0074658986704889685,
+                        0.006968853442231193,
+                        0.007465433860488702
+                      ]
+                    },
+                    {
+                      "affine_l2": [
+                        7.961451053619385,
+                        7.097377300262451,
+                        4.575713634490967
+                      ],
+                      "epoch": 100,
+                      "feature_rel_l2": [
+                        0.7727278470993042,
+                        0.5010591745376587,
+                        0.6147115230560303
+                      ],
+                      "group_within_grad_l2": [
+                        10.982346227104367,
+                        1.13975230265494,
+                        9.301309795648995,
+                        0.9275850111714943
+                      ],
+                      "head_grad_cos": [
+                        0.3229504156489033,
+                        0.31852570252870693,
+                        0.044933586795411144,
+                        0.5388534405320291,
+                        0.45831917149716084,
+                        0.5123502965441906
+                      ],
+                      "loss_by_route": [
+                        0.67059326171875,
+                        0.6006834506988525,
+                        0.723486602306366,
+                        0.8145104646682739
+                      ],
+                      "reconstructed_loss_error": 0.0,
+                      "route_common_abs": [
+                        0.013181712463847362,
+                        0.0067801394034177065,
+                        0.006190907581185456,
+                        0.007362531090620905,
+                        0.007111287326551974,
+                        0.007143636408727616,
+                        0.007118730558431707
+                      ]
+                    }
+                  ],
+                  "fit-Q-BNCI2014001-seed3-outer6": [
+                    {
+                      "affine_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "epoch": 1,
+                      "feature_rel_l2": [
+                        0.8328083753585815,
+                        0.46232128143310547,
+                        0.3165031969547272
+                      ],
+                      "group_within_grad_l2": [
+                        5.334302765918279,
+                        3.7410870193608665,
+                        7.048936912075866,
+                        2.0948037666924293
+                      ],
+                      "head_grad_cos": [
+                        0.4357129790934223,
+                        0.5635012031818559,
+                        0.445595284088686,
+                        0.5925293805271648,
+                        0.6213582502892299,
+                        0.5699347771382769
+                      ],
+                      "loss_by_route": [
+                        1.381305456161499,
+                        1.3773536682128906,
+                        1.3724009990692139,
+                        1.3901689052581787
                       ],
                       "reconstructed_loss_error": 9.5367431640625e-07,
                       "route_common_abs": [
-                        0.012636675033718348,
-                        0.012388686824124306,
-                        0.011279346887022257,
-                        0.0133055429905653
+                        0.009916423121467233,
+                        0.005574768641963601,
+                        0.005212722346186638,
+                        0.0058513706317171454,
+                        0.005211494746617973,
+                        0.005088157835416496,
+                        0.005653758184053004
                       ]
                     },
                     {
                       "affine_l2": [
-                        5.945944309234619,
-                        4.4895806312561035,
-                        2.629666328430176
-                      ],
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.9743521213531494,
-                        0.7675113081932068,
-                        0.6819193363189697
-                      ],
-                      "group_within_grad_l2": [
-                        7.659986681886359,
-                        1.3090819027507543,
-                        5.320881915551065,
-                        1.2076460642122704
-                      ],
-                      "head_grad_cos": [
-                        0.17689670800048757,
-                        0.2194360005233914,
-                        0.2249905874572901
-                      ],
-                      "loss_by_route": [
-                        0.8142856359481812,
-                        0.8917831182479858,
-                        0.8269738554954529,
-                        0.9977295994758606
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.015530616976320744,
-                        0.015518360374699114,
-                        0.015432027168571949,
-                        0.015029533999040723
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        7.665991306304932,
-                        5.877959728240967,
-                        3.853149652481079
-                      ],
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.9378629326820374,
-                        0.7866715788841248,
-                        0.7553504705429077
-                      ],
-                      "group_within_grad_l2": [
-                        7.0295135719795265,
-                        1.0157464782499768,
-                        16.053713892169878,
-                        1.0789356613811512
-                      ],
-                      "head_grad_cos": [
-                        0.14768555523929938,
-                        0.3013297591399181,
-                        0.12380644762545145
-                      ],
-                      "loss_by_route": [
-                        0.7742341756820679,
-                        0.8150941133499146,
-                        0.838943362236023,
-                        1.080836534500122
-                      ],
-                      "reconstructed_loss_error": 2.384185791015625e-07,
-                      "route_common_abs": [
-                        0.015603684345819602,
-                        0.014882643474265933,
-                        0.015479691515793093,
-                        0.01561888528522104
-                      ]
-                    }
-                  ],
-                  "fit-P-BNCI2014001-seed6-outer8": [
-                    {
-                      "affine_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.96478670835495,
-                        0.510773777961731,
-                        0.3935331106185913
-                      ],
-                      "group_within_grad_l2": [
-                        4.657111895508018,
-                        2.062091232381803,
-                        7.312399220310964,
-                        1.7215757701730394
-                      ],
-                      "head_grad_cos": [
-                        0.15251171990713772,
-                        0.3505055351528729,
-                        -0.02479159024383218
-                      ],
-                      "loss_by_route": [
-                        1.3709685802459717,
-                        1.3963603973388672,
-                        1.3900222778320312,
-                        1.4695782661437988
-                      ],
-                      "reconstructed_loss_error": 4.76837158203125e-07,
-                      "route_common_abs": [
-                        0.011354095302522182,
-                        0.011693238280713558,
-                        0.009572845883667469,
-                        0.011233057826757431
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        0.8397685885429382,
-                        0.6871161460876465,
-                        0.2931486964225769
+                        1.0909510850906372,
+                        0.713306725025177,
+                        0.3319540023803711
                       ],
                       "epoch": 5,
                       "feature_rel_l2": [
-                        1.1712596416473389,
-                        0.6485438346862793,
-                        0.4441830515861511
-                      ],
-                      "group_within_grad_l2": [
-                        3.047952457705014,
-                        1.3935009453614227,
-                        4.170968576557142,
-                        2.350528039855049
-                      ],
-                      "head_grad_cos": [
-                        0.09403117135759388,
-                        0.2825812464747759,
-                        0.24663306698906962
-                      ],
-                      "loss_by_route": [
-                        1.1915466785430908,
-                        1.302154541015625,
-                        1.2749650478363037,
-                        1.1895318031311035
-                      ],
-                      "reconstructed_loss_error": 4.76837158203125e-07,
-                      "route_common_abs": [
-                        0.012140556471422315,
-                        0.012131668743677437,
-                        0.011510228272527456,
-                        0.013340936042368412
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        5.9394683837890625,
-                        4.666872978210449,
-                        2.334418773651123
-                      ],
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        1.004385232925415,
-                        0.8604648113250732,
-                        0.7067224979400635
-                      ],
-                      "group_within_grad_l2": [
-                        4.447660989507411,
-                        1.2146098944702517,
-                        5.99404897397183,
-                        1.1713202266449976
-                      ],
-                      "head_grad_cos": [
-                        0.14623165413809378,
-                        0.19783325388341141,
-                        0.2670121830276495
-                      ],
-                      "loss_by_route": [
-                        0.8141754865646362,
-                        0.9084129333496094,
-                        0.7617237567901611,
-                        0.816453754901886
-                      ],
-                      "reconstructed_loss_error": 2.384185791015625e-07,
-                      "route_common_abs": [
-                        0.014498660108074546,
-                        0.015454457010491751,
-                        0.012810397893190384,
-                        0.014982821376179345
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        6.954075336456299,
-                        6.065448760986328,
-                        3.714919328689575
-                      ],
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.9357380270957947,
-                        0.8627786636352539,
-                        0.741678774356842
-                      ],
-                      "group_within_grad_l2": [
-                        4.9495263177103075,
-                        0.8024766456643637,
-                        14.286470289268728,
-                        1.2600012585709206
-                      ],
-                      "head_grad_cos": [
-                        0.17449753817514813,
-                        0.20214809144028634,
-                        0.12283950823474968
-                      ],
-                      "loss_by_route": [
-                        0.7178847789764404,
-                        0.9159882664680481,
-                        0.8892126083374023,
-                        0.7920669317245483
-                      ],
-                      "reconstructed_loss_error": 2.384185791015625e-07,
-                      "route_common_abs": [
-                        0.011962363434577128,
-                        0.014304355601780117,
-                        0.013859509956091642,
-                        0.012777760624885559
-                      ]
-                    }
-                  ],
-                  "fit-P-BNCI2014001-seed7-outer0": [
-                    {
-                      "affine_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.8974981904029846,
-                        0.44727832078933716,
-                        0.35494956374168396
-                      ],
-                      "group_within_grad_l2": [
-                        4.390186219342648,
-                        2.803738064525483,
-                        5.540088124926137,
-                        2.3662787947455226
-                      ],
-                      "head_grad_cos": [
-                        0.2963580324099321,
-                        0.44895056470082473,
-                        0.370136478723001
-                      ],
-                      "loss_by_route": [
-                        1.4219756126403809,
-                        1.4214303493499756,
-                        1.4637694358825684,
-                        1.4178659915924072
-                      ],
-                      "reconstructed_loss_error": 9.5367431640625e-07,
-                      "route_common_abs": [
-                        0.011235540499910712,
-                        0.01033557578921318,
-                        0.011033151997253299,
-                        0.009847291745245457
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        0.7820228338241577,
-                        0.5756537318229675,
-                        0.3367047905921936
-                      ],
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        1.0096104145050049,
-                        0.6035345792770386,
-                        0.46278882026672363
-                      ],
-                      "group_within_grad_l2": [
-                        2.914542746425645,
-                        1.5761151310162371,
-                        3.8689111035201846,
-                        1.9227548861704356
-                      ],
-                      "head_grad_cos": [
-                        -0.021968657211135088,
-                        0.26289351909532127,
-                        0.12935449592995968
-                      ],
-                      "loss_by_route": [
-                        1.1475101709365845,
-                        1.2115001678466797,
-                        1.1436436176300049,
-                        1.2191646099090576
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.010622747708112001,
-                        0.010838236659765244,
-                        0.011216333834454417,
-                        0.0122340148082003
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        6.539787769317627,
-                        4.79180908203125,
-                        2.955331802368164
-                      ],
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.9537518620491028,
-                        0.8017252087593079,
-                        0.6500726938247681
-                      ],
-                      "group_within_grad_l2": [
-                        5.007291187028858,
-                        1.408551511282442,
-                        5.7422246696136,
-                        1.313153036781251
-                      ],
-                      "head_grad_cos": [
-                        0.13531499308866815,
-                        0.20310022908376463,
-                        0.3729966178135642
-                      ],
-                      "loss_by_route": [
-                        0.6928480863571167,
-                        0.6887256503105164,
-                        0.7649731040000916,
-                        0.8236371278762817
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.013566338806413114,
-                        0.01102078310213983,
-                        0.014403857040633739,
-                        0.012896666768938303
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        8.167869567871094,
-                        6.66565465927124,
-                        4.716464996337891
-                      ],
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.9536975622177124,
-                        0.7333766222000122,
-                        0.7316267490386963
-                      ],
-                      "group_within_grad_l2": [
-                        5.061834871654931,
-                        1.0424681002119622,
-                        8.563373852219472,
-                        1.0907710216511595
-                      ],
-                      "head_grad_cos": [
-                        0.19942999072727974,
-                        0.24044639290660158,
-                        0.2927867194187692
-                      ],
-                      "loss_by_route": [
-                        0.7140063047409058,
-                        0.8345999717712402,
-                        0.8631417751312256,
-                        0.8688470125198364
-                      ],
-                      "reconstructed_loss_error": 4.76837158203125e-07,
-                      "route_common_abs": [
-                        0.014596078442991711,
-                        0.014293967497906124,
-                        0.013516722479835153,
-                        0.015211842954158783
-                      ]
-                    }
-                  ],
-                  "fit-P-BNCI2014001-seed7-outer1": [
-                    {
-                      "affine_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.8961988687515259,
-                        0.44710639119148254,
-                        0.35531356930732727
-                      ],
-                      "group_within_grad_l2": [
-                        4.605675618826096,
-                        2.9767071973326154,
-                        5.393053338887618,
-                        2.572132849935352
-                      ],
-                      "head_grad_cos": [
-                        0.34586139585876685,
-                        0.4889819268531122,
-                        0.4222368559625169
-                      ],
-                      "loss_by_route": [
-                        1.434046983718872,
-                        1.4251062870025635,
-                        1.4683843851089478,
-                        1.4230155944824219
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.011152968276292086,
-                        0.0102642010897398,
-                        0.010985134402289987,
-                        0.009805012959986925
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        0.6385403871536255,
-                        0.4938751459121704,
-                        0.3028230667114258
-                      ],
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        0.9699091911315918,
-                        0.5856463313102722,
-                        0.5035801529884338
-                      ],
-                      "group_within_grad_l2": [
-                        3.394100697941206,
-                        1.5872028050821558,
-                        3.423712192959849,
-                        1.7759966608439592
-                      ],
-                      "head_grad_cos": [
-                        -0.052646173924423896,
-                        0.2341181714626545,
-                        0.1679361923160702
-                      ],
-                      "loss_by_route": [
-                        1.0838909149169922,
-                        1.136683464050293,
-                        1.0823698043823242,
-                        1.1600261926651
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.010922319255769253,
-                        0.012783365091308951,
-                        0.012324522715061903,
-                        0.012323135160841048
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        5.758394718170166,
-                        4.779062271118164,
-                        2.4707891941070557
-                      ],
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.8486391305923462,
-                        0.7465181946754456,
-                        0.6814903616905212
-                      ],
-                      "group_within_grad_l2": [
-                        5.455784526709095,
-                        0.993003201731878,
-                        7.763160890570464,
-                        1.6950746711261495
-                      ],
-                      "head_grad_cos": [
-                        0.2829767559998875,
-                        0.33538826918698245,
-                        0.4042641575881495
-                      ],
-                      "loss_by_route": [
-                        0.6433827877044678,
-                        0.6896231770515442,
-                        0.5900522470474243,
-                        0.775949239730835
-                      ],
-                      "reconstructed_loss_error": 2.384185791015625e-07,
-                      "route_common_abs": [
-                        0.010325862211175263,
-                        0.01471125521764896,
-                        0.011788820149376988,
-                        0.011233312252443284
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        7.226275444030762,
-                        6.431701183319092,
-                        4.105830669403076
-                      ],
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.8779401779174805,
-                        0.6843002438545227,
-                        0.7370131015777588
-                      ],
-                      "group_within_grad_l2": [
-                        6.184705178119938,
-                        1.0242763675627793,
-                        6.722590132800081,
-                        0.9517909830081418
-                      ],
-                      "head_grad_cos": [
-                        0.25858683750926353,
-                        0.1988142509868291,
-                        0.2254786670679243
-                      ],
-                      "loss_by_route": [
-                        0.7499165534973145,
-                        0.6704350709915161,
-                        0.724185585975647,
-                        0.81636643409729
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.015537507235421799,
-                        0.012429673697624821,
-                        0.01388414780376479,
-                        0.015068800188601017
-                      ]
-                    }
-                  ],
-                  "fit-P-BNCI2014001-seed7-outer2": [
-                    {
-                      "affine_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.8858272433280945,
-                        0.4490108788013458,
-                        0.3578788638114929
-                      ],
-                      "group_within_grad_l2": [
-                        4.601683008342626,
-                        2.817307805180101,
-                        5.405022213568965,
-                        2.616634854805034
-                      ],
-                      "head_grad_cos": [
-                        0.3376320313842973,
-                        0.4724770863365911,
-                        0.39691691541236995
-                      ],
-                      "loss_by_route": [
-                        1.440030813217163,
-                        1.420017957687378,
-                        1.4744946956634521,
-                        1.4295600652694702
-                      ],
-                      "reconstructed_loss_error": 9.5367431640625e-07,
-                      "route_common_abs": [
-                        0.011196563951671124,
-                        0.01026909938082099,
-                        0.011040597455576062,
-                        0.009834262542426586
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        0.7278029322624207,
-                        0.5291618704795837,
-                        0.3279629051685333
-                      ],
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        1.0326029062271118,
-                        0.6170101761817932,
-                        0.5096749067306519
-                      ],
-                      "group_within_grad_l2": [
-                        3.7438908962310857,
-                        1.4559570465441523,
-                        3.521678157216839,
-                        1.7612806352704404
-                      ],
-                      "head_grad_cos": [
-                        -0.04909250181526169,
-                        0.20262633899945653,
-                        0.16299169098397337
-                      ],
-                      "loss_by_route": [
-                        1.1088042259216309,
-                        1.192131519317627,
-                        1.123655080795288,
-                        1.1520355939865112
-                      ],
-                      "reconstructed_loss_error": 4.76837158203125e-07,
-                      "route_common_abs": [
-                        0.009898490039631724,
-                        0.011825464316643775,
-                        0.011321570724248886,
-                        0.01129567390307784
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        6.183165073394775,
-                        5.201992511749268,
-                        2.9237172603607178
-                      ],
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.9554398655891418,
-                        0.842854380607605,
-                        0.7046092748641968
-                      ],
-                      "group_within_grad_l2": [
-                        6.110760914059227,
-                        1.103461646822423,
-                        6.36630283902753,
-                        1.4063085029083024
-                      ],
-                      "head_grad_cos": [
-                        0.11910737778947399,
-                        0.21246579411489874,
-                        0.22784490692970882
-                      ],
-                      "loss_by_route": [
-                        0.7377209663391113,
-                        0.8814895749092102,
-                        0.8464837074279785,
-                        0.8828359246253967
-                      ],
-                      "reconstructed_loss_error": 2.384185791015625e-07,
-                      "route_common_abs": [
-                        0.01273014023900032,
-                        0.014594949374441057,
-                        0.014758439268916845,
-                        0.01237503660377115
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        7.589379787445068,
-                        6.606637477874756,
-                        4.0627875328063965
-                      ],
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.9702249765396118,
-                        0.7642994523048401,
-                        0.7467832565307617
-                      ],
-                      "group_within_grad_l2": [
-                        4.685030865726458,
-                        0.7478899159577993,
-                        6.866107773468961,
-                        0.942405260812169
-                      ],
-                      "head_grad_cos": [
-                        0.152487412340161,
-                        0.22490153695137405,
-                        0.09124576327235814
-                      ],
-                      "loss_by_route": [
-                        0.77588951587677,
-                        0.8462204933166504,
-                        0.7913082838058472,
-                        0.8742141127586365
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.015045117906993255,
-                        0.01096655719447881,
-                        0.013793357880786061,
-                        0.014165847940603271
-                      ]
-                    }
-                  ],
-                  "fit-P-BNCI2014001-seed7-outer3": [
-                    {
-                      "affine_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.8853442072868347,
-                        0.44362950325012207,
-                        0.35347965359687805
-                      ],
-                      "group_within_grad_l2": [
-                        4.518343907140156,
-                        3.037579992945641,
-                        5.4398193205894865,
-                        2.7240732367648444
-                      ],
-                      "head_grad_cos": [
-                        0.38642249156019326,
-                        0.5054655059192941,
-                        0.44628160687377566
-                      ],
-                      "loss_by_route": [
-                        1.4375441074371338,
-                        1.4035265445709229,
-                        1.4730567932128906,
-                        1.4289145469665527
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.011158811626955867,
-                        0.010230935411527753,
-                        0.010944067034870386,
-                        0.009818895254284143
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        0.6924655437469482,
-                        0.5070338249206543,
-                        0.31950893998146057
-                      ],
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        1.0253795385360718,
-                        0.617817223072052,
-                        0.4846336841583252
-                      ],
-                      "group_within_grad_l2": [
-                        3.158366520735251,
-                        1.569323636784435,
-                        3.650969833646427,
-                        1.7602814002700877
-                      ],
-                      "head_grad_cos": [
-                        -0.03702309806548287,
-                        0.26063673655338443,
-                        0.047535424567879236
-                      ],
-                      "loss_by_route": [
-                        1.0839972496032715,
-                        1.1368944644927979,
-                        1.066683292388916,
-                        1.1335963010787964
-                      ],
-                      "reconstructed_loss_error": 9.5367431640625e-07,
-                      "route_common_abs": [
-                        0.010939566418528557,
-                        0.011926444014534354,
-                        0.012090292759239674,
-                        0.012086589471437037
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        6.517902851104736,
-                        4.93123197555542,
-                        2.8169071674346924
-                      ],
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.9608225226402283,
-                        0.7688641548156738,
-                        0.6690366864204407
-                      ],
-                      "group_within_grad_l2": [
-                        5.952766241105786,
-                        1.2614697616016268,
-                        7.506533983800572,
-                        1.9978043055603152
-                      ],
-                      "head_grad_cos": [
-                        0.17891603482436713,
-                        0.368544855115029,
-                        0.4192878490306301
-                      ],
-                      "loss_by_route": [
-                        0.7903354167938232,
-                        0.8086545467376709,
-                        0.8503894805908203,
-                        0.7944185137748718
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.011931692049984122,
-                        0.014003498014062643,
-                        0.015113871733774431,
-                        0.013657784555107355
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        8.020268440246582,
-                        6.3095316886901855,
-                        4.188721656799316
-                      ],
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.9296396970748901,
-                        0.6734744310379028,
-                        0.7098048329353333
-                      ],
-                      "group_within_grad_l2": [
-                        5.667709165254554,
-                        0.8717824338405727,
-                        6.4964591399626865,
-                        1.0404509987966886
-                      ],
-                      "head_grad_cos": [
-                        0.1567643771627633,
-                        0.2684776709696681,
-                        0.10663215106630788
-                      ],
-                      "loss_by_route": [
-                        0.707687258720398,
-                        0.8383409976959229,
-                        0.8336364030838013,
-                        0.9225305318832397
-                      ],
-                      "reconstructed_loss_error": 2.384185791015625e-07,
-                      "route_common_abs": [
-                        0.015072824666276574,
-                        0.01433135531260632,
-                        0.013667728344444185,
-                        0.015524503700362402
-                      ]
-                    }
-                  ],
-                  "fit-P-BNCI2014001-seed7-outer4": [
-                    {
-                      "affine_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.9206673502922058,
-                        0.43480736017227173,
-                        0.3538050055503845
-                      ],
-                      "group_within_grad_l2": [
-                        5.1328190513750735,
-                        2.8313122960354375,
-                        5.744787404001828,
-                        2.56296509041396
-                      ],
-                      "head_grad_cos": [
-                        0.39850842054137214,
-                        0.46651429904937547,
-                        0.3769474084215638
-                      ],
-                      "loss_by_route": [
-                        1.4237549304962158,
-                        1.4187407493591309,
-                        1.45073401927948,
-                        1.4270074367523193
-                      ],
-                      "reconstructed_loss_error": 4.76837158203125e-07,
-                      "route_common_abs": [
-                        0.011007037246599793,
-                        0.010115498909726739,
-                        0.010815599234774709,
-                        0.00973968580365181
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        0.6744880080223083,
-                        0.6059756875038147,
-                        0.37055763602256775
-                      ],
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        0.9889352917671204,
-                        0.6003072261810303,
-                        0.46450772881507874
-                      ],
-                      "group_within_grad_l2": [
-                        2.966854585756767,
-                        1.429486436932993,
-                        3.5094347805449564,
-                        1.7513936469997955
-                      ],
-                      "head_grad_cos": [
-                        -0.03216165913584762,
-                        0.2298476259318088,
-                        0.08681779404939123
-                      ],
-                      "loss_by_route": [
-                        1.0610017776489258,
-                        1.076000452041626,
-                        1.0953863859176636,
-                        1.08055579662323
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.012055472936481237,
-                        0.011964656761847436,
-                        0.012421416584402323,
-                        0.01244210684671998
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        5.2370924949646,
-                        4.371841907501221,
-                        2.648754835128784
-                      ],
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.8415747284889221,
-                        0.7390124797821045,
-                        0.6189386248588562
-                      ],
-                      "group_within_grad_l2": [
-                        8.570091044472745,
-                        1.2436432312058243,
-                        7.206405253968343,
-                        1.9080783492026963
-                      ],
-                      "head_grad_cos": [
-                        0.31005366315491667,
-                        0.3159265945117187,
-                        0.42456414438522827
-                      ],
-                      "loss_by_route": [
-                        0.7518787980079651,
-                        0.8139208555221558,
-                        0.8037266731262207,
-                        0.8060745000839233
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.012526410166174173,
-                        0.015223409915051889,
-                        0.014308543178068595,
-                        0.014260406431276351
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        6.6689982414245605,
-                        6.0831732749938965,
-                        4.048723220825195
-                      ],
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.8711502552032471,
-                        0.6570998430252075,
-                        0.7111979722976685
-                      ],
-                      "group_within_grad_l2": [
-                        5.554674569065629,
-                        0.9494643914199257,
-                        5.193487827304744,
-                        0.9498921862641478
-                      ],
-                      "head_grad_cos": [
-                        0.1770189053092504,
-                        0.18293563099245774,
-                        0.2108567805971601
-                      ],
-                      "loss_by_route": [
-                        0.7022678852081299,
-                        0.7870497107505798,
-                        0.7393457889556885,
-                        0.9269604682922363
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.014644338749349117,
-                        0.013057813072364866,
-                        0.014150753435387742,
-                        0.015382097462861566
-                      ]
-                    }
-                  ],
-                  "fit-P-BNCI2014001-seed7-outer5": [
-                    {
-                      "affine_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.9142799377441406,
-                        0.4289146959781647,
-                        0.3585427701473236
-                      ],
-                      "group_within_grad_l2": [
-                        5.428615636491896,
-                        2.890061628383457,
-                        6.135817203360847,
-                        2.536465985724151
-                      ],
-                      "head_grad_cos": [
-                        0.4117792046377158,
-                        0.45809744152099036,
-                        0.3762796294238482
-                      ],
-                      "loss_by_route": [
-                        1.4272446632385254,
-                        1.4131273031234741,
-                        1.4572768211364746,
-                        1.4249423742294312
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.011171301594004035,
-                        0.010184199316427112,
-                        0.010873943567276001,
-                        0.009829547954723239
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        0.796225905418396,
-                        0.6015998125076294,
-                        0.404869019985199
-                      ],
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        0.9837944507598877,
-                        0.5789043307304382,
-                        0.4928201138973236
-                      ],
-                      "group_within_grad_l2": [
-                        3.5504051846265385,
-                        1.7713707068624958,
-                        4.654674168082523,
-                        1.8508126139646093
-                      ],
-                      "head_grad_cos": [
-                        0.049876735001154665,
-                        0.3380397027827864,
-                        0.020956257614344734
-                      ],
-                      "loss_by_route": [
-                        1.0820488929748535,
-                        1.1831222772598267,
-                        1.1481064558029175,
-                        1.1509493589401245
-                      ],
-                      "reconstructed_loss_error": 9.5367431640625e-07,
-                      "route_common_abs": [
-                        0.01151117030531168,
-                        0.012511406384874135,
-                        0.012998747639358044,
-                        0.012400874518789351
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        6.070699691772461,
-                        4.974661827087402,
-                        2.954270839691162
-                      ],
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.8580017685890198,
-                        0.7359873056411743,
-                        0.696566104888916
-                      ],
-                      "group_within_grad_l2": [
-                        6.558658113233098,
-                        0.8867789518139653,
-                        6.754884770841682,
-                        1.9535601007552286
-                      ],
-                      "head_grad_cos": [
-                        0.17480738500350593,
-                        0.32430481461944594,
-                        0.35901171963100265
-                      ],
-                      "loss_by_route": [
-                        0.6963576078414917,
-                        0.7359287738800049,
-                        0.8233394622802734,
-                        0.7941825985908508
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.011857711826451123,
-                        0.014212924230378121,
-                        0.013257976883323863,
-                        0.013962353521492332
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        7.742494106292725,
-                        6.637992858886719,
-                        4.505794048309326
-                      ],
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.8305038809776306,
-                        0.6489386558532715,
-                        0.7445738911628723
-                      ],
-                      "group_within_grad_l2": [
-                        5.129173241978574,
-                        0.8594007992522391,
-                        6.936404987905098,
-                        0.9631948589651314
-                      ],
-                      "head_grad_cos": [
-                        0.010495436285042181,
-                        0.17131907315886122,
-                        0.08179844380751543
-                      ],
-                      "loss_by_route": [
-                        0.7373985052108765,
-                        0.7964941263198853,
-                        0.7140251398086548,
-                        0.8512234687805176
-                      ],
-                      "reconstructed_loss_error": 2.384185791015625e-07,
-                      "route_common_abs": [
-                        0.014567915466614068,
-                        0.013249041396193206,
-                        0.012991717434488237,
-                        0.01555691620660582
-                      ]
-                    }
-                  ],
-                  "fit-P-BNCI2014001-seed7-outer6": [
-                    {
-                      "affine_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.9120168685913086,
-                        0.42954301834106445,
-                        0.35835689306259155
-                      ],
-                      "group_within_grad_l2": [
-                        5.3052689220934885,
-                        2.889109523803764,
-                        6.175809691964099,
-                        2.365072056958809
-                      ],
-                      "head_grad_cos": [
-                        0.40811431478461074,
-                        0.44303510714631733,
-                        0.3548371877665167
-                      ],
-                      "loss_by_route": [
-                        1.4318742752075195,
-                        1.4166594743728638,
-                        1.4581530094146729,
-                        1.416512131690979
-                      ],
-                      "reconstructed_loss_error": 4.76837158203125e-07,
-                      "route_common_abs": [
-                        0.011127894278615713,
-                        0.010163104627281427,
-                        0.010890139266848564,
-                        0.009829089045524597
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        0.6312655210494995,
-                        0.5387032628059387,
-                        0.370621919631958
-                      ],
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        1.0062137842178345,
-                        0.5832905173301697,
-                        0.47376489639282227
-                      ],
-                      "group_within_grad_l2": [
-                        2.219165230590742,
-                        1.4625236158874337,
-                        4.740318311340896,
-                        2.0966486309064227
-                      ],
-                      "head_grad_cos": [
-                        0.0738282400625593,
-                        0.3462421234153259,
-                        0.09341013879281426
-                      ],
-                      "loss_by_route": [
-                        1.1182734966278076,
-                        1.175370693206787,
-                        1.131772756576538,
-                        1.2047618627548218
-                      ],
-                      "reconstructed_loss_error": 4.76837158203125e-07,
-                      "route_common_abs": [
-                        0.011535494937561452,
-                        0.012375361635349691,
-                        0.01332759705837816,
-                        0.012624002411030233
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        5.495212078094482,
-                        4.82775354385376,
-                        2.8175108432769775
-                      ],
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.8748534321784973,
-                        0.7903610467910767,
-                        0.7095127105712891
-                      ],
-                      "group_within_grad_l2": [
-                        6.546936895930909,
-                        1.1662945557993705,
-                        5.631746320191454,
-                        2.037430336309766
-                      ],
-                      "head_grad_cos": [
-                        0.38956541971709746,
-                        0.218261935038137,
-                        0.4009810184348796
-                      ],
-                      "loss_by_route": [
-                        0.8347988724708557,
-                        0.8569952249526978,
-                        0.925778865814209,
-                        0.8368889689445496
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.013714860484469682,
-                        0.014892911711285706,
-                        0.015453560903551988,
-                        0.013695066008949652
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        7.018325328826904,
-                        5.8124542236328125,
-                        4.526090145111084
-                      ],
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.8838770389556885,
-                        0.6908817291259766,
-                        0.7363070845603943
-                      ],
-                      "group_within_grad_l2": [
-                        4.957298799342326,
-                        0.9514843829872551,
-                        5.312895983555433,
-                        1.0694934786634487
-                      ],
-                      "head_grad_cos": [
-                        0.1897230565413202,
-                        0.3022893889724704,
-                        0.0036909859731501897
-                      ],
-                      "loss_by_route": [
-                        0.7370917201042175,
-                        0.8570573329925537,
-                        0.7556822896003723,
-                        0.8783777356147766
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.013474948654675245,
-                        0.015530159696936607,
-                        0.014891137572703883,
-                        0.015156819358026041
-                      ]
-                    }
-                  ],
-                  "fit-P-BNCI2014001-seed7-outer7": [
-                    {
-                      "affine_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.9106502532958984,
-                        0.4397623836994171,
-                        0.34192463755607605
-                      ],
-                      "group_within_grad_l2": [
-                        4.762823071255173,
-                        3.045846981087258,
-                        6.237241652428859,
-                        2.440576515501573
-                      ],
-                      "head_grad_cos": [
-                        0.38127870809103204,
-                        0.4451864772696581,
-                        0.3908997882567261
-                      ],
-                      "loss_by_route": [
-                        1.4290821552276611,
-                        1.411210298538208,
-                        1.4574811458587646,
-                        1.4211997985839844
-                      ],
-                      "reconstructed_loss_error": 9.5367431640625e-07,
-                      "route_common_abs": [
-                        0.011249396484345198,
-                        0.010223534191027284,
-                        0.010916969273239374,
-                        0.009920761920511723
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        0.7094539403915405,
-                        0.6046410202980042,
-                        0.3440881073474884
-                      ],
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        0.9976615905761719,
-                        0.598045825958252,
-                        0.46742159128189087
-                      ],
-                      "group_within_grad_l2": [
-                        3.3378722336465696,
-                        1.3496105964382499,
-                        4.457375634931548,
-                        1.8453534379733358
-                      ],
-                      "head_grad_cos": [
-                        0.021077758080309553,
-                        0.2327717821774628,
-                        0.08024679098544026
-                      ],
-                      "loss_by_route": [
-                        1.1711406707763672,
-                        1.2468712329864502,
-                        1.0872032642364502,
-                        1.1849300861358643
-                      ],
-                      "reconstructed_loss_error": 9.5367431640625e-07,
-                      "route_common_abs": [
-                        0.01118392264470458,
-                        0.013940599281340837,
-                        0.012699762126430869,
-                        0.01154668489471078
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        5.911697864532471,
-                        5.131292819976807,
-                        2.7128546237945557
-                      ],
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.8918657898902893,
-                        0.8063514232635498,
-                        0.7215203642845154
-                      ],
-                      "group_within_grad_l2": [
-                        5.750049618781973,
-                        1.1535550275611295,
-                        8.937190734020664,
-                        2.273188338925144
-                      ],
-                      "head_grad_cos": [
-                        0.2775020041719952,
-                        0.3921489260675578,
-                        0.298364917275577
-                      ],
-                      "loss_by_route": [
-                        0.8478943109512329,
-                        0.9480649828910828,
-                        0.9242544770240784,
-                        0.9132082462310791
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.014485766994766891,
-                        0.015581141457005288,
-                        0.015067097643623129,
-                        0.014518360432703048
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        7.57711935043335,
-                        6.6791582107543945,
-                        3.9854485988616943
-                      ],
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.9183168411254883,
-                        0.7292289137840271,
-                        0.7095919251441956
-                      ],
-                      "group_within_grad_l2": [
-                        4.667882497402808,
-                        0.9497054585583234,
-                        4.771623959284433,
-                        0.668586085258688
-                      ],
-                      "head_grad_cos": [
-                        0.1940972926271863,
-                        0.2099103367256449,
-                        0.042777250503014314
-                      ],
-                      "loss_by_route": [
-                        0.5854475498199463,
-                        0.8099948167800903,
-                        0.7378323078155518,
-                        0.6579034924507141
-                      ],
-                      "reconstructed_loss_error": 2.384185791015625e-07,
-                      "route_common_abs": [
-                        0.013480727502610534,
-                        0.014980721101892414,
-                        0.014912413898855448,
-                        0.01418444966111565
-                      ]
-                    }
-                  ],
-                  "fit-P-BNCI2014001-seed7-outer8": [
-                    {
-                      "affine_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.9538910984992981,
-                        0.45767346024513245,
-                        0.35398614406585693
-                      ],
-                      "group_within_grad_l2": [
-                        4.92840430406418,
-                        2.960731312071032,
-                        6.3506215663880425,
-                        2.5637128036776278
-                      ],
-                      "head_grad_cos": [
-                        0.3472468826071978,
-                        0.454899515172666,
-                        0.408609699584351
-                      ],
-                      "loss_by_route": [
-                        1.4219794273376465,
-                        1.4183528423309326,
-                        1.4345459938049316,
-                        1.4250805377960205
-                      ],
-                      "reconstructed_loss_error": 4.76837158203125e-07,
-                      "route_common_abs": [
-                        0.01016076747328043,
-                        0.01042930455878377,
-                        0.00986642250791192,
-                        0.010080680018290877
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        0.8826594948768616,
-                        0.6464213728904724,
-                        0.35262900590896606
-                      ],
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        1.046800136566162,
-                        0.5923089385032654,
-                        0.5210010409355164
-                      ],
-                      "group_within_grad_l2": [
-                        3.6545148125647193,
-                        1.6211955719176978,
-                        4.081906359649174,
-                        1.8470700129634636
-                      ],
-                      "head_grad_cos": [
-                        0.08535975175124533,
-                        0.2443988233418033,
-                        0.09543462716353893
-                      ],
-                      "loss_by_route": [
-                        1.150017499923706,
-                        1.2662991285324097,
-                        1.1410529613494873,
-                        1.1772940158843994
-                      ],
-                      "reconstructed_loss_error": 4.76837158203125e-07,
-                      "route_common_abs": [
-                        0.011318028438836336,
-                        0.01370847038924694,
-                        0.012535921297967434,
-                        0.013511981349438429
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        5.666848659515381,
-                        4.932356834411621,
-                        2.482583522796631
-                      ],
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.9205063581466675,
-                        0.8640233874320984,
-                        0.679868757724762
-                      ],
-                      "group_within_grad_l2": [
-                        8.01114302519567,
-                        1.3693999578708982,
-                        6.671556263946098,
-                        2.0304784807790264
-                      ],
-                      "head_grad_cos": [
-                        0.27764739634189917,
-                        0.3086213529779773,
-                        0.3369708757958424
-                      ],
-                      "loss_by_route": [
-                        0.9466932415962219,
-                        0.859160840511322,
-                        0.9126026630401611,
-                        0.9091622233390808
-                      ],
-                      "reconstructed_loss_error": 2.384185791015625e-07,
-                      "route_common_abs": [
-                        0.015406770005938597,
-                        0.015550151525530964,
-                        0.015454343752935529,
-                        0.015224594259052537
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        7.097620010375977,
-                        6.452206134796143,
-                        3.8986988067626953
-                      ],
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.8956218957901001,
-                        0.8322120904922485,
-                        0.7485364079475403
-                      ],
-                      "group_within_grad_l2": [
-                        5.6586232637624,
-                        0.9229157086759907,
-                        6.122461593130567,
-                        0.7173568303542482
-                      ],
-                      "head_grad_cos": [
-                        0.21870774433655826,
-                        0.2963446699041341,
-                        0.05266270531106141
-                      ],
-                      "loss_by_route": [
-                        0.6758522391319275,
-                        0.7140133380889893,
-                        0.7034071683883667,
-                        0.7327561974525452
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.015060570745845325,
-                        0.015524953370913863,
-                        0.014561559743015096,
-                        0.014123897428930832
-                      ]
-                    }
-                  ],
-                  "fit-Q-BNCI2014001-seed6-outer0": [
-                    {
-                      "affine_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.823297917842865,
-                        0.4438791573047638,
-                        0.33963730931282043
-                      ],
-                      "group_within_grad_l2": [
-                        4.482949491175314,
-                        2.01780757672553,
-                        8.236952759893404,
-                        1.929042442907962
-                      ],
-                      "head_grad_cos": [
-                        0.11019357936100642,
-                        0.2963346208331474,
-                        2.3019159529227493e-05,
-                        0.3758513151524791,
-                        0.3921710572575494,
-                        0.3992767512192722
-                      ],
-                      "loss_by_route": [
-                        1.3930108547210693,
-                        1.403483271598816,
-                        1.3706657886505127,
-                        1.4475533962249756
-                      ],
-                      "reconstructed_loss_error": 4.76837158203125e-07,
-                      "route_common_abs": [
-                        0.009791720425710082,
-                        0.005249067558906972,
-                        0.004846450639888644,
-                        0.005044303718023002,
-                        0.004932835348881781,
-                        0.005053118919022381,
-                        0.005577535834163427
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        1.2621114253997803,
-                        0.8123301863670349,
-                        0.42675086855888367
-                      ],
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        0.9937405586242676,
-                        0.5847958326339722,
-                        0.4961393177509308
-                      ],
-                      "group_within_grad_l2": [
-                        5.025918352223353,
-                        2.0743850998536235,
-                        6.5169114182822945,
-                        2.0763891617855066
-                      ],
-                      "head_grad_cos": [
-                        0.16102288650115515,
-                        0.26865347850278676,
-                        0.08400494460231647,
-                        0.4695269237921635,
-                        0.43652033748980007,
-                        0.43298148345638826
-                      ],
-                      "loss_by_route": [
-                        1.0686177015304565,
-                        1.2385423183441162,
-                        1.162837266921997,
-                        1.1426154375076294
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.012679894687607884,
-                        0.0069243814796209335,
-                        0.005821602186188102,
-                        0.005984433344565332,
-                        0.006158651318401098,
-                        0.00581171695375815,
-                        0.00592240272089839
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        6.54960823059082,
-                        4.889178276062012,
-                        3.268042802810669
-                      ],
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.8407606482505798,
-                        0.6855484843254089,
-                        0.693123459815979
-                      ],
-                      "group_within_grad_l2": [
-                        9.63165565311166,
-                        1.6638674176698014,
-                        8.011154314073924,
-                        1.8152987277426489
-                      ],
-                      "head_grad_cos": [
-                        0.27941629232916826,
-                        0.28249180369899807,
-                        0.12449068545608417,
-                        0.3626743099630195,
-                        0.3760112141990979,
-                        0.31224534016080124
-                      ],
-                      "loss_by_route": [
-                        0.9644731283187866,
-                        1.059309959411621,
-                        0.9940841197967529,
-                        0.9212854504585266
-                      ],
-                      "reconstructed_loss_error": 2.384185791015625e-07,
-                      "route_common_abs": [
-                        0.013876164924965906,
-                        0.00734160008141771,
-                        0.007047908955428284,
-                        0.006677356082946062,
-                        0.0064074930269271135,
-                        0.006649889197433367,
-                        0.006868366850540042
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        7.7983269691467285,
-                        6.44154691696167,
-                        4.873021125793457
-                      ],
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.7737763524055481,
-                        0.6711188554763794,
-                        0.7388540506362915
-                      ],
-                      "group_within_grad_l2": [
-                        5.6228937711784415,
-                        0.9926582824503286,
-                        7.9032757826809705,
-                        1.3734542790583073
-                      ],
-                      "head_grad_cos": [
-                        0.31306870817971677,
-                        0.18538235401185638,
-                        0.1208338431040327,
-                        0.3261851973010318,
-                        0.25370749432742107,
-                        0.3249844771694991
-                      ],
-                      "loss_by_route": [
-                        0.6702976822853088,
-                        0.804256796836853,
-                        0.7369160652160645,
-                        0.7716684937477112
-                      ],
-                      "reconstructed_loss_error": 2.384185791015625e-07,
-                      "route_common_abs": [
-                        0.015258762145094806,
-                        0.006757748837117106,
-                        0.006826370763640455,
-                        0.007746441755443811,
-                        0.007005836319876835,
-                        0.007253194567056198,
-                        0.0075686169366235845
-                      ]
-                    }
-                  ],
-                  "fit-Q-BNCI2014001-seed6-outer1": [
-                    {
-                      "affine_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.935835599899292,
-                        0.49735525250434875,
-                        0.3688472807407379
-                      ],
-                      "group_within_grad_l2": [
-                        4.996872300862464,
-                        1.8323507475159382,
-                        8.188854743681265,
-                        2.2858505272216036
-                      ],
-                      "head_grad_cos": [
-                        0.13836371865780397,
-                        0.34471197001065806,
-                        -0.1365008978612155,
-                        0.41693391637575383,
-                        0.4227264250846458,
-                        0.4130211300550983
-                      ],
-                      "loss_by_route": [
-                        1.3769147396087646,
-                        1.4162111282348633,
-                        1.3711352348327637,
-                        1.4479703903198242
-                      ],
-                      "reconstructed_loss_error": 4.76837158203125e-07,
-                      "route_common_abs": [
-                        0.009680805029347539,
-                        0.0056892873253673315,
-                        0.004784476011991501,
-                        0.004997203825041652,
-                        0.004885045345872641,
-                        0.0049891690723598,
-                        0.00551068817730993
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        1.1982109546661377,
-                        0.745283305644989,
-                        0.3942384719848633
-                      ],
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        1.0362443923950195,
-                        0.5821143388748169,
-                        0.5393484234809875
-                      ],
-                      "group_within_grad_l2": [
-                        5.243966362087408,
-                        2.1233952550145156,
-                        5.771866625696342,
-                        2.632272555696965
-                      ],
-                      "head_grad_cos": [
-                        0.20426752805700565,
-                        0.3039880754091367,
-                        0.10272606344052825,
-                        0.4855550084272656,
-                        0.426618767819009,
-                        0.47870591452124306
-                      ],
-                      "loss_by_route": [
-                        1.108821153640747,
-                        1.215484857559204,
-                        1.1460671424865723,
-                        1.1402068138122559
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.014460070058703423,
-                        0.006936796009540558,
-                        0.006337742088362575,
-                        0.0067204088845755905,
-                        0.006325239548459649,
-                        0.006236375571461394,
-                        0.006339425890473649
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        5.695826530456543,
-                        4.931999683380127,
-                        3.1846671104431152
-                      ],
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.7460432648658752,
-                        0.702511727809906,
-                        0.7309828400611877
-                      ],
-                      "group_within_grad_l2": [
-                        10.791206576829833,
-                        1.4589803320539256,
-                        7.744913492964434,
-                        1.3904406661739026
-                      ],
-                      "head_grad_cos": [
-                        0.25042344690501817,
-                        0.21915062100328547,
-                        0.14946991688882186,
-                        0.2371705194311833,
-                        0.3598980612997924,
-                        0.32254524776750515
-                      ],
-                      "loss_by_route": [
-                        0.7994256019592285,
-                        0.9829065203666687,
-                        0.840718150138855,
-                        0.8857525587081909
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.014214352588169277,
-                        0.00776953883985243,
-                        0.006574994447873905,
-                        0.00721994397463277,
-                        0.007613005058374256,
-                        0.006075110752135515,
-                        0.0069674450205639005
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        6.348154544830322,
-                        6.208277702331543,
-                        4.753845691680908
-                      ],
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.704647958278656,
-                        0.6784355044364929,
-                        0.7843487858772278
-                      ],
-                      "group_within_grad_l2": [
-                        7.364434753530702,
-                        1.1319201298755377,
-                        4.706397074753672,
-                        0.8181277486234538
-                      ],
-                      "head_grad_cos": [
-                        0.16707238029170335,
-                        0.21711567929903447,
-                        0.05302464585241436,
-                        0.28284485944644266,
-                        0.34867913775788156,
-                        0.3242075210574073
-                      ],
-                      "loss_by_route": [
-                        0.5465844869613647,
-                        0.6520973443984985,
-                        0.6771841645240784,
-                        0.6753509044647217
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.014928810793207958,
-                        0.0073456228710711,
-                        0.007652584741208557,
-                        0.00777453567206976,
-                        0.007376448898867238,
-                        0.007227995170978829,
-                        0.007312566274777055
-                      ]
-                    }
-                  ],
-                  "fit-Q-BNCI2014001-seed6-outer2": [
-                    {
-                      "affine_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.9240154027938843,
-                        0.4952661991119385,
-                        0.369554728269577
-                      ],
-                      "group_within_grad_l2": [
-                        5.062838663274498,
-                        1.820700256365065,
-                        8.596441269748748,
-                        2.254505826959085
-                      ],
-                      "head_grad_cos": [
-                        0.0760360743957292,
-                        0.3315653820849722,
-                        -0.04731440650102209,
-                        0.39665251419834335,
-                        0.40561253598243224,
-                        0.39506960903226995
-                      ],
-                      "loss_by_route": [
-                        1.3786455392837524,
-                        1.4169865846633911,
-                        1.381165623664856,
-                        1.451732873916626
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.010719532612711191,
-                        0.005693506449460983,
-                        0.004779577371664345,
-                        0.004984695115126669,
-                        0.004900261759757996,
-                        0.004984347615391016,
-                        0.005533965304493904
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        1.2302188873291016,
-                        0.7309853434562683,
-                        0.38310080766677856
-                      ],
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        1.0881741046905518,
-                        0.6035302877426147,
-                        0.5184609293937683
-                      ],
-                      "group_within_grad_l2": [
-                        5.385511363554905,
-                        2.055279114243881,
-                        5.067933527747391,
-                        2.4861471749121096
-                      ],
-                      "head_grad_cos": [
-                        0.12432681873633517,
-                        0.2812363407245325,
-                        0.032167358790439034,
-                        0.42406500619055976,
-                        0.4201517866221661,
-                        0.4300539810081147
-                      ],
-                      "loss_by_route": [
-                        1.0948209762573242,
-                        1.242791771888733,
-                        1.1541340351104736,
-                        1.104787826538086
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.012608361896127462,
-                        0.007083773845806718,
-                        0.006446278508519754,
-                        0.006087260437197983,
-                        0.006742452853359282,
-                        0.0060045437421649694,
-                        0.005474847450386733
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        6.4101080894470215,
-                        5.0227532386779785,
-                        3.108306646347046
-                      ],
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.8822560906410217,
-                        0.71242755651474,
-                        0.745277464389801
-                      ],
-                      "group_within_grad_l2": [
-                        6.946058237069314,
-                        1.4358940206821702,
-                        8.398185717578116,
-                        1.5451607978423414
-                      ],
-                      "head_grad_cos": [
-                        0.2305337620864434,
-                        0.3395618620865899,
-                        0.15241036026046273,
-                        0.412022016550912,
-                        0.4756013218696895,
-                        0.3474558502277202
-                      ],
-                      "loss_by_route": [
-                        0.8931409120559692,
-                        0.9820756912231445,
-                        0.9039099216461182,
-                        0.9352247714996338
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.012818372808396816,
-                        0.007109070822480135,
-                        0.006410053203580901,
-                        0.006463733850978315,
-                        0.007301522855414078,
-                        0.006781118441722356,
-                        0.006621142500080168
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        7.519155979156494,
-                        6.740495204925537,
-                        4.605732440948486
-                      ],
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.8352006077766418,
-                        0.6860852837562561,
-                        0.7823389768600464
-                      ],
-                      "group_within_grad_l2": [
-                        7.047586264749454,
-                        0.9501532732367182,
-                        12.547001307054504,
-                        1.528729137627659
-                      ],
-                      "head_grad_cos": [
-                        0.1937253378906056,
-                        0.1970517270249264,
-                        -0.004775729639364443,
-                        0.29191158016859586,
-                        0.36903775260546884,
-                        0.29964118148335767
-                      ],
-                      "loss_by_route": [
-                        0.5857575535774231,
-                        0.8883349299430847,
-                        0.7676955461502075,
-                        0.8611631989479065
-                      ],
-                      "reconstructed_loss_error": 2.384185791015625e-07,
-                      "route_common_abs": [
-                        0.01395112497266382,
-                        0.007388265957615658,
-                        0.007351645035669208,
-                        0.007730801025900291,
-                        0.007573296607006341,
-                        0.006388421810697764,
-                        0.00780348439054368
-                      ]
-                    }
-                  ],
-                  "fit-Q-BNCI2014001-seed6-outer3": [
-                    {
-                      "affine_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.9225925207138062,
-                        0.4973829686641693,
-                        0.37567201256752014
-                      ],
-                      "group_within_grad_l2": [
-                        4.097988690945772,
-                        2.023643122472223,
-                        7.813216282356208,
-                        2.336821807009562
-                      ],
-                      "head_grad_cos": [
-                        0.15312750739464848,
-                        0.371426720525151,
-                        -0.058134276408039864,
-                        0.45063266607335667,
-                        0.4484715713279844,
-                        0.43194043634128665
-                      ],
-                      "loss_by_route": [
-                        1.3890279531478882,
-                        1.415610909461975,
-                        1.3798277378082275,
-                        1.4773904085159302
-                      ],
-                      "reconstructed_loss_error": 4.76837158203125e-07,
-                      "route_common_abs": [
-                        0.010669054929167032,
-                        0.005619325791485608,
-                        0.004787496756762266,
-                        0.004971972317434847,
-                        0.0048748423578217626,
-                        0.004984249244444072,
-                        0.0055365090956911445
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        1.2503210306167603,
-                        0.8159064054489136,
-                        0.3617287576198578
-                      ],
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        1.1074790954589844,
-                        0.616050124168396,
-                        0.5652292370796204
-                      ],
-                      "group_within_grad_l2": [
-                        4.873040230375842,
-                        2.0181722661925394,
-                        5.725890831169887,
-                        2.6410818540425427
-                      ],
-                      "head_grad_cos": [
-                        0.12419073807396978,
-                        0.2961370821217102,
-                        0.06637074732038833,
-                        0.49256889816330224,
-                        0.35843300365297426,
-                        0.4751701827511089
-                      ],
-                      "loss_by_route": [
-                        1.1204087734222412,
-                        1.2285913228988647,
-                        1.1789811849594116,
-                        1.150388240814209
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.01305833994410932,
-                        0.0068184588744770736,
-                        0.005987836746498942,
-                        0.006683764629997313,
-                        0.006691150018014014,
-                        0.006293159967754036,
-                        0.006320447544567287
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        6.58330774307251,
-                        5.275383949279785,
-                        3.176222324371338
-                      ],
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.8358740210533142,
-                        0.7824697494506836,
-                        0.665368378162384
-                      ],
-                      "group_within_grad_l2": [
-                        10.236912559156554,
-                        1.563970003495794,
-                        6.71227196308617,
-                        1.2446327027135091
-                      ],
-                      "head_grad_cos": [
-                        0.11332812603594877,
-                        0.17441984807190014,
-                        0.15950905895264111,
-                        0.356342054848317,
-                        0.4358194032610673,
-                        0.5066378598213064
-                      ],
-                      "loss_by_route": [
-                        0.7660810351371765,
-                        0.8934768438339233,
-                        0.8461302518844604,
-                        0.8453653454780579
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.013180901762098074,
-                        0.007142012706026435,
-                        0.0064493935205973685,
-                        0.007276692471350543,
-                        0.006905059999553487,
-                        0.006435689563659253,
-                        0.00750340965116969
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        7.577762126922607,
-                        6.627854347229004,
-                        4.586146831512451
-                      ],
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.8106302618980408,
-                        0.728580117225647,
-                        0.7436237335205078
-                      ],
-                      "group_within_grad_l2": [
-                        6.556659321420148,
-                        1.0520992115690582,
-                        11.103102782052424,
-                        1.2331116701265639
-                      ],
-                      "head_grad_cos": [
-                        0.21727136313512518,
-                        0.24381581622023094,
-                        0.08567734412115754,
-                        0.23925036423963922,
-                        0.2801730520524275,
-                        0.25979995970739655
-                      ],
-                      "loss_by_route": [
-                        0.6899276971817017,
-                        0.6849925518035889,
-                        0.6633859872817993,
-                        0.8017569780349731
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.015601042308844626,
-                        0.007567684413515963,
-                        0.007703345777088089,
-                        0.0077923993276272085,
-                        0.007705404659645865,
-                        0.006804589997045696,
-                        0.007733403472229838
-                      ]
-                    }
-                  ],
-                  "fit-Q-BNCI2014001-seed6-outer4": [
-                    {
-                      "affine_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.9269362092018127,
-                        0.4969273507595062,
-                        0.37242791056632996
-                      ],
-                      "group_within_grad_l2": [
-                        4.272696654135448,
-                        1.9803322060624904,
-                        7.540455972542624,
-                        2.3018836113908816
-                      ],
-                      "head_grad_cos": [
-                        0.13713548212059365,
-                        0.36133573935543195,
-                        -0.0850563442437608,
-                        0.4585298861667358,
-                        0.44771196152632764,
-                        0.4322136774573881
-                      ],
-                      "loss_by_route": [
-                        1.3904385566711426,
-                        1.414610505104065,
-                        1.3771989345550537,
-                        1.476986050605774
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.010671199299395084,
-                        0.005622669588774443,
-                        0.0047914073802530766,
-                        0.004976290860213339,
-                        0.004871562356129289,
-                        0.004984582425095141,
-                        0.0055317573715001345
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        1.1696857213974,
-                        0.7854052782058716,
-                        0.3686583340167999
-                      ],
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        1.0590041875839233,
-                        0.5901784300804138,
-                        0.48485854268074036
-                      ],
-                      "group_within_grad_l2": [
-                        4.711683923562208,
-                        1.9469693828207677,
-                        5.786441584262415,
-                        2.794862459748333
-                      ],
-                      "head_grad_cos": [
-                        0.22240090855275818,
-                        0.3668834062338556,
-                        0.09570289635790133,
-                        0.4820335363399054,
-                        0.4833217541139929,
-                        0.48753458632432456
-                      ],
-                      "loss_by_route": [
-                        1.089807152748108,
-                        1.2345370054244995,
-                        1.1434826850891113,
-                        1.156136155128479
-                      ],
-                      "reconstructed_loss_error": 4.76837158203125e-07,
-                      "route_common_abs": [
-                        0.01295180234592408,
-                        0.006475309462985024,
-                        0.00623340968741104,
-                        0.006915903999470174,
-                        0.006438171782065183,
-                        0.006200765201356262,
-                        0.006365152803482488
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        6.204864025115967,
-                        4.7430338859558105,
-                        3.5471322536468506
-                      ],
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.8166851997375488,
-                        0.7482255697250366,
-                        0.7043492197990417
-                      ],
-                      "group_within_grad_l2": [
-                        12.101173186315773,
-                        1.3410863093616636,
-                        7.281403591392823,
-                        1.3743453611232757
-                      ],
-                      "head_grad_cos": [
-                        0.2254489493675869,
-                        0.3188545086198966,
-                        0.10312383653377838,
-                        0.396875864211126,
-                        0.4552317602224254,
-                        0.4337619680639952
-                      ],
-                      "loss_by_route": [
-                        0.8090283870697021,
-                        0.8468890190124512,
-                        0.8963640332221985,
-                        0.8293948173522949
-                      ],
-                      "reconstructed_loss_error": 4.76837158203125e-07,
-                      "route_common_abs": [
-                        0.014739944017492235,
-                        0.007506236433982849,
-                        0.0067151022085454315,
-                        0.00752746226862655,
-                        0.006912683486007154,
-                        0.007406992845972127,
-                        0.006674119387753308
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        6.947721481323242,
-                        6.388086318969727,
-                        4.9511494636535645
-                      ],
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.7821090221405029,
-                        0.6956731081008911,
-                        0.7588016390800476
-                      ],
-                      "group_within_grad_l2": [
-                        5.711924420382186,
-                        0.8602731938301085,
-                        10.191556720065046,
-                        1.286241408746651
-                      ],
-                      "head_grad_cos": [
-                        0.2369031456276971,
-                        0.2589321625127679,
-                        0.1358983699606472,
-                        0.34020251669701324,
-                        0.24950292571445715,
-                        0.3868720977993134
-                      ],
-                      "loss_by_route": [
-                        0.6210144758224487,
-                        0.7703534960746765,
-                        0.6033012866973877,
-                        0.7946888208389282
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.015501207701163366,
-                        0.007553727455494652,
-                        0.006805379007218448,
-                        0.007779959308209072,
-                        0.006993085878810812,
-                        0.005717680702218786,
-                        0.00776103709358722
-                      ]
-                    }
-                  ],
-                  "fit-Q-BNCI2014001-seed6-outer5": [
-                    {
-                      "affine_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.9304338097572327,
-                        0.4872407913208008,
-                        0.37575533986091614
-                      ],
-                      "group_within_grad_l2": [
-                        4.269621125049167,
-                        1.8409896618724908,
-                        7.398480851595138,
-                        2.1646688548487547
-                      ],
-                      "head_grad_cos": [
-                        0.12309332919428916,
-                        0.3503070711235209,
-                        -0.11779059534566524,
-                        0.42939466868831655,
-                        0.42300598490202734,
-                        0.386424397284021
-                      ],
-                      "loss_by_route": [
-                        1.3845994472503662,
-                        1.418444275856018,
-                        1.3779051303863525,
-                        1.4676406383514404
-                      ],
-                      "reconstructed_loss_error": 4.76837158203125e-07,
-                      "route_common_abs": [
-                        0.010755515191704035,
-                        0.0056528616696596146,
-                        0.0045389317674562335,
-                        0.004950779373757541,
-                        0.004904774948954582,
-                        0.004661898594349623,
-                        0.005597967188805342
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        1.2978156805038452,
-                        0.8342724442481995,
-                        0.407676637172699
-                      ],
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        1.0953537225723267,
-                        0.6010305285453796,
-                        0.5525736808776855
-                      ],
-                      "group_within_grad_l2": [
-                        5.438125086069422,
-                        2.137994127117699,
-                        5.115614432865113,
-                        2.57150667307817
-                      ],
-                      "head_grad_cos": [
-                        0.20441044545068265,
-                        0.3575493832312007,
-                        0.20464486854568026,
-                        0.4591858150329865,
-                        0.3940377655361677,
-                        0.4645107668674464
-                      ],
-                      "loss_by_route": [
-                        1.0330424308776855,
-                        1.1877497434616089,
-                        1.1213867664337158,
-                        1.1488900184631348
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.012901036359835416,
-                        0.006476564332842827,
-                        0.005930165760219097,
-                        0.007007855689153075,
-                        0.006126401975052431,
-                        0.00616505416110158,
-                        0.006631291937083006
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        7.065610885620117,
-                        5.339812755584717,
-                        3.3325793743133545
-                      ],
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.8341361284255981,
-                        0.7293872237205505,
-                        0.6996665000915527
-                      ],
-                      "group_within_grad_l2": [
-                        13.807001265205303,
-                        1.4400987203425666,
-                        6.083931476000298,
-                        1.2145030366829856
-                      ],
-                      "head_grad_cos": [
-                        0.10920327002237304,
-                        0.09482092109861597,
-                        0.1187409876837142,
-                        0.37079862610216363,
-                        0.3027387372291189,
-                        0.2917768505287003
-                      ],
-                      "loss_by_route": [
-                        0.7561113834381104,
-                        0.7175828814506531,
-                        0.8464658260345459,
-                        0.8866713643074036
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.01325167044524278,
-                        0.0063804971287027,
-                        0.007183534897194477,
-                        0.007689712257160863,
-                        0.0066009581059915945,
-                        0.0075379758833094,
-                        0.007118615877516277
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        8.475700378417969,
-                        6.915329933166504,
-                        4.694266319274902
-                      ],
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.7695661187171936,
-                        0.6673120856285095,
-                        0.764009952545166
-                      ],
-                      "group_within_grad_l2": [
-                        7.6926363121963375,
-                        1.082691511531194,
-                        8.388498813629402,
-                        1.0562174545647094
-                      ],
-                      "head_grad_cos": [
-                        0.17942344174576863,
-                        0.2567408286261746,
-                        0.04226760208002758,
-                        0.30426143305079123,
-                        0.30514809972567103,
-                        0.29278280849813465
-                      ],
-                      "loss_by_route": [
-                        0.5758970379829407,
-                        0.7154540419578552,
-                        0.6112790703773499,
-                        0.7573828101158142
-                      ],
-                      "reconstructed_loss_error": 2.384185791015625e-07,
-                      "route_common_abs": [
-                        0.015486734183525641,
-                        0.0078013539023231715,
-                        0.0069030657177791,
-                        0.007540712831541896,
-                        0.007745686822253739,
-                        0.006347365910187364,
-                        0.007778133957913269
-                      ]
-                    }
-                  ],
-                  "fit-Q-BNCI2014001-seed6-outer6": [
-                    {
-                      "affine_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.9207320809364319,
-                        0.4997577667236328,
-                        0.3753167986869812
-                      ],
-                      "group_within_grad_l2": [
-                        4.23601894495093,
-                        2.1133097422267477,
-                        7.548670717768044,
-                        2.1701595514239074
-                      ],
-                      "head_grad_cos": [
-                        0.14200792987302077,
-                        0.3809008144509659,
-                        -0.07688129911779992,
-                        0.4632555687598277,
-                        0.45167849625012024,
-                        0.42203442889742104
-                      ],
-                      "loss_by_route": [
-                        1.3846588134765625,
-                        1.4192430973052979,
-                        1.3755073547363281,
-                        1.4709084033966064
-                      ],
-                      "reconstructed_loss_error": 4.76837158203125e-07,
-                      "route_common_abs": [
-                        0.011119993519969285,
-                        0.00563570496160537,
-                        0.004655174678191543,
-                        0.004988321335986257,
-                        0.0055938411969691515,
-                        0.004894959274679422,
-                        0.005553646013140678
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        1.1179486513137817,
-                        0.7988349795341492,
-                        0.3390091359615326
-                      ],
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        1.0647809505462646,
-                        0.5946836471557617,
-                        0.4732741415500641
-                      ],
-                      "group_within_grad_l2": [
-                        4.33925790029533,
-                        2.3314958540221133,
-                        4.605868501203738,
-                        2.373090448579425
-                      ],
-                      "head_grad_cos": [
-                        0.2623692988073061,
-                        0.33314382964441414,
-                        0.303053484908304,
-                        0.4570201955788026,
-                        0.4055759941161201,
-                        0.512873899611139
-                      ],
-                      "loss_by_route": [
-                        1.0708050727844238,
-                        1.1930787563323975,
-                        1.1703240871429443,
-                        1.1551240682601929
-                      ],
-                      "reconstructed_loss_error": 4.76837158203125e-07,
-                      "route_common_abs": [
-                        0.011926788836717606,
-                        0.006642167951213196,
-                        0.005588536441791803,
-                        0.006772862281650305,
-                        0.00598802138119936,
-                        0.00648500444367528,
-                        0.006172009510919452
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        6.688736438751221,
-                        5.0316901206970215,
-                        3.0239744186401367
-                      ],
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.8400717377662659,
-                        0.773187518119812,
-                        0.7003879547119141
-                      ],
-                      "group_within_grad_l2": [
-                        9.70484164178601,
-                        1.4112384112442218,
-                        6.862970772529516,
-                        1.1518594496460972
-                      ],
-                      "head_grad_cos": [
-                        0.13773373373641218,
-                        0.21481277067808624,
-                        0.14016428822188895,
-                        0.33974174717641686,
-                        0.34026777692016485,
-                        0.4350146494074033
-                      ],
-                      "loss_by_route": [
-                        0.7357267737388611,
-                        0.7952120304107666,
-                        0.8381359577178955,
-                        0.8689075708389282
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.015473955543711782,
-                        0.007558802957646549,
-                        0.0074923906940966845,
-                        0.007782077214869787,
-                        0.0076718028310551745,
-                        0.0077527524226752575,
-                        0.007788199232891202
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        7.440187931060791,
-                        6.395659446716309,
-                        4.364490985870361
-                      ],
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.7829619646072388,
-                        0.7492289543151855,
-                        0.7484332323074341
-                      ],
-                      "group_within_grad_l2": [
-                        7.607625634523895,
-                        1.0775978348429003,
-                        11.865429961886289,
-                        1.3080772956590776
-                      ],
-                      "head_grad_cos": [
-                        0.11356077181215157,
-                        0.22710250442094676,
-                        -0.014006543264331128,
-                        0.33473723975429914,
-                        0.40906988301873526,
-                        0.25031895343013516
-                      ],
-                      "loss_by_route": [
-                        0.6605521440505981,
-                        0.8941822052001953,
-                        0.8409562110900879,
-                        0.896191418170929
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.015437710680998862,
-                        0.00719128071796149,
-                        0.0076607176115430775,
-                        0.0072127725870814174,
-                        0.007779652967656148,
-                        0.007642771238579371,
-                        0.007566968561150134
-                      ]
-                    }
-                  ],
-                  "fit-Q-BNCI2014001-seed6-outer7": [
-                    {
-                      "affine_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.9325749278068542,
-                        0.507468581199646,
-                        0.37765297293663025
-                      ],
-                      "group_within_grad_l2": [
-                        4.475836136645076,
-                        2.3564619180676565,
-                        7.6464321380408276,
-                        2.2909819569663017
-                      ],
-                      "head_grad_cos": [
-                        0.19510196093038934,
-                        0.4068938644039109,
-                        -0.050719980525570016,
-                        0.4889643636172893,
-                        0.4705769553511352,
-                        0.45012308552366936
-                      ],
-                      "loss_by_route": [
-                        1.3851118087768555,
-                        1.4176255464553833,
-                        1.377377986907959,
-                        1.476258635520935
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.011190649005584419,
-                        0.005671793594956398,
-                        0.0046704839915037155,
-                        0.005008786683902144,
-                        0.005649239348713309,
-                        0.00491813977714628,
-                        0.005593924201093614
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        1.293312430381775,
-                        0.8714518547058105,
-                        0.35774853825569153
-                      ],
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        1.1263896226882935,
-                        0.6290646195411682,
-                        0.553005039691925
-                      ],
-                      "group_within_grad_l2": [
-                        4.406072790142647,
-                        1.9826288422813139,
-                        6.079311421835703,
-                        2.6143301002430257
-                      ],
-                      "head_grad_cos": [
-                        0.10601246967252223,
-                        0.2849218983733217,
-                        0.09693145501844849,
-                        0.3651083375463454,
-                        0.34068311905623894,
-                        0.43523848522561037
-                      ],
-                      "loss_by_route": [
-                        1.0929064750671387,
-                        1.219947338104248,
-                        1.1865090131759644,
-                        1.1700944900512695
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.01128445379436016,
-                        0.006989560162764974,
-                        0.005828189197927713,
-                        0.006003523914841935,
-                        0.006273468607105315,
-                        0.006237518799025565,
-                        0.005981248803436756
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        7.236534595489502,
-                        5.065897464752197,
-                        3.128708839416504
-                      ],
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.9058039784431458,
-                        0.7757273316383362,
-                        0.7154275178909302
-                      ],
-                      "group_within_grad_l2": [
-                        8.776032669362271,
-                        1.5298984964046665,
-                        6.007909571631004,
-                        1.121774239476016
-                      ],
-                      "head_grad_cos": [
-                        0.12652454504506538,
-                        0.242121435070401,
-                        0.1372162128324217,
-                        0.18357060553709842,
-                        0.5433960893432374,
-                        0.3924240607943944
-                      ],
-                      "loss_by_route": [
-                        0.8034031391143799,
-                        0.8904101848602295,
-                        0.9116344451904297,
-                        0.8660510778427124
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.015546331997029483,
-                        0.007645831021363847,
-                        0.007706294709350914,
-                        0.007657886599190533,
-                        0.0078003663419181635,
-                        0.007779086707159877,
-                        0.007717536981658668
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        8.06014347076416,
-                        6.454558849334717,
-                        4.425129413604736
-                      ],
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.8641219139099121,
-                        0.7761003375053406,
-                        0.7666271924972534
-                      ],
-                      "group_within_grad_l2": [
-                        6.456053041720263,
-                        1.0984041688074946,
-                        13.099135643922029,
-                        1.1983688765757596
-                      ],
-                      "head_grad_cos": [
-                        0.15335511324185164,
-                        0.19467746431424554,
-                        0.03528491382330479,
-                        0.33691007928645356,
-                        0.36372222376827873,
-                        0.3379435647608144
-                      ],
-                      "loss_by_route": [
-                        0.7334677577018738,
-                        0.7455978393554688,
-                        0.8604722023010254,
-                        0.917216956615448
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.015322920559128761,
-                        0.007309482292384928,
-                        0.0076059800703660585,
-                        0.0077584965620189905,
-                        0.007529040216468275,
-                        0.007763088447973132,
-                        0.007504425691877259
-                      ]
-                    }
-                  ],
-                  "fit-Q-BNCI2014001-seed6-outer8": [
-                    {
-                      "affine_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.96478670835495,
-                        0.510773777961731,
-                        0.3935331106185913
-                      ],
-                      "group_within_grad_l2": [
-                        4.954449311022483,
-                        2.199364829474189,
-                        7.594220598744591,
-                        2.1761640923991097
-                      ],
-                      "head_grad_cos": [
-                        0.15251171990713772,
-                        0.3505055351528729,
-                        -0.02479159024383218,
-                        0.46057173049077926,
-                        0.44878342924616715,
-                        0.40661588990276887
-                      ],
-                      "loss_by_route": [
-                        1.3709685802459717,
-                        1.4158642292022705,
-                        1.3818283081054688,
-                        1.4724016189575195
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.011354095302522182,
-                        0.005846619140356779,
-                        0.0047864229418337345,
-                        0.0056165289133787155,
-                        0.005760941305197775,
-                        0.0050025079399347305,
-                        0.005859202239662409
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        1.4083577394485474,
-                        0.9113083481788635,
-                        0.31437188386917114
-                      ],
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        1.1536635160446167,
-                        0.6582355499267578,
-                        0.6126648187637329
-                      ],
-                      "group_within_grad_l2": [
-                        3.6635718465042753,
-                        1.6063227218024256,
-                        5.942116078788798,
-                        2.492066355070267
-                      ],
-                      "head_grad_cos": [
-                        0.018015526636034847,
-                        0.3050814735162596,
-                        0.03498033808832927,
-                        0.33996325300582886,
-                        0.31972030394663303,
-                        0.418368570132134
-                      ],
-                      "loss_by_route": [
-                        1.1555070877075195,
-                        1.3228678703308105,
-                        1.2421815395355225,
-                        1.1657382249832153
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.012007671990431845,
-                        0.006409265450201929,
-                        0.00567603250965476,
-                        0.006177002796903253,
-                        0.006215496803633869,
-                        0.005914097419008613,
-                        0.005657139816321433
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        7.078698635101318,
-                        5.0589070320129395,
-                        2.7949821949005127
-                      ],
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.9651496410369873,
-                        0.8417946100234985,
-                        0.7300367951393127
-                      ],
-                      "group_within_grad_l2": [
-                        8.1049566824429,
-                        1.7670362712986252,
-                        5.8145413385288744,
-                        1.2043445130288444
-                      ],
-                      "head_grad_cos": [
-                        0.1290081744559478,
-                        0.2396526874614875,
-                        0.3202520987279946,
-                        0.5067812113914474,
-                        0.5029461590605302,
-                        0.4826749509880536
-                      ],
-                      "loss_by_route": [
-                        0.7696911096572876,
-                        0.8047012090682983,
-                        0.7784736752510071,
-                        0.9132393002510071
-                      ],
-                      "reconstructed_loss_error": 4.76837158203125e-07,
-                      "route_common_abs": [
-                        0.01500846678391099,
-                        0.007671763887628913,
-                        0.007585826271679252,
-                        0.007781606782373274,
-                        0.007777927878578339,
-                        0.007723870687186718,
-                        0.007802236941643059
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        7.645899772644043,
-                        6.375988006591797,
-                        4.227299213409424
-                      ],
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.9104821085929871,
-                        0.8627135753631592,
-                        0.7703571915626526
-                      ],
-                      "group_within_grad_l2": [
-                        7.821653029563106,
-                        0.9438744701636586,
-                        8.76680581486398,
-                        1.1070419645776237
-                      ],
-                      "head_grad_cos": [
-                        0.167320364422823,
-                        0.13501844598109217,
-                        0.08685452217859431,
-                        0.3168317792751695,
-                        0.30329686372896536,
-                        0.2889131151654818
-                      ],
-                      "loss_by_route": [
-                        0.6146790981292725,
-                        0.8232669830322266,
-                        0.8509812355041504,
-                        0.8041892051696777
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.014983751141699031,
-                        0.006940301391296089,
-                        0.007690141937928274,
-                        0.006585931696463376,
-                        0.007250139562529512,
-                        0.0076239245681790635,
-                        0.006513661268400028
-                      ]
-                    }
-                  ],
-                  "fit-Q-BNCI2014001-seed7-outer0": [
-                    {
-                      "affine_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.8974981904029846,
-                        0.44727832078933716,
-                        0.35494956374168396
-                      ],
-                      "group_within_grad_l2": [
-                        4.672325450366575,
-                        2.8255181978359047,
-                        5.479388387096158,
-                        2.3068745587956787
-                      ],
-                      "head_grad_cos": [
-                        0.2963580324099321,
-                        0.44895056470082473,
-                        0.370136478723001,
-                        0.44940524782791846,
-                        0.4733213433089512,
-                        0.48184208477476576
-                      ],
-                      "loss_by_route": [
-                        1.4219756126403809,
-                        1.421521544456482,
-                        1.463944911956787,
-                        1.4100792407989502
-                      ],
-                      "reconstructed_loss_error": 4.76837158203125e-07,
-                      "route_common_abs": [
-                        0.011235540499910712,
-                        0.00516778789460659,
-                        0.005516575998626649,
-                        0.004923645872622728,
-                        0.005371320294216275,
-                        0.005550602916628122,
-                        0.005047433543950319
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        1.3529049158096313,
-                        0.8310690522193909,
-                        0.41128095984458923
-                      ],
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        1.0614664554595947,
-                        0.6281977295875549,
-                        0.5472614765167236
-                      ],
-                      "group_within_grad_l2": [
-                        4.5305820939601835,
-                        1.946493550769177,
-                        7.045451392298206,
-                        2.1595410113508806
-                      ],
-                      "head_grad_cos": [
-                        -0.07540153531748552,
-                        0.2642868040886387,
-                        0.09688520094046221,
-                        0.36408044031994513,
-                        0.3653185107243687,
-                        0.42508296209086677
-                      ],
-                      "loss_by_route": [
-                        1.0731873512268066,
-                        1.2114993333816528,
-                        1.1292648315429688,
-                        1.1108366250991821
-                      ],
-                      "reconstructed_loss_error": 4.76837158203125e-07,
-                      "route_common_abs": [
-                        0.010254177963361144,
-                        0.006071248528314754,
-                        0.005926515150349587,
-                        0.0053706306498497725,
-                        0.005436143488623202,
-                        0.005618661059997976,
-                        0.005926750600337982
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        7.273741722106934,
-                        5.377805233001709,
-                        3.2328827381134033
-                      ],
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.8448895215988159,
-                        0.7659502029418945,
-                        0.675117552280426
-                      ],
-                      "group_within_grad_l2": [
-                        6.335541399102269,
-                        1.2854533042744378,
-                        5.8080725352271525,
-                        1.1891190137759204
-                      ],
-                      "head_grad_cos": [
-                        0.21418779146499506,
-                        0.25726767443124443,
-                        0.26860981419182484,
-                        0.3796502007876956,
-                        0.4692804170068578,
-                        0.4248237269476414
-                      ],
-                      "loss_by_route": [
-                        0.5674046277999878,
-                        0.6218975782394409,
-                        0.6133105754852295,
-                        0.6966588497161865
-                      ],
-                      "reconstructed_loss_error": 2.384185791015625e-07,
-                      "route_common_abs": [
-                        0.01297977996159716,
-                        0.006218625934707234,
-                        0.005202252068556845,
-                        0.006333260331302881,
-                        0.006145741092041135,
-                        0.006243985175387934,
-                        0.006209067301824689
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        8.16206169128418,
-                        6.717609405517578,
-                        5.062265872955322
-                      ],
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.8435347676277161,
-                        0.6965063810348511,
-                        0.7361183166503906
-                      ],
-                      "group_within_grad_l2": [
-                        5.194050802068964,
-                        1.0504070818354923,
-                        7.306500714020028,
-                        1.084540332165452
-                      ],
-                      "head_grad_cos": [
-                        0.05953680323667375,
-                        0.1907377176620398,
-                        0.019518736613728816,
-                        0.13278581148203505,
-                        0.31065051390939286,
-                        0.25913544030990915
-                      ],
-                      "loss_by_route": [
-                        0.6159608364105225,
-                        0.7143049240112305,
-                        0.7669783234596252,
-                        0.9182286858558655
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.015006856584477646,
-                        0.006703895749524236,
-                        0.007071188054396771,
-                        0.00772216133918846,
-                        0.007436728886643401,
-                        0.00684690360139939,
-                        0.007659415436251038
-                      ]
-                    }
-                  ],
-                  "fit-Q-BNCI2014001-seed7-outer1": [
-                    {
-                      "affine_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.8961988687515259,
-                        0.44710639119148254,
-                        0.35531356930732727
-                      ],
-                      "group_within_grad_l2": [
-                        4.823180358976445,
-                        2.98068159734424,
-                        5.499269579648178,
-                        2.4939077469428192
-                      ],
-                      "head_grad_cos": [
-                        0.34586139585876685,
-                        0.4889819268531122,
-                        0.4222368559625169,
-                        0.47456949682792005,
-                        0.5065430829518792,
-                        0.5097125707419026
-                      ],
-                      "loss_by_route": [
-                        1.434046983718872,
-                        1.420362949371338,
-                        1.4692198038101196,
-                        1.4145448207855225
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.011152968276292086,
-                        0.0051321005448699,
-                        0.005492567201144993,
-                        0.0049025064799934626,
-                        0.005353036453016102,
-                        0.005534424679353833,
-                        0.005026195431128144
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        1.3555822372436523,
-                        0.7966260313987732,
-                        0.39411357045173645
-                      ],
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        1.0204280614852905,
-                        0.6176242232322693,
-                        0.5407830476760864
-                      ],
-                      "group_within_grad_l2": [
-                        4.536926114005905,
-                        1.7939728208300485,
-                        7.546806622132088,
-                        1.858978627299652
-                      ],
-                      "head_grad_cos": [
-                        -0.05408041211197026,
-                        0.1883713151202901,
-                        0.0910526414549877,
-                        0.35772915153156015,
-                        0.3285629706927745,
-                        0.3723887637498374
-                      ],
-                      "loss_by_route": [
-                        1.045609712600708,
-                        1.171809434890747,
-                        1.1060936450958252,
-                        1.0769836902618408
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.011659519979730248,
-                        0.006426096253562719,
-                        0.006310016207862645,
-                        0.005936898989602923,
-                        0.005749820149503648,
-                        0.006179415911901742,
-                        0.006277209235122427
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        6.947788238525391,
-                        5.058613300323486,
-                        3.3614695072174072
-                      ],
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.7831717729568481,
-                        0.7030451893806458,
-                        0.6836469173431396
-                      ],
-                      "group_within_grad_l2": [
-                        6.288588962787045,
-                        1.2518964672661705,
-                        5.984726458440708,
-                        1.2382482428833252
-                      ],
-                      "head_grad_cos": [
-                        0.1955105055738473,
-                        0.24731310366272707,
-                        0.205957262814549,
-                        0.3422887151080064,
-                        0.40229041654924635,
-                        0.4517783320986273
-                      ],
-                      "loss_by_route": [
-                        0.4908553659915924,
-                        0.5917738676071167,
-                        0.5995381474494934,
-                        0.7030565738677979
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.009807608439587057,
-                        0.0073174823919544,
-                        0.006852108635939658,
-                        0.007649913022760302,
-                        0.006452663103118539,
-                        0.006777994683943689,
-                        0.007663941685677855
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        7.987616062164307,
-                        6.385993480682373,
-                        4.89321756362915
-                      ],
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.7997547388076782,
-                        0.677615225315094,
-                        0.7418385744094849
-                      ],
-                      "group_within_grad_l2": [
-                        5.484085451995467,
-                        0.8980477973817452,
-                        7.070384152737748,
-                        1.1097541545698077
-                      ],
-                      "head_grad_cos": [
-                        0.18807969918596482,
-                        0.26186499927269646,
-                        0.1171128608400743,
-                        0.2358533445242908,
-                        0.3981885883016569,
-                        0.35887386711890357
-                      ],
-                      "loss_by_route": [
-                        0.5571942329406738,
-                        0.6742657423019409,
-                        0.6466879844665527,
-                        0.7242669463157654
-                      ],
-                      "reconstructed_loss_error": 2.384185791015625e-07,
-                      "route_common_abs": [
-                        0.014002703595906496,
-                        0.007677287794649601,
-                        0.0066707388032227755,
-                        0.007671580766327679,
-                        0.007503055967374725,
-                        0.007128933822968975,
-                        0.007109264479367994
-                      ]
-                    }
-                  ],
-                  "fit-Q-BNCI2014001-seed7-outer2": [
-                    {
-                      "affine_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.8858272433280945,
-                        0.4490108788013458,
-                        0.3578788638114929
-                      ],
-                      "group_within_grad_l2": [
-                        4.5756928068592515,
-                        2.8221299420020194,
-                        5.61786520736262,
-                        2.549361442597104
-                      ],
-                      "head_grad_cos": [
-                        0.3376320313842973,
-                        0.4724770863365911,
-                        0.39691691541236995,
-                        0.4531984931525743,
-                        0.49301252291705266,
-                        0.4911074424798987
-                      ],
-                      "loss_by_route": [
-                        1.440030813217163,
-                        1.4152536392211914,
-                        1.473541021347046,
-                        1.4185415506362915
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.011196563951671124,
-                        0.005134549690410495,
-                        0.005520298727788031,
-                        0.004917131271213293,
-                        0.005376648157835007,
-                        0.005567790940403938,
-                        0.005048555904068053
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        1.3875796794891357,
-                        0.8019536733627319,
-                        0.4450523853302002
-                      ],
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        1.0631213188171387,
-                        0.6459534764289856,
-                        0.5857247710227966
-                      ],
-                      "group_within_grad_l2": [
-                        4.668141686128828,
-                        1.885155524332213,
-                        5.228256201919023,
-                        1.9502157387084156
-                      ],
-                      "head_grad_cos": [
-                        -0.028868777506530108,
-                        0.18537604109111816,
-                        0.10677785416491034,
-                        0.32722621794937196,
-                        0.3278903833202662,
-                        0.33709186071895214
-                      ],
-                      "loss_by_route": [
-                        1.0408967733383179,
-                        1.2013779878616333,
-                        1.1246099472045898,
-                        1.129886269569397
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.010531025240197778,
-                        0.006085477420128882,
-                        0.006266791722737253,
-                        0.006294231163337827,
-                        0.005713166552595794,
-                        0.005704604438506067,
-                        0.006861038971692324
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        7.68638801574707,
-                        5.892029285430908,
-                        3.630498170852661
-                      ],
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.8583012223243713,
-                        0.7677533030509949,
-                        0.7211911082267761
-                      ],
-                      "group_within_grad_l2": [
-                        5.552478745182478,
-                        1.1798000485396032,
-                        6.732957360789386,
-                        1.420440266672587
-                      ],
-                      "head_grad_cos": [
-                        0.13522788637676572,
-                        0.14341909454172994,
-                        0.0068389033938530104,
-                        0.3550233661968969,
-                        0.33798122745201054,
-                        0.25800603596513855
-                      ],
-                      "loss_by_route": [
-                        0.6580476760864258,
-                        0.7669475078582764,
-                        0.8235321640968323,
-                        0.8137298226356506
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.014192642644047737,
-                        0.006328929914161563,
-                        0.007150981458835304,
-                        0.006914980345754884,
-                        0.006544188363477588,
-                        0.007427667849697173,
-                        0.006748921063262969
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        8.412698745727539,
-                        7.28281307220459,
-                        5.072315692901611
-                      ],
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.8441758751869202,
-                        0.7089614272117615,
-                        0.784294843673706
-                      ],
-                      "group_within_grad_l2": [
-                        6.396795179530865,
-                        0.8780554793379965,
-                        7.962777111283543,
-                        0.8796809239770028
-                      ],
-                      "head_grad_cos": [
-                        0.13627224478837408,
-                        0.14025167489638857,
-                        -0.03729513687998057,
-                        0.21848365579598375,
-                        0.2433818199894965,
-                        0.3750540488013218
-                      ],
-                      "loss_by_route": [
-                        0.6199132204055786,
-                        0.754210352897644,
-                        0.8960813879966736,
-                        0.8364230394363403
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.013454322470352054,
-                        0.007239768241561251,
-                        0.007264521802426316,
-                        0.007698886947764549,
-                        0.007482997136321501,
-                        0.007010088142124005,
-                        0.0071957617765292525
-                      ]
-                    }
-                  ],
-                  "fit-Q-BNCI2014001-seed7-outer3": [
-                    {
-                      "affine_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.8853442072868347,
-                        0.44362950325012207,
-                        0.35347965359687805
-                      ],
-                      "group_within_grad_l2": [
-                        4.687018673258514,
-                        3.0456163366012046,
-                        5.6511001225415685,
-                        2.6736076022824373
-                      ],
-                      "head_grad_cos": [
-                        0.38642249156019326,
-                        0.5054655059192941,
-                        0.44628160687377566,
-                        0.49078384616505977,
-                        0.5232250983321174,
-                        0.5276609755990391
-                      ],
-                      "loss_by_route": [
-                        1.4375441074371338,
-                        1.4066953659057617,
-                        1.472505807876587,
-                        1.4215360879898071
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.011158811626955867,
-                        0.0051154677057638764,
-                        0.005472033517435193,
-                        0.004909447627142072,
-                        0.005345296231098473,
-                        0.005530865164473653,
-                        0.0050218417309224606
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        1.3996472358703613,
-                        0.9007062315940857,
-                        0.41780099272727966
-                      ],
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        1.0131229162216187,
-                        0.6402434706687927,
-                        0.5519222617149353
-                      ],
-                      "group_within_grad_l2": [
-                        5.706216206748584,
-                        1.7283299100374059,
-                        6.085807896277193,
-                        1.9998675490504807
-                      ],
-                      "head_grad_cos": [
-                        -0.04256743238489854,
-                        0.19695797670779486,
-                        0.07590542521582279,
-                        0.35686633581673843,
-                        0.33887441146539343,
-                        0.3556017924010968
-                      ],
-                      "loss_by_route": [
-                        0.9821442365646362,
-                        1.1205573081970215,
-                        1.0671899318695068,
-                        1.0556604862213135
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.011885965708643198,
-                        0.006304864742560312,
-                        0.006605182774364948,
-                        0.006253423634916544,
-                        0.006078880280256271,
-                        0.006656688667135313,
-                        0.00675536273047328
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        7.189599990844727,
-                        5.450344085693359,
-                        3.5177459716796875
-                      ],
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.839436948299408,
-                        0.7477747201919556,
-                        0.695182204246521
-                      ],
-                      "group_within_grad_l2": [
-                        5.670560828601951,
-                        1.221307643838369,
-                        8.102208377854385,
-                        1.884920253512024
-                      ],
-                      "head_grad_cos": [
-                        0.27405972752393404,
-                        0.3004876715127502,
-                        0.3242264046002074,
-                        0.5839230523927568,
-                        0.5743808420146745,
-                        0.5609413600411167
-                      ],
-                      "loss_by_route": [
-                        0.7289126515388489,
-                        0.7755256295204163,
-                        0.7820176482200623,
-                        0.7582412362098694
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.013046034146100283,
-                        0.007246598097481183,
-                        0.007596466402901569,
-                        0.006042797180271009,
-                        0.006812255305703729,
-                        0.006537740642670542,
-                        0.006093506366596557
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        8.266714096069336,
-                        6.780529975891113,
-                        4.8845295906066895
-                      ],
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.8362959623336792,
-                        0.6733974814414978,
-                        0.7416433691978455
-                      ],
-                      "group_within_grad_l2": [
-                        6.205255184125043,
-                        1.1019640460708082,
-                        7.7223135296273995,
-                        0.9502399889652816
-                      ],
-                      "head_grad_cos": [
-                        0.12938657346664573,
-                        0.15804069792021022,
-                        0.055013599849233236,
-                        0.36227333313548815,
-                        0.33462184624415336,
-                        0.33603068209898646
-                      ],
-                      "loss_by_route": [
-                        0.7324999570846558,
-                        0.767507791519165,
-                        0.8603969216346741,
-                        0.9080630540847778
-                      ],
-                      "reconstructed_loss_error": 2.384185791015625e-07,
-                      "route_common_abs": [
-                        0.015482679053093307,
-                        0.007018722710199654,
-                        0.007781460642069193,
-                        0.007472434546798468,
-                        0.007036812527076108,
-                        0.0076304615795379505,
-                        0.007214208889832874
-                      ]
-                    }
-                  ],
-                  "fit-Q-BNCI2014001-seed7-outer4": [
-                    {
-                      "affine_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.9206673502922058,
-                        0.43480736017227173,
-                        0.3538050055503845
-                      ],
-                      "group_within_grad_l2": [
-                        5.245402717280337,
-                        2.8626330571553593,
-                        6.108170655385202,
-                        2.552311250074359
-                      ],
-                      "head_grad_cos": [
-                        0.39850842054137214,
-                        0.46651429904937547,
-                        0.3769474084215638,
-                        0.49123223895639684,
-                        0.4954504028743747,
-                        0.5134922948166452
-                      ],
-                      "loss_by_route": [
-                        1.4237549304962158,
-                        1.4094889163970947,
-                        1.4502302408218384,
-                        1.4202075004577637
-                      ],
-                      "reconstructed_loss_error": 4.76837158203125e-07,
-                      "route_common_abs": [
-                        0.011007037246599793,
-                        0.0050577494548633695,
-                        0.005407799617387354,
-                        0.004869842901825905,
-                        0.005302564240992069,
-                        0.005505270441062748,
-                        0.004980986472219229
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        1.21647047996521,
-                        0.8113203644752502,
-                        0.3880447745323181
-                      ],
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        1.022100806236267,
-                        0.6362023949623108,
-                        0.46150919795036316
-                      ],
-                      "group_within_grad_l2": [
-                        4.415102784453649,
-                        1.5089765619110704,
-                        5.320273138935184,
-                        1.7716518682922153
-                      ],
-                      "head_grad_cos": [
-                        -0.05382591990910479,
-                        0.25724089344359646,
-                        0.02421725176196419,
-                        0.3484291486544717,
-                        0.3484937521942262,
-                        0.33130301953024077
-                      ],
-                      "loss_by_route": [
-                        0.9987745881080627,
-                        1.1153208017349243,
-                        1.0596959590911865,
-                        1.0843110084533691
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.012102372478693724,
-                        0.005947097553871572,
-                        0.006517640082165599,
-                        0.006112355680670589,
-                        0.005900179501622915,
-                        0.006198705348651856,
-                        0.006783389137126505
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        6.946228504180908,
-                        5.104377269744873,
-                        3.6786155700683594
-                      ],
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.8729532957077026,
-                        0.7351376414299011,
-                        0.688474178314209
-                      ],
-                      "group_within_grad_l2": [
-                        5.819830863914522,
-                        0.9279141804741661,
-                        7.729414564039178,
-                        2.146253403544357
-                      ],
-                      "head_grad_cos": [
-                        0.36560946383682424,
-                        0.3611900734493002,
-                        0.34986265226651303,
-                        0.5899811783370204,
-                        0.5848751645741733,
-                        0.5526388346060465
-                      ],
-                      "loss_by_route": [
-                        0.6171208024024963,
-                        0.7642084360122681,
-                        0.7654039859771729,
-                        0.6885741353034973
-                      ],
-                      "reconstructed_loss_error": 2.384185791015625e-07,
-                      "route_common_abs": [
-                        0.013219860382378101,
-                        0.007133195160349715,
-                        0.006486265687271953,
-                        0.0067317920620553195,
-                        0.006793767242925242,
-                        0.0069997784739825875,
-                        0.0063586545875296
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        7.987551212310791,
-                        6.442338466644287,
-                        4.969271659851074
-                      ],
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.8742321133613586,
-                        0.663927435874939,
-                        0.7454200983047485
-                      ],
-                      "group_within_grad_l2": [
-                        6.776607293653355,
-                        0.8954254434529971,
-                        6.237252946857293,
-                        1.0180610365152778
-                      ],
-                      "head_grad_cos": [
-                        0.16603230654045997,
-                        0.1892900495365475,
-                        0.054462971040541236,
-                        0.22953963891132914,
-                        0.21926734457182062,
-                        0.216383268258409
-                      ],
-                      "loss_by_route": [
-                        0.7746260166168213,
-                        0.7639932632446289,
-                        0.8449313044548035,
-                        0.827106237411499
-                      ],
-                      "reconstructed_loss_error": 2.384185791015625e-07,
-                      "route_common_abs": [
-                        0.013839651801390573,
-                        0.007484722416847944,
-                        0.007067541388096288,
-                        0.007635352390934713,
-                        0.007416744702823053,
-                        0.007731335156677233,
-                        0.007670340524761787
-                      ]
-                    }
-                  ],
-                  "fit-Q-BNCI2014001-seed7-outer5": [
-                    {
-                      "affine_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.9142799377441406,
-                        0.4289146959781647,
-                        0.3585427701473236
-                      ],
-                      "group_within_grad_l2": [
-                        5.475282219507365,
-                        2.9020305291565482,
-                        6.259230266088183,
-                        2.5532965496184232
-                      ],
-                      "head_grad_cos": [
-                        0.4117792046377158,
-                        0.45809744152099036,
-                        0.3762796294238482,
-                        0.488187413388118,
-                        0.4910911047606738,
-                        0.5116070120944384
-                      ],
-                      "loss_by_route": [
-                        1.4272446632385254,
-                        1.4104799032211304,
-                        1.458136796951294,
-                        1.4225443601608276
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.011171301594004035,
-                        0.005092099658213556,
-                        0.0054369717836380005,
-                        0.0049147739773616195,
-                        0.005331381689757109,
-                        0.005571587011218071,
-                        0.005017491057515144
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        1.374396562576294,
-                        0.8514911532402039,
-                        0.4892241060733795
-                      ],
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        0.9606543779373169,
-                        0.589054524898529,
-                        0.5511661171913147
-                      ],
-                      "group_within_grad_l2": [
-                        3.4631503328423827,
-                        1.8308025134130805,
-                        5.157761606255078,
-                        2.041864284700399
-                      ],
-                      "head_grad_cos": [
-                        0.05917781372361837,
-                        0.3505040296866233,
-                        -0.0038509767423731116,
-                        0.4047167412900631,
-                        0.38061005200373543,
-                        0.39127118152107176
-                      ],
-                      "loss_by_route": [
-                        1.0551091432571411,
-                        1.1533080339431763,
-                        1.1325807571411133,
-                        1.1350035667419434
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.01132241589948535,
-                        0.006204516510479152,
-                        0.0066442901734262705,
-                        0.005913922155741602,
-                        0.005671600694768131,
-                        0.0065356583800166845,
-                        0.0062508207047358155
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        7.167758464813232,
-                        5.164480686187744,
-                        3.4767005443573
-                      ],
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.7801321148872375,
-                        0.6673398017883301,
-                        0.6722495555877686
-                      ],
-                      "group_within_grad_l2": [
-                        6.098296639099921,
-                        0.8479164487402499,
-                        7.151784525178451,
-                        1.7183633490297157
-                      ],
-                      "head_grad_cos": [
-                        0.1898408796000143,
-                        0.3173065179344605,
-                        0.25630577392015097,
-                        0.543649279527828,
-                        0.5289196115387821,
-                        0.42924941849721676
-                      ],
-                      "loss_by_route": [
-                        0.570948600769043,
-                        0.7195471525192261,
-                        0.8138414025306702,
-                        0.6611276865005493
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.012148730311309919,
-                        0.006358466256642714,
-                        0.006312496727332473,
-                        0.006743147445376962,
-                        0.007133521372452378,
-                        0.007419985391607042,
-                        0.00652112319949083
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        8.31525707244873,
-                        6.996175289154053,
-                        4.764079570770264
-                      ],
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.7269760370254517,
-                        0.6044437289237976,
-                        0.72886723279953
-                      ],
-                      "group_within_grad_l2": [
-                        5.686930953475441,
-                        0.9451427396662055,
-                        8.334001122787278,
-                        1.0307096664984932
-                      ],
-                      "head_grad_cos": [
-                        0.05871247178438186,
-                        0.17742762165100645,
-                        0.014353142743692912,
-                        0.1741200769645898,
-                        0.28260556494315725,
-                        0.2584069367105568
-                      ],
-                      "loss_by_route": [
-                        0.6750481128692627,
-                        0.7882688045501709,
-                        0.7598142027854919,
-                        0.8077571392059326
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.012251982650013815,
-                        0.007273919502040371,
-                        0.006165163016476072,
-                        0.007724501971097197,
-                        0.007077753776684403,
-                        0.00623925612308085,
-                        0.007020222023129463
-                      ]
-                    }
-                  ],
-                  "fit-Q-BNCI2014001-seed7-outer6": [
-                    {
-                      "affine_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.9120168685913086,
-                        0.42954301834106445,
-                        0.35835689306259155
-                      ],
-                      "group_within_grad_l2": [
-                        5.261914213994807,
-                        2.872047814495162,
-                        6.40895554734942,
-                        2.4037878960909733
-                      ],
-                      "head_grad_cos": [
-                        0.40811431478461074,
-                        0.44303510714631733,
-                        0.3548371877665167,
-                        0.47914176820409987,
-                        0.4773273511908685,
-                        0.5061485161749458
-                      ],
-                      "loss_by_route": [
-                        1.4318742752075195,
-                        1.410961627960205,
-                        1.459862232208252,
-                        1.420326828956604
-                      ],
-                      "reconstructed_loss_error": 1.430511474609375e-06,
-                      "route_common_abs": [
-                        0.011127894278615713,
-                        0.005081552313640714,
-                        0.005445069633424282,
-                        0.004914544522762299,
-                        0.005335200228728354,
-                        0.005557640688493848,
-                        0.005006114253774285
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        1.2718091011047363,
-                        0.8166990876197815,
-                        0.44144871830940247
-                      ],
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        1.0040963888168335,
-                        0.6038533449172974,
-                        0.5500177145004272
-                      ],
-                      "group_within_grad_l2": [
-                        3.3396850349186797,
-                        1.5875861151453037,
-                        4.942362767477095,
-                        2.2180129391618673
-                      ],
-                      "head_grad_cos": [
-                        0.02530063141332003,
-                        0.300894443465456,
-                        0.034434448432300514,
-                        0.43103814446395716,
-                        0.3913349408357185,
-                        0.4185804142615972
-                      ],
-                      "loss_by_route": [
-                        1.0994861125946045,
-                        1.1562641859054565,
-                        1.1225385665893555,
-                        1.1427724361419678
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.012143471278250217,
-                        0.005565647326875478,
-                        0.0066315383883193135,
-                        0.006306262570433319,
-                        0.005916595342569053,
-                        0.005998125183396041,
-                        0.006375635624863207
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        6.63657283782959,
-                        5.160073757171631,
-                        3.398667097091675
-                      ],
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.7553062438964844,
-                        0.7238016128540039,
-                        0.7030064463615417
-                      ],
-                      "group_within_grad_l2": [
-                        8.17099688745935,
-                        1.2380205690018629,
-                        7.790929122076261,
-                        1.8773773961095501
-                      ],
-                      "head_grad_cos": [
-                        0.3033791840648858,
-                        0.2172239922024994,
-                        0.31095981847210896,
-                        0.526055071099489,
-                        0.433364443658436,
-                        0.5005354250558189
-                      ],
-                      "loss_by_route": [
-                        0.7899499535560608,
-                        0.8461114168167114,
-                        0.9257165193557739,
-                        0.8984671235084534
-                      ],
-                      "reconstructed_loss_error": 2.384185791015625e-07,
-                      "route_common_abs": [
-                        0.01397901464952156,
-                        0.007782407074500952,
-                        0.007671750339795835,
-                        0.006768177205231041,
-                        0.007774320028374859,
-                        0.007670894816783402,
-                        0.007474931626347825
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        7.452653884887695,
-                        6.7800517082214355,
-                        4.690303325653076
-                      ],
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.7346065640449524,
-                        0.6591089963912964,
-                        0.7359555959701538
-                      ],
-                      "group_within_grad_l2": [
-                        6.059571193212581,
-                        0.9451994281973741,
-                        5.581550575765898,
-                        0.9202546306958026
-                      ],
-                      "head_grad_cos": [
-                        0.10556098028144946,
-                        0.08639872115117117,
-                        0.008807148419104509,
-                        0.14262615361737246,
-                        0.14687300403427433,
-                        0.18221550234700606
-                      ],
-                      "loss_by_route": [
-                        0.585080623626709,
-                        0.8273415565490723,
-                        0.8115426301956177,
-                        0.7370126843452454
-                      ],
-                      "reconstructed_loss_error": 2.384185791015625e-07,
-                      "route_common_abs": [
-                        0.012969281640835106,
-                        0.007598336786031723,
-                        0.006354721641400829,
-                        0.007045630016364157,
-                        0.007583037251606584,
-                        0.007319078887093156,
-                        0.007035278005020018
-                      ]
-                    }
-                  ],
-                  "fit-Q-BNCI2014001-seed7-outer7": [
-                    {
-                      "affine_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.9106502532958984,
-                        0.4397623836994171,
-                        0.34192463755607605
-                      ],
-                      "group_within_grad_l2": [
-                        4.759436918889082,
-                        3.041978582383664,
-                        6.848907802281922,
-                        2.365021744361395
-                      ],
-                      "head_grad_cos": [
-                        0.38127870809103204,
-                        0.4451864772696581,
-                        0.3908997882567261,
-                        0.4889554121003846,
-                        0.4860697295042917,
-                        0.5166130472084358
-                      ],
-                      "loss_by_route": [
-                        1.4290821552276611,
-                        1.3990885019302368,
-                        1.4574719667434692,
-                        1.4251136779785156
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.011249396484345198,
-                        0.005111767095513642,
-                        0.005458484636619687,
-                        0.004960380960255861,
-                        0.005401377333328128,
-                        0.005677734152413905,
-                        0.0050530054140836
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        1.353339433670044,
-                        0.8341827988624573,
-                        0.3813053071498871
-                      ],
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        1.048661231994629,
-                        0.615159273147583,
-                        0.5070560574531555
-                      ],
-                      "group_within_grad_l2": [
-                        4.500175528053289,
-                        1.5348365383856828,
-                        5.5359459289169175,
-                        1.9963866216569872
-                      ],
-                      "head_grad_cos": [
-                        -0.0010443138950092037,
-                        0.2416084517232728,
-                        0.021714871013844207,
-                        0.3409494196952327,
-                        0.32387506979156266,
-                        0.3558588869992851
-                      ],
-                      "loss_by_route": [
-                        1.144605278968811,
-                        1.2335176467895508,
-                        1.1738696098327637,
-                        1.1880333423614502
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.011670309118926525,
-                        0.0060618247371166945,
-                        0.00612240080954507,
-                        0.005929500621277839,
-                        0.006198132643476129,
-                        0.005660051247105002,
-                        0.00609153020195663
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        7.537341594696045,
-                        5.7237548828125,
-                        3.252030611038208
-                      ],
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.8756206035614014,
-                        0.7897645831108093,
-                        0.7213390469551086
-                      ],
-                      "group_within_grad_l2": [
-                        6.782598406870589,
-                        1.3329829213443307,
-                        8.689021365464862,
-                        2.4878970361115735
-                      ],
-                      "head_grad_cos": [
-                        0.22539105624443398,
-                        0.2659342427471464,
-                        0.26342649640528426,
-                        0.5921553303864527,
-                        0.5053424538331959,
-                        0.5301363230037517
-                      ],
-                      "loss_by_route": [
-                        0.856911301612854,
-                        0.9650886058807373,
-                        1.0438718795776367,
-                        0.9007210731506348
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.013992002786835656,
-                        0.007435723236994818,
-                        0.007580057717859745,
-                        0.007640819450671188,
-                        0.007771299995511072,
-                        0.007782098969073559,
-                        0.007700846072111744
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        8.746604919433594,
-                        7.299136638641357,
-                        4.649791240692139
-                      ],
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.8795837163925171,
-                        0.7262717485427856,
-                        0.7492060661315918
-                      ],
-                      "group_within_grad_l2": [
-                        5.838105890352091,
-                        1.1162689792239222,
-                        5.030256718645008,
-                        0.7100829980606032
-                      ],
-                      "head_grad_cos": [
-                        0.11336546421455573,
-                        0.13533574133010434,
-                        0.03011970877082284,
-                        0.1455359919217883,
-                        0.24379062913760047,
-                        0.20604472144224326
-                      ],
-                      "loss_by_route": [
-                        0.6014220118522644,
-                        0.7263197898864746,
-                        0.7672902345657349,
-                        0.7244571447372437
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.01442346264320804,
-                        0.007558326702564955,
-                        0.007588415398458892,
-                        0.007150153163820505,
-                        0.007511719712613996,
-                        0.007151582609367324,
-                        0.007656760569716425
-                      ]
-                    }
-                  ],
-                  "fit-Q-BNCI2014001-seed7-outer8": [
-                    {
-                      "affine_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.9538910984992981,
-                        0.45767346024513245,
-                        0.35398614406585693
-                      ],
-                      "group_within_grad_l2": [
-                        4.854812093741314,
-                        2.9555806824021764,
-                        6.583196092843951,
-                        2.406071523051466
-                      ],
-                      "head_grad_cos": [
-                        0.3472468826071978,
-                        0.454899515172666,
-                        0.408609699584351,
-                        0.49593225096113897,
-                        0.5024325124904374,
-                        0.5498059274248304
-                      ],
-                      "loss_by_route": [
-                        1.4219794273376465,
-                        1.4018213748931885,
-                        1.4401257038116455,
-                        1.429559588432312
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.01016076747328043,
-                        0.005214652279391885,
-                        0.00493321125395596,
-                        0.005040340009145439,
-                        0.005047161830589175,
-                        0.0049496053252369165,
-                        0.00491513148881495
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        1.4531832933425903,
-                        0.9263262152671814,
-                        0.3779832720756531
-                      ],
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        1.0647902488708496,
-                        0.6236006021499634,
-                        0.5167036652565002
-                      ],
-                      "group_within_grad_l2": [
-                        3.1036244459610005,
-                        1.7135141882991614,
-                        6.041719839610138,
-                        1.7151054099889376
-                      ],
-                      "head_grad_cos": [
-                        -0.0033963703705572855,
-                        0.23022042248035116,
-                        0.0779516471238694,
-                        0.29572320097302324,
-                        0.29460509883280595,
-                        0.27105182009386564
-                      ],
-                      "loss_by_route": [
-                        1.1271696090698242,
-                        1.2301572561264038,
-                        1.1661865711212158,
-                        1.140341877937317
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.012130596907809377,
-                        0.0063933078781701624,
-                        0.0061575170257128775,
-                        0.005946991499513388,
-                        0.00600711238803342,
-                        0.0057477864902466536,
-                        0.005725959315896034
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        7.660815715789795,
-                        4.755565166473389,
-                        3.087080955505371
-                      ],
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.9885115623474121,
-                        0.7854529619216919,
-                        0.6982062458992004
-                      ],
-                      "group_within_grad_l2": [
-                        7.981302329896879,
-                        1.4148905293795024,
-                        8.368188113865507,
-                        2.0797726345897716
-                      ],
-                      "head_grad_cos": [
-                        0.15962947351829937,
-                        0.27614168238515713,
-                        0.34173752923521555,
-                        0.5158855286993974,
-                        0.4702448836386568,
-                        0.5129704939961508
-                      ],
-                      "loss_by_route": [
-                        0.9561055898666382,
-                        0.8878065347671509,
-                        0.8903481960296631,
-                        0.9122786521911621
-                      ],
-                      "reconstructed_loss_error": 2.384185791015625e-07,
-                      "route_common_abs": [
-                        0.01531984333996661,
-                        0.007681200921069831,
-                        0.007513953940360807,
-                        0.007662520325538935,
-                        0.007797936610586476,
-                        0.0077752067327310215,
-                        0.007370407882262953
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        8.7426118850708,
-                        6.226612567901611,
-                        4.545797348022461
-                      ],
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.9443808197975159,
-                        0.767935037612915,
-                        0.7666290402412415
-                      ],
-                      "group_within_grad_l2": [
-                        6.702217570037292,
-                        1.0012826612940406,
-                        6.739994893752751,
-                        0.7180312305305142
-                      ],
-                      "head_grad_cos": [
-                        0.17333582311780205,
-                        0.2882408035246371,
-                        -0.000440582725691965,
-                        0.3598596094995171,
-                        0.4001371296869631,
-                        0.2798377257219218
-                      ],
-                      "loss_by_route": [
-                        0.6192312240600586,
-                        0.7379322052001953,
-                        0.7303402423858643,
-                        0.6806261539459229
-                      ],
-                      "reconstructed_loss_error": 2.384185791015625e-07,
-                      "route_common_abs": [
-                        0.013910131275679305,
-                        0.007772026787279174,
-                        0.007581347861560062,
-                        0.007061403943225741,
-                        0.007683824573177844,
-                        0.006778416398447007,
-                        0.0077985629551449165
-                      ]
-                    }
-                  ],
-                  "fit-W-BNCI2014001-seed6-outer0": [
-                    {
-                      "affine_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.823297917842865,
-                        0.4438791573047638,
-                        0.33963730931282043
-                      ],
-                      "group_within_grad_l2": [
-                        5.656707111511537,
-                        2.269784699323945,
-                        8.486308410641424,
-                        2.3429217309977286
-                      ],
-                      "head_grad_cos": [
-                        0.11019357979462957,
-                        0.29633461927975735,
-                        2.3021442538894224e-05
-                      ],
-                      "loss_by_route": [
-                        3.482527256011963,
-                        0.6999922394752502,
-                        0.6837567090988159,
-                        0.7391871213912964
-                      ],
-                      "reconstructed_loss_error": 4.76837158203125e-07,
-                      "route_common_abs": [
-                        0.02447930071502924,
-                        0.005249067558906972,
-                        0.004846450639888644,
-                        0.005044303718023002
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        1.0067038536071777,
-                        0.6686162948608398,
-                        0.35890769958496094
-                      ],
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        1.0105335712432861,
-                        0.5782954096794128,
-                        0.42838454246520996
-                      ],
-                      "group_within_grad_l2": [
-                        4.429847443836653,
-                        2.1449246543717266,
-                        5.982273117890819,
-                        2.831559366935299
-                      ],
-                      "head_grad_cos": [
-                        0.19309144818034557,
-                        0.2881711775504435,
-                        0.08078089779977227
-                      ],
-                      "loss_by_route": [
-                        2.917999744415283,
-                        0.7093468904495239,
-                        0.6449306011199951,
-                        0.6032023429870605
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.03190739150159061,
-                        0.006450681714341044,
-                        0.005954948719590902,
-                        0.006380249047651887
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        6.749828338623047,
-                        4.54802131652832,
-                        2.9979240894317627
-                      ],
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.8013014793395996,
-                        0.7139767408370972,
-                        0.6931859254837036
-                      ],
-                      "group_within_grad_l2": [
-                        7.727102427228884,
-                        1.9348383571949226,
-                        6.9099532405781545,
-                        1.8882232994542318
-                      ],
-                      "head_grad_cos": [
-                        0.29611469792717104,
-                        0.31176068585074346,
-                        0.1309506532893422
-                      ],
-                      "loss_by_route": [
-                        2.326653480529785,
-                        0.5629197359085083,
-                        0.5567125678062439,
-                        0.5292211174964905
-                      ],
-                      "reconstructed_loss_error": 2.384185791015625e-07,
-                      "route_common_abs": [
-                        0.03357606381177902,
-                        0.007731456455076113,
-                        0.007213357253931463,
-                        0.006508597231004387
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        7.524838447570801,
-                        5.678084373474121,
-                        4.7948455810546875
-                      ],
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.7493883371353149,
-                        0.6938698887825012,
-                        0.7484311461448669
-                      ],
-                      "group_within_grad_l2": [
-                        6.714132088280996,
-                        1.2599725703918374,
-                        6.625603420360401,
-                        1.4415843217318758
-                      ],
-                      "head_grad_cos": [
-                        0.32216069750742893,
-                        0.17511685677025607,
-                        0.1761537881717962
-                      ],
-                      "loss_by_route": [
-                        1.6149840354919434,
-                        0.40049606561660767,
-                        0.41929197311401367,
-                        0.4032651484012604
-                      ],
-                      "reconstructed_loss_error": 2.384185791015625e-07,
-                      "route_common_abs": [
-                        0.03895188593014609,
-                        0.006283187016379088,
-                        0.006200978998094797,
-                        0.007707514509093016
-                      ]
-                    }
-                  ],
-                  "fit-W-BNCI2014001-seed6-outer1": [
-                    {
-                      "affine_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.935835599899292,
-                        0.49735525250434875,
-                        0.3688472807407379
-                      ],
-                      "group_within_grad_l2": [
-                        6.0271994691845805,
-                        2.085889765499431,
-                        7.722307757204995,
-                        2.437684878889345
-                      ],
-                      "head_grad_cos": [
-                        0.1383637228426352,
-                        0.34471197788790875,
-                        -0.13650091770927758
-                      ],
-                      "loss_by_route": [
-                        3.442286968231201,
-                        0.7033084630966187,
-                        0.6841732263565063,
-                        0.7314882874488831
-                      ],
-                      "reconstructed_loss_error": 9.5367431640625e-07,
-                      "route_common_abs": [
-                        0.02420201152563095,
-                        0.0056892873253673315,
-                        0.004784476011991501,
-                        0.004997203825041652
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        1.138838291168213,
-                        0.7563976049423218,
-                        0.35702580213546753
-                      ],
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        1.096461296081543,
-                        0.6053377985954285,
-                        0.5611869096755981
-                      ],
-                      "group_within_grad_l2": [
-                        6.149218197486869,
-                        2.257193315211617,
-                        7.075499296408084,
-                        2.51127038624514
-                      ],
-                      "head_grad_cos": [
-                        0.1262664806475721,
-                        0.21587762246936312,
-                        0.07415569030787006
-                      ],
-                      "loss_by_route": [
-                        2.727750778198242,
-                        0.6687239408493042,
-                        0.6116703748703003,
-                        0.5797581076622009
-                      ],
-                      "reconstructed_loss_error": 9.5367431640625e-07,
-                      "route_common_abs": [
-                        0.035825612023472786,
-                        0.006698889512335882,
-                        0.0062873862916603684,
-                        0.00606708019040525
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        6.6305341720581055,
-                        5.10458517074585,
-                        2.8434391021728516
-                      ],
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.8481401801109314,
-                        0.7132586240768433,
-                        0.6787680983543396
-                      ],
-                      "group_within_grad_l2": [
-                        7.394414852179772,
-                        2.1005866145030514,
-                        8.053421500317018,
-                        1.6971751061415614
-                      ],
-                      "head_grad_cos": [
-                        0.2417515110230946,
-                        0.14292015844994463,
-                        0.15568964314688072
-                      ],
-                      "loss_by_route": [
-                        2.2264938354492188,
-                        0.5078493356704712,
-                        0.46247196197509766,
-                        0.542665958404541
-                      ],
-                      "reconstructed_loss_error": 2.384185791015625e-07,
-                      "route_common_abs": [
-                        0.0326373465359211,
-                        0.007622750068549067,
-                        0.006617734907194972,
-                        0.007353744382271543
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        7.185946464538574,
-                        6.508967876434326,
-                        4.270269870758057
-                      ],
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.8026257157325745,
-                        0.7032850384712219,
-                        0.7667118906974792
-                      ],
-                      "group_within_grad_l2": [
-                        7.3270656762383535,
-                        1.3875591662258295,
-                        5.318676951518814,
-                        1.2342366426520588
-                      ],
-                      "head_grad_cos": [
-                        0.1181583114825241,
-                        0.236036591743101,
-                        0.05487076145051154
-                      ],
-                      "loss_by_route": [
-                        1.6168339252471924,
-                        0.41959989070892334,
-                        0.42722660303115845,
-                        0.3862249255180359
-                      ],
-                      "reconstructed_loss_error": 2.384185791015625e-07,
-                      "route_common_abs": [
-                        0.03823519475827197,
-                        0.007461279747076333,
-                        0.007576312935270835,
-                        0.007698821000303724
-                      ]
-                    }
-                  ],
-                  "fit-W-BNCI2014001-seed6-outer2": [
-                    {
-                      "affine_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.9240154027938843,
-                        0.4952661991119385,
-                        0.369554728269577
-                      ],
-                      "group_within_grad_l2": [
-                        6.138774883684874,
-                        2.0989323254693346,
-                        8.012508576909728,
-                        2.465020141236581
-                      ],
-                      "head_grad_cos": [
-                        0.07603607476619331,
-                        0.33156538487993276,
-                        -0.04731441025763407
-                      ],
-                      "loss_by_route": [
-                        3.4466137886047363,
-                        0.7012968063354492,
-                        0.6895954608917236,
-                        0.7298064827919006
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.026798829436302185,
-                        0.005693506449460983,
-                        0.004779577371664345,
-                        0.004984695115126669
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        1.121896505355835,
-                        0.7023112177848816,
-                        0.3606613874435425
-                      ],
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        1.0973949432373047,
-                        0.6120915412902832,
-                        0.506062388420105
-                      ],
-                      "group_within_grad_l2": [
-                        4.651672481098593,
-                        2.055063653047143,
-                        5.722329369870013,
-                        2.915465904068186
-                      ],
-                      "head_grad_cos": [
-                        0.16366596526334493,
-                        0.2496306191852386,
-                        -0.010685691628780414
-                      ],
-                      "loss_by_route": [
-                        2.8091695308685303,
-                        0.6784291863441467,
-                        0.6197770833969116,
-                        0.575941264629364
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.03145245183259249,
-                        0.0068819241132587194,
-                        0.006734943250194192,
-                        0.005984330258797854
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        6.7729811668396,
-                        4.924741744995117,
-                        2.8666393756866455
-                      ],
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.8908706903457642,
-                        0.7256079316139221,
-                        0.6929470896720886
-                      ],
-                      "group_within_grad_l2": [
-                        5.707108481437253,
-                        1.5681094504609994,
-                        7.430758299345822,
-                        1.5889461615325935
-                      ],
-                      "head_grad_cos": [
-                        0.22735215860048852,
-                        0.272492813308708,
-                        0.059198519676933764
-                      ],
-                      "loss_by_route": [
-                        2.1706128120422363,
-                        0.47877663373947144,
-                        0.5051494240760803,
-                        0.5209532976150513
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.03507570084184408,
-                        0.006272090715356171,
-                        0.00650153704918921,
-                        0.006622962653636932
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        7.720407962799072,
-                        6.5203166007995605,
-                        4.206727981567383
-                      ],
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.8426855206489563,
-                        0.7091092467308044,
-                        0.7725789546966553
-                      ],
-                      "group_within_grad_l2": [
-                        7.550949702936577,
-                        1.1618267134882352,
-                        7.615401086492422,
-                        1.4291783643478806
-                      ],
-                      "head_grad_cos": [
-                        0.2855734402439351,
-                        0.25463150887726094,
-                        -0.057584813435523734
-                      ],
-                      "loss_by_route": [
-                        1.5192489624023438,
-                        0.4099411964416504,
-                        0.45193156599998474,
-                        0.45430076122283936
-                      ],
-                      "reconstructed_loss_error": 4.76837158203125e-07,
-                      "route_common_abs": [
-                        0.03685532766394317,
-                        0.006994630208282615,
-                        0.006369525799527764,
-                        0.007548790192231536
-                      ]
-                    }
-                  ],
-                  "fit-W-BNCI2014001-seed6-outer3": [
-                    {
-                      "affine_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.9225925207138062,
-                        0.4973829686641693,
-                        0.37567201256752014
-                      ],
-                      "group_within_grad_l2": [
-                        4.819978967087608,
-                        2.2577164395388256,
-                        6.84926023537889,
-                        2.4608357388546467
-                      ],
-                      "head_grad_cos": [
-                        0.15312750545852175,
-                        0.3714267187042656,
-                        -0.05813427724965929
-                      ],
-                      "loss_by_route": [
-                        3.4725699424743652,
-                        0.6976504325866699,
-                        0.689007580280304,
-                        0.7420367002487183
-                      ],
-                      "reconstructed_loss_error": 4.76837158203125e-07,
-                      "route_common_abs": [
-                        0.02667263802140951,
-                        0.005619325791485608,
-                        0.004787496756762266,
-                        0.004971972317434847
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        1.1139048337936401,
-                        0.7720030546188354,
-                        0.33881711959838867
-                      ],
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        1.092564344406128,
-                        0.6017091274261475,
-                        0.45766687393188477
-                      ],
-                      "group_within_grad_l2": [
-                        4.832251733793945,
-                        2.200015581035829,
-                        6.089877922877187,
-                        3.2584010210731296
-                      ],
-                      "head_grad_cos": [
-                        0.15318542716160394,
-                        0.371679076321499,
-                        0.07703146922201444
-                      ],
-                      "loss_by_route": [
-                        2.806839942932129,
-                        0.6754211187362671,
-                        0.6024942994117737,
-                        0.5913939476013184
-                      ],
-                      "reconstructed_loss_error": 4.76837158203125e-07,
-                      "route_common_abs": [
-                        0.03211830952204764,
-                        0.006680198042886332,
-                        0.006200322997756302,
-                        0.006683914776658639
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        7.018725872039795,
-                        5.110111713409424,
-                        2.805187225341797
-                      ],
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.8767044544219971,
-                        0.8048052787780762,
-                        0.6469732522964478
-                      ],
-                      "group_within_grad_l2": [
-                        10.754912736906785,
-                        1.793999181178644,
-                        11.43129602975828,
-                        1.6009639478575586
-                      ],
-                      "head_grad_cos": [
-                        0.09266345714924643,
-                        0.17613267310696024,
-                        0.058760254908689157
-                      ],
-                      "loss_by_route": [
-                        2.050309181213379,
-                        0.4561699628829956,
-                        0.4154607355594635,
-                        0.4954069256782532
-                      ],
-                      "reconstructed_loss_error": 4.76837158203125e-07,
-                      "route_common_abs": [
-                        0.03411952964961529,
-                        0.007178589148679748,
-                        0.006697758770314977,
-                        0.0070360227837227285
-                      ]
-                    },
-                    {
-                      "affine_l2": [
-                        7.865838527679443,
-                        6.464745044708252,
-                        4.429393768310547
-                      ],
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.8510013222694397,
-                        0.7613459825515747,
-                        0.743495523929596
-                      ],
-                      "group_within_grad_l2": [
-                        5.521674696304073,
-                        1.0419503012510523,
-                        6.469458136488728,
-                   
+                        0.979293704032898,
+                        0.5805724859237671,
+                        0.5016
 ```

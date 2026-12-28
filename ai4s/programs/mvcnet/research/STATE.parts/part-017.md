@@ -2,12 +2,63 @@
 
 完整脱敏文件：`ai4s/programs/mvcnet/research/STATE.yaml`（[原文件](../STATE.yaml)）。
 
-完整公开文件 SHA-256：`db2dfa1378078f9dcf39c50493f137fc6647613552c933a5163cde6a3645ff96`。UTF-8 字节范围：[8000000, 8500000) / 31639365。
+完整公开文件 SHA-256：`183c062a8c9c5a6b4a6bc7554c4adc8e66066216f7a682d968aceb93a354d70a`。UTF-8 字节范围：[8000000, 8500000) / 32496320。
 
 这是连续文本片段，可能从 JSON 字段中间开始；按分段顺序拼接代码块可恢复完整脱敏正文。不是单独有效的 State，也不授予执行权限。
 
 ```yaml
-     "reconstructed_loss_error": 0.0,
+               "reconstructed_loss_error": 4.76837158203125e-07,
+                      "route_common_abs": [
+                        0.012852134881541133,
+                        0.013094562251353636,
+                        0.013241359498351812,
+                        0.013117775321006775
+                      ],
+                      "route_gradient_error": 9.313225746154785e-10,
+                      "within_coarse_share": 0.0
+                    },
+                    {
+                      "affine_l2": [],
+                      "detail_grad": 7.061392177760275,
+                      "detail_logit_rms": 1.0714133591604744,
+                      "detail_rms": 0.9993091974519975,
+                      "detail_weight": 1.153091502857661,
+                      "epoch": 50,
+                      "feature_rel_l2": [
+                        0.0,
+                        0.0,
+                        0.0
+                      ],
+                      "ga_detail_gap_l2": 0.05365470424294472,
+                      "group_coarse_share": 0.0,
+                      "group_within_grad_l2": [
+                        9.932273868044067,
+                        2.0587938078883123,
+                        14.178383437276732,
+                        1.62094430311647
+                      ],
+                      "head_grad_cos": [
+                        0.3484260263417005,
+                        0.3507450065230167,
+                        0.4154394196645236
+                      ],
+                      "loss_by_route": [
+                        0.7318277359008789,
+                        0.7861047387123108,
+                        0.6916821002960205,
+                        0.7468273639678955
+                      ],
+                      "raw_loss_parts": [
+                        [
+                          1.7572212219238281,
+                          1.199220895767212
+                        ],
+                        [
+                          2.063283681869507,
+                          1.8542472124099731
+                        ]
+                      ],
+                      "reconstructed_loss_error": 0.0,
                       "route_common_abs": [
                         0.01514801794893006,
                         0.01539892942764709,
@@ -11796,61 +11847,5 @@
                       [
                         32,
                         9,
-                        39,
-                        64
-                      ],
-                      [
-                        5,
-                        23,
-                        47,
-                        69
-                      ],
-                      [
-                        4,
-                        4,
-                        92,
-                        44
-                      ],
-                      [
-                        7,
-                        4,
-                        20,
-                        113
-                      ]
-                    ],
-                    "correct": 260,
-                    "counts": [
-                      48,
-                      40,
-                      198,
-                      290
-                    ],
-                    "denominator": 576,
-                    "group": {
-                      "abs_hand_bias_pp": 34.72222222222222,
-                      "cross_errors_saved": -238,
-                      "feet_tongue_direct": 75.69444444444444,
-                      "foot_tongue_auc": 82.55208333333333,
-                      "group_accuracy": 58.68055555555556,
-                      "group_errors": 238,
-                      "hand_auc": 86.61265432098766,
-                      "hand_pred_pct": 15.277777777777779,
-                      "hand_to_other": 219,
-                      "left_hits": 32,
-                      "nll_group": 1.6128175313902762,
-                      "nll_within": 0.6408349028650868,
-                      "other_to_hand": 19,
-                      "right_hits": 23,
-                      "true_hand_direct": 79.16666666666667,
-                      "within_auc": 84.5823688271605,
-                      "within_blocked": 186,
-                      "within_correct": 446,
-                      "within_errors_saved": -78
-                    },
-                    "macro_f1_pct": 41.05205891071765,
-                    "minimum_count_errors": 200,
-                    "nll": 2.253652434255363,
-                    "pairwise_auc": {
-                      "0-1": 0.8661265432098766,
-                      "0
+     
 ```

@@ -2,12 +2,54 @@
 
 完整脱敏文件：`ai4s/programs/mvcnet/research/STATE.yaml`（[原文件](../STATE.yaml)）。
 
-完整公开文件 SHA-256：`db2dfa1378078f9dcf39c50493f137fc6647613552c933a5163cde6a3645ff96`。UTF-8 字节范围：[500000, 1000000) / 31639365。
+完整公开文件 SHA-256：`183c062a8c9c5a6b4a6bc7554c4adc8e66066216f7a682d968aceb93a354d70a`。UTF-8 字节范围：[500000, 1000000) / 32496320。
 
 这是连续文本片段，可能从 JSON 字段中间开始；按分段顺序拼接代码块可恢复完整脱敏正文。不是单独有效的 State，也不授予执行权限。
 
 ```yaml
-_pre_ce": 8.677218687190855e-06,
+                 "pseudo_subject": 6,
+                            "relative_to_pre_ce": -3.2877623477406143e-06,
+                            "seed": 4,
+                            "snapshot": 32
+                          }
+                        ]
+                      },
+                      "7": {
+                        "all_four_ce_directions_negative": false,
+                        "all_four_ce_directions_positive": false,
+                        "mean_accuracy_change": 0.00032894736842105365,
+                        "mean_ce_improvement": 4.5488765698653566e-08,
+                        "mean_relative_to_pre_ce": 6.543186330997584e-08,
+                        "per_seed_snapshot": [
+                          {
+                            "accuracy_change": 0.0,
+                            "ce_improvement": 2.424496564623624e-07,
+                            "pseudo_subject": 7,
+                            "relative_to_pre_ce": 3.497390592364524e-07,
+                            "seed": 0,
+                            "snapshot": 8
+                          },
+                          {
+                            "accuracy_change": 0.0,
+                            "ce_improvement": -6.2777288761806105e-06,
+                            "pseudo_subject": 7,
+                            "relative_to_pre_ce": -9.057677046878686e-06,
+                            "seed": 0,
+                            "snapshot": 32
+                          },
+                          {
+                            "accuracy_change": 0.0,
+                            "ce_improvement": 2.0272610345983821e-07,
+                            "pseudo_subject": 7,
+                            "relative_to_pre_ce": 2.924467536912821e-07,
+                            "seed": 4,
+                            "snapshot": 8
+                          },
+                          {
+                            "accuracy_change": 0.0013157894736842146,
+                            "ce_improvement": 6.014508179053024e-06,
+                            "pseudo_subject": 7,
+                            "relative_to_pre_ce": 8.677218687190855e-06,
                             "seed": 4,
                             "snapshot": 32
                           }
@@ -13728,44 +13770,5 @@ _pre_ce": 8.677218687190855e-06,
                   },
                   "fit-P-BNCI2014001-seed0-outer6": {
                     "by_window": {
-                      "1-10": {
-                        "gradient_l2": 9.204667377471925,
-                        "learning_rate": 0.0010000000000000002,
-                        "train_acc": 0.49423913043478257,
-                        "train_loss": 5.67175171210848,
-                        "val_acc": 0.5296336206896551,
-                        "val_ce_original": 1.1471990307172142,
-                        "val_ce_sample_weighted": 1.1493605835684415
-                      },
-                      "11-20": {
-                        "gradient_l2": 11.658363723754883,
-                        "learning_rate": 0.0010000000000000002,
-                        "train_acc": 0.5933423913043478,
-                        "train_loss": 4.964382242334301,
-                        "val_acc": 0.6314655172413793,
-                        "val_ce_original": 0.9693972404797873,
-                        "val_ce_sample_weighted": 0.9718758021963053
-                      },
-                      "21-30": {
-                        "gradient_l2": 14.021666049957275,
-                        "learning_rate": 0.0010000000000000002,
-                        "train_acc": 0.6310326086956521,
-                        "train_loss": 4.654819378770631,
-                        "val_acc": 0.6688577586206896,
-                        "val_ce_original": 0.8894990785916648,
-                        "val_ce_sample_weighted": 0.8920803945640039
-                      },
-                      "81-90": {
-                        "gradient_l2": 15.067469024658203,
-                        "learning_rate": 0.0010000000000000002,
-                        "train_acc": 0.7039130434782608,
-                        "train_loss": 3.9968621706140453,
-                        "val_acc": 0.7370689655172413,
-                        "val_ce_original": 0.710441082517306,
-                        "val_ce_sample_weighted": 0.7143445559616748
-                      },
-                      "91-100": {
-                        "gradient_l2": 16.28892765045166,
-                        "learning_rate": 0.0010000000000000002,
-                        "train_acc": 0.712336
+                      "1
 ```

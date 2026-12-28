@@ -2,11 +2,63 @@
 
 完整脱敏文件：`ai4s/programs/mvcnet/research/STATE.yaml`（[原文件](../STATE.yaml)）。
 
-完整公开文件 SHA-256：`db2dfa1378078f9dcf39c50493f137fc6647613552c933a5163cde6a3645ff96`。UTF-8 字节范围：[13000000, 13500000) / 31639365。
+完整公开文件 SHA-256：`183c062a8c9c5a6b4a6bc7554c4adc8e66066216f7a682d968aceb93a354d70a`。UTF-8 字节范围：[13000000, 13500000) / 32496320。
 
 这是连续文本片段，可能从 JSON 字段中间开始；按分段顺序拼接代码块可恢复完整脱敏正文。不是单独有效的 State，也不授予执行权限。
 
 ```yaml
+       "AUC": 0.9978125,
+                        "F1": 0.9749843652282677,
+                        "Kappa": 0.95,
+                        "L": 0.95,
+                        "R": 1.0
+                      },
+                      "SN": {
+                        "ACC": 94.375,
+                        "AUC": 0.9921875,
+                        "F1": 0.9437302176546443,
+                        "Kappa": 0.8875,
+                        "L": 0.925,
+                        "R": 0.9625
+                      },
+                      "U": {
+                        "ACC": 97.5,
+                        "AUC": 0.99828125,
+                        "F1": 0.974996093139553,
+                        "Kappa": 0.95,
+                        "L": 0.9625,
+                        "R": 0.9875
+                      }
+                    },
+                    "early": {
+                      "A": {
+                        "ACC": 67.3076923076923,
+                        "AUC": 0.7848520710059171,
+                        "F1": 0.6599947691502945,
+                        "Kappa": 0.34615384615384626,
+                        "L": 0.47692307692307695,
+                        "R": 0.8692307692307693
+                      },
+                      "M4": {
+                        "ACC": 68.84615384615384,
+                        "AUC": 0.7834319526627219,
+                        "F1": 0.6788410217308425,
+                        "Kappa": 0.3769230769230769,
+                        "L": 0.5153846153846153,
+                        "R": 0.8615384615384616
+                      },
+                      "SN": {
+                        "ACC": 70.76923076923077,
+                        "AUC": 0.8170414201183432,
+                        "F1": 0.6934723256391164,
+                        "Kappa": 0.41538461538461546,
+                        "L": 0.49230769230769234,
+                        "R": 0.9230769230769231
+                      },
+                      "U": {
+                        "ACC": 67.6923076923077,
+                        "AUC": 0.7869822485207101,
+                        "F1": 0.6655231560891939,
                         "Kappa": 0.3538461538461539,
                         "L": 0.49230769230769234,
                         "R": 0.8615384615384616
@@ -12892,53 +12944,5 @@
               "outer": 2,
               "primary_acc_ties": 7,
               "primary_ce_tiebreaks": 1,
-              "primary_epoch": 69,
-              "seed": 1,
-              "source_only_shadow_epoch": 90,
-              "task_id": "fit-SN-BNCI2014004-seed1-outer2"
-            }
-          ],
-          "support": {
-            "A-M4": false,
-            "A-SN": false,
-            "SN-A": false,
-            "SN-M4": false,
-            "SN-U": false,
-            "interaction": false
-          },
-          "transaction_id": "2026-12-24_mvcnet_cue_004_lab10-tx",
-          "utility_pass": false
-        },
-        "next_training_authorized": false,
-        "reason": "SN_STOP / A_BELOW_GATE / 004 development only, no promotion or new run",
-        "round_id": "mvcnet-cue-004-v1",
-        "run_action": "STOP"
-      },
-      "closing_round": "mvcnet-cue-004-v1",
-      "closing_run": {
-        "analysis_receipt_sha256": "b4b49150f52a006758d0fe20faa469927c5b91902b4f72768ca629590d45c19c",
-        "artifact_manifest_sha256": "53edeca437c191952cbec09ae0c92d8d628dd51fa0f1bbeb0dc049c9180d596c",
-        "contract_sha256": "2550ee640e40527677339ae0231dbd15411b289bd838657d1993d72a57dca7d2",
-        "full_payload_local": false,
-        "intake_path": "results/logs/remote/2026-12-24_mvcnet_cue_004_lab10-full-w1",
-        "intake_scope": "analysis_v1",
-        "run_id": "2026-12-24_mvcnet_cue_004_lab10-full-w1",
-        "run_status": "complete",
-        "transaction_id": "2026-12-24_mvcnet_cue_004_lab10-tx",
-        "transfer_bytes": 64211654,
-        "verified": true,
-        "verified_at": null
-      },
-      "closing_status": "COMPLETE_MAX_ROUNDS",
-      "closure_reason": "Explicit two-host EV and SEP development screen, local review exception, external review pending, see ai4s/programs/mvcnet/research/ev_pair_20261224/AUTHORITY.md"
-    },
-    {
-      "campaign_id": "mvcnet-ev-pair-20261224",
-      "closed_at": "2026-12-25T13:31:14.451749+00:00",
-      "closing_decision": {
-        "claim_status": "no_paper_claim",
-        "decision": "NO_SIGNAL",
-        "mvcnet_ev_pair_analysis": {
-          "check_count": 130,
-          "contract_sha256": "762b611d912a3a4da81b1ee581110ee805547ac39431
+ 
 ```

@@ -2,103 +2,7226 @@
 
 完整脱敏文件：`ai4s/programs/mvcnet/research/STATE.yaml`（[原文件](../STATE.yaml)）。
 
-完整公开文件 SHA-256：`db2dfa1378078f9dcf39c50493f137fc6647613552c933a5163cde6a3645ff96`。UTF-8 字节范围：[26500000, 27000000) / 31639365。
+完整公开文件 SHA-256：`183c062a8c9c5a6b4a6bc7554c4adc8e66066216f7a682d968aceb93a354d70a`。UTF-8 字节范围：[26500000, 27000000) / 32496320。
 
 这是连续文本片段，可能从 JSON 字段中间开始；按分段顺序拼接代码块可恢复完整脱敏正文。不是单独有效的 State，也不授予执行权限。
 
 ```yaml
-              "C_R": 0.92,
-                    "F-C": -5.0,
-                    "F-G": -20.0,
-                    "F-N": -17.0,
-                    "F-SF": -7.0,
-                    "F-SN": -18.0,
-                    "F-ST": -18.0,
-                    "F-T": -18.0,
-                    "F-U": -4.0,
-                    "F_ACC": 67.0,
-                    "F_AUC": 0.8328,
-                    "F_F1": 0.6515679442508711,
-                    "F_Kappa": 0.3400000000000001,
-                    "F_L": 0.44,
-                    "F_R": 0.9,
-                    "G-C": 15.0,
-                    "G-F": 20.0,
-                    "G-N": 3.0,
-                    "G-SF": 13.0,
-                    "G-SN": 2.0,
-                    "G-ST": 2.0,
-                    "G-T": 2.0,
-                    "G-U": 16.0,
-                    "G_ACC": 87.0,
-                    "G_AUC": 0.9276,
-                    "G_F1": 0.8693598633303186,
-                    "G_Kappa": 0.74,
-                    "G_L": 0.8,
-                    "G_R": 0.94,
-                    "N-C": 12.0,
-                    "N-F": 17.0,
-                    "N-G": -3.0,
-                    "N-SF": 10.0,
-                    "N-SN": -1.0,
-                    "N-ST": -1.0,
-                    "N-T": -1.0,
-                    "N-U": 13.0,
-                    "N_ACC": 84.0,
-                    "N_AUC": 0.8996,
-                    "N_F1": 0.8399359743897559,
-                    "N_Kappa": 0.6799999999999999,
-                    "N_L": 0.82,
-                    "N_R": 0.86,
-                    "SF-C": 2.0,
-                    "SF-F": 7.0,
-                    "SF-G": -13.0,
-                    "SF-N": -10.0,
-                    "SF-SN": -11.0,
-                    "SF-ST": -11.0,
-                    "SF-T": -11.0,
-                    "SF-U": 3.0,
-                    "SF_ACC": 74.0,
-                    "SF_AUC": 0.8484,
-                    "SF_F1": 0.7331691297208538,
-                    "SF_Kappa": 0.48,
-                    "SF_L": 0.58,
-                    "SF_R": 0.9,
-                    "SN-C": 13.0,
-                    "SN-F": 18.0,
-                    "SN-G": -2.0,
-                    "SN-N": 1.0,
-                    "SN-SF": 11.0,
-                    "SN-ST": 0.0,
-                    "SN-T": 0.0,
-                    "SN-U": 14.0,
-                    "SN_ACC": 85.0,
-                    "SN_AUC": 0.904,
-                    "SN_F1": 0.84998499849985,
-                    "SN_Kappa": 0.7,
-                    "SN_L": 0.86,
-                    "SN_R": 0.84,
-                    "ST-C": 13.0,
-                    "ST-F": 18.0,
-                    "ST-G": -2.0,
-                    "ST-N": 1.0,
-                    "ST-SF": 11.0,
-                    "ST-SN": 0.0,
-                    "ST-T": 0.0,
-                    "ST-U": 14.0,
-                    "ST_ACC": 85.0,
-                    "ST_AUC": 0.9208,
-                    "ST_F1": 0.8492613807657522,
-                    "ST_Kappa": 0.7,
-                    "ST_L": 0.78,
-                    "ST_R": 0.92,
+          "U": [
+                      43.684,
+                      1573,
+                      false,
+                      4
+                    ]
+                  },
+                  "outer": 1,
+                  "pairs": {
+                    "C vs M4 A": {
+                      "fixed": 0,
+                      "left": 36,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 36
+                    },
+                    "C vs M4 B": {
+                      "fixed": 0,
+                      "left": 38,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 38
+                    },
+                    "C vs M4 all": {
+                      "fixed": 0,
+                      "left": 74,
+                      "lost": 0,
+                      "n": 100,
+                      "right": 74
+                    },
+                    "C vs U A": {
+                      "fixed": 0,
+                      "left": 36,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 38
+                    },
+                    "C vs U B": {
+                      "fixed": 1,
+                      "left": 38,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 38
+                    },
+                    "C vs U all": {
+                      "fixed": 1,
+                      "left": 74,
+                      "lost": 3,
+                      "n": 100,
+                      "right": 76
+                    },
+                    "D2 vs C A": {
+                      "fixed": 13,
+                      "left": 42,
+                      "lost": 7,
+                      "n": 50,
+                      "right": 36
+                    },
+                    "D2 vs C B": {
+                      "fixed": 8,
+                      "left": 40,
+                      "lost": 6,
+                      "n": 50,
+                      "right": 38
+                    },
+                    "D2 vs C all": {
+                      "fixed": 21,
+                      "left": 82,
+                      "lost": 13,
+                      "n": 100,
+                      "right": 74
+                    },
+                    "D2 vs H A": {
+                      "fixed": 4,
+                      "left": 42,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 42
+                    },
+                    "D2 vs H B": {
+                      "fixed": 3,
+                      "left": 40,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 41
+                    },
+                    "D2 vs H all": {
+                      "fixed": 7,
+                      "left": 82,
+                      "lost": 8,
+                      "n": 100,
+                      "right": 83
+                    },
+                    "D2 vs M4 A": {
+                      "fixed": 13,
+                      "left": 42,
+                      "lost": 7,
+                      "n": 50,
+                      "right": 36
+                    },
+                    "D2 vs M4 B": {
+                      "fixed": 8,
+                      "left": 40,
+                      "lost": 6,
+                      "n": 50,
+                      "right": 38
+                    },
+                    "D2 vs M4 all": {
+                      "fixed": 21,
+                      "left": 82,
+                      "lost": 13,
+                      "n": 100,
+                      "right": 74
+                    },
+                    "D2 vs U A": {
+                      "fixed": 12,
+                      "left": 42,
+                      "lost": 8,
+                      "n": 50,
+                      "right": 38
+                    },
+                    "D2 vs U B": {
+                      "fixed": 7,
+                      "left": 40,
+                      "lost": 5,
+                      "n": 50,
+                      "right": 38
+                    },
+                    "D2 vs U all": {
+                      "fixed": 19,
+                      "left": 82,
+                      "lost": 13,
+                      "n": 100,
+                      "right": 76
+                    },
+                    "H vs C A": {
+                      "fixed": 11,
+                      "left": 42,
+                      "lost": 5,
+                      "n": 50,
+                      "right": 36
+                    },
+                    "H vs C B": {
+                      "fixed": 7,
+                      "left": 41,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 38
+                    },
+                    "H vs C all": {
+                      "fixed": 18,
+                      "left": 83,
+                      "lost": 9,
+                      "n": 100,
+                      "right": 74
+                    },
+                    "H vs M4 A": {
+                      "fixed": 11,
+                      "left": 42,
+                      "lost": 5,
+                      "n": 50,
+                      "right": 36
+                    },
+                    "H vs M4 B": {
+                      "fixed": 7,
+                      "left": 41,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 38
+                    },
+                    "H vs M4 all": {
+                      "fixed": 18,
+                      "left": 83,
+                      "lost": 9,
+                      "n": 100,
+                      "right": 74
+                    },
+                    "H vs U A": {
+                      "fixed": 10,
+                      "left": 42,
+                      "lost": 6,
+                      "n": 50,
+                      "right": 38
+                    },
+                    "H vs U B": {
+                      "fixed": 6,
+                      "left": 41,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 38
+                    },
+                    "H vs U all": {
+                      "fixed": 16,
+                      "left": 83,
+                      "lost": 9,
+                      "n": 100,
+                      "right": 76
+                    },
+                    "P vs C A": {
+                      "fixed": 13,
+                      "left": 43,
+                      "lost": 6,
+                      "n": 50,
+                      "right": 36
+                    },
+                    "P vs C B": {
+                      "fixed": 8,
+                      "left": 42,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 38
+                    },
+                    "P vs C all": {
+                      "fixed": 21,
+                      "left": 85,
+                      "lost": 10,
+                      "n": 100,
+                      "right": 74
+                    },
+                    "P vs D2 A": {
+                      "fixed": 2,
+                      "left": 43,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 42
+                    },
+                    "P vs D2 B": {
+                      "fixed": 2,
+                      "left": 42,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 40
+                    },
+                    "P vs D2 all": {
+                      "fixed": 4,
+                      "left": 85,
+                      "lost": 1,
+                      "n": 100,
+                      "right": 82
+                    },
+                    "P vs H A": {
+                      "fixed": 3,
+                      "left": 43,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 42
+                    },
+                    "P vs H B": {
+                      "fixed": 3,
+                      "left": 42,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 41
+                    },
+                    "P vs H all": {
+                      "fixed": 6,
+                      "left": 85,
+                      "lost": 4,
+                      "n": 100,
+                      "right": 83
+                    },
+                    "P vs M4 A": {
+                      "fixed": 13,
+                      "left": 43,
+                      "lost": 6,
+                      "n": 50,
+                      "right": 36
+                    },
+                    "P vs M4 B": {
+                      "fixed": 8,
+                      "left": 42,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 38
+                    },
+                    "P vs M4 all": {
+                      "fixed": 21,
+                      "left": 85,
+                      "lost": 10,
+                      "n": 100,
+                      "right": 74
+                    },
+                    "P vs R A": {
+                      "fixed": 7,
+                      "left": 43,
+                      "lost": 5,
+                      "n": 50,
+                      "right": 41
+                    },
+                    "P vs R B": {
+                      "fixed": 4,
+                      "left": 42,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 40
+                    },
+                    "P vs R all": {
+                      "fixed": 11,
+                      "left": 85,
+                      "lost": 7,
+                      "n": 100,
+                      "right": 81
+                    },
+                    "P vs T A": {
+                      "fixed": 4,
+                      "left": 43,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "P vs T B": {
+                      "fixed": 1,
+                      "left": 42,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 42
+                    },
+                    "P vs T all": {
+                      "fixed": 5,
+                      "left": 85,
+                      "lost": 5,
+                      "n": 100,
+                      "right": 85
+                    },
+                    "P vs U A": {
+                      "fixed": 12,
+                      "left": 43,
+                      "lost": 7,
+                      "n": 50,
+                      "right": 38
+                    },
+                    "P vs U B": {
+                      "fixed": 7,
+                      "left": 42,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 38
+                    },
+                    "P vs U all": {
+                      "fixed": 19,
+                      "left": 85,
+                      "lost": 10,
+                      "n": 100,
+                      "right": 76
+                    },
+                    "R vs C A": {
+                      "fixed": 7,
+                      "left": 41,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 36
+                    },
+                    "R vs C B": {
+                      "fixed": 5,
+                      "left": 40,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 38
+                    },
+                    "R vs C all": {
+                      "fixed": 12,
+                      "left": 81,
+                      "lost": 5,
+                      "n": 100,
+                      "right": 74
+                    },
+                    "R vs D2 A": {
+                      "fixed": 6,
+                      "left": 41,
+                      "lost": 7,
+                      "n": 50,
+                      "right": 42
+                    },
+                    "R vs D2 B": {
+                      "fixed": 4,
+                      "left": 40,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 40
+                    },
+                    "R vs D2 all": {
+                      "fixed": 10,
+                      "left": 81,
+                      "lost": 11,
+                      "n": 100,
+                      "right": 82
+                    },
+                    "R vs H A": {
+                      "fixed": 4,
+                      "left": 41,
+                      "lost": 5,
+                      "n": 50,
+                      "right": 42
+                    },
+                    "R vs H B": {
+                      "fixed": 2,
+                      "left": 40,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 41
+                    },
+                    "R vs H all": {
+                      "fixed": 6,
+                      "left": 81,
+                      "lost": 8,
+                      "n": 100,
+                      "right": 83
+                    },
+                    "R vs M4 A": {
+                      "fixed": 7,
+                      "left": 41,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 36
+                    },
+                    "R vs M4 B": {
+                      "fixed": 5,
+                      "left": 40,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 38
+                    },
+                    "R vs M4 all": {
+                      "fixed": 12,
+                      "left": 81,
+                      "lost": 5,
+                      "n": 100,
+                      "right": 74
+                    },
+                    "R vs U A": {
+                      "fixed": 6,
+                      "left": 41,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 38
+                    },
+                    "R vs U B": {
+                      "fixed": 4,
+                      "left": 40,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 38
+                    },
+                    "R vs U all": {
+                      "fixed": 10,
+                      "left": 81,
+                      "lost": 5,
+                      "n": 100,
+                      "right": 76
+                    },
+                    "T vs C A": {
+                      "fixed": 9,
+                      "left": 43,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 36
+                    },
+                    "T vs C B": {
+                      "fixed": 8,
+                      "left": 42,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 38
+                    },
+                    "T vs C all": {
+                      "fixed": 17,
+                      "left": 85,
+                      "lost": 6,
+                      "n": 100,
+                      "right": 74
+                    },
+                    "T vs D2 A": {
+                      "fixed": 5,
+                      "left": 43,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 42
+                    },
+                    "T vs D2 B": {
+                      "fixed": 3,
+                      "left": 42,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 40
+                    },
+                    "T vs D2 all": {
+                      "fixed": 8,
+                      "left": 85,
+                      "lost": 5,
+                      "n": 100,
+                      "right": 82
+                    },
+                    "T vs H A": {
+                      "fixed": 5,
+                      "left": 43,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 42
+                    },
+                    "T vs H B": {
+                      "fixed": 3,
+                      "left": 42,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 41
+                    },
+                    "T vs H all": {
+                      "fixed": 8,
+                      "left": 85,
+                      "lost": 6,
+                      "n": 100,
+                      "right": 83
+                    },
+                    "T vs M4 A": {
+                      "fixed": 9,
+                      "left": 43,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 36
+                    },
+                    "T vs M4 B": {
+                      "fixed": 8,
+                      "left": 42,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 38
+                    },
+                    "T vs M4 all": {
+                      "fixed": 17,
+                      "left": 85,
+                      "lost": 6,
+                      "n": 100,
+                      "right": 74
+                    },
+                    "T vs R A": {
+                      "fixed": 3,
+                      "left": 43,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 41
+                    },
+                    "T vs R B": {
+                      "fixed": 4,
+                      "left": 42,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 40
+                    },
+                    "T vs R all": {
+                      "fixed": 7,
+                      "left": 85,
+                      "lost": 3,
+                      "n": 100,
+                      "right": 81
+                    },
+                    "T vs U A": {
+                      "fixed": 8,
+                      "left": 43,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 38
+                    },
+                    "T vs U B": {
+                      "fixed": 7,
+                      "left": 42,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 38
+                    },
+                    "T vs U all": {
+                      "fixed": 15,
+                      "left": 85,
+                      "lost": 6,
+                      "n": 100,
+                      "right": 76
+                    },
+                    "U vs M4 A": {
+                      "fixed": 2,
+                      "left": 38,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 36
+                    },
+                    "U vs M4 B": {
+                      "fixed": 1,
+                      "left": 38,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 38
+                    },
+                    "U vs M4 all": {
+                      "fixed": 3,
+                      "left": 76,
+                      "lost": 1,
+                      "n": 100,
+                      "right": 74
+                    }
+                  },
+                  "seed": 2,
+                  "stats": {
+                    "C": {
+                      "ACC": 74.0,
+                      "AUC": 0.7572,
+                      "F1": 0.7362012987012987,
+                      "Kappa": 0.48,
+                      "L": 0.62,
+                      "R": 0.86
+                    },
+                    "D2": {
+                      "ACC": 82.0,
+                      "AUC": 0.9032,
+                      "F1": 0.8199279711884754,
+                      "Kappa": 0.6399999999999999,
+                      "L": 0.84,
+                      "R": 0.8
+                    },
+                    "H": {
+                      "ACC": 83.0,
+                      "AUC": 0.91,
+                      "F1": 0.8270776116366596,
+                      "Kappa": 0.6599999999999999,
+                      "L": 0.7,
+                      "R": 0.96
+                    },
+                    "M4": {
+                      "ACC": 74.0,
+                      "AUC": 0.758,
+                      "F1": 0.7362012987012987,
+                      "Kappa": 0.48,
+                      "L": 0.62,
+                      "R": 0.86
+                    },
+                    "P": {
+                      "ACC": 85.0,
+                      "AUC": 0.9112,
+                      "F1": 0.8498648783905515,
+                      "Kappa": 0.7,
+                      "L": 0.82,
+                      "R": 0.88
+                    },
+                    "R": {
+                      "ACC": 81.0,
+                      "AUC": 0.8652,
+                      "F1": 0.8090644156366193,
+                      "Kappa": 0.6200000000000001,
+                      "L": 0.74,
+                      "R": 0.88
+                    },
+                    "T": {
+                      "ACC": 85.0,
+                      "AUC": 0.9108,
+                      "F1": 0.8498648783905515,
+                      "Kappa": 0.7,
+                      "L": 0.82,
+                      "R": 0.88
+                    },
+                    "U": {
+                      "ACC": 76.0,
+                      "AUC": 0.7664,
+                      "F1": 0.7575757575757576,
+                      "Kappa": 0.52,
+                      "L": 0.66,
+                      "R": 0.86
+                    }
+                  },
+                  "values": {
+                    "C-D2": -8.0,
+                    "C-H": -9.0,
+                    "C-M4": 0.0,
+                    "C-P": -11.0,
+                    "C-R": -7.0,
+                    "C-T": -11.0,
+                    "C-U": -2.0,
+                    "C_ACC": 74.0,
+                    "C_AUC": 0.7572,
+                    "C_F1": 0.7362012987012987,
+                    "C_Kappa": 0.48,
+                    "C_L": 0.62,
+                    "C_R": 0.86,
+                    "D2-C": 8.0,
+                    "D2-H": -1.0,
+                    "D2-M4": 8.0,
+                    "D2-P": -3.0,
+                    "D2-R": 1.0,
+                    "D2-T": -3.0,
+                    "D2-U": 6.0,
+                    "D2_ACC": 82.0,
+                    "D2_AUC": 0.9032,
+                    "D2_F1": 0.8199279711884754,
+                    "D2_Kappa": 0.6399999999999999,
+                    "D2_L": 0.84,
+                    "D2_R": 0.8,
+                    "H-C": 9.0,
+                    "H-D2": 1.0,
+                    "H-M4": 9.0,
+                    "H-P": -2.0,
+                    "H-R": 2.0,
+                    "H-T": -2.0,
+                    "H-U": 7.0,
+                    "H_ACC": 83.0,
+                    "H_AUC": 0.91,
+                    "H_F1": 0.8270776116366596,
+                    "H_Kappa": 0.6599999999999999,
+                    "H_L": 0.7,
+                    "H_R": 0.96,
+                    "I": 4.0,
+                    "M4-C": 0.0,
+                    "M4-D2": -8.0,
+                    "M4-H": -9.0,
+                    "M4-P": -11.0,
+                    "M4-R": -7.0,
+                    "M4-T": -11.0,
+                    "M4-U": -2.0,
+                    "M4_ACC": 74.0,
+                    "M4_AUC": 0.758,
+                    "M4_F1": 0.7362012987012987,
+                    "M4_Kappa": 0.48,
+                    "M4_L": 0.62,
+                    "M4_R": 0.86,
+                    "P-C": 11.0,
+                    "P-D2": 3.0,
+                    "P-H": 2.0,
+                    "P-M4": 11.0,
+                    "P-R": 4.0,
+                    "P-T": 0.0,
+                    "P-U": 9.0,
+                    "P_ACC": 85.0,
+                    "P_AUC": 0.9112,
+                    "P_F1": 0.8498648783905515,
+                    "P_Kappa": 0.7,
+                    "P_L": 0.82,
+                    "P_R": 0.88,
+                    "R-C": 7.0,
+                    "R-D2": -1.0,
+                    "R-H": -2.0,
+                    "R-M4": 7.0,
+                    "R-P": -4.0,
+                    "R-T": -4.0,
+                    "R-U": 5.0,
+                    "R_ACC": 81.0,
+                    "R_AUC": 0.8652,
+                    "R_F1": 0.8090644156366193,
+                    "R_Kappa": 0.6200000000000001,
+                    "R_L": 0.74,
+                    "R_R": 0.88,
+                    "T-C": 11.0,
+                    "T-D2": 3.0,
+                    "T-H": 2.0,
+                    "T-M4": 11.0,
+                    "T-P": 0.0,
+                    "T-R": 4.0,
+                    "T-U": 9.0,
+                    "T_ACC": 85.0,
+                    "T_AUC": 0.9108,
+                    "T_F1": 0.8498648783905515,
+                    "T_Kappa": 0.7,
+                    "T_L": 0.82,
+                    "T_R": 0.88,
+                    "U-C": 2.0,
+                    "U-D2": -6.0,
+                    "U-H": -7.0,
+                    "U-M4": 2.0,
+                    "U-P": -9.0,
+                    "U-R": -5.0,
+                    "U-T": -9.0,
+                    "U_ACC": 76.0,
+                    "U_AUC": 0.7664,
+                    "U_F1": 0.7575757575757576,
+                    "U_Kappa": 0.52,
+                    "U_L": 0.66,
+                    "U_R": 0.86,
+                    "augmentation": 9.0,
+                    "bn": 0.0,
+                    "mirror_x_temporal": -7.0
+                  }
+                },
+                {
+                  "costs": {
+                    "C": [
+                      32.319,
+                      1543,
+                      false,
+                      3
+                    ],
+                    "D2": [
+                      60.873,
+                      1573,
+                      false,
+                      3
+                    ],
+                    "H": [
+                      68.064,
+                      1573,
+                      false,
+                      1
+                    ],
+                    "R": [
+                      34.289,
+                      1573,
+                      false,
+                      2
+                    ],
+                    "T": [
+                      52.704,
+                      1573,
+                      false,
+                      5
+                    ],
+                    "U": [
+                      31.785,
+                      867,
+                      false,
+                      5
+                    ]
+                  },
+                  "outer": 2,
+                  "pairs": {
+                    "C vs M4 A": {
+                      "fixed": 1,
+                      "left": 49,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 48
+                    },
+                    "C vs M4 B": {
+                      "fixed": 0,
+                      "left": 39,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 39
+                    },
+                    "C vs M4 all": {
+                      "fixed": 1,
+                      "left": 88,
+                      "lost": 0,
+                      "n": 100,
+                      "right": 87
+                    },
+                    "C vs U A": {
+                      "fixed": 0,
+                      "left": 49,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "C vs U B": {
+                      "fixed": 0,
+                      "left": 39,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 39
+                    },
+                    "C vs U all": {
+                      "fixed": 0,
+                      "left": 88,
+                      "lost": 0,
+                      "n": 100,
+                      "right": 88
+                    },
+                    "D2 vs C A": {
+                      "fixed": 1,
+                      "left": 49,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "D2 vs C B": {
+                      "fixed": 3,
+                      "left": 42,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 39
+                    },
+                    "D2 vs C all": {
+                      "fixed": 4,
+                      "left": 91,
+                      "lost": 1,
+                      "n": 100,
+                      "right": 88
+                    },
+                    "D2 vs H A": {
+                      "fixed": 0,
+                      "left": 49,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 50
+                    },
+                    "D2 vs H B": {
+                      "fixed": 2,
+                      "left": 42,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 41
+                    },
+                    "D2 vs H all": {
+                      "fixed": 2,
+                      "left": 91,
+                      "lost": 2,
+                      "n": 100,
+                      "right": 91
+                    },
+                    "D2 vs M4 A": {
+                      "fixed": 2,
+                      "left": 49,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 48
+                    },
+                    "D2 vs M4 B": {
+                      "fixed": 3,
+                      "left": 42,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 39
+                    },
+                    "D2 vs M4 all": {
+                      "fixed": 5,
+                      "left": 91,
+                      "lost": 1,
+                      "n": 100,
+                      "right": 87
+                    },
+                    "D2 vs U A": {
+                      "fixed": 1,
+                      "left": 49,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "D2 vs U B": {
+                      "fixed": 3,
+                      "left": 42,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 39
+                    },
+                    "D2 vs U all": {
+                      "fixed": 4,
+                      "left": 91,
+                      "lost": 1,
+                      "n": 100,
+                      "right": 88
+                    },
+                    "H vs C A": {
+                      "fixed": 1,
+                      "left": 50,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "H vs C B": {
+                      "fixed": 2,
+                      "left": 41,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 39
+                    },
+                    "H vs C all": {
+                      "fixed": 3,
+                      "left": 91,
+                      "lost": 0,
+                      "n": 100,
+                      "right": 88
+                    },
+                    "H vs M4 A": {
+                      "fixed": 2,
+                      "left": 50,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 48
+                    },
+                    "H vs M4 B": {
+                      "fixed": 2,
+                      "left": 41,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 39
+                    },
+                    "H vs M4 all": {
+                      "fixed": 4,
+                      "left": 91,
+                      "lost": 0,
+                      "n": 100,
+                      "right": 87
+                    },
+                    "H vs U A": {
+                      "fixed": 1,
+                      "left": 50,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "H vs U B": {
+                      "fixed": 2,
+                      "left": 41,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 39
+                    },
+                    "H vs U all": {
+                      "fixed": 3,
+                      "left": 91,
+                      "lost": 0,
+                      "n": 100,
+                      "right": 88
+                    },
+                    "P vs C A": {
+                      "fixed": 1,
+                      "left": 49,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "P vs C B": {
+                      "fixed": 4,
+                      "left": 43,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 39
+                    },
+                    "P vs C all": {
+                      "fixed": 5,
+                      "left": 92,
+                      "lost": 1,
+                      "n": 100,
+                      "right": 88
+                    },
+                    "P vs D2 A": {
+                      "fixed": 0,
+                      "left": 49,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "P vs D2 B": {
+                      "fixed": 1,
+                      "left": 43,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 42
+                    },
+                    "P vs D2 all": {
+                      "fixed": 1,
+                      "left": 92,
+                      "lost": 0,
+                      "n": 100,
+                      "right": 91
+                    },
+                    "P vs H A": {
+                      "fixed": 0,
+                      "left": 49,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 50
+                    },
+                    "P vs H B": {
+                      "fixed": 2,
+                      "left": 43,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 41
+                    },
+                    "P vs H all": {
+                      "fixed": 2,
+                      "left": 92,
+                      "lost": 1,
+                      "n": 100,
+                      "right": 91
+                    },
+                    "P vs M4 A": {
+                      "fixed": 2,
+                      "left": 49,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 48
+                    },
+                    "P vs M4 B": {
+                      "fixed": 4,
+                      "left": 43,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 39
+                    },
+                    "P vs M4 all": {
+                      "fixed": 6,
+                      "left": 92,
+                      "lost": 1,
+                      "n": 100,
+                      "right": 87
+                    },
+                    "P vs R A": {
+                      "fixed": 0,
+                      "left": 49,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 50
+                    },
+                    "P vs R B": {
+                      "fixed": 2,
+                      "left": 43,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 41
+                    },
+                    "P vs R all": {
+                      "fixed": 2,
+                      "left": 92,
+                      "lost": 1,
+                      "n": 100,
+                      "right": 91
+                    },
+                    "P vs T A": {
+                      "fixed": 0,
+                      "left": 49,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "P vs T B": {
+                      "fixed": 1,
+                      "left": 43,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "P vs T all": {
+                      "fixed": 1,
+                      "left": 92,
+                      "lost": 1,
+                      "n": 100,
+                      "right": 92
+                    },
+                    "P vs U A": {
+                      "fixed": 1,
+                      "left": 49,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "P vs U B": {
+                      "fixed": 4,
+                      "left": 43,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 39
+                    },
+                    "P vs U all": {
+                      "fixed": 5,
+                      "left": 92,
+                      "lost": 1,
+                      "n": 100,
+                      "right": 88
+                    },
+                    "R vs C A": {
+                      "fixed": 1,
+                      "left": 50,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "R vs C B": {
+                      "fixed": 2,
+                      "left": 41,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 39
+                    },
+                    "R vs C all": {
+                      "fixed": 3,
+                      "left": 91,
+                      "lost": 0,
+                      "n": 100,
+                      "right": 88
+                    },
+                    "R vs D2 A": {
+                      "fixed": 1,
+                      "left": 50,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "R vs D2 B": {
+                      "fixed": 0,
+                      "left": 41,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 42
+                    },
+                    "R vs D2 all": {
+                      "fixed": 1,
+                      "left": 91,
+                      "lost": 1,
+                      "n": 100,
+                      "right": 91
+                    },
+                    "R vs H A": {
+                      "fixed": 0,
+                      "left": 50,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 50
+                    },
+                    "R vs H B": {
+                      "fixed": 2,
+                      "left": 41,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 41
+                    },
+                    "R vs H all": {
+                      "fixed": 2,
+                      "left": 91,
+                      "lost": 2,
+                      "n": 100,
+                      "right": 91
+                    },
+                    "R vs M4 A": {
+                      "fixed": 2,
+                      "left": 50,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 48
+                    },
+                    "R vs M4 B": {
+                      "fixed": 2,
+                      "left": 41,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 39
+                    },
+                    "R vs M4 all": {
+                      "fixed": 4,
+                      "left": 91,
+                      "lost": 0,
+                      "n": 100,
+                      "right": 87
+                    },
+                    "R vs U A": {
+                      "fixed": 1,
+                      "left": 50,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "R vs U B": {
+                      "fixed": 2,
+                      "left": 41,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 39
+                    },
+                    "R vs U all": {
+                      "fixed": 3,
+                      "left": 91,
+                      "lost": 0,
+                      "n": 100,
+                      "right": 88
+                    },
+                    "T vs C A": {
+                      "fixed": 1,
+                      "left": 49,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "T vs C B": {
+                      "fixed": 4,
+                      "left": 43,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 39
+                    },
+                    "T vs C all": {
+                      "fixed": 5,
+                      "left": 92,
+                      "lost": 1,
+                      "n": 100,
+                      "right": 88
+                    },
+                    "T vs D2 A": {
+                      "fixed": 0,
+                      "left": 49,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "T vs D2 B": {
+                      "fixed": 1,
+                      "left": 43,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 42
+                    },
+                    "T vs D2 all": {
+                      "fixed": 1,
+                      "left": 92,
+                      "lost": 0,
+                      "n": 100,
+                      "right": 91
+                    },
+                    "T vs H A": {
+                      "fixed": 0,
+                      "left": 49,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 50
+                    },
+                    "T vs H B": {
+                      "fixed": 3,
+                      "left": 43,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 41
+                    },
+                    "T vs H all": {
+                      "fixed": 3,
+                      "left": 92,
+                      "lost": 2,
+                      "n": 100,
+                      "right": 91
+                    },
+                    "T vs M4 A": {
+                      "fixed": 2,
+                      "left": 49,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 48
+                    },
+                    "T vs M4 B": {
+                      "fixed": 4,
+                      "left": 43,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 39
+                    },
+                    "T vs M4 all": {
+                      "fixed": 6,
+                      "left": 92,
+                      "lost": 1,
+                      "n": 100,
+                      "right": 87
+                    },
+                    "T vs R A": {
+                      "fixed": 0,
+                      "left": 49,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 50
+                    },
+                    "T vs R B": {
+                      "fixed": 2,
+                      "left": 43,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 41
+                    },
+                    "T vs R all": {
+                      "fixed": 2,
+                      "left": 92,
+                      "lost": 1,
+                      "n": 100,
+                      "right": 91
+                    },
+                    "T vs U A": {
+                      "fixed": 1,
+                      "left": 49,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "T vs U B": {
+                      "fixed": 4,
+                      "left": 43,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 39
+                    },
+                    "T vs U all": {
+                      "fixed": 5,
+                      "left": 92,
+                      "lost": 1,
+                      "n": 100,
+                      "right": 88
+                    },
+                    "U vs M4 A": {
+                      "fixed": 1,
+                      "left": 49,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 48
+                    },
+                    "U vs M4 B": {
+                      "fixed": 0,
+                      "left": 39,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 39
+                    },
+                    "U vs M4 all": {
+                      "fixed": 1,
+                      "left": 88,
+                      "lost": 0,
+                      "n": 100,
+                      "right": 87
+                    }
+                  },
+                  "seed": 2,
+                  "stats": {
+                    "C": {
+                      "ACC": 88.0,
+                      "AUC": 0.966,
+                      "F1": 0.8792270531400965,
+                      "Kappa": 0.76,
+                      "L": 0.8,
+                      "R": 0.96
+                    },
+                    "D2": {
+                      "ACC": 91.0,
+                      "AUC": 0.9848,
+                      "F1": 0.9097744360902256,
+                      "Kappa": 0.8200000000000001,
+                      "L": 0.86,
+                      "R": 0.96
+                    },
+                    "H": {
+                      "ACC": 91.0,
+                      "AUC": 0.9864,
+                      "F1": 0.9092650468797259,
+                      "Kappa": 0.8200000000000001,
+                      "L": 0.82,
+                      "R": 1.0
+                    },
+                    "M4": {
+                      "ACC": 87.0,
+                      "AUC": 0.9684,
+                      "F1": 0.8693598633303186,
+                      "Kappa": 0.74,
+                      "L": 0.8,
+                      "R": 0.94
+                    },
+                    "P": {
+                      "ACC": 92.0,
+                      "AUC": 0.9876,
+                      "F1": 0.9197109594540345,
+                      "Kappa": 0.8400000000000001,
+                      "L": 0.86,
+                      "R": 0.98
+                    },
+                    "R": {
+                      "ACC": 91.0,
+                      "AUC": 0.98,
+                      "F1": 0.9097744360902256,
+                      "Kappa": 0.8200000000000001,
+                      "L": 0.86,
+                      "R": 0.96
+                    },
+                    "T": {
+                      "ACC": 92.0,
+                      "AUC": 0.9756,
+                      "F1": 0.9198717948717949,
+                      "Kappa": 0.8400000000000001,
+                      "L": 0.88,
+                      "R": 0.96
+                    },
+                    "U": {
+                      "ACC": 88.0,
+                      "AUC": 0.968,
+                      "F1": 0.8792270531400965,
+                      "Kappa": 0.76,
+                      "L": 0.8,
+                      "R": 0.96
+                    }
+                  },
+                  "values": {
+                    "C-D2": -3.0,
+                    "C-H": -3.0,
+                    "C-M4": 1.0,
+                    "C-P": -4.0,
+                    "C-R": -3.0,
+                    "C-T": -4.0,
+                    "C-U": 0.0,
+                    "C_ACC": 88.0,
+                    "C_AUC": 0.966,
+                    "C_F1": 0.8792270531400965,
+                    "C_Kappa": 0.76,
+                    "C_L": 0.8,
+                    "C_R": 0.96,
+                    "D2-C": 3.0,
+                    "D2-H": 0.0,
+                    "D2-M4": 4.0,
+                    "D2-P": -1.0,
+                    "D2-R": 0.0,
+                    "D2-T": -1.0,
+                    "D2-U": 3.0,
+                    "D2_ACC": 91.0,
+                    "D2_AUC": 0.9848,
+                    "D2_F1": 0.9097744360902256,
+                    "D2_Kappa": 0.8200000000000001,
+                    "D2_L": 0.86,
+                    "D2_R": 0.96,
+                    "H-C": 3.0,
+                    "H-D2": 0.0,
+                    "H-M4": 4.0,
+                    "H-P": -1.0,
+                    "H-R": 0.0,
+                    "H-T": -1.0,
+                    "H-U": 3.0,
+                    "H_ACC": 91.0,
+                    "H_AUC": 0.9864,
+                    "H_F1": 0.9092650468797259,
+                    "H_Kappa": 0.8200000000000001,
+                    "H_L": 0.82,
+                    "H_R": 1.0,
+                    "I": 1.0,
+                    "M4-C": -1.0,
+                    "M4-D2": -4.0,
+                    "M4-H": -4.0,
+                    "M4-P": -5.0,
+                    "M4-R": -4.0,
+                    "M4-T": -5.0,
+                    "M4-U": -1.0,
+                    "M4_ACC": 87.0,
+                    "M4_AUC": 0.9684,
+                    "M4_F1": 0.8693598633303186,
+                    "M4_Kappa": 0.74,
+                    "M4_L": 0.8,
+                    "M4_R": 0.94,
+                    "P-C": 4.0,
+                    "P-D2": 1.0,
+                    "P-H": 1.0,
+                    "P-M4": 5.0,
+                    "P-R": 1.0,
+                    "P-T": 0.0,
+                    "P-U": 4.0,
+                    "P_ACC": 92.0,
+                    "P_AUC": 0.9876,
+                    "P_F1": 0.9197109594540345,
+                    "P_Kappa": 0.8400000000000001,
+                    "P_L": 0.86,
+                    "P_R": 0.98,
+                    "R-C": 3.0,
+                    "R-D2": 0.0,
+                    "R-H": 0.0,
+                    "R-M4": 4.0,
+                    "R-P": -1.0,
+                    "R-T": -1.0,
+                    "R-U": 3.0,
+                    "R_ACC": 91.0,
+                    "R_AUC": 0.98,
+                    "R_F1": 0.9097744360902256,
+                    "R_Kappa": 0.8200000000000001,
+                    "R_L": 0.86,
+                    "R_R": 0.96,
+                    "T-C": 4.0,
+                    "T-D2": 1.0,
+                    "T-H": 1.0,
+                    "T-M4": 5.0,
+                    "T-P": 0.0,
+                    "T-R": 1.0,
+                    "T-U": 4.0,
+                    "T_ACC": 92.0,
+                    "T_AUC": 0.9756,
+                    "T_F1": 0.9198717948717949,
+                    "T_Kappa": 0.8400000000000001,
+                    "T_L": 0.88,
+                    "T_R": 0.96,
+                    "U-C": 0.0,
+                    "U-D2": -3.0,
+                    "U-H": -3.0,
+                    "U-M4": 1.0,
+                    "U-P": -4.0,
+                    "U-R": -3.0,
+                    "U-T": -4.0,
+                    "U_ACC": 88.0,
+                    "U_AUC": 0.968,
+                    "U_F1": 0.8792270531400965,
+                    "U_Kappa": 0.76,
+                    "U_L": 0.8,
+                    "U_R": 0.96,
+                    "augmentation": 3.5,
+                    "bn": 0.5,
+                    "mirror_x_temporal": -3.0
+                  }
+                },
+                {
+                  "costs": {
+                    "C": [
+                      43.972,
+                      1573,
+                      false,
+                      4
+                    ],
+                    "D2": [
+                      55.203,
+                      1573,
+                      false,
+                      6
+                    ],
+                    "H": [
+                      62.333,
+                      1573,
+                      false,
+                      7
+                    ],
+                    "R": [
+                      47.586,
+                      1573,
+                      false,
+                      2
+                    ],
+                    "T": [
+                      65.782,
+                      1573,
+                      false,
+                      3
+                    ],
+                    "U": [
+                      48.319,
+                      1573,
+                      false,
+                      9
+                    ]
+                  },
+                  "outer": 3,
+                  "pairs": {
+                    "C vs M4 A": {
+                      "fixed": 2,
+                      "left": 27,
+                      "lost": 1,
+                      "n": 40,
+                      "right": 26
+                    },
+                    "C vs M4 B": {
+                      "fixed": 0,
+                      "left": 42,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "C vs M4 all": {
+                      "fixed": 2,
+                      "left": 69,
+                      "lost": 2,
+                      "n": 90,
+                      "right": 69
+                    },
+                    "C vs U A": {
+                      "fixed": 2,
+                      "left": 27,
+                      "lost": 1,
+                      "n": 40,
+                      "right": 26
+                    },
+                    "C vs U B": {
+                      "fixed": 0,
+                      "left": 42,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "C vs U all": {
+                      "fixed": 2,
+                      "left": 69,
+                      "lost": 2,
+                      "n": 90,
+                      "right": 69
+                    },
+                    "D2 vs C A": {
+                      "fixed": 8,
+                      "left": 32,
+                      "lost": 3,
+                      "n": 40,
+                      "right": 27
+                    },
+                    "D2 vs C B": {
+                      "fixed": 4,
+                      "left": 42,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 42
+                    },
+                    "D2 vs C all": {
+                      "fixed": 12,
+                      "left": 74,
+                      "lost": 7,
+                      "n": 90,
+                      "right": 69
+                    },
+                    "D2 vs H A": {
+                      "fixed": 2,
+                      "left": 32,
+                      "lost": 2,
+                      "n": 40,
+                      "right": 32
+                    },
+                    "D2 vs H B": {
+                      "fixed": 3,
+                      "left": 42,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 40
+                    },
+                    "D2 vs H all": {
+                      "fixed": 5,
+                      "left": 74,
+                      "lost": 3,
+                      "n": 90,
+                      "right": 72
+                    },
+                    "D2 vs M4 A": {
+                      "fixed": 9,
+                      "left": 32,
+                      "lost": 3,
+                      "n": 40,
+                      "right": 26
+                    },
+                    "D2 vs M4 B": {
+                      "fixed": 3,
+                      "left": 42,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "D2 vs M4 all": {
+                      "fixed": 12,
+                      "left": 74,
+                      "lost": 7,
+                      "n": 90,
+                      "right": 69
+                    },
+                    "D2 vs U A": {
+                      "fixed": 9,
+                      "left": 32,
+                      "lost": 3,
+                      "n": 40,
+                      "right": 26
+                    },
+                    "D2 vs U B": {
+                      "fixed": 3,
+                      "left": 42,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "D2 vs U all": {
+                      "fixed": 12,
+                      "left": 74,
+                      "lost": 7,
+                      "n": 90,
+                      "right": 69
+                    },
+                    "H vs C A": {
+                      "fixed": 7,
+                      "left": 32,
+                      "lost": 2,
+                      "n": 40,
+                      "right": 27
+                    },
+                    "H vs C B": {
+                      "fixed": 4,
+                      "left": 40,
+                      "lost": 6,
+                      "n": 50,
+                      "right": 42
+                    },
+                    "H vs C all": {
+                      "fixed": 11,
+                      "left": 72,
+                      "lost": 8,
+                      "n": 90,
+                      "right": 69
+                    },
+                    "H vs M4 A": {
+                      "fixed": 8,
+                      "left": 32,
+                      "lost": 2,
+                      "n": 40,
+                      "right": 26
+                    },
+                    "H vs M4 B": {
+                      "fixed": 3,
+                      "left": 40,
+                      "lost": 6,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "H vs M4 all": {
+                      "fixed": 11,
+                      "left": 72,
+                      "lost": 8,
+                      "n": 90,
+                      "right": 69
+                    },
+                    "H vs U A": {
+                      "fixed": 8,
+                      "left": 32,
+                      "lost": 2,
+                      "n": 40,
+                      "right": 26
+                    },
+                    "H vs U B": {
+                      "fixed": 3,
+                      "left": 40,
+                      "lost": 6,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "H vs U all": {
+                      "fixed": 11,
+                      "left": 72,
+                      "lost": 8,
+                      "n": 90,
+                      "right": 69
+                    },
+                    "P vs C A": {
+                      "fixed": 8,
+                      "left": 31,
+                      "lost": 4,
+                      "n": 40,
+                      "right": 27
+                    },
+                    "P vs C B": {
+                      "fixed": 5,
+                      "left": 43,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 42
+                    },
+                    "P vs C all": {
+                      "fixed": 13,
+                      "left": 74,
+                      "lost": 8,
+                      "n": 90,
+                      "right": 69
+                    },
+                    "P vs D2 A": {
+                      "fixed": 1,
+                      "left": 31,
+                      "lost": 2,
+                      "n": 40,
+                      "right": 32
+                    },
+                    "P vs D2 B": {
+                      "fixed": 2,
+                      "left": 43,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 42
+                    },
+                    "P vs D2 all": {
+                      "fixed": 3,
+                      "left": 74,
+                      "lost": 3,
+                      "n": 90,
+                      "right": 74
+                    },
+                    "P vs H A": {
+                      "fixed": 1,
+                      "left": 31,
+                      "lost": 2,
+                      "n": 40,
+                      "right": 32
+                    },
+                    "P vs H B": {
+                      "fixed": 3,
+                      "left": 43,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 40
+                    },
+                    "P vs H all": {
+                      "fixed": 4,
+                      "left": 74,
+                      "lost": 2,
+                      "n": 90,
+                      "right": 72
+                    },
+                    "P vs M4 A": {
+                      "fixed": 8,
+                      "left": 31,
+                      "lost": 3,
+                      "n": 40,
+                      "right": 26
+                    },
+                    "P vs M4 B": {
+                      "fixed": 4,
+                      "left": 43,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "P vs M4 all": {
+                      "fixed": 12,
+                      "left": 74,
+                      "lost": 7,
+                      "n": 90,
+                      "right": 69
+                    },
+                    "P vs R A": {
+                      "fixed": 9,
+                      "left": 31,
+                      "lost": 2,
+                      "n": 40,
+                      "right": 24
+                    },
+                    "P vs R B": {
+                      "fixed": 2,
+                      "left": 43,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "P vs R all": {
+                      "fixed": 11,
+                      "left": 74,
+                      "lost": 4,
+                      "n": 90,
+                      "right": 67
+                    },
+                    "P vs T A": {
+                      "fixed": 2,
+                      "left": 31,
+                      "lost": 2,
+                      "n": 40,
+                      "right": 31
+                    },
+                    "P vs T B": {
+                      "fixed": 2,
+                      "left": 43,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 45
+                    },
+                    "P vs T all": {
+                      "fixed": 4,
+                      "left": 74,
+                      "lost": 6,
+                      "n": 90,
+                      "right": 76
+                    },
+                    "P vs U A": {
+                      "fixed": 8,
+                      "left": 31,
+                      "lost": 3,
+                      "n": 40,
+                      "right": 26
+                    },
+                    "P vs U B": {
+                      "fixed": 4,
+                      "left": 43,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "P vs U all": {
+                      "fixed": 12,
+                      "left": 74,
+                      "lost": 7,
+                      "n": 90,
+                      "right": 69
+                    },
+                    "R vs C A": {
+                      "fixed": 3,
+                      "left": 24,
+                      "lost": 6,
+                      "n": 40,
+                      "right": 27
+                    },
+                    "R vs C B": {
+                      "fixed": 5,
+                      "left": 43,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 42
+                    },
+                    "R vs C all": {
+                      "fixed": 8,
+                      "left": 67,
+                      "lost": 10,
+                      "n": 90,
+                      "right": 69
+                    },
+                    "R vs D2 A": {
+                      "fixed": 2,
+                      "left": 24,
+                      "lost": 10,
+                      "n": 40,
+                      "right": 32
+                    },
+                    "R vs D2 B": {
+                      "fixed": 3,
+                      "left": 43,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 42
+                    },
+                    "R vs D2 all": {
+                      "fixed": 5,
+                      "left": 67,
+                      "lost": 12,
+                      "n": 90,
+                      "right": 74
+                    },
+                    "R vs H A": {
+                      "fixed": 1,
+                      "left": 24,
+                      "lost": 9,
+                      "n": 40,
+                      "right": 32
+                    },
+                    "R vs H B": {
+                      "fixed": 5,
+                      "left": 43,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 40
+                    },
+                    "R vs H all": {
+                      "fixed": 6,
+                      "left": 67,
+                      "lost": 11,
+                      "n": 90,
+                      "right": 72
+                    },
+                    "R vs M4 A": {
+                      "fixed": 3,
+                      "left": 24,
+                      "lost": 5,
+                      "n": 40,
+                      "right": 26
+                    },
+                    "R vs M4 B": {
+                      "fixed": 4,
+                      "left": 43,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "R vs M4 all": {
+                      "fixed": 7,
+                      "left": 67,
+                      "lost": 9,
+                      "n": 90,
+                      "right": 69
+                    },
+                    "R vs U A": {
+                      "fixed": 3,
+                      "left": 24,
+                      "lost": 5,
+                      "n": 40,
+                      "right": 26
+                    },
+                    "R vs U B": {
+                      "fixed": 4,
+                      "left": 43,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "R vs U all": {
+                      "fixed": 7,
+                      "left": 67,
+                      "lost": 9,
+                      "n": 90,
+                      "right": 69
+                    },
+                    "T vs C A": {
+                      "fixed": 6,
+                      "left": 31,
+                      "lost": 2,
+                      "n": 40,
+                      "right": 27
+                    },
+                    "T vs C B": {
+                      "fixed": 3,
+                      "left": 45,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 42
+                    },
+                    "T vs C all": {
+                      "fixed": 9,
+                      "left": 76,
+                      "lost": 2,
+                      "n": 90,
+                      "right": 69
+                    },
+                    "T vs D2 A": {
+                      "fixed": 2,
+                      "left": 31,
+                      "lost": 3,
+                      "n": 40,
+                      "right": 32
+                    },
+                    "T vs D2 B": {
+                      "fixed": 4,
+                      "left": 45,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 42
+                    },
+                    "T vs D2 all": {
+                      "fixed": 6,
+                      "left": 76,
+                      "lost": 4,
+                      "n": 90,
+                      "right": 74
+                    },
+                    "T vs H A": {
+                      "fixed": 1,
+                      "left": 31,
+                      "lost": 2,
+                      "n": 40,
+                      "right": 32
+                    },
+                    "T vs H B": {
+                      "fixed": 6,
+                      "left": 45,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 40
+                    },
+                    "T vs H all": {
+                      "fixed": 7,
+                      "left": 76,
+                      "lost": 3,
+                      "n": 90,
+                      "right": 72
+                    },
+                    "T vs M4 A": {
+                      "fixed": 7,
+                      "left": 31,
+                      "lost": 2,
+                      "n": 40,
+                      "right": 26
+                    },
+                    "T vs M4 B": {
+                      "fixed": 2,
+                      "left": 45,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "T vs M4 all": {
+                      "fixed": 9,
+                      "left": 76,
+                      "lost": 2,
+                      "n": 90,
+                      "right": 69
+                    },
+                    "T vs R A": {
+                      "fixed": 8,
+                      "left": 31,
+                      "lost": 1,
+                      "n": 40,
+                      "right": 24
+                    },
+                    "T vs R B": {
+                      "fixed": 4,
+                      "left": 45,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "T vs R all": {
+                      "fixed": 12,
+                      "left": 76,
+                      "lost": 3,
+                      "n": 90,
+                      "right": 67
+                    },
+                    "T vs U A": {
+                      "fixed": 7,
+                      "left": 31,
+                      "lost": 2,
+                      "n": 40,
+                      "right": 26
+                    },
+                    "T vs U B": {
+                      "fixed": 2,
+                      "left": 45,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "T vs U all": {
+                      "fixed": 9,
+                      "left": 76,
+                      "lost": 2,
+                      "n": 90,
+                      "right": 69
+                    },
+                    "U vs M4 A": {
+                      "fixed": 0,
+                      "left": 26,
+                      "lost": 0,
+                      "n": 40,
+                      "right": 26
+                    },
+                    "U vs M4 B": {
+                      "fixed": 0,
+                      "left": 43,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "U vs M4 all": {
+                      "fixed": 0,
+                      "left": 69,
+                      "lost": 0,
+                      "n": 90,
+                      "right": 69
+                    }
+                  },
+                  "seed": 2,
+                  "stats": {
+                    "C": {
+                      "ACC": 76.66666666666667,
+                      "AUC": 0.8355555555555556,
+                      "F1": 0.765246553223202,
+                      "Kappa": 0.5333333333333334,
+                      "L": 0.6888888888888889,
+                      "R": 0.8444444444444444
+                    },
+                    "D2": {
+                      "ACC": 82.22222222222223,
+                      "AUC": 0.9219753086419753,
+                      "F1": 0.821870361207323,
+                      "Kappa": 0.6444444444444444,
+                      "L": 0.7777777777777778,
+                      "R": 0.8666666666666667
+                    },
+                    "H": {
+                      "ACC": 80.0,
+                      "AUC": 0.9219753086419753,
+                      "F1": 0.7963800904977376,
+                      "Kappa": 0.6000000000000001,
+                      "L": 0.6666666666666666,
+                      "R": 0.9333333333333333
+                    },
+                    "M4": {
+                      "ACC": 76.66666666666667,
+                      "AUC": 0.8222222222222222,
+                      "F1": 0.765246553223202,
+                      "Kappa": 0.5333333333333334,
+                      "L": 0.6888888888888889,
+                      "R": 0.8444444444444444
+                    },
+                    "P": {
+                      "ACC": 82.22222222222223,
+                      "AUC": 0.8977777777777778,
+                      "F1": 0.8214285714285714,
+                      "Kappa": 0.6444444444444444,
+                      "L": 0.7555555555555555,
+                      "R": 0.8888888888888888
+                    },
+                    "R": {
+                      "ACC": 74.44444444444444,
+                      "AUC": 0.8187654320987654,
+                      "F1": 0.7441601779755284,
+                      "Kappa": 0.48888888888888893,
+                      "L": 0.7777777777777778,
+                      "R": 0.7111111111111111
+                    },
+                    "T": {
+                      "ACC": 84.44444444444444,
+                      "AUC": 0.9328395061728395,
+                      "F1": 0.8441365660564077,
+                      "Kappa": 0.6888888888888889,
+                      "L": 0.8,
+                      "R": 0.8888888888888888
+                    },
+                    "U": {
+                      "ACC": 76.66666666666667,
+                      "AUC": 0.8232098765432099,
+                      "F1": 0.765246553223202,
+                      "Kappa": 0.5333333333333334,
+                      "L": 0.6888888888888889,
+                      "R": 0.8444444444444444
+                    }
+                  },
+                  "values": {
+                    "C-D2": -5.555555555555555,
+                    "C-H": -3.3333333333333335,
+                    "C-M4": 0.0,
+                    "C-P": -5.555555555555555,
+                    "C-R": 2.2222222222222223,
+                    "C-T": -7.777777777777778,
+                    "C-U": 0.0,
+                    "C_ACC": 76.66666666666667,
+                    "C_AUC": 0.8355555555555556,
+                    "C_F1": 0.765246553223202,
+                    "C_Kappa": 0.5333333333333334,
+                    "C_L": 0.6888888888888889,
+                    "C_R": 0.8444444444444444,
+                    "D2-C": 5.555555555555555,
+                    "D2-H": 2.2222222222222223,
+                    "D2-M4": 5.555555555555555,
+                    "D2-P": 0.0,
+                    "D2-R": 7.777777777777778,
+                    "D2-T": -2.2222222222222223,
+                    "D2-U": 5.555555555555555,
+                    "D2_ACC": 82.22222222222223,
+                    "D2_AUC": 0.9219753086419753,
+                    "D2_F1": 0.821870361207323,
+                    "D2_Kappa": 0.6444444444444444,
+                    "D2_L": 0.7777777777777778,
+                    "D2_R": 0.8666666666666667,
+                    "H-C": 3.3333333333333335,
+                    "H-D2": -2.2222222222222223,
+                    "H-M4": 3.3333333333333335,
+                    "H-P": -2.2222222222222223,
+                    "H-R": 5.555555555555555,
+                    "H-T": -4.444444444444445,
+                    "H-U": 3.3333333333333335,
+                    "H_ACC": 80.0,
+                    "H_AUC": 0.9219753086419753,
+                    "H_F1": 0.7963800904977376,
+                    "H_Kappa": 0.6000000000000001,
+                    "H_L": 0.6666666666666666,
+                    "H_R": 0.9333333333333333,
+                    "I": 2.2222222222222223,
+                    "M4-C": 0.0,
+                    "M4-D2": -5.555555555555555,
+                    "M4-H": -3.3333333333333335,
+                    "M4-P": -5.555555555555555,
+                    "M4-R": 2.2222222222222223,
+                    "M4-T": -7.777777777777778,
+                    "M4-U": 0.0,
+                    "M4_ACC": 76.66666666666667,
+                    "M4_AUC": 0.8222222222222222,
+                    "M4_F1": 0.765246553223202,
+                    "M4_Kappa": 0.5333333333333334,
+                    "M4_L": 0.6888888888888889,
+                    "M4_R": 0.8444444444444444,
+                    "P-C": 5.555555555555555,
+                    "P-D2": 0.0,
+                    "P-H": 2.2222222222222223,
+                    "P-M4": 5.555555555555555,
+                    "P-R": 7.777777777777778,
+                    "P-T": -2.2222222222222223,
+                    "P-U": 5.555555555555555,
+                    "P_ACC": 82.22222222222223,
+                    "P_AUC": 0.8977777777777778,
+                    "P_F1": 0.8214285714285714,
+                    "P_Kappa": 0.6444444444444444,
+                    "P_L": 0.7555555555555555,
+                    "P_R": 0.8888888888888888,
+                    "R-C": -2.2222222222222223,
+                    "R-D2": -7.777777777777778,
+                    "R-H": -5.555555555555555,
+                    "R-M4": -2.2222222222222223,
+                    "R-P": -7.777777777777778,
+                    "R-T": -10.0,
+                    "R-U": -2.2222222222222223,
+                    "R_ACC": 74.44444444444444,
+                    "R_AUC": 0.8187654320987654,
+                    "R_F1": 0.7441601779755284,
+                    "R_Kappa": 0.48888888888888893,
+                    "R_L": 0.7777777777777778,
+                    "R_R": 0.7111111111111111,
+                    "T-C": 7.777777777777778,
+                    "T-D2": 2.2222222222222223,
+                    "T-H": 4.444444444444445,
+                    "T-M4": 7.777777777777778,
+                    "T-P": 2.2222222222222223,
+                    "T-R": 10.0,
+                    "T-U": 7.777777777777778,
+                    "T_ACC": 84.44444444444444,
+                    "T_AUC": 0.9328395061728395,
+                    "T_F1": 0.8441365660564077,
+                    "T_Kappa": 0.6888888888888889,
+                    "T_L": 0.8,
+                    "T_R": 0.8888888888888888,
+                    "U-C": 0.0,
+                    "U-D2": -5.555555555555555,
+                    "U-H": -3.3333333333333335,
+                    "U-M4": 0.0,
+                    "U-P": -5.555555555555555,
+                    "U-R": 2.2222222222222223,
+                    "U-T": -7.777777777777778,
+                    "U_ACC": 76.66666666666667,
+                    "U_AUC": 0.8232098765432099,
+                    "U_F1": 0.765246553223202,
+                    "U_Kappa": 0.5333333333333334,
+                    "U_L": 0.6888888888888889,
+                    "U_R": 0.8444444444444444,
+                    "augmentation": 4.444444444444445,
+                    "bn": 1.1111111111111112,
+                    "mirror_x_temporal": 0.0
+                  }
+                },
+                {
+                  "costs": {
+                    "C": [
+                      34.178,
+                      245,
+                      false,
+                      9
+                    ],
+                    "D2": [
+                      49.557,
+                      1573,
+                      false,
+                      3
+                    ],
+                    "H": [
+                      56.364,
+                      1573,
+                      false,
+                      8
+                    ],
+                    "R": [
+                      45.606,
+                      1573,
+                      false,
+                      7
+                    ],
+                    "T": [
+                      64.365,
+                      1573,
+                      false,
+                      5
+                    ],
+                    "U": [
+                      37.355,
+                      659,
+                      false,
+                      5
+                    ]
+                  },
+                  "outer": 0,
+                  "pairs": {
+                    "C vs M4 A": {
+                      "fixed": 3,
+                      "left": 48,
+                      "lost": 0,
+                      "n": 60,
+                      "right": 45
+                    },
+                    "C vs M4 B": {
+                      "fixed": 1,
+                      "left": 48,
+                      "lost": 1,
+                      "n": 59,
+                      "right": 48
+                    },
+                    "C vs M4 all": {
+                      "fixed": 4,
+                      "left": 96,
+                      "lost": 1,
+                      "n": 119,
+                      "right": 93
+                    },
+                    "C vs U A": {
+                      "fixed": 2,
+                      "left": 48,
+                      "lost": 0,
+                      "n": 60,
+                      "right": 46
+                    },
+                    "C vs U B": {
+                      "fixed": 1,
+                      "left": 48,
+                      "lost": 1,
+                      "n": 59,
+                      "right": 48
+                    },
+                    "C vs U all": {
+                      "fixed": 3,
+                      "left": 96,
+                      "lost": 1,
+                      "n": 119,
+                      "right": 94
+                    },
+                    "D2 vs C A": {
+                      "fixed": 8,
+                      "left": 53,
+                      "lost": 3,
+                      "n": 60,
+                      "right": 48
+                    },
+                    "D2 vs C B": {
+                      "fixed": 6,
+                      "left": 50,
+                      "lost": 4,
+                      "n": 59,
+                      "right": 48
+                    },
+                    "D2 vs C all": {
+                      "fixed": 14,
+                      "left": 103,
+                      "lost": 7,
+                      "n": 119,
+                      "right": 96
+                    },
+                    "D2 vs H A": {
+                      "fixed": 1,
+                      "left": 53,
+                      "lost": 2,
+                      "n": 60,
+                      "right": 54
+                    },
+                    "D2 vs H B": {
+                      "fixed": 3,
+                      "left": 50,
+                      "lost": 2,
+                      "n": 59,
+                      "right": 49
+                    },
+                    "D2 vs H all": {
+                      "fixed": 4,
+                      "left": 103,
+                      "lost": 4,
+                      "n": 119,
+                      "right": 103
+                    },
+                    "D2 vs M4 A": {
+                      "fixed": 11,
+                      "left": 53,
+                      "lost": 3,
+                      "n": 60,
+                      "right": 45
+                    },
+                    "D2 vs M4 B": {
+                      "fixed": 7,
+                      "left": 50,
+                      "lost": 5,
+                      "n": 59,
+                      "right": 48
+                    },
+                    "D2 vs M4 all": {
+                      "fixed": 18,
+                      "left": 103,
+                      "lost": 8,
+                      "n": 119,
+                      "right": 93
+                    },
+                    "D2 vs U A": {
+                      "fixed": 10,
+                      "left": 53,
+                      "lost": 3,
+                      "n": 60,
+                      "right": 46
+                    },
+                    "D2 vs U B": {
+                      "fixed": 7,
+                      "left": 50,
+                      "lost": 5,
+                      "n": 59,
+                      "right": 48
+                    },
+                    "D2 vs U all": {
+                      "fixed": 17,
+                      "left": 103,
+                      "lost": 8,
+                      "n": 119,
+                      "right": 94
+                    },
+                    "H vs C A": {
+                      "fixed": 10,
+                      "left": 54,
+                      "lost": 4,
+                      "n": 60,
+                      "right": 48
+                    },
+                    "H vs C B": {
+                      "fixed": 7,
+                      "left": 49,
+                      "lost": 6,
+                      "n": 59,
+                      "right": 48
+                    },
+                    "H vs C all": {
+                      "fixed": 17,
+                      "left": 103,
+                      "lost": 10,
+                      "n": 119,
+                      "right": 96
+                    },
+                    "H vs M4 A": {
+                      "fixed": 13,
+                      "left": 54,
+                      "lost": 4,
+                      "n": 60,
+                      "right": 45
+                    },
+                    "H vs M4 B": {
+                      "fixed": 8,
+                      "left": 49,
+                      "lost": 7,
+                      "n": 59,
+                      "right": 48
+                    },
+                    "H vs M4 all": {
+                      "fixed": 21,
+                      "left": 103,
+                      "lost": 11,
+                      "n": 119,
+                      "right": 93
+                    },
+                    "H vs U A": {
+                      "fixed": 12,
+                      "left": 54,
+                      "lost": 4,
+                      "n": 60,
+                      "right": 46
+                    },
+                    "H vs U B": {
+                      "fixed": 8,
+                      "left": 49,
+                      "lost": 7,
+                      "n": 59,
+                      "right": 48
+                    },
+                    "H vs U all": {
+                      "fixed": 20,
+                      "left": 103,
+                      "lost": 11,
+                      "n": 119,
+                      "right": 94
+                    },
+                    "P vs C A": {
+                      "fixed": 7,
+                      "left": 51,
+                      "lost": 4,
+                      "n": 60,
+                      "right": 48
+                    },
+                    "P vs C B": {
+                      "fixed": 7,
+                      "left": 52,
+                      "lost": 3,
+                      "n": 59,
+                      "right": 48
+                    },
+                    "P vs C all": {
+                      "fixed": 14,
+                      "left": 103,
+                      "lost": 7,
+                      "n": 119,
+                      "right": 96
+                    },
+                    "P vs D2 A": {
+                      "fixed": 0,
+                      "left": 51,
+                      "lost": 2,
+                      "n": 60,
+                      "right": 53
+                    },
+                    "P vs D2 B": {
+                      "fixed": 2,
+                      "left": 52,
+                      "lost": 0,
+                      "n": 59,
+                      "right": 50
+                    },
+                    "P vs D2 all": {
+                      "fixed": 2,
+                      "left": 103,
+                      "lost": 2,
+                      "n": 119,
+                      "right": 103
+                    },
+                    "P vs H A": {
+                      "fixed": 0,
+                      "left": 51,
+                      "lost": 3,
+                      "n": 60,
+                      "right": 54
+                    },
+                    "P vs H B": {
+                      "fixed": 3,
+                      "left": 52,
+                      "lost": 0,
+                      "n": 59,
+                      "right": 49
+                    },
+                    "P vs H all": {
+                      "fixed": 3,
+                      "left": 103,
+                      "lost": 3,
+                      "n": 119,
+                      "right": 103
+                    },
+                    "P vs M4 A": {
+                      "fixed": 10,
+                      "left": 51,
+                      "lost": 4,
+                      "n": 60,
+                      "right": 45
+                    },
+                    "P vs M4 B": {
+                      "fixed": 8,
+                      "left": 52,
+                      "lost": 4,
+                      "n": 59,
+                      "right": 48
+                    },
+                    "P vs M4 all": {
+                      "fixed": 18,
+                      "left": 103,
+                      "lost": 8,
+                      "n": 119,
+                      "right": 93
+                    },
+                    "P vs R A": {
+                      "fixed": 7,
+                      "left": 51,
+                      "lost": 4,
+                      "n": 60,
+                      "right": 48
+                    },
+                    "P vs R B": {
+                      "fixed": 9,
+                      "left": 52,
+                      "lost": 3,
+                      "n": 59,
+                      "right": 46
+                    },
+                    "P vs R all": {
+                      "fixed": 16,
+                      "left": 103,
+                      "lost": 7,
+                      "n": 119,
+                      "right": 94
+                    },
+                    "P vs T A": {
+                      "fixed": 0,
+                      "left": 51,
+                      "lost": 3,
+                      "n": 60,
+                      "right": 54
+                    },
+                    "P vs T B": {
+                      "fixed": 3,
+                      "left": 52,
+                      "lost": 4,
+                      "n": 59,
+                      "right": 53
+                    },
+                    "P vs T all": {
+                      "fixed": 3,
+                      "left": 103,
+                      "lost": 7,
+                      "n": 119,
+                      "right": 107
+                    },
+                    "P vs U A": {
+                      "fixed": 9,
+                      "left": 51,
+                      "lost": 4,
+                      "n": 60,
+                      "right": 46
+                    },
+                    "P vs U B": {
+                      "fixed": 8,
+                      "left": 52,
+                      "lost": 4,
+                      "n": 59,
+                      "right": 48
+                    },
+                    "P vs U all": {
+                      "fixed": 17,
+                      "left": 103,
+                      "lost": 8,
+                      "n": 119,
+                      "right": 94
+                    },
+                    "R vs C A": {
+                      "fixed": 2,
+                      "left": 48,
+                      "lost": 2,
+                      "n": 60,
+                      "right": 48
+                    },
+                    "R vs C B": {
+                      "fixed": 1,
+                      "left": 46,
+                      "lost": 3,
+                      "n": 59,
+                      "right": 48
+                    },
+                    "R vs C all": {
+                      "fixed": 3,
+                      "left": 94,
+                      "lost": 5,
+                      "n": 119,
+                      "right": 96
+                    },
+                    "R vs D2 A": {
+                      "fixed": 3,
+                      "left": 48,
+                      "lost": 8,
+                      "n": 60,
+                      "right": 53
+                    },
+                    "R vs D2 B": {
+                      "fixed": 4,
+                      "left": 46,
+                      "lost": 8,
+                      "n": 59,
+                      "right": 50
+                    },
+                    "R vs D2 all": {
+                      "fixed": 7,
+                      "left": 94,
+                      "lost": 16,
+                      "n": 119,
+                      "right": 103
+                    },
+                    "R vs H A": {
+                      "fixed": 4,
+                      "left": 48,
+                      "lost": 10,
+                      "n": 60,
+                      "right": 54
+                    },
+                    "R vs H B": {
+                      "fixed": 6,
+                      "left": 46,
+                      "lost": 9,
+                      "n": 59,
+                      "right": 49
+                    },
+                    "R vs H all": {
+                      "fixed": 10,
+                      "left": 94,
+                      "lost": 19,
+                      "n": 119,
+                      "right": 103
+                    },
+                    "R vs M4 A": {
+                      "fixed": 5,
+                      "left": 48,
+                      "lost": 2,
+                      "n": 60,
+                      "right": 45
+                    },
+                    "R vs M4 B": {
+                      "fixed": 1,
+                      "left": 46,
+                      "lost": 3,
+                      "n": 59,
+                      "right": 48
+                    },
+                    "R vs M4 all": {
+                      "fixed": 6,
+                      "left": 94,
+                      "lost": 5,
+                      "n": 119,
+                      "right": 93
+                    },
+                    "R vs U A": {
+                      "fixed": 4,
+                      "left": 48,
+                      "lost": 2,
+                      "n": 60,
+                      "right": 46
+                    },
+                    "R vs U B": {
+                      "fixed": 1,
+                      "left": 46,
+                      "lost": 3,
+                      "n": 59,
+                      "right": 48
+                    },
+                    "R vs U all": {
+                      "fixed": 5,
+                      "left": 94,
+                      "lost": 5,
+                      "n": 119,
+                      "right": 94
+                    },
+                    "T vs C A": {
+                      "fixed": 9,
+                      "left": 54,
+                      "lost": 3,
+                      "n": 60,
+                      "right": 48
+                    },
+                    "T vs C B": {
+                      "fixed": 7,
+                      "left": 53,
+                      "lost": 2,
+                      "n": 59,
+                      "right": 48
+                    },
+                    "T vs C all": {
+                      "fixed": 16,
+                      "left": 107,
+                      "lost": 5,
+                      "n": 119,
+                      "right": 96
+                    },
+                    "T vs D2 A": {
+                      "fixed": 1,
+                      "left": 54,
+                      "lost": 0,
+                      "n": 60,
+                      "right": 53
+                    },
+                    "T vs D2 B": {
+                      "fixed": 6,
+                      "left": 53,
+                      "lost": 3,
+                      "n": 59,
+                      "right": 50
+                    },
+                    "T vs D2 all": {
+                      "fixed": 7,
+                      "left": 107,
+                      "lost": 3,
+                      "n": 119,
+                      "right": 103
+                    },
+                    "T vs H A": {
+                      "fixed": 1,
+                      "left": 54,
+                      "lost": 1,
+                      "n": 60,
+                      "right": 54
+                    },
+                    "T vs H B": {
+                      "fixed": 6,
+                      "left": 53,
+                      "lost": 2,
+                      "n": 59,
+                      "right": 49
+                    },
+                    "T vs H all": {
+                      "fixed": 7,
+                      "left": 107,
+                      "lost": 3,
+                      "n": 119,
+                      "right": 103
+                    },
+                    "T vs M4 A": {
+                      "fixed": 12,
+                      "left": 54,
+                      "lost": 3,
+                      "n": 60,
+                      "right": 45
+                    },
+                    "T vs M4 B": {
+                      "fixed": 6,
+                      "left": 53,
+                      "lost": 1,
+                      "n": 59,
+                      "right": 48
+                    },
+                    "T vs M4 all": {
+                      "fixed": 18,
+                      "left": 107,
+                      "lost": 4,
+                      "n": 119,
+                      "right": 93
+                    },
+                    "T vs R A": {
+                      "fixed": 9,
+                      "left": 54,
+                      "lost": 3,
+                      "n": 60,
+                      "right": 48
+                    },
+                    "T vs R B": {
+                      "fixed": 8,
+                      "left": 53,
+                      "lost": 1,
+                      "n": 59,
+                      "right": 46
+                    },
+                    "T vs R all": {
+                      "fixed": 17,
+                      "left": 107,
+                      "lost": 4,
+                      "n": 119,
+                      "right": 94
+                    },
+                    "T vs U A": {
+                      "fixed": 11,
+                      "left": 54,
+                      "lost": 3,
+                      "n": 60,
+                      "right": 46
+                    },
+                    "T vs U B": {
+                      "fixed": 6,
+                      "left": 53,
+                      "lost": 1,
+                      "n": 59,
+                      "right": 48
+                    },
+                    "T vs U all": {
+                      "fixed": 17,
+                      "left": 107,
+                      "lost": 4,
+                      "n": 119,
+                      "right": 94
+                    },
+                    "U vs M4 A": {
+                      "fixed": 2,
+                      "left": 46,
+                      "lost": 1,
+                      "n": 60,
+                      "right": 45
+                    },
+                    "U vs M4 B": {
+                      "fixed": 0,
+                      "left": 48,
+                      "lost": 0,
+                      "n": 59,
+                      "right": 48
+                    },
+                    "U vs M4 all": {
+                      "fixed": 2,
+                      "left": 94,
+                      "lost": 1,
+                      "n": 119,
+                      "right": 93
+                    }
+                  },
+                  "seed": 3,
+                  "stats": {
+                    "C": {
+                      "ACC": 80.67226890756302,
+                      "AUC": 0.826271186440678,
+                      "F1": 0.8058452152940342,
+                      "Kappa": 0.6130354870634809,
+                      "L": 0.8666666666666667,
+                      "R": 0.7457627118644068
+                    },
+                    "D2": {
+                      "ACC": 86.5546218487395,
+                      "AUC": 0.9367231638418079,
+                      "F1": 0.8654607122668174,
+                      "Kappa": 0.7312252964426877,
+                      "L": 0.8333333333333334,
+                      "R": 0.8983050847457628
+                    },
+                    "H": {
+                      "ACC": 86.5546218487395,
+                      "AUC": 0.9403954802259887,
+                      "F1": 0.8647727272727272,
+                      "Kappa": 0.7314527503526095,
+                      "L": 0.7833333333333333,
+                      "R": 0.9491525423728814
+                    },
+                    "M4": {
+                      "ACC": 78.15126050420169,
+                      "AUC": 0.8177966101694916,
+                      "F1": 0.7788736420811893,
+                      "Kappa": 0.5622524052065648,
+                      "L": 0.8833333333333333,
+                      "R": 0.6779661016949152
+                    },
+                    "P": {
+                      "ACC": 86.5546218487395,
+                      "AUC": 0.9418079096045198,
+                      "F1": 0.8654607122668174,
+                      "Kappa": 0.7312252964426877,
+                      "L": 0.8333333333333334,
+                      "R": 0.8983050847457628
+                    },
+                    "R": {
+                      "ACC": 78.99159663865547,
+                      "AUC": 0.8392655367231638,
+                      "F1": 0.7893805309734514,
+                      "Kappa": 0.5795053003533569,
+                      "L": 0.8333333333333334,
+                      "R": 0.7457627118644068
+                    },
+                    "T": {
+                      "ACC": 89.91596638655462,
+                      "AUC": 0.9477401129943502,
+                      "F1": 0.8991525423728814,
+                      "Kappa": 0.7983620446201638,
+                      "L": 0.8833333333333333,
+                      "R": 0.9152542372881356
+                    },
+                    "U": {
+                      "ACC": 78.99159663865547,
+                      "AUC": 0.8254237288135593,
+                      "F1": 0.7877577227652137,
+                      "Kappa": 0.5791483943980761,
+                      "L": 0.8833333333333333,
+                      "R": 0.6949152542372882
+                    }
+                  },
+                  "values": {
+                    "C-D2": -5.882352941176471,
+                    "C-H": -5.882352941176471,
+                    "C-M4": 2.5210084033613445,
+                    "C-P": -5.882352941176471,
+                    "C-R": 1.680672268907563,
+                    "C-T": -9.243697478991596,
+                    "C-U": 1.680672268907563,
+                    "C_ACC": 80.67226890756302,
+                    "C_AUC": 0.826271186440678,
+                    "C_F1": 0.8058452152940342,
+                    "C_Kappa": 0.6130354870634809,
+                    "C_L": 0.8666666666666667,
+                    "C_R": 0.7457627118644068,
+                    "D2-C": 5.882352941176471,
+                    "D2-H": 0.0,
+                    "D2-M4": 8.403361344537815,
+                    "D2-P": 0.0,
+                    "D2-R": 7.563025210084033,
+                    "D2-T": -3.361344537815126,
+                    "D2-U": 7.563025210084033,
+                    "D2_ACC": 86.5546218487395,
+                    "D2_AUC": 0.9367231638418079,
+                    "D2_F1": 0.8654607122668174,
+                    "D2_Kappa": 0.7312252964426877,
+                    "D2_L": 0.8333333333333334,
+                    "D2_R": 0.8983050847457628,
+                    "H-C": 5.882352941176471,
+                    "H-D2": 0.0,
+                    "H-M4": 8.403361344537815,
+                    "H-P": 0.0,
+                    "H-R": 7.563025210084033,
+                    "H-T": -3.361344537815126,
+                    "H-U": 7.563025210084033,
+                    "H_ACC": 86.5546218487395,
+                    "H_AUC": 0.9403954802259887,
+                    "H_F1": 0.8647727272727272,
+                    "H_Kappa": 0.7314527503526095,
+                    "H_L": 0.7833333333333333,
+                    "H_R": 0.9491525423728814,
+                    "I": -1.680672268907563,
+                    "M4-C": -2.5210084033613445,
+                    "M4-D2": -8.403361344537815,
+                    "M4-H": -8.403361344537815,
+                    "M4-P": -8.403361344537815,
+                    "M4-R": -0.8403361344537815,
+                    "M4-T": -11.764705882352942,
+                    "M4-U": -0.8403361344537815,
+                    "M4_ACC": 78.15126050420169,
+                    "M4_AUC": 0.8177966101694916,
+                    "M4_F1": 0.7788736420811893,
+                    "M4_Kappa": 0.5622524052065648,
+                    "M4_L": 0.8833333333333333,
+                    "M4_R": 0.6779661016949152,
+                    "P-C": 5.882352941176471,
+                    "P-D2": 0.0,
+                    "P-H": 0.0,
+                    "P-M4": 8.403361344537815,
+                    "P-R": 7.563025210084033,
+                    "P-T": -3.361344537815126,
+                    "P-U": 7.563025210084033,
+                    "P_ACC": 86.5546218487395,
+                    "P_AUC": 0.9418079096045198,
+                    "P_F1": 0.8654607122668174,
+                    "P_Kappa": 0.7312252964426877,
+                    "P_L": 0.8333333333333334,
+                    "P_R": 0.8983050847457628,
+                    "R-C": -1.680672268907563,
+                    "R-D2": -7.563025210084033,
+                    "R-H": -7.563025210084033,
+                    "R-M4": 0.8403361344537815,
+                    "R-P": -7.563025210084033,
+                    "R-T": -10.92436974789916,
+                    "R-U": 0.0,
+                    "R_ACC": 78.99159663865547,
+                    "R_AUC": 0.8392655367231638,
+                    "R_F1": 0.7893805309734514,
+                    "R_Kappa": 0.5795053003533569,
+                    "R_L": 0.8333333333333334,
+                    "R_R": 0.7457627118644068,
+                    "T-C": 9.243697478991596,
+                    "T-D2": 3.361344537815126,
+                    "T-H": 3.361344537815126,
+                    "T-M4": 11.764705882352942,
+                    "T-P": 3.361344537815126,
+                    "T-R": 10.92436974789916,
+                    "T-U": 10.92436974789916,
+                    "T_ACC": 89.91596638655462,
+                    "T_AUC": 0.9477401129943502,
+                    "T_F1": 0.8991525423728814,
+                    "T_Kappa": 0.7983620446201638,
+                    "T_L": 0.8833333333333333,
+                    "T_R": 0.9152542372881356,
+                    "U-C": -1.680672268907563,
+                    "U-D2": -7.563025210084033,
+                    "U-H": -7.563025210084033,
+                    "U-M4": 0.8403361344537815,
+                    "U-P": -7.563025210084033,
+                    "U-R": 0.0,
+                    "U-T": -10.92436974789916,
+                    "U_ACC": 78.99159663865547,
+                    "U_AUC": 0.8254237288135593,
+                    "U_F1": 0.7877577227652137,
+                    "U_Kappa": 0.5791483943980761,
+                    "U_L": 0.8833333333333333,
+                    "U_R": 0.6949152542372882,
+                    "augmentation": 6.722689075630252,
+                    "bn": 0.8403361344537815,
+                    "mirror_x_temporal": -1.680672268907563
+                  }
+                },
+                {
+                  "costs": {
+                    "C": [
+                      57.759,
+                      1481,
+                      false,
+                      4
+                    ],
+                    "D2": [
+                      47.569,
+                      1573,
+                      false,
+                      2
+                    ],
+                    "H": [
+                      54.605,
+                      1573,
+                      false,
+                      1
+                    ],
+                    "R": [
+                      43.313,
+                      1573,
+                      false,
+                      3
+                    ],
+                    "T": [
+                      67.983,
+                      1573,
+                      false,
+                      6
+                    ],
+                    "U": [
+                      31.548,
+                      649,
+                      false,
+                      6
+                    ]
+                  },
+                  "outer": 1,
+                  "pairs": {
+                    "C vs M4 A": {
+                      "fixed": 0,
+                      "left": 33,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 34
+                    },
+                    "C vs M4 B": {
+                      "fixed": 0,
+                      "left": 34,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 34
+                    },
+                    "C vs M4 all": {
+                      "fixed": 0,
+                      "left": 67,
+                      "lost": 1,
+                      "n": 100,
+                      "right": 68
+                    },
+                    "C vs U A": {
+                      "fixed": 0,
+                      "left": 33,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 36
+                    },
+                    "C vs U B": {
+                      "fixed": 1,
+                      "left": 34,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 34
+                    },
+                    "C vs U all": {
+                      "fixed": 1,
+                      "left": 67,
+                      "lost": 4,
+                      "n": 100,
+                      "right": 70
+                    },
+                    "D2 vs C A": {
+                      "fixed": 11,
+                      "left": 41,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 33
+                    },
+                    "D2 vs C B": {
+                      "fixed": 9,
+                      "left": 40,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 34
+                    },
+                    "D2 vs C all": {
+                      "fixed": 20,
+                      "left": 81,
+                      "lost": 6,
+                      "n": 100,
+                      "right": 67
+                    },
+                    "D2 vs H A": {
+                      "fixed": 0,
+                      "left": 41,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 41
+                    },
+                    "D2 vs H B": {
+                      "fixed": 0,
+                      "left": 40,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 41
+                    },
+                    "D2 vs H all": {
+                      "fixed": 0,
+                      "left": 81,
+                      "lost": 1,
+                      "n": 100,
+                      "right": 82
+                    },
+                    "D2 vs M4 A": {
+                      "fixed": 11,
+                      "left": 41,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 34
+                    },
+                    "D2 vs M4 B": {
+                      "fixed": 9,
+                      "left": 40,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 34
+                    },
+                    "D2 vs M4 all": {
+                      "fixed": 20,
+                      "left": 81,
+                      "lost": 7,
+                      "n": 100,
+                      "right": 68
+                    },
+                    "D2 vs U A": {
+                      "fixed": 8,
+                      "left": 41,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 36
+                    },
+                    "D2 vs U B": {
+                      "fixed": 10,
+                      "left": 40,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 34
+                    },
+                    "D2 vs U all": {
+                      "fixed": 18,
+                      "left": 81,
+                      "lost": 7,
+                      "n": 100,
+                      "right": 70
+                    },
+                    "H vs C A": {
+                      "fixed": 11,
+                      "left": 41,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 33
+                    },
+                    "H vs C B": {
+                      "fixed": 9,
+                      "left": 41,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 34
+                    },
+                    "H vs C all": {
+                      "fixed": 20,
+                      "left": 82,
+                      "lost": 5,
+                      "n": 100,
+                      "right": 67
+                    },
+                    "H vs M4 A": {
+                      "fixed": 11,
+                      "left": 41,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 34
+                    },
+                    "H vs M4 B": {
+                      "fixed": 9,
+                      "left": 41,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 34
+                    },
+                    "H vs M4 all": {
+                      "fixed": 20,
+                      "left": 82,
+                      "lost": 6,
+                      "n": 100,
+                      "right": 68
+                    },
+                    "H vs U A": {
+                      "fixed": 8,
+                      "left": 41,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 36
+                    },
+                    "H vs U B": {
+                      "fixed": 10,
+                      "left": 41,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 34
+                    },
+                    "H vs U all": {
+                      "fixed": 18,
+                      "left": 82,
+                      "lost": 6,
+                      "n": 100,
+                      "right": 70
+                    },
+                    "P vs C A": {
+                      "fixed": 12,
+                      "left": 42,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 33
+                    },
+                    "P vs C B": {
+                      "fixed": 10,
+                      "left": 41,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 34
+                    },
+                    "P vs C all": {
+                      "fixed": 22,
+                      "left": 83,
+                      "lost": 6,
+                      "n": 100,
+                      "right": 67
+                    },
+                    "P vs D2 A": {
+                      "fixed": 1,
+                      "left": 42,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 41
+                    },
+                    "P vs D2 B": {
+                      "fixed": 1,
+                      "left": 41,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 40
+                    },
+                    "P vs D2 all": {
+                      "fixed": 2,
+                      "left": 83,
+                      "lost": 0,
+                      "n": 100,
+                      "right": 81
+                    },
+                    "P vs H A": {
+                      "fixed": 1,
+                      "left": 42,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 41
+                    },
+                    "P vs H B": {
+                      "fixed": 1,
+                      "left": 41,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 41
+                    },
+                    "P vs H all": {
+                      "fixed": 2,
+                      "left": 83,
+                      "lost": 1,
+                      "n": 100,
+                      "right": 82
+                    },
+                    "P vs M4 A": {
+                      "fixed": 12,
+                      "left": 42,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 34
+                    },
+                    "P vs M4 B": {
+                      "fixed": 10,
+                      "left": 41,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 34
+                    },
+                    "P vs M4 all": {
+                      "fixed": 22,
+                      "left": 83,
+                      "lost": 7,
+                      "n": 100,
+                      "right": 68
+                    },
+                    "P vs R A": {
+                      "fixed": 7,
+                      "left": 42,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 39
+                    },
+                    "P vs R B": {
+                      "fixed": 4,
+                      "left": 41,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 39
+                    },
+                    "P vs R all": {
+                      "fixed": 11,
+                      "left": 83,
+                      "lost": 6,
+                      "n": 100,
+                      "right": 78
+                    },
+                    "P vs T A": {
+                      "fixed": 4,
+                      "left": 42,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 41
+                    },
+                    "P vs T B": {
+                      "fixed": 3,
+                      "left": 41,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 40
+                    },
+                    "P vs T all": {
+                      "fixed": 7,
+                      "left": 83,
+                      "lost": 5,
+                      "n": 100,
+                      "right": 81
+                    },
+                    "P vs U A": {
+                      "fixed": 9,
+                      "left": 42,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 36
+                    },
+                    "P vs U B": {
+                      "fixed": 11,
+                      "left": 41,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 34
+                    },
+                    "P vs U all": {
+                      "fixed": 20,
+                      "left": 83,
+                      "lost": 7,
+                      "n": 100,
+                      "right": 70
+                    },
+                    "R vs C A": {
+                      "fixed": 7,
+                      "left": 39,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 33
+                    },
+                    "R vs C B": {
+                      "fixed": 6,
+                      "left": 39,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 34
+                    },
+                    "R vs C all": {
+                      "fixed": 13,
+                      "left": 78,
+                      "lost": 2,
+                      "n": 100,
+                      "right": 67
+                    },
+                    "R vs D2 A": {
+                      "fixed": 5,
+                      "left": 39,
+                      "lost": 7,
+                      "n": 50,
+                      "right": 41
+                    },
+                    "R vs D2 B": {
+                      "fixed": 2,
+                      "left": 39,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 40
+                    },
+                    "R vs D2 all": {
+                      "fixed": 7,
+                      "left": 78,
+                      "lost": 10,
+                      "n": 100,
+                      "right": 81
+                    },
+                    "R vs H A": {
+                      "fixed": 5,
+                      "left": 39,
+                      "lost": 7,
+                      "n": 50,
+                      "right": 41
+                    },
+                    "R vs H B": {
+                      "fixed": 1,
+                      "left": 39,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 41
+                    },
+                    "R vs H all": {
+                      "fixed": 6,
+                      "left": 78,
+                      "lost": 10,
+                      "n": 100,
+                      "right": 82
+                    },
+                    "R vs M4 A": {
+                      "fixed": 6,
+                      "left": 39,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 34
+                    },
+                    "R vs M4 B": {
+                      "fixed": 6,
+                      "left": 39,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 34
+                    },
+                    "R vs M4 all": {
+                      "fixed": 12,
+                      "left": 78,
+                      "lost": 2,
+                      "n": 100,
+                      "right": 68
+                    },
+                    "R vs U A": {
+                      "fixed": 4,
+                      "left": 39,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 36
+                    },
+                    "R vs U B": {
+                      "fixed": 7,
+                      "left": 39,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 34
+                    },
+                    "R vs U all": {
+                      "fixed": 11,
+                      "left": 78,
+                      "lost": 3,
+                      "n": 100,
+                      "right": 70
+                    },
+                    "T vs C A": {
+                      "fixed": 9,
+                      "left": 41,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 33
+                    },
+                    "T vs C B": {
+                      "fixed": 9,
+                      "left": 40,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 34
+                    },
+                    "T vs C all": {
+                      "fixed": 18,
+                      "left": 81,
+                      "lost": 4,
+                      "n": 100,
+                      "right": 67
+                    },
+                    "T vs D2 A": {
+                      "fixed": 3,
+                      "left": 41,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 41
+                    },
+                    "T vs D2 B": {
+                      "fixed": 2,
+                      "left": 40,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 40
+                    },
+                    "T vs D2 all": {
+                      "fixed": 5,
+                      "left": 81,
+                      "lost": 5,
+                      "n": 100,
+                      "right": 81
+                    },
+                    "T vs H A": {
+                      "fixed": 3,
+                      "left": 41,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 41
+                    },
+                    "T vs H B": {
+                      "fixed": 1,
+                      "left": 40,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 41
+                    },
+                    "T vs H all": {
+                      "fixed": 4,
+                      "left": 81,
+                      "lost": 5,
+                      "n": 100,
+                      "right": 82
+                    },
+                    "T vs M4 A": {
+                      "fixed": 8,
+                      "left": 41,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 34
+                    },
+                    "T vs M4 B": {
+                      "fixed": 9,
+                      "left": 40,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 34
+                    },
+                    "T vs M4 all": {
+                      "fixed": 17,
+                      "left": 81,
+                      "lost": 4,
+                      "n": 100,
+                      "right": 68
+                    },
+                    "T vs R A": {
+                      "fixed": 4,
+                      "left": 41,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 39
+                    },
+                    "T vs R B": {
+                      "fixed": 3,
+                      "left": 40,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 39
+                    },
+                    "T vs R all": {
+                      "fixed": 7,
+                      "left": 81,
+                      "lost": 4,
+                      "n": 100,
+                      "right": 78
+                    },
+                    "T vs U A": {
+                      "fixed": 6,
+                      "left": 41,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 36
+                    },
+                    "T vs U B": {
+                      "fixed": 10,
+                      "left": 40,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 34
+                    },
+                    "T vs U all": {
+                      "fixed": 16,
+                      "left": 81,
+                      "lost": 5,
+                      "n": 100,
+                      "right": 70
+                    },
+                    "U vs M4 A": {
+                      "fixed": 3,
+                      "left": 36,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 34
+                    },
+                    "U vs M4 B": {
+                      "fixed": 1,
+                      "left": 34,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 34
+                    },
+                    "U vs M4 all": {
+                      "fixed": 4,
+                      "left": 70,
+                      "lost": 2,
+                      "n": 100,
+                      "right": 68
+                    }
+                  },
+                  "seed": 3,
+                  "stats": {
+                    "C": {
+                      "ACC": 67.0,
+                      "AUC": 0.764,
+                      "F1": 0.6576408341114224,
+                      "Kappa": 0.3400000000000001,
+                      "L": 0.48,
+                      "R": 0.86
+                    },
+                    "D2": {
+                      "ACC": 81.0,
+                      "AUC": 0.9044,
+                      "F1": 0.8090644156366193,
+                      "Kappa": 0.6200000000000001,
+                      "L": 0.74,
+                      "R": 0.88
+                    },
+                    "H": {
+                      "ACC": 82.0,
+                      "AUC": 0.8908,
+                      "F1": 0.818840579710145,
+                      "Kappa": 0.6399999999999999,
+                      "L": 0.74,
+                      "R": 0.9
+                    },
+                    "M4": {
+                      "ACC": 68.0,
+                      "AUC": 0.7648,
+                      "F1": 0.6692848284415047,
+                      "Kappa": 0.3600000000000001,
+                      "L": 0.5,
+                      "R": 0.86
+                    },
+                    "P": {
+                      "ACC": 83.0,
+                      "AUC": 0.9116,
+                      "F1": 0.8295739348370927,
+                      "Kappa": 0.6599999999999999,
+                      "L": 0.78,
+                      "R": 0.88
+                    },
+                    "R": {
+                      "ACC": 78.0,
+                      "AUC": 0.8396,
+                      "F1": 0.7777777777777778,
+                      "Kappa": 0.56,
+                      "L": 0.68,
+                      "R": 0.88
+                    },
+                    "T": {
+                      "ACC": 81.0,
+                      "AUC": 0.8772,
+                      "F1": 0.8084484323016433,
+                      "Kappa": 0.6200000000000001,
+                      "L": 0.72,
+                      "R": 0.9
+                    },
+                    "U": {
+                      "ACC": 70.0,
+                      "AUC": 0.7712,
+                      "F1": 0.6921182266009853,
+                      "Kappa": 0.3999999999999999,
+                      "L": 0.54,
+                      "R": 0.86
+                    }
+                  },
+                  "values": {
+                    "C-D2": -14.0,
+                    "C-H": -15.0,
+                    "C-M4": -1.0,
+                    "C-P": -16.0,
+                    "C-R": -11.0,
+                    "C-T": -14.0,
+                    "C-U": -3.0,
+                    "C_ACC": 67.0,
+                    "C_AUC": 0.764,
+                    "C_F1": 0.6576408341114224,
+                    "C_Kappa": 0.3400000000000001,
+                    "C_L": 0.48,
+                    "C_R": 0.86,
+                    "D2-C": 14.0,
+                    "D2-H": -1.0,
+                    "D2-M4": 13.0,
+                    "D2-P": -2.0,
+                    "D2-R": 3.0,
+                    "D2-T": 0.0,
+                    "D2-U": 11.0,
+                    "D2_ACC": 81.0,
+                    "D2_AUC": 0.9044,
+                    "D2_F1": 0.8090644156366193,
+                    "D2_Kappa": 0.6200000000000001,
+                    "D2_L": 0.74,
+                    "D2_R": 0.88,
+                    "H-C": 15.0,
+                    "H-D2": 1.0,
+                    "H-M4": 14.0,
+                    "H-P": -1.0,
+                    "H-R": 4.0,
+                    "H-T": 1.0,
+                    "H-U": 12.0,
+                    "H_ACC": 82.0,
+                    "H_AUC": 0.8908,
+                    "H_F1": 0.818840579710145,
+                    "H_Kappa": 0.6399999999999999,
+                    "H_L": 0.74,
+                    "H_R": 0.9,
+                    "I": 4.0,
+                    "M4-C": 1.0,
+                    "M4-D2": -13.0,
+                    "M4-H": -14.0,
+                    "M4-P": -15.0,
+                    "M4-R": -10.0,
+                    "M4-T": -13.0,
+                    "M4-U": -2.0,
+                    "M4_ACC": 68.0,
+                    "M4_AUC": 0.7648,
+                    "M4_F1": 0.6692848284415047,
+                    "M4_Kappa": 0.3600000000000001,
+                    "M4_L": 0.5,
+                    "M4_R": 0.86,
+                    "P-C": 16.0,
+                    "P-D2": 2.0,
+                    "P-H": 1.0,
+                    "P-M4": 15.0,
+                    "P-R": 5.0,
+                    "P-T": 2.0,
+                    "P-U": 13.0,
+                    "P_ACC": 83.0,
+                    "P_AUC": 0.9116,
+                    "P_F1": 0.8295739348370927,
+                    "P_Kappa": 0.6599999999999999,
+                    "P_L": 0.78,
+                    "P_R": 0.88,
+                    "R-C": 11.0,
+                    "R-D2": -3.0,
+                    "R-H": -4.0,
+                    "R-M4": 10.0,
+                    "R-P": -5.0,
+                    "R-T": -3.0,
+                    "R-U": 8.0,
+                    "R_ACC": 78.0,
+                    "R_AUC": 0.8396,
+                    "R_F1": 0.7777777777777778,
+                    "R_Kappa": 0.56,
+                    "R_L": 0.68,
+                    "R_R": 0.88,
+                    "T-C": 14.0,
+                    "T-D2": 0.0,
+                    "T-H": -1.0,
+                    "T-M4": 13.0,
+                    "T-P": -2.0,
+                    "T-R": 3.0,
+                    "T-U": 11.0,
+                    "T_ACC": 81.0,
+                    "T_AUC": 0.8772,
+                    "T_F1": 0.8084484323016433,
+                    "T_Kappa": 0.6200000000000001,
+                    "T_L": 0.72,
+                    "T_R": 0.9,
+                    "U-C": 3.0,
+                    "U-D2": -11.0,
+                    "U-H": -12.0,
+                    "U-M4": 2.0,
+                    "U-P": -13.0,
+                    "U-R": -8.0,
+                    "U-T": -11.0,
+                    "U_ACC": 70.0,
+                    "U_AUC": 0.7712,
+                    "U_F1": 0.6921182266009853,
+                    "U_Kappa": 0.3999999999999999,
+                    "U_L": 0.54,
+                    "U_R": 0.86,
+                    "augmentation": 14.0,
+                    "bn": -1.0,
+                    "mirror_x_temporal": -9.0
+                  }
+                },
+                {
+                  "costs": {
+                    "C": [
+                      32.924,
+                      253,
+                      false,
+                      9
+                    ],
+                    "D2": [
+                      50.217,
+                      1573,
+                      false,
+                      3
+                    ],
+                    "H": [
+                      57.693,
+                      1573,
+                      false,
+                      7
+                    ],
+                    "R": [
+                      46.616,
+                      1573,
+                      false,
+                      6
+                    ],
+                    "T": [
+                      46.675,
+                      1573,
+                      false,
+                      5
+                    ],
+                    "U": [
+                      36.299,
+                      689,
+                      false,
+                      5
+                    ]
+                  },
+                  "outer": 2,
+                  "pairs": {
+                    "C vs M4 A": {
+                      "fixed": 1,
+                      "left": 49,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "C vs M4 B": {
+                      "fixed": 0,
+                      "left": 43,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "C vs M4 all": {
+                      "fixed": 1,
+                      "left": 92,
+                      "lost": 1,
+                      "n": 100,
+                      "right": 92
+                    },
+                    "C vs U A": {
+                      "fixed": 1,
+                      "left": 49,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "C vs U B": {
+                      "fixed": 0,
+                      "left": 43,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "C vs U all": {
+                      "fixed": 1,
+                      "left": 92,
+                      "lost": 1,
+                      "n": 100,
+                      "right": 92
+                    },
+                    "D2 vs C A": {
+                      "fixed": 1,
+                      "left": 50,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "D2 vs C B": {
+                      "fixed": 0,
+                      "left": 40,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "D2 vs C all": {
+                      "fixed": 1,
+                      "left": 90,
+                      "lost": 3,
+                      "n": 100,
+                      "right": 92
+                    },
+                    "D2 vs H A": {
+                      "fixed": 1,
+                      "left": 50,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "D2 vs H B": {
+                      "fixed": 1,
+                      "left": 40,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 40
+                    },
+                    "D2 vs H all": {
+                      "fixed": 2,
+                      "left": 90,
+                      "lost": 1,
+                      "n": 100,
+                      "right": 89
+                    },
+                    "D2 vs M4 A": {
+                      "fixed": 1,
+                      "left": 50,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "D2 vs M4 B": {
+                      "fixed": 0,
+                      "left": 40,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "D2 vs M4 all": {
+                      "fixed": 1,
+                      "left": 90,
+                      "lost": 3,
+                      "n": 100,
+                      "right": 92
+                    },
+                    "D2 vs U A": {
+                      "fixed": 1,
+                      "left": 50,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "D2 vs U B": {
+                      "fixed": 0,
+                      "left": 40,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "D2 vs U all": {
+                      "fixed": 1,
+                      "left": 90,
+                      "lost": 3,
+                      "n": 100,
+                      "right": 92
+                    },
+                    "H vs C A": {
+                      "fixed": 1,
+                      "left": 49,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "H vs C B": {
+                      "fixed": 1,
+                      "left": 40,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "H vs C all": {
+                      "fixed": 2,
+                      "left": 89,
+                      "lost": 5,
+                      "n": 100,
+                      "right": 92
+                    },
+                    "H vs M4 A": {
+                      "fixed": 1,
+                      "left": 49,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "H vs M4 B": {
+                      "fixed": 1,
+                      "left": 40,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "H vs M4 all": {
+                      "fixed": 2,
+                      "left": 89,
+                      "lost": 5,
+                      "n": 100,
+                      "right": 92
+                    },
+                    "H vs U A": {
+                      "fixed": 1,
+                      "left": 49,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "H vs U B": {
+                      "fixed": 1,
+                      "left": 40,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "H vs U all": {
+                      "fixed": 2,
+                      "left": 89,
+                      "lost": 5,
+                      "n": 100,
+                      "right": 92
+                    },
+                    "P vs C A": {
+                      "fixed": 1,
+                      "left": 50,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "P vs C B": {
+                      "fixed": 1,
+                      "left": 40,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "P vs C all": {
+                      "fixed": 2,
+                      "left": 90,
+                      "lost": 4,
+                      "n": 100,
+                      "right": 92
+                    },
+                    "P vs D2 A": {
+                      "fixed": 0,
+                      "left": 50,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 50
+                    },
+                    "P vs D2 B": {
+                      "fixed": 1,
+                      "left": 40,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 40
+                    },
+                    "P vs D2 all": {
+                      "fixed": 1,
+                      "left": 90,
+                      "lost": 1,
+                      "n": 100,
+                      "right": 90
+                    },
+                    "P vs H A": {
+                      "fixed": 1,
+                      "left": 50,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "P vs H B": {
+                      "fixed": 0,
+                      "left": 40,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 40
+                    },
+                    "P vs H all": {
+                      "fixed": 1,
+                      "left": 90,
+                      "lost": 0,
+                      "n": 100,
+                      "right": 89
+                    },
+                    "P vs M4 A": {
+                      "fixed": 1,
+                      "left": 50,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "P vs M4 B": {
+                      "fixed": 1,
+                      "left": 40,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "P vs M4 all": {
+                      "fixed": 2,
+                      "left": 90,
+                      "lost": 4,
+                      "n": 100,
+                      "right": 92
+                    },
+                    "P vs R A": {
+                      "fixed": 1,
+                      "left": 50,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "P vs R B": {
+                      "fixed": 1,
+                      "left": 40,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 40
+                    },
+                    "P vs R all": {
+                      "fixed": 2,
+                      "left": 90,
+                      "lost": 1,
+                      "n": 100,
+                      "right": 89
+                    },
+                    "P vs T A": {
+                      "fixed": 1,
+                      "left": 50,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "P vs T B": {
+                      "fixed": 0,
+                      "left": 40,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 41
+                    },
+                    "P vs T all": {
+                      "fixed": 1,
+                      "left": 90,
+                      "lost": 1,
+                      "n": 100,
+                      "right": 90
+                    },
+                    "P vs U A": {
+                      "fixed": 1,
+                      "left": 50,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "P vs U B": {
+                      "fixed": 1,
+                      "left": 40,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "P vs U all": {
+                      "fixed": 2,
+                      "left": 90,
+                      "lost": 4,
+                      "n": 100,
+                      "right": 92
+                    },
+                    "R vs C A": {
+                      "fixed": 1,
+                      "left": 49,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "R vs C B": {
+                      "fixed": 1,
+                      "left": 40,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "R vs C all": {
+                      "fixed": 2,
+                      "left": 89,
+                      "lost": 5,
+                      "n": 100,
+                      "right": 92
+                    },
+                    "R vs D2 A": {
+                      "fixed": 0,
+                      "left": 49,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 50
+                    },
+                    "R vs D2 B": {
+                      "fixed": 2,
+                      "left": 40,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 40
+                    },
+                    "R vs D2 all": {
+                      "fixed": 2,
+                      "left": 89,
+                      "lost": 3,
+                      "n": 100,
+                      "right": 90
+                    },
+                    "R vs H A": {
+                      "fixed": 1,
+                      "left": 49,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "R vs H B": {
+                      "fixed": 1,
+                      "left": 40,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 40
+                    },
+                    "R vs H all": {
+                      "fixed": 2,
+                      "left": 89,
+                      "lost": 2,
+                      "n": 100,
+                      "right": 89
+                    },
+                    "R vs M4 A": {
+                      "fixed": 1,
+                      "left": 49,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "R vs M4 B": {
+                      "fixed": 1,
+                      "left": 40,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "R vs M4 all": {
+                      "fixed": 2,
+                      "left": 89,
+                      "lost": 5,
+                      "n": 100,
+                      "right": 92
+                    },
+                    "R vs U A": {
+                      "fixed": 1,
+                      "left": 49,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "R vs U B": {
+                      "fixed": 1,
+                      "left": 40,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "R vs U all": {
+                      "fixed": 2,
+                      "left": 89,
+                      "lost": 5,
+                      "n": 100,
+                      "right": 92
+                    },
+                    "T vs C A": {
+                      "fixed": 0,
+                      "left": 49,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "T vs C B": {
+                      "fixed": 1,
+                      "left": 41,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "T vs C all": {
+                      "fixed": 1,
+                      "left": 90,
+                      "lost": 3,
+                      "n": 100,
+                      "right": 92
+                    },
+                    "T vs D2 A": {
+                      "fixed": 0,
+                      "left": 49,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 50
+                    },
+                    "T vs D2 B": {
+                      "fixed": 2,
+                      "left": 41,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 40
+                    },
+                    "T vs D2 all": {
+                      "fixed": 2,
+                      "left": 90,
+                      "lost": 2,
+                      "n": 100,
+                      "right": 90
+                    },
+                    "T vs H A": {
+                      "fixed": 1,
+                      "left": 49,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "T vs H B": {
+                      "fixed": 1,
+                      "left": 41,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 40
+                    },
+                    "T vs H all": {
+                      "fixed": 2,
+                      "left": 90,
+                      "lost": 1,
+                      "n": 100,
+                      "right": 89
+                    },
+                    "T vs M4 A": {
+                      "fixed": 1,
+                      "left": 49,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "T vs M4 B": {
+                      "fixed": 1,
+                      "left": 41,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "T vs M4 all": {
+                      "fixed": 2,
+                      "left": 90,
+                      "lost": 4,
+                      "n": 100,
+                      "right": 92
+                    },
+                    "T vs R A": {
+                      "fixed": 1,
+                      "left": 49,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "T vs R B": {
+                      "fixed": 2,
+                      "left": 41,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 40
+                    },
+                    "T vs R all": {
+                      "fixed": 3,
+                      "left": 90,
+                      "lost": 2,
+                      "n": 100,
+                      "right": 89
+                    },
+                    "T vs U A": {
+                      "fixed": 1,
+                      "left": 49,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "T vs U B": {
+                      "fixed": 1,
+                      "left": 41,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "T vs U all": {
+                      "fixed": 2,
+                      "left": 90,
+                      "lost": 4,
+                      "n": 100,
+                      "right": 92
+                    },
+                    "U vs M4 A": {
+                      "fixed": 0,
+                      "left": 49,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "U vs M4 B": {
+                      "fixed": 0,
+                      "left": 43,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "U vs M4 all": {
+                      "fixed": 0,
+                      "left": 92,
+                      "lost": 0,
+                      "n": 100,
+                      "right": 92
+                    }
+                  },
+                  "seed": 3,
+                  "stats": {
+                    "C": {
+                      "ACC": 92.0,
+                      "AUC": 0.9648,
+                      "F1": 0.9198717948717949,
+                      "Kappa": 0.8400000000000001,
+                      "L": 0.88,
+                      "R": 0.96
+                    },
+                    "D2": {
+                      "ACC": 90.0,
+                      "AUC": 0.978,
+                      "F1": 0.8993558776167472,
+                      "Kappa": 0.8,
+                      "L": 0.82,
+                      "R": 0.98
+                    },
+                    "H": {
+                      "ACC": 89.0,
+                      "AUC": 0.976,
+                      "F1": 0.8886526976414617,
+                      "Kappa": 0.78,
+                      "L": 0.78,
+                      "R": 1.0
+                    },
+                    "M4": {
+                      "ACC": 92.0,
+                      "AUC": 0.9672,
+                      "F1": 0.9198717948717949,
+                      "Kappa": 0.8400000000000001,
+                      "L": 0.88,
+                      "R": 0.96
+                    },
+                    "P": {
+                      "ACC": 90.0,
+                      "AUC": 0.9788,
+                      "F1": 0.898989898989899,
+                      "Kappa": 0.8,
+                      "L": 0.8,
+                      "R": 1.0
+                    },
+                    "R": {
+                      "ACC": 89.0,
+                      "AUC": 0.9752,
+                      "F1": 0.8886526976414617,
+                      "Kappa": 0.78,
+                      "L": 0.78,
+                      "R": 1.0
+                    },
+                    "T": {
+                      "ACC": 90.0,
+                      "AUC": 0.9576,
+                      "F1": 0.8993558776167472,
+                      "Kappa": 0.8,
+                      "L": 0.82,
+                      "R": 0.98
+                    },
+                    "U": {
+                      "ACC": 92.0,
+                      "AUC": 0.9644,
+                      "F1": 0.9198717948717949,
+                      "Kappa": 0.8400000000000001,
+                      "L": 0.88,
+                      "R": 0.96
+                    }
+                  },
+                  "values": {
+                    "C-D2": 2.0,
+                    "C-H": 3.0,
+                    "C-M4": 0.0,
+                    "C-P": 2.0,
+                    "C-R": 3.0,
+                    "C-T": 2.0,
+                    "C-U": 0.0,
+                    "C_ACC": 92.0,
+                    "C_AUC": 0.9648,
+                    "C_F1": 0.9198717948717949,
+                    "C_Kappa": 0.8400000000000001,
+                    "C_L": 0.88,
+                    "C_R": 0.96,
+                    "D2-C": -2.0,
+                    "D2-H": 1.0,
+                    "D2-M4": -2.0,
+                    "D2-P": 0.0,
+                    "D2-R": 1.0,
+                    "D2-T": 0.0,
+                    "D2-U": -2.0,
+                    "D2_ACC": 90.0,
+                    "D2_AUC": 0.978,
+                    "D2_F1": 0.8993558776167472,
+                    "D2_Kappa": 0.8,
+                    "D2_L": 0.82,
+                    "D2_R": 0.98,
+                    "H-C": -3.0,
+                    "H-D2": -1.0,
+                    "H-M4": -3.0,
+                    "H-P": -1.0,
+                    "H-R": 0.0,
+                    "H-T": -1.0,
+                    "H-U": -3.0,
+                    "H_ACC": 89.0,
+                    "H_AUC": 0.976,
+                    "H_F1": 0.8886526976414617,
+                    "H_Kappa": 0.78,
+                    "H_L": 0.78,
+                    "H_R": 1.0,
+                    "I": 1.0,
+                    "M4-C": 0.0,
+                    "M4-D2": 2.0,
+                    "M4-H": 3.0,
+                    "M4-P": 2.0,
+                    "M4-R": 3.0,
+                    "M4-T": 2.0,
+                    "M4-U": 0.0,
+                    "M4_ACC": 92.0,
+                    "M4_AUC": 0.9672,
+                    "M4_F1": 0.9198717948717949,
+                    "M4_Kappa": 0.8400000000000001,
+                    "M4_L": 0.88,
+                    "M4_R": 0.96,
+                    "P-C": -2.0,
+                    "P-D2": 0.0,
+                    "P-H": 1.0,
+                    "P-M4": -2.0,
+                    "P-R": 1.0,
+                    "P-T": 0.0,
+                    "P-U": -2.0,
+                    "P_ACC": 90.0,
+                    "P_AUC": 0.9788,
+                    "P_F1": 0.898989898989899,
+                    "P_Kappa": 0.8,
+                    "P_L": 0.8,
+                    "P_R": 1.0,
+                    "R-C": -3.0,
+                    "R-D2": -1.0,
+                    "R-H": 0.0,
+                    "R-M4": -3.0,
+                    "R-P": -1.0,
+                    "R-T": -1.0,
+                    "R-U": -3.0,
+                    "R_ACC": 89.0,
+                    "R_AUC": 0.9752,
+                    "R_F1": 0.8886526976414617,
+                    "R_Kappa": 0.78,
+                    "R_L": 0.78,
+                    "R_R": 1.0,
+                    "T-C": -2.0,
+                    "T-D2": 0.0,
+                    "T-H": 1.0,
+                    "T-M4": -2.0,
+                    "T-P": 0.0,
+                    "T-R": 1.0,
+                    "T-U": -2.0,
+                    "T_ACC": 90.0,
+                    "T_AUC": 0.9576,
+                    "T_F1": 0.8993558776167472,
+                    "T_Kappa": 0.8,
+                    "T_L": 0.82,
+                    "T_R": 0.98,
+                    "U-C": 0.0,
+                    "U-D2": 2.0,
+                    "U-H": 3.0,
+                    "U-M4": 0.0,
+                    "U-P": 2.0,
+                    "U-R": 3.0,
+                    "U-T": 2.0,
+                    "U_ACC": 92.0,
+                    "U_AUC": 0.9644,
+                    "U_F1": 0.9198717948717949,
+                    "U_Kappa": 0.8400000000000001,
+                    "U_L": 0.88,
+                    "U_R": 0.96,
+                    "augmentation": -2.5,
+                    "bn": 0.5,
+                    "mirror_x_temporal": 3.0
+                  }
+                },
+                {
+                  "costs": {
+                    "C": [
+                      29.079,
+                      185,
+                      false,
+                      8
+                    ],
+                    "D2": [
+                      77.368,
+                      1573,
+                      false,
+                      5
+                    ],
+                    "H": [
+                      48.952,
+                      1573,
+                      false,
+                      3
+                    ],
+                    "R": [
+                      41.874,
+                      1573,
+                      false,
+                      2
+                    ],
+                    "T": [
+                      66.825,
+                      1573,
+                      false,
+                      9
+                    ],
+                    "U": [
+                      39.434,
+                      1573,
+                      false,
+                      7
+                    ]
+                  },
+                  "outer": 3,
+                  "pairs": {
+                    "C vs M4 A": {
+                      "fixed": 2,
+                      "left": 25,
+                      "lost": 2,
+                      "n": 40,
+                      "right": 25
+                    },
+                    "C vs M4 B": {
+                      "fixed": 1,
+                      "left": 41,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "C vs M4 all": {
+                      "fixed": 3,
+                      "left": 66,
+                      "lost": 5,
+                      "n": 90,
+                      "right": 68
+                    },
+                    "C vs U A": {
+                      "fixed": 3,
+                      "left": 25,
+                      "lost": 1,
+                      "n": 40,
+                      "right": 23
+                    },
+                    "C vs U B": {
+                      "fixed": 0,
+                      "left": 41,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 44
+                    },
+                    "C vs U all": {
+                      "fixed": 3,
+                      "left": 66,
+                      "lost": 4,
+                      "n": 90,
+                      "right": 67
+                    },
+                    "D2 vs C A": {
+                      "fixed": 9,
+                      "left": 31,
+                      "lost": 3,
+                      "n": 40,
+                      "right": 25
+                    },
+                    "D2 vs C B": {
+                      "fixed": 9,
+                      "left": 45,
+                      "lost": 5,
+                      "n": 50,
+                      "right": 41
+                    },
+                    "D2 vs C all": {
+                      "fixed": 18,
+                      "left": 76,
+                      "lost": 8,
+                      "n": 90,
+                      "right": 66
+                    },
+                    "D2 vs H A": {
+                      "fixed": 2,
+                      "left": 31,
+                      "lost": 3,
+                      "n": 40,
+                      "right": 32
+                    },
+                    "D2 vs H B": {
+                      "fixed": 7,
+                      "left": 45,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 41
+                    },
+                    "D2 vs H all": {
+                      "fixed": 9,
+                      "left": 76,
+                      "lost": 6,
+                      "n": 90,
+                      "right": 73
+                    },
+                    "D2 vs M4 A": {
+                      "fixed": 9,
+                      "left": 31,
+                      "lost": 3,
+                      "n": 40,
+                      "right": 25
+                    },
+                    "D2 vs M4 B": {
+                      "fixed": 6,
+                      "left": 45,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "D2 vs M4 all": {
+                      "fixed": 15,
+                      "left": 76,
+                      "lost": 7,
+                      "n": 90,
+                      "right": 68
+                    },
+                    "D2 vs U A": {
+                      "fixed": 10,
+                      "left": 31,
+                      "lost": 2,
+                      "n": 40,
+                      "right": 23
+                    },
+                    "D2 vs U B": {
+                      "fixed": 6,
+                      "left": 45,
+                      "lost": 5,
+                      "n": 50,
+                      "right": 44
+                    },
+                    "D2 vs U all": {
+                      "fixed": 16,
+                      "left": 76,
+                      "lost": 7,
+                      "n": 90,
+                      "right": 67
+                    },
+                    "H vs C A": {
+                      "fixed": 9,
+                      "left": 32,
+                      "lost": 2,
+                      "n": 40,
+                      "right": 25
+                    },
+                    "H vs C B": {
+                      "fixed": 5,
+                      "left": 41,
+                      "lost": 5,
+                      "n": 50,
+                      "right": 41
+                    },
+                    "H vs C all": {
+                      "fixed": 14,
+                      "left": 73,
+                      "lost": 7,
+                      "n": 90,
+                      "right": 66
+                    },
+                    "H vs M4 A": {
+                      "fixed": 10,
+                      "left": 32,
+                      "lost": 3,
+                      "n": 40,
+                      "right": 25
+                    },
+                    "H vs M4 B": {
+                      "fixed": 3,
+                      "left": 41,
+                      "lost": 5,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "H vs M4 all": {
+                      "fixed": 13,
+                      "left": 73,
+                      "lost": 8,
+                      "n": 90,
+                      "right": 68
+                    },
+                    "H vs U A": {
+                      "fixed": 11,
+                      "left": 32,
+                      "lost": 2,
+                      "n": 40,
+                      "right": 23
+                    },
+                    "H vs U B": {
+                      "fixed": 2,
+                      "left": 41,
+                      "lost": 5,
+                      "n": 50,
+                      "right": 44
+                    },
+                    "H vs U all": {
+                      "fixed": 13,
+                      "left": 73,
+                      "lost": 7,
+                      "n": 90,
+                      "right": 67
+                    },
+                    "P vs C A": {
+                      "fixed": 8,
+                      "left": 31,
+                      "lost": 2,
+                      "n": 40,
+                      "right": 25
+                    },
+                    "P vs C B": {
+                      "fixed": 6,
+                      "left": 41,
+                      "lost": 6,
+                      "n": 50,
+                      "right": 41
+                    },
+                    "P vs C all": {
+                      "fixed": 14,
+                      "left": 72,
+                      "lost": 8,
+                      "n": 90,
+                      "right": 66
+                    },
+                    "P vs D2 A": {
+                      "fixed": 1,
+                      "left": 31,
+                      "lost": 1,
+                      "n": 40,
+                      "right": 31
+                    },
+                    "P vs D2 B": {
+                      "fixed": 1,
+                      "left": 41,
+                      "lost": 5,
+                      "n": 50,
+                      "right": 45
+                    },
+                    "P vs D2 all": {
+                      "fixed": 2,
+                      "left": 72,
+                      "lost": 6,
+                      "n": 90,
+                      "right": 76
+                    },
+                    "P vs H A": {
+                      "fixed": 2,
+                      "left": 31,
+                      "lost": 3,
+                      "n": 40,
+                      "right": 32
+                    },
+                    "P vs H B": {
+                      "fixed": 2,
+                      "left": 41,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 41
+                    },
+                    "P vs H all": {
+                      "fixed": 4,
+                      "left": 72,
+                      "lost": 5,
+                      "n": 90,
+                      "right": 73
+                    },
+                    "P vs M4 A": {
+                      "fixed": 8,
+                      "left": 31,
+                      "lost": 2,
+                      "n": 40,
+                      "right": 25
+                    },
+                    "P vs M4 B": {
+                      "fixed": 3,
+                      "left": 41,
+                      "lost": 5,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "P vs M4 all": {
+                      "fixed": 11,
+                      "left": 72,
+                      "lost": 7,
+                      "n": 90,
+                      "right": 68
+                    },
+                    "P vs R A": {
+                      "fixed": 8,
+                      "left": 31,
+                      "lost": 3,
+                      "n": 40,
+                      "right": 26
+                    },
+                    "P vs R B": {
+                      "fixed": 4,
+                      "left": 41,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 41
+                    },
+                    "P vs R all": {
+                      "fixed": 12,
+                      "left": 72,
+                      "lost": 7,
+                      "n": 90,
+                      "right": 67
+                    },
+                    "P vs T A": {
+                      "fixed": 3,
+                      "left": 31,
+                      "lost": 3,
+                      "n": 40,
+                      "right": 31
+                    },
+                    "P vs T B": {
+                      "fixed": 1,
+                      "left": 41,
+                      "lost": 7,
+                      "n": 50,
+                      "right": 47
+                    },
+                    "P vs T all": {
+                      "fixed": 4,
+                      "left": 72,
+                      "lost": 10,
+                      "n": 90,
+                      "right": 78
+                    },
+                    "P vs U A": {
+                      "fixed": 9,
+                      "left": 31,
+                      "lost": 1,
+                      "n": 40,
+                      "right": 23
+                    },
+                    "P vs U B": {
+                      "fixed": 3,
+                      "left": 41,
+                      "lost": 6,
+                      "n": 50,
+                      "right": 44
+                    },
+                    "P vs U all": {
+                      "fixed": 12,
+                      "left": 72,
+                      "lost": 7,
+                      "n": 90,
+                      "right": 67
+                    },
+                    "R vs C A": {
+                      "fixed": 5,
+                      "left": 26,
+                      "lost": 4,
+                      "n": 40,
+                      "right": 25
+                    },
+                    "R vs C B": {
+                      "fixed": 3,
+                      "left": 41,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 41
+                    },
+                    "R vs C all": {
+                      "fixed": 8,
+                      "left": 67,
+                      "lost": 7,
+                      "n": 90,
+                      "right": 66
+                    },
+                    "R vs D2 A": {
+                      "fixed": 4,
+                      "left": 26,
+                      "lost": 9,
+                      "n": 40,
+                      "right": 31
+                    },
+                    "R vs D2 B": {
+                      "fixed": 4,
+                      "left": 41,
+                      "lost": 8,
+                      "n": 50,
+                      "right": 45
+                    },
+                    "R vs D2 all": {
+                      "fixed": 8,
+                      "left": 67,
+                      "lost": 17,
+                      "n": 90,
+                      "right": 76
+                    },
+                    "R vs H A": {
+                      "fixed": 3,
+                      "left": 26,
+                      "lost": 9,
+                      "n": 40,
+                      "right": 32
+                    },
+                    "R vs H B": {
+                      "fixed": 5,
+                      "left": 41,
+                      "lost": 5,
+                      "n": 50,
+                      "right": 41
+                    },
+                    "R vs H all": {
+                      "fixed": 8,
+                      "left": 67,
+                      "lost": 14,
+                      "n": 90,
+                      "right": 73
+                    },
+                    "R vs M4 A": {
+                      "fixed": 4,
+                      "left": 26,
+                      "lost": 3,
+                      "n": 40,
+                      "right": 25
+                    },
+                    "R vs M4 B": {
+                      "fixed": 1,
+                      "left": 41,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "R vs M4 all": {
+                      "fixed": 5,
+                      "left": 67,
+                      "lost": 6,
+                      "n": 90,
+                      "right": 68
+                    },
+                    "R vs U A": {
+                      "fixed": 5,
+                      "left": 26,
+                      "lost": 2,
+                      "n": 40,
+                      "right": 23
+                    },
+                    "R vs U B": {
+                      "fixed": 1,
+                      "left": 41,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 44
+                    },
+                    "R vs U all": {
+                      "fixed": 6,
+                      "left": 67,
+                      "lost": 6,
+                      "n": 90,
+                      "right": 67
+                    },
+                    "T vs C A": {
+                      "fixed": 8,
+                      "left": 31,
+                      "lost": 2,
+                      "n": 40,
+                      "right": 25
+                    },
+                    "T vs C B": {
+                      "fixed": 6,
+                      "left": 47,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 41
+                    },
+                    "T vs C all": {
+                      "fixed": 14,
+                      "left": 78,
+                      "lost": 2,
+                      "n": 90,
+                      "right": 66
+                    },
+                    "T vs D2 A": {
+                      "fixed": 3,
+                      "left": 31,
+                      "lost": 3,
+                      "n": 40,
+                      "right": 31
+                    },
+                    "T vs D2 B": {
+                      "fixed": 5,
+                      "left": 47,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 45
+                    },
+                    "T vs D2 all": {
+                      "fixed": 8,
+                      "left": 78,
+                      "lost": 6,
+                      "n": 90,
+                      "right": 76
+                    },
+                    "T vs H A": {
+                      "fixed": 3,
+                      "left": 31,
+                      "lost": 4,
+                      "n": 40,
+                      "right": 32
+                    },
+                    "T vs H B": {
+                      "fixed": 6,
+                      "left": 47,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 41
+                    },
+                    "T vs H all": {
+                      "fixed": 9,
+                      "left": 78,
+                      "lost": 4,
+                      "n": 90,
+                      "right": 73
+                    },
+                    "T vs M4 A": {
+                      "fixed": 8,
+                      "left": 31,
+                      "lost": 2,
+                      "n": 40,
+                      "right": 25
+                    },
+                    "T vs M4 B": {
+                      "fixed": 4,
+                      "left": 47,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "T vs M4 all": {
+                      "fixed": 12,
+                      "left": 78,
+                      "lost": 2,
+                      "n": 90,
+                      "right": 68
+                    },
+                    "T vs R A": {
+                      "fixed": 8,
+                      "left": 31,
+                      "lost": 3,
+                      "n": 40,
+                      "right": 26
+                    },
+                    "T vs R B": {
+                      "fixed": 7,
+                      "left": 47,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 41
+                    },
+                    "T vs R all": {
+                      "fixed": 15,
+                      "left": 78,
+                      "lost": 4,
+                      "n": 90,
+                      "right": 67
+                    },
+                    "T vs U A": {
+                      "fixed": 9,
+                      "left": 31,
+                      "lost": 1,
+                      "n": 40,
+                      "right": 23
+                    },
+                    "T vs U B": {
+                      "fixed": 3,
+                      "left": 47,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 44
+                    },
+                    "T vs U all": {
+                      "fixed": 12,
+                      "left": 78,
+                      "lost": 1,
+                      "n": 90,
+                      "right": 67
+                    },
+                    "U vs M4 A": {
+                      "fixed": 0,
+                      "left": 23,
+                      "lost": 2,
+                      "n": 40,
+                      "right": 25
+                    },
+                    "U vs M4 B": {
+                      "fixed": 1,
+                      "left": 44,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "U vs M4 all": {
+                      "fixed": 1,
+                      "left": 67,
+                      "lost": 2,
+                      "n": 90,
+                      "right": 68
+                    }
+                  },
+                  "seed": 3,
+                  "stats": {
+                    "C": {
+                      "ACC": 73.33333333333333,
+                      "AUC": 0.7708641975308642,
+                      "F1": 0.7328055418109847,
+                      "Kappa": 0.46666666666666656,
+                      "L": 0.7777777777777778,
+                      "R": 0.6888888888888889
+                    },
+                    "D2": {
+                      "ACC": 84.44444444444444,
+                      "AUC": 0.9032098765432098,
+                      "F1": 0.8443675889328064,
+                      "Kappa": 0.6888888888888889,
+                      "L": 0.8666666666666667,
+                      "R": 0.8222222222222222
+                    },
+                    "H": {
+                      "ACC": 81.11111111111111,
+                      "AUC": 0.9125925925925926,
+                      "F1": 0.8070861177657294,
+                      "Kappa": 0.6222222222222222,
+                      "L": 0.6666666666666666,
+                      "R": 0.9555555555555556
+                    },
+                    "M4": {
+                      "ACC": 75.55555555555556,
+                      "AUC": 0.7891358024691358,
+                      "F1": 0.7544642857142858,
+                      "Kappa": 0.5111111111111111,
+                      "L": 0.8222222222222222,
+                      "R": 0.6888888888888889
+                    },
+                    "P": {
+                      "ACC": 80.0,
+                      "AUC": 0.891358024691358,
+                      "F1": 0.7996041563582384,
+                      "Kappa": 0.6000000000000001,
+                      "L": 0.7555555555555555,
+                      "R": 0.8444444444444444
+                    },
+                    "R": {
+                      "ACC": 74.44444444444444,
+                      "AUC": 0.7990123456790124,
+                      "F1": 0.7428890821016023,
+                      "Kappa": 0.48888888888888893,
+                      "L": 0.8222222222222222,
+                      "R": 0.6666666666666666
+                    },
+                    "T": {
+                      "ACC": 86.66666666666667,
+                      "AUC": 0.9180246913580247,
+                      "F1": 0.8666666666666667,
+                      "Kappa": 0.7333333333333334,
+                      "L": 0.8666666666666667,
+                      "R": 0.8666666666666667
+                    },
+                    "U": {
+                      "ACC": 74.44444444444444,
+                      "AUC": 0.7896296296296297,
+                      "F1": 0.7436532507739938,
+                      "Kappa": 0.48888888888888893,
+                      "L": 0.8,
+                      "R": 0.6888888888888889
+                    }
+                  },
+                  "values": {
+                    "C-D2": -11.11111111111111,
+                    "C-H": -7.777777777777778,
+                    "C-M4": -2.2222222222222223,
+                    "C-P": -6.666666666666667,
+                    "C-R": -1.1111111111111112,
+                    "C-T": -13.333333333333334,
+                    "C-U": -1.1111111111111112,
+                    "C_ACC": 73.33333333333333,
+                    "C_AUC": 0.7708641975308642,
+                    "C_F1": 0.7328055418109847,
+                    "C_Kappa": 0.46666666666666656,
+                    "C_L": 0.7777777777777778,
+                    "C_R": 0.6888888888888889,
+                    "D2-C": 11.11111111111111,
+                    "D2-H": 3.3333333333333335,
+                    "D2-M4": 8.88888888888889,
+                    "D2-P": 4.444444444444445,
+                    "D2-R": 10.0,
+                    "D2-T": -2.2222222222222223,
+                    "D2-U": 10.0,
+                    "D2_ACC": 84.44444444444444,
+                    "D2_AUC": 0.9032098765432098,
+                    "D2_F1": 0.8443675889328064,
+                    "D2_Kappa": 0.6888888888888889,
+                    "D2_L": 0.8666666666666667,
+                    "D2_R": 0.8222222222222222,
+                    "H-C": 7.777777777777778,
+                    "H-D2": -3.3333333333333335,
+                    "H-M4": 5.555555555555555,
+                    "H-P": 1.1111111111111112,
+                    "H-R": 6.666666666666667,
+                    "H-T": -5.555555555555555,
+                    "H-U": 6.666666666666667,
+                    "H_ACC": 81.11111111111111,
+                    "H_AUC": 0.9125925925925926,
+                    "H_F1": 0.8070861177657294,
+                    "H_Kappa": 0.6222222222222222,
+                    "H_L": 0.6666666666666666,
+                    "H_R": 0.9555555555555556,
+                    "I": 0.0,
+                    "M4-C": 2.2222222222222223,
+                    "M4-D2": -8.88888888888889,
+                    "M4-H": -5.555555555555555,
+                    "M4-P": -4.444444444444445,
+                    "M4-R": 1.1111111111111112,
+                    "M4-T": -11.11111111111111,
+                    "M4-U": 1.1111111111111112,
+                    "M4_ACC": 75.55555555555556,
+                    "M4_AUC": 0.7891358024691358,
+                    "M4_F1": 0.7544642857142858,
+                    "M4_Kappa": 0.5111111111111111,
+                    "M4_L": 0.8222222222222222,
+                    "M4_R": 0.6888888888888889,
+                    "P-C": 6.666666666666667,
+                    "P-D2": -4.444444444444445,
+                    "P-H": -1.1111111111111112,
+                    "P-M4": 4.444444444444445,
+                    "P-R": 5.555555555555555,
+                    "P-T": -6.666666666666667,
+                    "P-U": 5.555555555555555,
+                    "P_ACC": 80.0,
+                    "P_AUC": 0.891358024691358,
+                    "P_F1": 0.7996041563582384,
+                    "P_Kappa": 0.6000000000000001,
+                    "P_L": 0.7555555555555555,
+                    "P_R": 0.8444444444444444,
+                    "R-C": 1.1111111111111112,
+                    "R-D2": -10.0,
+                    "R-H": -6.666666666666667,
+                    "R-M4": -1.1111111111111112,
+                    "R-P": -5.555555555555555,
+                    "R-T": -12.222222222222221,
+                    "R-U": 0.0,
+                    "R_ACC": 74.44444444444444,
+                    "R_AUC": 0.7990123456790124,
+                    "R_F1": 0.7428890821016023,
+                    "R_Kappa": 0.48888888888888893,
+                    "R_L": 0.8222222222222222,
+                    "R_R": 0.6666666666666666,
+                    "T-C": 13.333333333333334,
+                    "T-D2": 2.2222222222222223,
+                    "T-H": 5.555555555555555,
+                    "T-M4": 11.11111111111111,
+                    "T-P": 6.666666666666667,
+                    "T-R": 12.222222222222221,
+                    "T-U": 12.222222222222221,
+                    "T_ACC": 86.66666666666667,
+                    "T_AUC": 0.9180246913580247,
+                    "T_F1": 0.8666666666666667,
+                    "T_Kappa": 0.7333333333333334,
+                    "T_L": 0.8666666666666667,
+                    "T_R": 0.8666666666666667,
+                    "U-C": 1.1111111111111112,
+                    "U-D2": -10.0,
+                    "U-H": -6.666666666666667,
+                    "U-M4": -1.1111111111111112,
+                    "U-P": -5.555555555555555,
+                    "U-R": 0.0,
+                    "U-T": -12.222222222222221,
+                    "U_ACC": 74.44444444444444,
+                    "U_AUC": 0.7896296296296297,
+                    "U_F1": 0.7436532507739938,
+                    "U_Kappa": 0.48888888888888893,
+                    "U_L": 0.8,
+                    "U_R": 0.6888888888888889,
+                    "augmentation": 6.666666666666667,
+                    "bn": -1.1111111111111112,
+                    "mirror_x_temporal": -7.777777777777778
+                  }
+                },
+                {
+                  "costs": {
+                    "C": [
+                      60.343,
+                      1277,
+                      false,
+                      1
+                    ],
+                    "D2": [
+                      50.093,
+                      1573,
+                      false,
+                      5
+                    ],
+                    "H": [
+                      53.49,
+                      1573,
+                      false,
+                      3
+                    ],
+                    "R": [
+                      43.195,
+                      1107,
+                      false,
+                      7
+                    ],
+                    "T": [
+                      71.603,
+                      1573,
+                      false,
+                      6
+                    ],
+                    "U": [
+                      31.739,
+                      489,
+                      false,
+                      4
+                    ]
+                  },
+                  "outer": 0,
+                  "pairs": {
+                    "C vs M4 A": {
+                      "fixed": 0,
+                      "left": 48,
+                      "lost": 0,
+                      "n": 60,
+                      "right": 48
+                    },
+                    "C vs M4 B": {
+                      "fixed": 0,
+                      "left": 48,
+                      "lost": 0,
+                      "n": 59,
+                      "right": 48
+                    },
+                    "C vs M4 all": {
+                      "fixed": 0,
+                      "left": 96,
+                      "lost": 0,
+                      "n": 119,
+                      "right": 96
+                    },
+                    "C vs U A": {
+                      "fixed": 1,
+                      "left": 48,
+                      "lost": 1,
+                      "n": 60,
+                      "right": 48
+                    },
+                    "C vs U B": {
+                      "fixed": 1,
+                      "left": 48,
+                      "lost": 1,
+                      "n": 59,
+                      "right": 48
+                    },
+                    "C vs U all": {
+                      "fixed": 2,
+                      "left": 96,
+                      "lost": 2,
+                      "n": 119,
+                      "right": 96
+                    },
+                    "D2 vs C A": {
+                      "fixed": 7,
+                      "left": 51,
+                      "lost": 4,
+                      "n": 60,
+                      "right": 48
+                    },
+                    "D2 vs C B": {
+                      "fixed": 7,
+                      "left": 49,
+                      "lost": 6,
+                      "n": 59,
+                      "right": 48
+                    },
+                    "D2 vs C all": {
+                      "fixed": 14,
+                      "left": 100,
+                      "lost": 10,
+                      "n": 119,
+                      "right": 96
+                    },
+                    "D2 vs H A": {
+                      "fixed": 1,
+                      "left": 51,
+                      "lost": 3,
+                      "n": 60,
+                      "right": 53
+                    },
+                    "D2 vs H B": {
+                      "fixed": 1,
+                      "left": 49,
+                      "lost": 1,
+                      "n": 59,
+                      "right": 49
+                    },
+                    "D2 vs H all": {
+                      "fixed": 2,
+                      "left": 100,
+                      "lost": 4,
+                      "n": 119,
+                      "right": 102
+                    },
+                    "D2 vs M4 A": {
+                      "fixed": 7,
+                      "left": 51,
+                      "lost": 4,
+                      "n": 60,
+                      "right": 48
+                    },
+                    "D2 vs M4 B": {
+                      "fixed": 7,
+                      "left": 49,
+                      "lost": 6,
+                      "n": 59,
+                      "right": 48
+                    },
+                    "D2 vs M4 all": {
+                      "fixed": 14,
+                      "left": 100,
+                      "lost": 10,
+                      "n": 119,
+                      "right": 96
+                    },
+                    "D2 vs U A": {
+                      "fixed": 8,
+                      "left": 51,
+                      "lost": 5,
+                      "n": 60,
+                      "right": 48
+                    },
+                    "D2 vs U B": {
+                      "fixed": 7,
+                      "left": 49,
+                      "lost": 6,
+                      "n": 59,
+                      "right": 48
+                    },
+                    "D2 vs U all": {
+                      "fixed": 15,
+                      "left": 100,
+                      "lost": 11,
+                      "n": 119,
+                      "right": 96
+                    },
+                    "H vs C A": {
+                      "fixed": 9,
+                      "left": 53,
+                      "lost": 4,
+                      "n": 60,
+                      "right": 48
+                    },
+                    "H vs C B": {
+                      "fixed": 8,
+                      "left": 49,
+                      "lost": 7,
+                      "n": 59,
+                      "right": 48
+                    },
+                    "H vs C all": {
+                      "fixed": 17,
+                      "left": 102,
+                      "lost": 11,
+                      "n": 119,
+                      "right": 96
+                    },
+                    "H vs M4 A": {
+                      "fixed": 9,
+                      "left": 53,
+                      "lost": 4,
+                      "n": 60,
+                      "right": 48
+                    },
+                    "H vs M4 B": {
+                      "fixed": 8,
+                      "left": 49,
+                      "lost": 7,
+                      "n": 59,
+                      "right": 48
+                    },
+                    "H vs M4 all": {
+                      "fixed": 17,
+                      "left": 102,
+                      "lost": 11,
+                      "n": 119,
+                      "right": 96
+                    },
+                    "H vs U A": {
+                      "fixed": 10,
+                      "left": 53,
+                      "lost": 5,
+                      "n": 60,
+                      "right": 48
+                    },
+                    "H vs U B": {
+                      "fixed": 8,
+                      "left": 49,
+                      "lost": 7,
+                      "n": 59,
+                      "right": 48
+                    },
+                    "H vs U all": {
+                      "fixed": 18,
+                      "left": 102,
+                      "lost": 12,
+                      "n": 119,
+                      "right": 96
+                    },
+                    "P vs C A": {
+                      "fixed": 6,
+                      "left": 51,
+                      "lost": 3,
+                      "n": 60,
+                      "right": 48
+                    },
+                    "P vs C B": {
+                      "fixed": 6,
+                      "left": 48,
+                      "lost": 6,
+                      "n": 59,
+                      "right": 48
+                    },
+                    "P vs C all": {
+                      "fixed": 12,
+                      "left": 99,
+                      "lost": 9,
+                      "n": 119,
+                      "right": 96
+                    },
+                    "P vs D2 A": {
+                      "fixed": 1,
+                      "left": 51,
+                      "lost": 1,
+                      "n": 60,
+                      "right": 51
+                    },
+                    "P vs D2 B": {
+                      "fixed": 0,
+                      "left": 48,
+                      "lost": 1,
+                      "n": 59,
+                      "right": 49
+                    },
+                    "P vs D2 all": {
+                      "fixed": 1,
+                      "left": 99,
+                      "lost": 2,
+                      "n": 119,
+                      "right": 100
+                    },
+                    "P vs H A": {
+                      "fixed": 2,
+                      "left": 51,
+                      "lost": 4,
+                      "n": 60,
+                      "right": 53
+                    },
+                    "P vs H B": {
+                      "fixed": 1,
+                      "left": 48,
+                      "lost": 2,
+                      "n": 59,
+                      "right": 49
+                    },
+                    "P vs H all": {
+                      "fixed": 3,
+                      "left": 99,
+                      "lost": 6,
+                      "n": 119,
+                      "right": 102
+                    },
+                    "P vs M4 A": {
+                      "fixed": 6,
+                      "left": 51,
+                      "lost": 3,
+                      "n": 60,
+                      "right": 48
+                    },
+                    "P vs M4 B": {
+                      "fixed": 6,
+                      "left": 48,
+                      "lost": 6,
+                      "n": 59,
+                      "right": 48
+                    },
+                    "P vs M4 all": {
+                      "fixed": 12,
+                      "left": 99,
+                      "lost": 9,
+                      "n": 119,
+                      "right": 96
+                    },
+                    "P vs R A": {
+                      "fixed": 6,
+                      "left": 51,
+                      "lost": 2,
+                      "n": 60,
+                      "right": 47
+                    },
+                    "P vs R B": {
+                      "fixed": 6,
+                      "left": 48,
+                      "lost": 4,
+                      "n": 59,
+                      "right": 46
+                    },
+                    "P vs R all": {
+                      "fixed": 12,
+                      "left": 99,
+                      "lost": 6,
+                      "n": 119,
+                      "right": 93
+                    },
+                    "P vs T A": {
+                      "fixed": 3,
+                      "left": 51,
+                      "lost": 5,
+                      "n": 60,
+                      "right": 53
+                    },
+                    "P vs T B": {
+                      "fixed": 3,
+                      "left": 48,
+                      "lost": 7,
+                      "n": 59,
+                      "right": 52
+                    },
+                    "P vs T all": {
+                      "fixed": 6,
+                      "left": 99,
+                      "lost": 12,
+                      "n": 119,
+                      "right": 105
+                    },
+                    "P vs U A": {
+                      "fixed": 7,
+                      "left": 51,
+                      "lost": 4,
+                      "n": 60,
+                      "right": 48
+                    },
+                    "P vs U B": {
+                      "fixed": 6,
+                      "left": 48,
+                      "lost": 6,
+                      "n": 59,
+                      "right": 48
+                    },
+                    "P vs U all": {
+                      "fixed": 13,
+                      "left": 99,
+                      "lost": 10,
+                      "n": 119,
+                      "right": 96
+                    },
+                    "R vs C A": {
+                      "fixed": 1,
+                      "left": 47,
+                      "lost": 2,
+                      "n": 60,
+                      "right": 48
+                    },
+                    "R vs C B": {
+                      "fixed": 2,
+                      "left": 46,
+                      "lost": 4,
+                      "n": 59,
+                      "right": 48
+                    },
+                    "R vs C all": {
+                      "fixed": 3,
+                      "left": 93,
+                      "lost": 6,
+                      "n": 119,
+                      "right": 96
+                    },
+                    "R vs D2 A": {
+                      "fixed": 3,
+                      "left": 47,
+                      "lost": 7,
+                      "n": 60,
+                      "right": 51
+                    },
+                    "R vs D2 B": {
+                      "fixed": 4,
+                      "left": 46,
+                      "lost": 7,
+                      "n": 59,
+                      "right": 49
+                    },
+                    "R vs D2 all": {
+                      "fixed": 7,
+                      "left": 93,
+                      "lost": 14,
+                      "n": 119,
+                      "right": 100
+                    },
+                    "R vs H A": {
+                      "fixed": 4,
+                      "left": 47,
+                      "lost": 10,
+                      "n": 60,
+                      "right": 53
+                    },
+                    "R vs H B": {
+                      "fixed": 5,
+                      "left": 46,
+                      "lost": 8,
+                      "n": 59,
+                      "right": 49
+                    },
+                    "R vs H all": {
+                      "fixed": 9,
+                      "left": 93,
+                      "lost": 18,
+                      "n": 119,
+                      "right": 102
+                    },
+                    "R vs M4 A": {
+                      "fixed": 1,
+                      "left": 47,
+                      "lost": 2,
+                      "n": 60,
+                      "right": 48
+                    },
+                    "R vs M4 B": {
+                      "fixed": 2,
+                      "left": 46,
+                      "lost": 4,
+                      "n": 59,
+                      "right": 48
+                    },
+                    "R vs M4 all": {
+                      "fixed": 3,
+                      "left": 93,
+                      "lost": 6,
+                      "n": 119,
+                      "right": 96
+                    },
+                    "R vs U A": {
+                      "fixed": 2,
+                      "left": 47,
+                      "lost": 3,
+                      "n": 60,
+                      "right": 48
+                    },
+                    "R vs U B": {
+                      "fixed": 3,
+                      "left": 46,
+                      "lost": 5,
+                      "n": 59,
+                      "right": 48
+                    },
+                    "R vs U all": {
+                      "fixed": 5,
+                      "left": 93,
+                      "lost": 8,
+                      "n": 119,
+                      "right": 96
+                    },
+                    "T vs C A": {
+                      "fixed": 9,
+                      "left": 53,
+                      "lost": 4,
+                      "n": 60,
+                      "right": 48
+                    },
+                    "T vs C B": {
+                      "fixed": 5,
+                      "left": 52,
+                      "lost": 1,
+                      "n": 59,
+                      "right": 48
+                    },
+                    "T vs C all": {
+                      "fixed": 14,
+                      "left": 105,
+                      "lost": 5,
+                      "n": 119,
+                      "right": 96
+                    },
+                    "T vs D2 A": {
+                      "fixed": 4,
+                      "left": 53,
+                      "lost": 2,
+                      "n": 60,
+                      "right": 51
+                    },
+                    "T vs D2 B": {
+                      "fixed": 6,
+                      "left": 52,
+                      "lost": 3,
+                      "n": 59,
+                      "right": 49
+                    },
+                    "T vs D2 all": {
+                      "fixed": 10,
+                      "left": 105,
+                      "lost": 5,
+                      "n": 119,
+                      "right": 100
+                    },
+                    "T vs H A": {
+                      "fixed": 1,
+                      "left": 53,
+                      "lost": 1,
+                      "n": 60,
+                      "right": 53
+                    },
+                    "T vs H B": {
+                      "fixed": 6,
+                      "left": 52,
+                      "lost": 3,
+                      "n": 59,
+                      "right": 49
+                    },
+                    "T vs H all": {
+                      "fixed": 7,
+                      "left": 105,
+                      "lost": 4,
+                      "n": 119,
+                      "right": 102
+                    },
+                    "T vs M4 A": {
+                      "fixed": 9,
+                      "left": 53,
+                      "lost": 4,
+                      "n": 60,
+                      "right": 48
+                    },
+                    "T vs M4 B": {
+                      "fixed": 5,
+                      "left": 52,
+                      "lost": 1,
+                      "n": 59,
+                      "right": 48
+                    },
+                    "T vs M4 all": {
+                      "fixed": 14,
+                      "left": 105,
+                      "lost": 5,
+                      "n": 119,
+                      "right": 96
+                    },
+                    "T vs R A": {
+                      "fixed": 10,
+                      "left": 53,
+                      "lost": 4,
+                      "n": 60,
+                      "right": 47
+                    },
+                    "T vs R B": {
+                      "fixed": 8,
+                      "left": 52,
+                      "lost": 2,
+                      "n": 59,
+                      "right": 46
+                    },
+                    "T vs R all": {
+                      "fixed": 18,
+                      "left": 105,
+                      "lost": 6,
+                      "n": 119,
+                      "right": 93
+                    },
+                    "T vs U A": {
+                      "fixed": 10,
+                      "left": 53,
+                      "lost": 5,
+                      "n": 60,
+                      "right": 48
+                    },
+                    "T vs U B": {
+                      "fixed": 5,
+                      "left": 52,
+                      "lost": 1,
+                      "n": 59,
+                      "right": 48
+                    },
+                    "T vs U all": {
+                      "fixed": 15,
+                      "left": 105,
+                      "lost": 6,
+                      "n": 119,
+                      "right": 96
+                    },
+                    "U vs M4 A": {
+                      "fixed": 1,
+                      "left": 48,
+                      "lost": 1,
+                      "n": 60,
+                      "right": 48
+                    },
+                    "U vs M4 B": {
+                      "fixed": 1,
+                      "left": 48,
+                      "lost": 1,
+                      "n": 59,
+                      "right": 48
+                    },
+                    "U vs M4 all": {
+                      "fixed": 2,
+                      "left": 96,
+                      "lost": 2,
+                      "n": 119,
+                      "right": 96
+                    }
+                  },
+                  "seed": 4,
+                  "stats": {
+                    "C": {
+                      "ACC": 80.67226890756302,
+                      "AUC": 0.8426553672316384,
+                      "F1": 0.8062300884955752,
+                      "Kappa": 0.6131448763250884,
+                      "L": 0.85,
+                      "R": 0.7627118644067796
+                    },
+                    "D2": {
+                      "ACC": 84.03361344537815,
+                      "AUC": 0.9378531073446328,
+                      "F1": 0.8402910221092039,
+                      "Kappa": 0.6806046051702218,
+                      "L": 0.85,
+                      "R": 0.8305084745762712
+                    },
+                    "H": {
+                      "ACC": 85.71428571428571,
+                      "AUC": 0.9327683615819209,
+                      "F1": 0.8569812654648286,
+                      "Kappa": 0.7144671841919547,
+                      "L": 0.8166666666666667,
+                      "R": 0.8983050847457628
+                    },
+                    "M4": {
+                      "ACC": 80.67226890756302,
+                      "AUC": 0.8432203389830508,
+                      "F1": 0.8062300884955752,
+                      "Kappa": 0.6131448763250884,
+                      "L": 0.85,
+                      "R": 0.7627118644067796
+                    },
+                    "P": {
+                      "ACC": 83.19327731092437,
+                      "AUC": 0.9251412429378532,
+                      "F1": 0.8316355404640634,
+                      "Kappa": 0.6636517806670437,
+                      "L": 0.8666666666666667,
+                      "R": 0.7966101694915254
+                    },
+                    "R": {
+                      "ACC": 78.15126050420169,
+                      "AUC": 0.8423728813559322,
+                      "F1": 0.7807539682539683,
+                      "Kappa": 0.5626236923946848,
+                      "L": 0.8333333333333334,
+                      "R": 0.7288135593220338
+                    },
+                    "T": {
+                      "ACC": 88.23529411764706,
+                      "AUC": 0.927683615819209,
+                      "F1": 0.8819444444444444,
+                      "Kappa": 0.7649548532731376,
+                      "L": 0.8166666666666667,
+                      "R": 0.9491525423728814
+                    },
+                    "U": {
+                      "ACC": 80.67226890756302,
+                      "AUC": 0.8415254237288136,
+                      "F1": 0.8053481260223313,
+                      "Kappa": 0.612926035921369,
+                      "L": 0.8833333333333333,
+                      "R": 0.7288135593220338
+                    }
+                  },
+                  "values": {
+                    "C-D2": -3.361344537815126,
+                    "C-H": -5.042016806722689,
+                    "C-M4": 0.0,
+                    "C-P": -2.5210084033613445,
+                    "C-R": 2.5210084033613445,
+                    "C-T": -7.563025210084033,
+                    "C-U": 0.0,
+                    "C_ACC": 80.67226890756302,
+                    "C_AUC": 0.8426553672316384,
+                    "C_F1": 0.8062300884955752,
+                    "C_Kappa": 0.6131448763250884,
+                    "C_L": 0.85,
+                    "C_R": 0.7627118644067796,
+                    "D2-C": 3.361344537815126,
+                    "D2-H": -1.680672268907563,
+                    "D2-M4": 3.361344537815126,
+                    "D2-P": 0.8403361344537815,
+                    "D2-R": 5.882352941176471,
+                    "D2-T": -4.201680672268908,
+                    "D2-U": 3.361344537815126,
+                    "D2_ACC": 84.03361344537815,
+                    "D2_AUC": 0.9378531073446328,
+                    "D2_F1": 0.8402910221092039,
+                    "D2_Kappa": 0.6806046051702218,
+                    "D2_L": 0.85,
+                    "D2_R": 0.8305084745762712,
+                    "H-C": 5.042016806722689,
+                    "H-D2": 1.680672268907563,
+                    "H-M4": 5.042016806722689,
+                    "H-P": 2.5210084033613445,
+                    "H-R": 7.563025210084033,
+                    "H-T": -2.5210084033613445,
+                    "H-U": 5.042016806722689,
+                    "H_ACC": 85.71428571428571,
+                    "H_AUC": 0.9327683615819209,
+                    "H_F1": 0.8569812654648286,
+                    "H_Kappa": 0.7144671841919547,
+                    "H_L": 0.8166666666666667,
+                    "H_R": 0.8983050847457628,
+                    "I": -2.5210084033613445,
+                    "M4-C": 0.0,
+                    "M4-D2": -3.361344537815126,
+                    "M4-H": -5.042016806722689,
+                    "M4-P": -2.5210084033613445,
+                    "M4-R": 2.5210084033613445,
+                    "M4-T": -7.563025210084033,
+                    "M4-U": 0.0,
+                    "M4_ACC": 80.67226890756302,
+                    "M4_AUC": 0.8432203389830508,
+                    "M4_F1": 0.8062300884955752,
+                    "M4_Kappa": 0.6131448763250884,
+                    "M4_L": 0.85,
+                    "M4_R": 0.7627118644067796,
+                    "P-C": 2.5210084033613445,
+                    "P-D2": -0.8403361344537815,
+                    "P-H": -2.5210084033613445,
+                    "P-M4": 2.5210084033613445,
+                    "P-R": 5.042016806722689,
+                    "P-T": -5.042016806722689,
+                    "P-U": 2.5210084033613445,
+                    "P_ACC": 83.19327731092437,
+                    "P_AUC": 0.9251412429378532,
+                    "P_F1": 0.8316355404640634,
+                    "P_Kappa": 0.6636517806670437,
+                    "P_L": 0.8666666666666667,
+                    "P_R": 0.7966101694915254,
+                    "R-C": -2.5210084033613445,
+                    "R-D2": -5.882352941176471,
+                    "R-H": -7.563025210084033,
+                    "R-M4": -2.5210084033613445,
+                    "R-P": -5.042016806722689,
+                    "R-T": -10.084033613445378,
+                    "R-U": -2.5210084033613445,
+                    "R_ACC": 78.15126050420169,
+                    "R_AUC": 0.8423728813559322,
+                    "R_F1": 0.7807539682539683,
+                    "R_Kappa": 0.5626236923946848,
+                    "R_L": 0.8333333333333334,
+                    "R_R": 0.7288135593220338,
+                    "T-C": 7.563025210084033,
+                    "T-D2": 4.201680672268908,
+                    "T-H": 2.5210084033613445,
+                    "T-M4": 7.563025210084033,
+                    "T-P": 5.042016806722689,
+                    "T-R": 10.084033613445378,
+                    "T-U": 7.563025210084033,
+                    "T_ACC": 88.23529411764706,
+                    "T_AUC": 0.927683615819209,
+                    "T_F1": 0.8819444444444444,
+                    "T_Kappa": 0.7649548532731376,
+                    "T_L": 0.8166666666666667,
+                    "T_R": 0.9491525423728814,
+                    "U-C": 0.0,
+                    "U-D2": -3.361344537815126,
+                    "U-H": -5.042016806722689,
+                    "U-M4": 0.0,
+                    "U-P": -2.5210084033613445,
+                    "U-R": 2.5210084033613445,
+                    "U-T": -7.563025210084033,
+                    "U_ACC": 80.67226890756302,
+                    "U_AUC": 0.8415254237288136,
+                    "U_F1": 0.8053481260223313,
+                    "U_Kappa": 0.612926035921369,
+                    "U_L": 0.8833333333333333,
+                    "U_R": 0.7288135593220338,
+                    "augmentation": 3.7815126050420167,
+                    "bn": -1.2605042016806722,
+                    "mirror_x_temporal": -2.5210084033613445
+                  }
+                },
+                {
+                  "costs": {
+                    "C": [
+                      31.966,
+                      189,
+                      false,
+                      2
+                    ],
+                    "D2": [
+                      52.856,
+                      1573,
+                      false,
+                      3
+                    ],
+                    "H": [
+                      56.37,
+                      1573,
+                      false,
+                      8
+                    ],
+                    "R": [
+                      35.007,
+                      183,
+                      false,
+                      9
+                    ],
+                    "T": [
+                      60.51,
+                      1573,
+                      false,
+                      4
+                    ],
+                    "U": [
+                      36.121,
+                      315,
+                      false,
+                      8
+                    ]
+                  },
+                  "outer": 1,
+                  "pairs": {
+                    "C vs M4 A": {
+                      "fixed": 0,
+                      "left": 35,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 35
+                    },
+                    "C vs M4 B": {
+                      "fixed": 0,
+                      "left": 37,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 37
+                    },
+                    "C vs M4 all": {
+                      "fixed": 0,
+                      "left": 72,
+                      "lost": 0,
+                      "n": 100,
+                      "right": 72
+                    },
+                    "C vs U A": {
+                      "fixed": 0,
+                      "left": 35,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 35
+                    },
+                    "C vs U B": {
+                      "fixed": 1,
+                      "left": 37,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 36
+                    },
+                    "C vs U all": {
+                      "fixed": 1,
+                      "left": 72,
+                      "lost": 0,
+                      "n": 100,
+                      "right": 71
+                    },
+                    "D2 vs C A": {
+                      "fixed": 11,
+                      "left": 42,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 35
+                    },
+                    "D2 vs C B": {
+                      "fixed": 6,
+                      "left": 40,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 37
+                    },
+                    "D2 vs C all": {
+                      "fixed": 17,
+                      "left": 82,
+                      "lost": 7,
+                      "n": 100,
+                      "right": 72
+                    },
+                    "D2 vs H A": {
+                      "fixed": 1,
+                      "left": 42,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 42
+                    },
+                    "D2 vs H B": {
+                      "fixed": 0,
+                      "left": 40,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 41
+                    },
+                    "D2 vs H all": {
+                      "fixed": 1,
+                      "left": 82,
+                      "lost": 2,
+                      "n": 100,
+                      "right": 83
+                    },
+                    "D2 vs M4 A": {
+                      "fixed": 11,
+                      "left": 42,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 35
+                    },
+                    "D2 vs M4 B": {
+                      "fixed": 6,
+                      "left": 40,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 37
+                    },
+                    "D2 vs M4 all": {
+                      "fixed": 17,
+                      "left": 82,
+                      "lost": 7,
+                      "n": 100,
+                      "right": 72
+                    },
+                    "D2 vs U A": {
+                      "fixed": 11,
+                      "left": 42,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 35
+                    },
+                    "D2 vs U B": {
+                      "fixed": 7,
+                      "left": 40,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 36
+                    },
+                    "D2 vs U all": {
+                      "fixed": 18,
+                      "left": 82,
+                      "lost": 7,
+                      "n": 100,
+                      "right": 71
+                    },
+                    "H vs C A": {
+                      "fixed": 10,
+                      "left": 42,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 35
+                    },
+                    "H vs C B": {
+                      "fixed": 6,
+                      "left": 41,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 37
+                    },
+                    "H vs C all": {
+                      "fixed": 16,
+                      "left": 83,
+                      "lost": 5,
+                      "n": 100,
+                      "right": 72
+                    },
+                    "H vs M4 A": {
+                      "fixed": 10,
+                      "left": 42,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 35
+                    },
+                    "H vs M4 B": {
+                      "fixed": 6,
+                      "left": 41,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 37
+                    },
+                    "H vs M4 all": {
+                      "fixed": 16,
+                      "left": 83,
+                      "lost": 5,
+                      "n": 100,
+                      "right": 72
+                    },
+                    "H vs U A": {
+                      "fixed": 10,
+                      "left": 42,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 35
+                    },
+                    "H vs U B": {
+                      "fixed": 7,
+                      "left": 41,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 36
+                    },
+                    "H vs U all": {
+                      "fixed": 17,
+                      "left": 83,
+                      "lost": 5,
+                      "n": 100,
+                      "right": 71
+                    },
+                    "P vs C A": {
+                      "fixed": 10,
+                      "left": 41,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 35
+                    },
+                    "P vs C B": {
+                      "fixed": 7,
+                      "left": 40,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 37
+                    },
+                    "P vs C all": {
+                      "fixed": 17,
+                      "left": 81,
+                      "lost": 8,
+                      "n": 100,
+                      "right": 72
+                    },
+                    "P vs D2 A": {
+                      "fixed": 1,
+                      "left": 41,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 42
+                    },
+                    "P vs D2 B": {
+                      "fixed": 2,
+                      "left": 40,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 40
+                    },
+                    "P vs D2 all": {
+                      "fixed": 3,
+                      "left": 81,
+                      "lost": 4,
+                      "n": 100,
+                      "right": 82
+                    },
+                    "P vs H A": {
+                      "fixed": 0,
+                      "left": 41,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 42
+                    },
+                    "P vs H B": {
+                      "fixed": 1,
+                      "left": 40,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 41
+                    },
+                    "P vs H all": {
+                      "fixed": 1,
+                      "left": 81,
+                      "lost": 3,
+                      "n": 100,
+                      "right": 83
+                    },
+                    "P vs M4 A": {
+                      "fixed": 10,
+                      "left": 41,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 35
+                    },
+                    "P vs M4 B": {
+                      "fixed": 7,
+                      "left": 40,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 37
+                    },
+                    "P vs M4 all": {
+                      "fixed": 17,
+                      "left": 81,
+                      "lost": 8,
+                      "n": 100,
+                      "right": 72
+                    },
+                    "P vs R A": {
+                      "fixed": 6,
+                      "left": 41,
+                      "lost": 5,
+                      "n": 50,
+                      "right": 40
+                    },
+                    "P vs R B": {
+                      "fixed": 3,
+                      "left": 40,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 40
+                    },
+                    "P vs R all": {
+                      "fixed": 9,
+                      "left": 81,
+                      "lost": 8,
+                      "n": 100,
+                      "right": 80
+                    },
+                    "P vs T A": {
+                      "fixed": 0,
+                      "left": 41,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 44
+                    },
+                    "P vs T B": {
+                      "fixed": 4,
+                      "left": 40,
+                      "lost": 5,
+                      "n": 50,
+                      "right": 41
+                    },
+                    "P vs T all": {
+                      "fixed": 4,
+                      "left": 81,
+                      "lost": 8,
+                      "n": 100,
+                      "right": 85
+                    },
+                    "P vs U A": {
+                      "fixed": 10,
+                      "left": 41,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 35
+                    },
+                    "P vs U B": {
+                      "fixed": 8,
+                      "left": 40,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 36
+                    },
+                    "P vs U all": {
+                      "fixed": 18,
+                      "left": 81,
+                      "lost": 8,
+                      "n": 100,
+                      "right": 71
+                    },
+                    "R vs C A": {
+                      "fixed": 5,
+                      "left": 40,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 35
+                    },
+                    "R vs C B": {
+                      "fixed": 4,
+                      "left": 40,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 37
+                    },
+                    "R vs C all": {
+                      "fixed": 9,
+                      "left": 80,
+                      "lost": 1,
+                      "n": 100,
+                      "right": 72
+                    },
+                    "R vs D2 A": {
+                      "fixed": 5,
+                      "left": 40,
+                      "lost": 7,
+                      "n": 50,
+                      "right": 42
+                    },
+                    "R vs D2 B": {
+                      "fixed": 2,
+                      "left": 40,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 40
+                    },
+                    "R vs D2 all": {
+                      "fixed": 7,
+                      "left": 80,
+                      "lost": 9,
+                      "n": 100,
+                      "right": 82
+                    },
+                    "R vs H A": {
+                      "fixed": 4,
+                      "left": 40,
+                      "lost": 6,
+                      "n": 50,
+                      "right": 42
+                    },
+                    "R vs H B": {
+                      "fixed": 1,
+                      "left": 40,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 41
+                    },
+                    "R vs H all": {
+                      "fixed": 5,
+                      "left": 80,
+                      "lost": 8,
+                      "n": 100,
+                      "right": 83
+                    },
+                    "R vs M4 A": {
+                      "fixed": 5,
+                      "left": 40,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 35
+                    },
+                    "R vs M4 B": {
+                      "fixed": 4,
+                      "left": 40,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 37
+                    },
+                    "R vs M4 all": {
+                      "fixed": 9,
+                      "left": 80,
+                      "lost": 1,
+                      "n": 100,
+                      "right": 72
+                    },
+                    "R vs U A": {
+                      "fixed": 5,
+                      "left": 40,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 35
+                    },
+                    "R vs U B": {
+                      "fixed": 5,
+                      "left": 40,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 36
+                    },
+                    "R vs U all": {
+                      "fixed": 10,
+                      "left": 80,
+                      "lost": 1,
+                      "n": 100,
+                      "right": 71
+                    },
+                    "T vs C A": {
+                      "fixed": 11,
+                      "left": 44,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 35
+                    },
+                    "T vs C B": {
+                      "fixed": 7,
+                      "left": 41,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 37
+                    },
+                    "T vs C all": {
+                      "fixed": 18,
+                      "left": 85,
+                      "lost": 5,
+                      "n": 100,
+                      "right": 72
+                    },
+                    "T vs D2 A": {
+                      "fixed": 3,
+                      "left": 44,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 42
+                    },
+                    "T vs D2 B": {
+                      "fixed": 4,
+                      "left": 41,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 40
+                    },
+                    "T vs D2 all": {
+                      "fixed": 7,
+                      "left": 85,
+                      "lost": 4,
+                      "n": 100,
+                      "right": 82
+                    },
+                    "T vs H A": {
+                      "fixed": 2,
+                      "left": 44,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 42
+                    },
+                    "T vs H B": {
+                      "fixed": 3,
+                      "left": 41,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 41
+                    },
+                    "T vs H all": {
+                      "fixed": 5,
+                      "left": 85,
+                      "lost": 3,
+                      "n": 100,
+                      "right": 83
+                    },
+                    "T vs M4 A": {
+                      "fixed": 11,
+                      "left": 44,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 35
+                    },
+                    "T vs M4 B": {
+                      "fixed": 7,
+                      "left": 41,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 37
+                    },
+                    "T vs M4 all": {
+                      "fixed": 18,
+                      "left": 85,
+                      "lost": 5,
+                      "n": 100,
+                      "right": 72
+                    },
+                    "T vs R A": {
+                      "fixed": 7,
+                      "left": 44,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 40
+                    },
+                    "T vs R B": {
+                      "fixed": 3,
+                      "left": 41,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 40
+                    },
+                    "T vs R all": {
+                      "fixed": 10,
+                      "left": 85,
+                      "lost": 5,
+                      "n": 100,
+                      "right": 80
+                    },
+                    "T vs U A": {
+                      "fixed": 11,
+                      "left": 44,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 35
+                    },
+                    "T vs U B": {
+                      "fixed": 7,
+                      "left": 41,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 36
+                    },
+                    "T vs U all": {
+                      "fixed": 18,
+                      "left": 85,
+                      "lost": 4,
+                      "n": 100,
+                      "right": 71
+                    },
+                    "U vs M4 A": {
+                      "fixed": 0,
+                      "left": 35,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 35
+                    },
+                    "U vs M4 B": {
+                      "fixed": 0,
+                      "left": 36,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 37
+                    },
+                    "U vs M4 all": {
+                      "fixed": 0,
+                      "left": 71,
+                      "lost": 1,
+                      "n": 100,
+                      "right": 72
+                    }
+                  },
+                  "seed": 4,
+                  "stats": {
+                    "C": {
+                      "ACC": 72.0,
+                      "AUC": 0.8252,
+                      "F1": 0.7083333333333334,
+                      "Kappa": 0.43999999999999995,
+                      "L": 0.52,
+                      "R": 0.92
+                    },
+                    "D2": {
+                      "ACC": 82.0,
+                      "AUC": 0.8884,
+                      "F1": 0.8193496587715776,
+                      "Kappa": 0.6399999999999999,
+                      "L": 0.76,
+                      "R": 0.88
+                    },
+                    "H": {
+                      "ACC": 83.0,
+                      "AUC": 0.8964,
+                      "F1": 0.8286117552172598,
+                      "Kappa": 0.6599999999999999,
+                      "L": 0.74,
+                      "R": 0.92
+                    },
+                    "M4": {
+                      "ACC": 72.0,
+                      "AUC": 0.8188,
+                      "F1": 0.7083333333333334,
+                      "Kappa": 0.43999999999999995,
+                      "L": 0.52,
+                      "R": 0.92
+                    },
+                    "P": {
+                      "ACC": 81.0,
+                      "AUC": 0.8868,
+                      "F1": 0.8095238095238095,
+                      "Kappa": 0.6200000000000001,
+                      "L": 0.76,
+                      "R": 0.86
+                    },
+                    "R": {
+                      "ACC": 80.0,
+                      "AUC": 0.8812,
+                      "F1": 0.797979797979798,
+                      "Kappa": 0.6000000000000001,
+                      "L": 0.7,
+                      "R": 0.9
+                    },
+                    "T": {
+                      "ACC": 85.0,
+                      "AUC": 0.9292,
+                      "F1": 0.8487750781328763,
+                      "Kappa": 0.7,
+                      "L": 0.76,
+                      "R": 0.94
+                    },
+                    "U": {
+                      "ACC": 71.0,
+                      "AUC": 0.8152,
+                      "F1": 0.69662098545873,
+                      "Kappa": 0.41999999999999993,
+                      "L": 0.5,
+                      "R": 0.92
+                    }
+                  },
+                  "values": {
+                    "C-D2": -10.0,
+                    "C-H": -11.0,
+                    "C-M4": 0.0,
+                    "C-P": -9.0,
+                    "C-R": -8.0,
+                    "C-T": -13.0,
+                    "C-U": 1.0,
+                    "C_ACC": 72.0,
+                    "C_AUC": 0.8252,
+                    "C_F1": 0.7083333333333334,
+                    "C_Kappa": 0.43999999999999995,
+                    "C_L": 0.52,
+                    "C_R": 0.92,
+                    "D2-C": 10.0,
+                    "D2-H": -1.0,
+                    "D2-M4": 10.0,
+                    "D2-P": 1.0,
+                    "D2-R": 2.0,
+                    "D2-T": -3.0,
+                    "D2-U": 11.0,
+                    "D2_ACC": 82.0,
+                    "D2_AUC": 0.8884,
+                    "D2_F1": 0.8193496587715776,
+                    "D2_Kappa": 0.6399999999999999,
+                    "D2_L": 0.76,
+                    "D2_R": 0.88,
+                    "H-C": 11.0,
+                    "H-D2": 1.0,
+                    "H-M4": 11.0,
+                    "H-P": 2.0,
+                    "H-R": 3.0,
+                    "H-T": -2.0,
+                    "H-U": 12.0,
+                    "H_ACC": 83.0,
+                    "H_AUC": 0.8964,
+                    "H_F1": 0.8286117552172598,
+                    "H_Kappa": 0.6599999999999999,
+                    "H_L": 0.74,
+                    "H_R": 0.92,
+                    "I": -3.0,
+                    "M4-C": 0.0,
+                    "M4-D2": -10.0,
+                    "M4-H": -11.0,
+                    "M4-P": -9.0,
+                    "M4-R": -8.0,
+                    "M4-T": -13.0,
+                    "M4-U": 1.0,
+                    "M4_ACC": 72.0,
+                    "M4_AUC": 0.8188,
+                    "M4_F1": 0.7083333333333334,
+                    "M4_Kappa": 0.43999999999999995,
+                    "M4_L": 0.52,
+                    "M4_R": 0.92,
+                    "P-C": 9.0,
+                    "P-D2": -1.0,
+                    "P-H": -2.0,
+                    "P-M4": 9.0,
+                    "P-R": 1.0,
+                    "P-T": -4.0,
+                    "P-U": 10.0,
+                    "P_ACC": 81.0,
+                    "P_AUC": 0.8868,
+                    "P_F1": 0.8095238095238095,
+                    "P_Kappa": 0.6200000000000001,
+                    "P_L": 0.76,
+                    "P_R": 0.86,
+                    "R-C": 8.0,
+                    "R-D2": -2.0,
+                    "R-H": -3.0,
+                    "R-M4": 8.0,
+                    "R-P": -1.0,
+                    "R-T": -5.0,
+                    "R-U": 9.0,
+                    "R_ACC": 80.0,
+                    "R_AUC": 0.8812,
+                    "R_F1": 0.797979797979798,
+                    "R_Kappa": 0.6000000000000001,
+                    "R_L": 0.7,
+                    "R_R": 0.9,
                     "T-C": 13.0,
-                    "T-F": 18.0,
-                    "T-G": -2.0,
-                    "T-N": 1.0,
-                    "T-SF": 11.0,
-                    "T-SN": 0.0,
-                    "T-ST": 0.0,
+                    "T-D2": 3.0,
+                    "T-H": 2.0,
+                    "T-M4": 13.0,
+                    "T-P": 4.0,
+                    "T-R": 5.0,
                     "T-U": 14.0,
                     "T_ACC": 85.0,
                     "T_AUC": 0.9292,
@@ -107,12 +7230,11 @@
                     "T_L": 0.76,
                     "T_R": 0.94,
                     "U-C": -1.0,
-                    "U-F": 4.0,
-                    "U-G": -16.0,
-                    "U-N": -13.0,
-                    "U-SF": -3.0,
-                    "U-SN": -14.0,
-                    "U-ST": -14.0,
+                    "U-D2": -11.0,
+                    "U-H": -12.0,
+                    "U-M4": -1.0,
+                    "U-P": -10.0,
+                    "U-R": -9.0,
                     "U-T": -14.0,
                     "U_ACC": 71.0,
                     "U_AUC": 0.8152,
@@ -120,57 +7242,73 @@
                     "U_Kappa": 0.41999999999999993,
                     "U_L": 0.5,
                     "U_R": 0.92,
-                    "bn_specificity": -1.0,
-                    "neg_shared": 12.5,
-                    "neg_split": 15.0,
-                    "shared_interaction": -3.0,
-                    "shift_shared": 1.5,
-                    "shift_split": -2.0,
-                    "split_interaction": 6.0,
-                    "three_way": 9.0
+                    "augmentation": 10.5,
+                    "bn": -0.5,
+                    "mirror_x_temporal": -12.0
                   }
                 },
                 {
                   "costs": {
-                    "F": [
-                      45.858,
-                      1573,
-                      false,
-                      8
-                    ],
-                    "G": [
-                      47.047,
-                      1573,
-                      false,
-                      4
-                    ],
-                    "N": [
-                      42.063,
-                      1573,
-                      false,
-                      6
-                    ],
-                    "SF": [
-                      46.357,
+                    "C": [
+                      50.02,
                       1573,
                       false,
                       7
                     ],
-                    "SN": [
-                      35.805,
+                    "D2": [
+                      48.293,
                       1573,
                       false,
-                      1
+                      5
                     ],
-                    "ST": [
-                      48.265,
+                    "H": [
+                      48.496,
                       1573,
                       false,
-                      9
+                      2
+                    ],
+                    "R": [
+                      36.204,
+                      989,
+                      false,
+                      6
+                    ],
+                    "T": [
+                      47.155,
+                      1573,
+                      false,
+                      8
+                    ],
+                    "U": [
+                      53.814,
+                      1573,
+                      false,
+                      3
                     ]
                   },
                   "outer": 2,
                   "pairs": {
+                    "C vs M4 A": {
+                      "fixed": 2,
+                      "left": 47,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 46
+                    },
+                    "C vs M4 B": {
+                      "fixed": 2,
+                      "left": 46,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 44
+                    },
+                    "C vs M4 all": {
+                      "fixed": 4,
+                      "left": 93,
+                      "lost": 1,
+                      "n": 100,
+                      "right": 90
+                    },
                     "C vs U A": {
                       "fixed": 2,
                       "left": 47,
@@ -192,567 +7330,399 @@
                       "n": 100,
                       "right": 90
                     },
-                    "F vs C A": {
-                      "fixed": 1,
-                      "left": 47,
-                      "lost": 1,
-                      "n": 50,
-                      "right": 47
-                    },
-                    "F vs C B": {
-                      "fixed": 0,
-                      "left": 44,
-                      "lost": 2,
-                      "n": 50,
-                      "right": 46
-                    },
-                    "F vs C all": {
-                      "fixed": 1,
-                      "left": 91,
-                      "lost": 3,
-                      "n": 100,
-                      "right": 93
-                    },
-                    "F vs N A": {
-                      "fixed": 1,
-                      "left": 47,
-                      "lost": 2,
-                      "n": 50,
-                      "right": 48
-                    },
-                    "F vs N B": {
-                      "fixed": 0,
-                      "left": 44,
-                      "lost": 2,
-                      "n": 50,
-                      "right": 46
-                    },
-                    "F vs N all": {
-                      "fixed": 1,
-                      "left": 91,
-                      "lost": 4,
-                      "n": 100,
-                      "right": 94
-                    },
-                    "F vs SF A": {
-                      "fixed": 0,
-                      "left": 47,
-                      "lost": 1,
-                      "n": 50,
-                      "right": 48
-                    },
-                    "F vs SF B": {
-                      "fixed": 0,
-                      "left": 44,
+                    "D2 vs C A": {
+                      "fixed": 3,
+                      "left": 50,
                       "lost": 0,
                       "n": 50,
-                      "right": 44
-                    },
-                    "F vs SF all": {
-                      "fixed": 0,
-                      "left": 91,
-                      "lost": 1,
-                      "n": 100,
-                      "right": 92
-                    },
-                    "F vs SN A": {
-                      "fixed": 1,
-                      "left": 47,
-                      "lost": 2,
-                      "n": 50,
-                      "right": 48
-                    },
-                    "F vs SN B": {
-                      "fixed": 0,
-                      "left": 44,
-                      "lost": 3,
-                      "n": 50,
                       "right": 47
                     },
-                    "F vs SN all": {
-                      "fixed": 1,
-                      "left": 91,
-                      "lost": 5,
-                      "n": 100,
-                      "right": 95
-                    },
-                    "F vs ST A": {
-                      "fixed": 1,
-                      "left": 47,
-                      "lost": 3,
-                      "n": 50,
-                      "right": 49
-                    },
-                    "F vs ST B": {
-                      "fixed": 4,
-                      "left": 44,
-                      "lost": 3,
-                      "n": 50,
-                      "right": 43
-                    },
-                    "F vs ST all": {
-                      "fixed": 5,
-                      "left": 91,
+                    "D2 vs C B": {
+                      "fixed": 3,
+                      "left": 43,
                       "lost": 6,
-                      "n": 100,
-                      "right": 92
-                    },
-                    "F vs U A": {
-                      "fixed": 1,
-                      "left": 47,
-                      "lost": 0,
                       "n": 50,
                       "right": 46
                     },
-                    "F vs U B": {
-                      "fixed": 2,
-                      "left": 44,
-                      "lost": 2,
-                      "n": 50,
-                      "right": 44
-                    },
-                    "F vs U all": {
-                      "fixed": 3,
-                      "left": 91,
-                      "lost": 2,
-                      "n": 100,
-                      "right": 90
-                    },
-                    "G vs C A": {
-                      "fixed": 2,
-                      "left": 48,
-                      "lost": 1,
-                      "n": 50,
-                      "right": 47
-                    },
-                    "G vs C B": {
-                      "fixed": 2,
-                      "left": 45,
-                      "lost": 3,
-                      "n": 50,
-                      "right": 46
-                    },
-                    "G vs C all": {
-                      "fixed": 4,
-                      "left": 93,
-                      "lost": 4,
-                      "n": 100,
-                      "right": 93
-                    },
-                    "G vs F A": {
-                      "fixed": 2,
-                      "left": 48,
-                      "lost": 1,
-                      "n": 50,
-                      "right": 47
-                    },
-                    "G vs F B": {
-                      "fixed": 3,
-                      "left": 45,
-                      "lost": 2,
-                      "n": 50,
-                      "right": 44
-                    },
-                    "G vs F all": {
-                      "fixed": 5,
-                      "left": 93,
-                      "lost": 3,
-                      "n": 100,
-                      "right": 91
-                    },
-                    "G vs N A": {
-                      "fixed": 0,
-                      "left": 48,
-                      "lost": 0,
-                      "n": 50,
-                      "right": 48
-                    },
-                    "G vs N B": {
-                      "fixed": 1,
-                      "left": 45,
-                      "lost": 2,
-                      "n": 50,
-                      "right": 46
-                    },
-                    "G vs N all": {
-                      "fixed": 1,
-                      "left": 93,
-                      "lost": 2,
-                      "n": 100,
-                      "right": 94
-                    },
-                    "G vs SF A": {
-                      "fixed": 1,
-                      "left": 48,
-                      "lost": 1,
-                      "n": 50,
-                      "right": 48
-                    },
-                    "G vs SF B": {
-                      "fixed": 3,
-                      "left": 45,
-                      "lost": 2,
-                      "n": 50,
-                      "right": 44
-                    },
-                    "G vs SF all": {
-                      "fixed": 4,
-                      "left": 93,
-                      "lost": 3,
-                      "n": 100,
-                      "right": 92
-                    },
-                    "G vs SN A": {
-                      "fixed": 0,
-                      "left": 48,
-                      "lost": 0,
-                      "n": 50,
-                      "right": 48
-                    },
-                    "G vs SN B": {
-                      "fixed": 0,
-                      "left": 45,
-                      "lost": 2,
-                      "n": 50,
-                      "right": 47
-                    },
-                    "G vs SN all": {
-                      "fixed": 0,
-                      "left": 93,
-                      "lost": 2,
-                      "n": 100,
-                      "right": 95
-                    },
-                    "G vs ST A": {
-                      "fixed": 0,
-                      "left": 48,
-                      "lost": 1,
-                      "n": 50,
-                      "right": 49
-                    },
-                    "G vs ST B": {
-                      "fixed": 2,
-                      "left": 45,
-                      "lost": 0,
-                      "n": 50,
-                      "right": 43
-                    },
-                    "G vs ST all": {
-                      "fixed": 2,
-                      "left": 93,
-                      "lost": 1,
-                      "n": 100,
-                      "right": 92
-                    },
-                    "G vs U A": {
-                      "fixed": 3,
-                      "left": 48,
-                      "lost": 1,
-                      "n": 50,
-                      "right": 46
-                    },
-                    "G vs U B": {
-                      "fixed": 4,
-                      "left": 45,
-                      "lost": 3,
-                      "n": 50,
-                      "right": 44
-                    },
-                    "G vs U all": {
-                      "fixed": 7,
-                      "left": 93,
-                      "lost": 4,
-                      "n": 100,
-                      "right": 90
-                    },
-                    "N vs C A": {
-                      "fixed": 2,
-                      "left": 48,
-                      "lost": 1,
-                      "n": 50,
-                      "right": 47
-                    },
-                    "N vs C B": {
-                      "fixed": 1,
-                      "left": 46,
-                      "lost": 1,
-                      "n": 50,
-                      "right": 46
-                    },
-                    "N vs C all": {
-                      "fixed": 3,
-                      "left": 94,
-                      "lost": 2,
-                      "n": 100,
-                      "right": 93
-                    },
-                    "N vs SF A": {
-                      "fixed": 1,
-                      "left": 48,
-                      "lost": 1,
-                      "n": 50,
-                      "right": 48
-                    },
-                    "N vs SF B": {
-                      "fixed": 2,
-                      "left": 46,
-                      "lost": 0,
-                      "n": 50,
-                      "right": 44
-                    },
-                    "N vs SF all": {
-                      "fixed": 3,
-                      "left": 94,
-                      "lost": 1,
-                      "n": 100,
-                      "right": 92
-                    },
-                    "N vs SN A": {
-                      "fixed": 0,
-                      "left": 48,
-                      "lost": 0,
-                      "n": 50,
-                      "right": 48
-                    },
-                    "N vs SN B": {
-                      "fixed": 0,
-                      "left": 46,
-                      "lost": 1,
-                      "n": 50,
-                      "right": 47
-                    },
-                    "N vs SN all": {
-                      "fixed": 0,
-                      "left": 94,
-                      "lost": 1,
-                      "n": 100,
-                      "right": 95
-                    },
-                    "N vs ST A": {
-                      "fixed": 0,
-                      "left": 48,
-                      "lost": 1,
-                      "n": 50,
-                      "right": 49
-                    },
-                    "N vs ST B": {
-                      "fixed": 4,
-                      "left": 46,
-                      "lost": 1,
-                      "n": 50,
-                      "right": 43
-                    },
-                    "N vs ST all": {
-                      "fixed": 4,
-                      "left": 94,
-                      "lost": 2,
-                      "n": 100,
-                      "right": 92
-                    },
-                    "N vs U A": {
-                      "fixed": 3,
-                      "left": 48,
-                      "lost": 1,
-                      "n": 50,
-                      "right": 46
-                    },
-                    "N vs U B": {
-                      "fixed": 3,
-                      "left": 46,
-                      "lost": 1,
-                      "n": 50,
-                      "right": 44
-                    },
-                    "N vs U all": {
+                    "D2 vs C all": {
                       "fixed": 6,
-                      "left": 94,
-                      "lost": 2,
+                      "left": 93,
+                      "lost": 6,
+                      "n": 100,
+                      "right": 93
+                    },
+                    "D2 vs H A": {
+                      "fixed": 0,
+                      "left": 50,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 50
+                    },
+                    "D2 vs H B": {
+                      "fixed": 3,
+                      "left": 43,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 40
+                    },
+                    "D2 vs H all": {
+                      "fixed": 3,
+                      "left": 93,
+                      "lost": 0,
                       "n": 100,
                       "right": 90
                     },
-                    "SF vs C A": {
-                      "fixed": 1,
-                      "left": 48,
+                    "D2 vs M4 A": {
+                      "fixed": 4,
+                      "left": 50,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 46
+                    },
+                    "D2 vs M4 B": {
+                      "fixed": 5,
+                      "left": 43,
+                      "lost": 6,
+                      "n": 50,
+                      "right": 44
+                    },
+                    "D2 vs M4 all": {
+                      "fixed": 9,
+                      "left": 93,
+                      "lost": 6,
+                      "n": 100,
+                      "right": 90
+                    },
+                    "D2 vs U A": {
+                      "fixed": 4,
+                      "left": 50,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 46
+                    },
+                    "D2 vs U B": {
+                      "fixed": 5,
+                      "left": 43,
+                      "lost": 6,
+                      "n": 50,
+                      "right": 44
+                    },
+                    "D2 vs U all": {
+                      "fixed": 9,
+                      "left": 93,
+                      "lost": 6,
+                      "n": 100,
+                      "right": 90
+                    },
+                    "H vs C A": {
+                      "fixed": 3,
+                      "left": 50,
                       "lost": 0,
                       "n": 50,
                       "right": 47
                     },
-                    "SF vs C B": {
-                      "fixed": 0,
-                      "left": 44,
-                      "lost": 2,
+                    "H vs C B": {
+                      "fixed": 3,
+                      "left": 40,
+                      "lost": 9,
                       "n": 50,
                       "right": 46
                     },
-                    "SF vs C all": {
-                      "fixed": 1,
-                      "left": 92,
-                      "lost": 2,
+                    "H vs C all": {
+                      "fixed": 6,
+                      "left": 90,
+                      "lost": 9,
                       "n": 100,
                       "right": 93
                     },
-                    "SF vs SN A": {
-                      "fixed": 1,
-                      "left": 48,
+                    "H vs M4 A": {
+                      "fixed": 4,
+                      "left": 50,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 46
+                    },
+                    "H vs M4 B": {
+                      "fixed": 5,
+                      "left": 40,
+                      "lost": 9,
+                      "n": 50,
+                      "right": 44
+                    },
+                    "H vs M4 all": {
+                      "fixed": 9,
+                      "left": 90,
+                      "lost": 9,
+                      "n": 100,
+                      "right": 90
+                    },
+                    "H vs U A": {
+                      "fixed": 4,
+                      "left": 50,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 46
+                    },
+                    "H vs U B": {
+                      "fixed": 5,
+                      "left": 40,
+                      "lost": 9,
+                      "n": 50,
+                      "right": 44
+                    },
+                    "H vs U all": {
+                      "fixed": 9,
+                      "left": 90,
+                      "lost": 9,
+                      "n": 100,
+                      "right": 90
+                    },
+                    "P vs C A": {
+                      "fixed": 3,
+                      "left": 50,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 47
+                    },
+                    "P vs C B": {
+                      "fixed": 3,
+                      "left": 42,
+                      "lost": 7,
+                      "n": 50,
+                      "right": 46
+                    },
+                    "P vs C all": {
+                      "fixed": 6,
+                      "left": 92,
+                      "lost": 7,
+                      "n": 100,
+                      "right": 93
+                    },
+                    "P vs D2 A": {
+                      "fixed": 0,
+                      "left": 50,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 50
+                    },
+                    "P vs D2 B": {
+                      "fixed": 0,
+                      "left": 42,
                       "lost": 1,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "P vs D2 all": {
+                      "fixed": 0,
+                      "left": 92,
+                      "lost": 1,
+                      "n": 100,
+                      "right": 93
+                    },
+                    "P vs H A": {
+                      "fixed": 0,
+                      "left": 50,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 50
+                    },
+                    "P vs H B": {
+                      "fixed": 2,
+                      "left": 42,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 40
+                    },
+                    "P vs H all": {
+                      "fixed": 2,
+                      "left": 92,
+                      "lost": 0,
+                      "n": 100,
+                      "right": 90
+                    },
+                    "P vs M4 A": {
+                      "fixed": 4,
+                      "left": 50,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 46
+                    },
+                    "P vs M4 B": {
+                      "fixed": 5,
+                      "left": 42,
+                      "lost": 7,
+                      "n": 50,
+                      "right": 44
+                    },
+                    "P vs M4 all": {
+                      "fixed": 9,
+                      "left": 92,
+                      "lost": 7,
+                      "n": 100,
+                      "right": 90
+                    },
+                    "P vs R A": {
+                      "fixed": 0,
+                      "left": 50,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 50
+                    },
+                    "P vs R B": {
+                      "fixed": 2,
+                      "left": 42,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 42
+                    },
+                    "P vs R all": {
+                      "fixed": 2,
+                      "left": 92,
+                      "lost": 2,
+                      "n": 100,
+                      "right": 92
+                    },
+                    "P vs T A": {
+                      "fixed": 2,
+                      "left": 50,
+                      "lost": 0,
                       "n": 50,
                       "right": 48
                     },
-                    "SF vs SN B": {
-                      "fixed": 0,
-                      "left": 44,
-                      "lost": 3,
-                      "n": 50,
-                      "right": 47
-                    },
-                    "SF vs SN all": {
+                    "P vs T B": {
                       "fixed": 1,
+                      "left": 42,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 45
+                    },
+                    "P vs T all": {
+                      "fixed": 3,
                       "left": 92,
                       "lost": 4,
                       "n": 100,
-                      "right": 95
+                      "right": 93
                     },
-                    "SF vs U A": {
-                      "fixed": 2,
-                      "left": 48,
+                    "P vs U A": {
+                      "fixed": 4,
+                      "left": 50,
                       "lost": 0,
                       "n": 50,
                       "right": 46
                     },
-                    "SF vs U B": {
-                      "fixed": 2,
-                      "left": 44,
-                      "lost": 2,
+                    "P vs U B": {
+                      "fixed": 5,
+                      "left": 42,
+                      "lost": 7,
                       "n": 50,
                       "right": 44
                     },
-                    "SF vs U all": {
-                      "fixed": 4,
+                    "P vs U all": {
+                      "fixed": 9,
                       "left": 92,
-                      "lost": 2,
+                      "lost": 7,
                       "n": 100,
                       "right": 90
                     },
-                    "SN vs C A": {
-                      "fixed": 2,
-                      "left": 48,
-                      "lost": 1,
+                    "R vs C A": {
+                      "fixed": 3,
+                      "left": 50,
+                      "lost": 0,
                       "n": 50,
                       "right": 47
                     },
-                    "SN vs C B": {
+                    "R vs C B": {
                       "fixed": 2,
-                      "left": 47,
-                      "lost": 1,
+                      "left": 42,
+                      "lost": 6,
                       "n": 50,
                       "right": 46
                     },
-                    "SN vs C all": {
-                      "fixed": 4,
-                      "left": 95,
-                      "lost": 2,
-                      "n": 100,
-                      "right": 93
-                    },
-                    "SN vs U A": {
-                      "fixed": 3,
-                      "left": 48,
-                      "lost": 1,
-                      "n": 50,
-                      "right": 46
-                    },
-                    "SN vs U B": {
-                      "fixed": 4,
-                      "left": 47,
-                      "lost": 1,
-                      "n": 50,
-                      "right": 44
-                    },
-                    "SN vs U all": {
-                      "fixed": 7,
-                      "left": 95,
-                      "lost": 2,
-                      "n": 100,
-                      "right": 90
-                    },
-                    "ST vs C A": {
-                      "fixed": 3,
-                      "left": 49,
-                      "lost": 1,
-                      "n": 50,
-                      "right": 47
-                    },
-                    "ST vs C B": {
-                      "fixed": 2,
-                      "left": 43,
-                      "lost": 5,
-                      "n": 50,
-                      "right": 46
-                    },
-                    "ST vs C all": {
+                    "R vs C all": {
                       "fixed": 5,
                       "left": 92,
                       "lost": 6,
                       "n": 100,
                       "right": 93
                     },
-                    "ST vs SF A": {
-                      "fixed": 2,
-                      "left": 49,
-                      "lost": 1,
-                      "n": 50,
-                      "right": 48
-                    },
-                    "ST vs SF B": {
-                      "fixed": 3,
-                      "left": 43,
-                      "lost": 4,
-                      "n": 50,
-                      "right": 44
-                    },
-                    "ST vs SF all": {
-                      "fixed": 5,
-                      "left": 92,
-                      "lost": 5,
-                      "n": 100,
-                      "right": 92
-                    },
-                    "ST vs SN A": {
-                      "fixed": 1,
-                      "left": 49,
+                    "R vs D2 A": {
+                      "fixed": 0,
+                      "left": 50,
                       "lost": 0,
                       "n": 50,
-                      "right": 48
+                      "right": 50
                     },
-                    "ST vs SN B": {
-                      "fixed": 0,
-                      "left": 43,
-                      "lost": 4,
+                    "R vs D2 B": {
+                      "fixed": 1,
+                      "left": 42,
+                      "lost": 2,
                       "n": 50,
-                      "right": 47
+                      "right": 43
                     },
-                    "ST vs SN all": {
+                    "R vs D2 all": {
                       "fixed": 1,
                       "left": 92,
-                      "lost": 4,
+                      "lost": 2,
                       "n": 100,
-                      "right": 95
+                      "right": 93
                     },
-                    "ST vs U A": {
+                    "R vs H A": {
+                      "fixed": 0,
+                      "left": 50,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 50
+                    },
+                    "R vs H B": {
                       "fixed": 4,
-                      "left": 49,
-                      "lost": 1,
+                      "left": 42,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 40
+                    },
+                    "R vs H all": {
+                      "fixed": 4,
+                      "left": 92,
+                      "lost": 2,
+                      "n": 100,
+                      "right": 90
+                    },
+                    "R vs M4 A": {
+                      "fixed": 4,
+                      "left": 50,
+                      "lost": 0,
                       "n": 50,
                       "right": 46
                     },
-                    "ST vs U B": {
+                    "R vs M4 B": {
                       "fixed": 4,
-                      "left": 43,
-                      "lost": 5,
+                      "left": 42,
+                      "lost": 6,
                       "n": 50,
                       "right": 44
                     },
-                    "ST vs U all": {
+                    "R vs M4 all": {
+                      "fixed": 8,
+                      "left": 92,
+                      "lost": 6,
+                      "n": 100,
+                      "right": 90
+                    },
+                    "R vs U A": {
+                      "fixed": 4,
+                      "left": 50,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 46
+                    },
+                    "R vs U B": {
+                      "fixed": 4,
+                      "left": 42,
+                      "lost": 6,
+                      "n": 50,
+                      "right": 44
+                    },
+                    "R vs U all": {
                       "fixed": 8,
                       "left": 92,
                       "lost": 6,
@@ -780,129 +7750,87 @@
                       "n": 100,
                       "right": 93
                     },
-                    "T vs F A": {
-                      "fixed": 2,
+                    "T vs D2 A": {
+                      "fixed": 0,
                       "left": 48,
-                      "lost": 1,
+                      "lost": 2,
                       "n": 50,
-                      "right": 47
+                      "right": 50
                     },
-                    "T vs F B": {
+                    "T vs D2 B": {
                       "fixed": 3,
                       "left": 45,
-                      "lost": 2,
-                      "n": 50,
-                      "right": 44
-                    },
-                    "T vs F all": {
-                      "fixed": 5,
-                      "left": 93,
-                      "lost": 3,
-                      "n": 100,
-                      "right": 91
-                    },
-                    "T vs G A": {
-                      "fixed": 0,
-                      "left": 48,
-                      "lost": 0,
-                      "n": 50,
-                      "right": 48
-                    },
-                    "T vs G B": {
-                      "fixed": 0,
-                      "left": 45,
-                      "lost": 0,
-                      "n": 50,
-                      "right": 45
-                    },
-                    "T vs G all": {
-                      "fixed": 0,
-                      "left": 93,
-                      "lost": 0,
-                      "n": 100,
-                      "right": 93
-                    },
-                    "T vs N A": {
-                      "fixed": 0,
-                      "left": 48,
-                      "lost": 0,
-                      "n": 50,
-                      "right": 48
-                    },
-                    "T vs N B": {
-                      "fixed": 1,
-                      "left": 45,
-                      "lost": 2,
-                      "n": 50,
-                      "right": 46
-                    },
-                    "T vs N all": {
-                      "fixed": 1,
-                      "left": 93,
-                      "lost": 2,
-                      "n": 100,
-                      "right": 94
-                    },
-                    "T vs SF A": {
-                      "fixed": 1,
-                      "left": 48,
                       "lost": 1,
-                      "n": 50,
-                      "right": 48
-                    },
-                    "T vs SF B": {
-                      "fixed": 3,
-                      "left": 45,
-                      "lost": 2,
-                      "n": 50,
-                      "right": 44
-                    },
-                    "T vs SF all": {
-                      "fixed": 4,
-                      "left": 93,
-                      "lost": 3,
-                      "n": 100,
-                      "right": 92
-                    },
-                    "T vs SN A": {
-                      "fixed": 0,
-                      "left": 48,
-                      "lost": 0,
-                      "n": 50,
-                      "right": 48
-                    },
-                    "T vs SN B": {
-                      "fixed": 0,
-                      "left": 45,
-                      "lost": 2,
-                      "n": 50,
-                      "right": 47
-                    },
-                    "T vs SN all": {
-                      "fixed": 0,
-                      "left": 93,
-                      "lost": 2,
-                      "n": 100,
-                      "right": 95
-                    },
-                    "T vs ST A": {
-                      "fixed": 0,
-                      "left": 48,
-                      "lost": 1,
-                      "n": 50,
-                      "right": 49
-                    },
-                    "T vs ST B": {
-                      "fixed": 2,
-                      "left": 45,
-                      "lost": 0,
                       "n": 50,
                       "right": 43
                     },
-                    "T vs ST all": {
-                      "fixed": 2,
+                    "T vs D2 all": {
+                      "fixed": 3,
                       "left": 93,
+                      "lost": 3,
+                      "n": 100,
+                      "right": 93
+                    },
+                    "T vs H A": {
+                      "fixed": 0,
+                      "left": 48,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 50
+                    },
+                    "T vs H B": {
+                      "fixed": 6,
+                      "left": 45,
                       "lost": 1,
+                      "n": 50,
+                      "right": 40
+                    },
+                    "T vs H all": {
+                      "fixed": 6,
+                      "left": 93,
+                      "lost": 3,
+                      "n": 100,
+                      "right": 90
+                    },
+                    "T vs M4 A": {
+                      "fixed": 3,
+                      "left": 48,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 46
+                    },
+                    "T vs M4 B": {
+                      "fixed": 4,
+                      "left": 45,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 44
+                    },
+                    "T vs M4 all": {
+                      "fixed": 7,
+                      "left": 93,
+                      "lost": 4,
+                      "n": 100,
+                      "right": 90
+                    },
+                    "T vs R A": {
+                      "fixed": 0,
+                      "left": 48,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 50
+                    },
+                    "T vs R B": {
+                      "fixed": 3,
+                      "left": 45,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 42
+                    },
+                    "T vs R all": {
+                      "fixed": 3,
+                      "left": 93,
+                      "lost": 2,
                       "n": 100,
                       "right": 92
                     },
@@ -926,6 +7854,27 @@
                       "lost": 4,
                       "n": 100,
                       "right": 90
+                    },
+                    "U vs M4 A": {
+                      "fixed": 0,
+                      "left": 46,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 46
+                    },
+                    "U vs M4 B": {
+                      "fixed": 0,
+                      "left": 44,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 44
+                    },
+                    "U vs M4 all": {
+                      "fixed": 0,
+                      "left": 90,
+                      "lost": 0,
+                      "n": 100,
+                      "right": 90
                     }
                   },
                   "seed": 4,
@@ -938,53 +7887,45 @@
                       "L": 0.96,
                       "R": 0.9
                     },
-                    "F": {
-                      "ACC": 91.0,
-                      "AUC": 0.982,
-                      "F1": 0.9097744360902256,
-                      "Kappa": 0.8200000000000001,
-                      "L": 0.96,
-                      "R": 0.86
-                    },
-                    "G": {
+                    "D2": {
                       "ACC": 93.0,
-                      "AUC": 0.9856,
-                      "F1": 0.9299929992999301,
-                      "Kappa": 0.8600000000000001,
-                      "L": 0.92,
-                      "R": 0.94
-                    },
-                    "N": {
-                      "ACC": 94.0,
-                      "AUC": 0.9888,
-                      "F1": 0.9399759903961584,
-                      "Kappa": 0.8799999999999999,
-                      "L": 0.96,
-                      "R": 0.92
-                    },
-                    "SF": {
-                      "ACC": 92.0,
                       "AUC": 0.9824,
-                      "F1": 0.9198717948717949,
-                      "Kappa": 0.8400000000000001,
-                      "L": 0.96,
-                      "R": 0.88
+                      "F1": 0.9296553110240177,
+                      "Kappa": 0.8600000000000001,
+                      "L": 0.86,
+                      "R": 1.0
                     },
-                    "SN": {
-                      "ACC": 95.0,
-                      "AUC": 0.9904,
-                      "F1": 0.9499949994999499,
-                      "Kappa": 0.8999999999999999,
-                      "L": 0.96,
-                      "R": 0.94
+                    "H": {
+                      "ACC": 90.0,
+                      "AUC": 0.9844,
+                      "F1": 0.898989898989899,
+                      "Kappa": 0.8,
+                      "L": 0.8,
+                      "R": 1.0
                     },
-                    "ST": {
+                    "M4": {
+                      "ACC": 90.0,
+                      "AUC": 0.9736,
+                      "F1": 0.8993558776167472,
+                      "Kappa": 0.8,
+                      "L": 0.98,
+                      "R": 0.82
+                    },
+                    "P": {
                       "ACC": 92.0,
-                      "AUC": 0.984,
-                      "F1": 0.9198717948717949,
+                      "AUC": 0.9856,
+                      "F1": 0.9194847020933977,
                       "Kappa": 0.8400000000000001,
-                      "L": 0.88,
-                      "R": 0.96
+                      "L": 0.84,
+                      "R": 1.0
+                    },
+                    "R": {
+                      "ACC": 92.0,
+                      "AUC": 0.9812,
+                      "F1": 0.9197109594540345,
+                      "Kappa": 0.8400000000000001,
+                      "L": 0.86,
+                      "R": 0.98
                     },
                     "T": {
                       "ACC": 93.0,
@@ -1004,12 +7945,11 @@
                     }
                   },
                   "values": {
-                    "C-F": 2.0,
-                    "C-G": 0.0,
-                    "C-N": -1.0,
-                    "C-SF": 1.0,
-                    "C-SN": -2.0,
-                    "C-ST": 1.0,
+                    "C-D2": 0.0,
+                    "C-H": 3.0,
+                    "C-M4": 3.0,
+                    "C-P": 1.0,
+                    "C-R": 1.0,
                     "C-T": 0.0,
                     "C-U": 3.0,
                     "C_ACC": 93.0,
@@ -1018,97 +7958,78 @@
                     "C_Kappa": 0.8600000000000001,
                     "C_L": 0.96,
                     "C_R": 0.9,
-                    "F-C": -2.0,
-                    "F-G": -2.0,
-                    "F-N": -3.0,
-                    "F-SF": -1.0,
-                    "F-SN": -4.0,
-                    "F-ST": -1.0,
-                    "F-T": -2.0,
-                    "F-U": 1.0,
-                    "F_ACC": 91.0,
-                    "F_AUC": 0.982,
-                    "F_F1": 0.9097744360902256,
-                    "F_Kappa": 0.8200000000000001,
-                    "F_L": 0.96,
-                    "F_R": 0.86,
-                    "G-C": 0.0,
-                    "G-F": 2.0,
-                    "G-N": -1.0,
-                    "G-SF": 1.0,
-                    "G-SN": -2.0,
-                    "G-ST": 1.0,
-                    "G-T": 0.0,
-                    "G-U": 3.0,
-                    "G_ACC": 93.0,
-                    "G_AUC": 0.9856,
-                    "G_F1": 0.9299929992999301,
-                    "G_Kappa": 0.8600000000000001,
-                    "G_L": 0.92,
-                    "G_R": 0.94,
-                    "N-C": 1.0,
-                    "N-F": 3.0,
-                    "N-G": 1.0,
-                    "N-SF": 2.0,
-                    "N-SN": -1.0,
-                    "N-ST": 2.0,
-                    "N-T": 1.0,
-                    "N-U": 4.0,
-                    "N_ACC": 94.0,
-                    "N_AUC": 0.9888,
-                    "N_F1": 0.9399759903961584,
-                    "N_Kappa": 0.8799999999999999,
-                    "N_L": 0.96,
-                    "N_R": 0.92,
-                    "SF-C": -1.0,
-                    "SF-F": 1.0,
-                    "SF-G": -1.0,
-                    "SF-N": -2.0,
-                    "SF-SN": -3.0,
-                    "SF-ST": 0.0,
-                    "SF-T": -1.0,
-                    "SF-U": 2.0,
-                    "SF_ACC": 92.0,
-                    "SF_AUC": 0.9824,
-                    "SF_F1": 0.9198717948717949,
-                    "SF_Kappa": 0.8400000000000001,
-                    "SF_L": 0.96,
-                    "SF_R": 0.88,
-                    "SN-C": 2.0,
-                    "SN-F": 4.0,
-                    "SN-G": 2.0,
-                    "SN-N": 1.0,
-                    "SN-SF": 3.0,
-                    "SN-ST": 3.0,
-                    "SN-T": 2.0,
-                    "SN-U": 5.0,
-                    "SN_ACC": 95.0,
-                    "SN_AUC": 0.9904,
-                    "SN_F1": 0.9499949994999499,
-                    "SN_Kappa": 0.8999999999999999,
-                    "SN_L": 0.96,
-                    "SN_R": 0.94,
-                    "ST-C": -1.0,
-                    "ST-F": 1.0,
-                    "ST-G": -1.0,
-                    "ST-N": -2.0,
-                    "ST-SF": 0.0,
-                    "ST-SN": -3.0,
-                    "ST-T": -1.0,
-                    "ST-U": 2.0,
-                    "ST_ACC": 92.0,
-                    "ST_AUC": 0.984,
-                    "ST_F1": 0.9198717948717949,
-                    "ST_Kappa": 0.8400000000000001,
-                    "ST_L": 0.88,
-                    "ST_R": 0.96,
+                    "D2-C": 0.0,
+                    "D2-H": 3.0,
+                    "D2-M4": 3.0,
+                    "D2-P": 1.0,
+                    "D2-R": 1.0,
+                    "D2-T": 0.0,
+                    "D2-U": 3.0,
+                    "D2_ACC": 93.0,
+                    "D2_AUC": 0.9824,
+                    "D2_F1": 0.9296553110240177,
+                    "D2_Kappa": 0.8600000000000001,
+                    "D2_L": 0.86,
+                    "D2_R": 1.0,
+                    "H-C": -3.0,
+                    "H-D2": -3.0,
+                    "H-M4": 0.0,
+                    "H-P": -2.0,
+                    "H-R": -2.0,
+                    "H-T": -3.0,
+                    "H-U": 0.0,
+                    "H_ACC": 90.0,
+                    "H_AUC": 0.9844,
+                    "H_F1": 0.898989898989899,
+                    "H_Kappa": 0.8,
+                    "H_L": 0.8,
+                    "H_R": 1.0,
+                    "I": -1.0,
+                    "M4-C": -3.0,
+                    "M4-D2": -3.0,
+                    "M4-H": 0.0,
+                    "M4-P": -2.0,
+                    "M4-R": -2.0,
+                    "M4-T": -3.0,
+                    "M4-U": 0.0,
+                    "M4_ACC": 90.0,
+                    "M4_AUC": 0.9736,
+                    "M4_F1": 0.8993558776167472,
+                    "M4_Kappa": 0.8,
+                    "M4_L": 0.98,
+                    "M4_R": 0.82,
+                    "P-C": -1.0,
+                    "P-D2": -1.0,
+                    "P-H": 2.0,
+                    "P-M4": 2.0,
+                    "P-R": 0.0,
+                    "P-T": -1.0,
+                    "P-U": 2.0,
+                    "P_ACC": 92.0,
+                    "P_AUC": 0.9856,
+                    "P_F1": 0.9194847020933977,
+                    "P_Kappa": 0.8400000000000001,
+                    "P_L": 0.84,
+                    "P_R": 1.0,
+                    "R-C": -1.0,
+                    "R-D2": -1.0,
+                    "R-H": 2.0,
+                    "R-M4": 2.0,
+                    "R-P": 0.0,
+                    "R-T": -1.0,
+                    "R-U": 2.0,
+                    "R_ACC": 92.0,
+                    "R_AUC": 0.9812,
+                    "R_F1": 0.9197109594540345,
+                    "R_Kappa": 0.8400000000000001,
+                    "R_L": 0.86,
+                    "R_R": 0.98,
                     "T-C": 0.0,
-                    "T-F": 2.0,
-                    "T-G": 0.0,
-                    "T-N": -1.0,
-                    "T-SF": 1.0,
-                    "T-SN": -2.0,
-                    "T-ST": 1.0,
+                    "T-D2": 0.0,
+                    "T-H": 3.0,
+                    "T-M4": 3.0,
+                    "T-P": 1.0,
+                    "T-R": 1.0,
                     "T-U": 3.0,
                     "T_ACC": 93.0,
                     "T_AUC": 0.9856,
@@ -1117,12 +8038,11 @@
                     "T_L": 0.92,
                     "T_R": 0.94,
                     "U-C": -3.0,
-                    "U-F": -1.0,
-                    "U-G": -3.0,
-                    "U-N": -4.0,
-                    "U-SF": -2.0,
-                    "U-SN": -5.0,
-                    "U-ST": -2.0,
+                    "U-D2": -3.0,
+                    "U-H": 0.0,
+                    "U-M4": 0.0,
+                    "U-P": -2.0,
+                    "U-R": -2.0,
                     "U-T": -3.0,
                     "U_ACC": 90.0,
                     "U_AUC": 0.9792,
@@ -1130,57 +8050,73 @@
                     "U_Kappa": 0.8,
                     "U_L": 0.98,
                     "U_R": 0.82,
-                    "bn_specificity": -2.0,
-                    "neg_shared": 2.5,
-                    "neg_split": 1.5,
-                    "shared_interaction": -5.0,
-                    "shift_shared": -0.5,
-                    "shift_split": -1.5,
-                    "split_interaction": 1.0,
-                    "three_way": 6.0
+                    "augmentation": -0.5,
+                    "bn": 2.5,
+                    "mirror_x_temporal": 0.0
                   }
                 },
                 {
                   "costs": {
-                    "F": [
-                      44.659,
-                      1573,
-                      false,
-                      2
-                    ],
-                    "G": [
-                      45.899,
-                      1573,
-                      false,
-                      5
-                    ],
-                    "N": [
-                      32.044,
-                      1573,
-                      false,
-                      0
-                    ],
-                    "SF": [
-                      49.071,
-                      1573,
-                      false,
-                      4
-                    ],
-                    "SN": [
-                      31.998,
+                    "C": [
+                      31.34,
                       1573,
                       false,
                       9
                     ],
-                    "ST": [
-                      49.021,
+                    "D2": [
+                      49.128,
+                      1573,
+                      false,
+                      5
+                    ],
+                    "H": [
+                      49.408,
+                      1573,
+                      false,
+                      8
+                    ],
+                    "R": [
+                      34.077,
+                      1573,
+                      false,
+                      3
+                    ],
+                    "T": [
+                      44.831,
                       1573,
                       false,
                       7
+                    ],
+                    "U": [
+                      32.904,
+                      1449,
+                      false,
+                      1
                     ]
                   },
                   "outer": 3,
                   "pairs": {
+                    "C vs M4 A": {
+                      "fixed": 0,
+                      "left": 23,
+                      "lost": 0,
+                      "n": 40,
+                      "right": 23
+                    },
+                    "C vs M4 B": {
+                      "fixed": 0,
+                      "left": 43,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "C vs M4 all": {
+                      "fixed": 0,
+                      "left": 66,
+                      "lost": 0,
+                      "n": 90,
+                      "right": 66
+                    },
                     "C vs U A": {
                       "fixed": 0,
                       "left": 23,
@@ -1202,570 +8138,402 @@
                       "n": 90,
                       "right": 66
                     },
-                    "F vs C A": {
+                    "D2 vs C A": {
+                      "fixed": 10,
+                      "left": 32,
+                      "lost": 1,
+                      "n": 40,
+                      "right": 23
+                    },
+                    "D2 vs C B": {
+                      "fixed": 7,
+                      "left": 46,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "D2 vs C all": {
+                      "fixed": 17,
+                      "left": 78,
+                      "lost": 5,
+                      "n": 90,
+                      "right": 66
+                    },
+                    "D2 vs H A": {
+                      "fixed": 0,
+                      "left": 32,
+                      "lost": 2,
+                      "n": 40,
+                      "right": 34
+                    },
+                    "D2 vs H B": {
+                      "fixed": 0,
+                      "left": 46,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 46
+                    },
+                    "D2 vs H all": {
+                      "fixed": 0,
+                      "left": 78,
+                      "lost": 2,
+                      "n": 90,
+                      "right": 80
+                    },
+                    "D2 vs M4 A": {
+                      "fixed": 10,
+                      "left": 32,
+                      "lost": 1,
+                      "n": 40,
+                      "right": 23
+                    },
+                    "D2 vs M4 B": {
+                      "fixed": 7,
+                      "left": 46,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "D2 vs M4 all": {
+                      "fixed": 17,
+                      "left": 78,
+                      "lost": 5,
+                      "n": 90,
+                      "right": 66
+                    },
+                    "D2 vs U A": {
+                      "fixed": 10,
+                      "left": 32,
+                      "lost": 1,
+                      "n": 40,
+                      "right": 23
+                    },
+                    "D2 vs U B": {
+                      "fixed": 7,
+                      "left": 46,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "D2 vs U all": {
+                      "fixed": 17,
+                      "left": 78,
+                      "lost": 5,
+                      "n": 90,
+                      "right": 66
+                    },
+                    "H vs C A": {
+                      "fixed": 11,
+                      "left": 34,
+                      "lost": 0,
+                      "n": 40,
+                      "right": 23
+                    },
+                    "H vs C B": {
+                      "fixed": 7,
+                      "left": 46,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "H vs C all": {
+                      "fixed": 18,
+                      "left": 80,
+                      "lost": 4,
+                      "n": 90,
+                      "right": 66
+                    },
+                    "H vs M4 A": {
+                      "fixed": 11,
+                      "left": 34,
+                      "lost": 0,
+                      "n": 40,
+                      "right": 23
+                    },
+                    "H vs M4 B": {
+                      "fixed": 7,
+                      "left": 46,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "H vs M4 all": {
+                      "fixed": 18,
+                      "left": 80,
+                      "lost": 4,
+                      "n": 90,
+                      "right": 66
+                    },
+                    "H vs U A": {
+                      "fixed": 11,
+                      "left": 34,
+                      "lost": 0,
+                      "n": 40,
+                      "right": 23
+                    },
+                    "H vs U B": {
+                      "fixed": 7,
+                      "left": 46,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "H vs U all": {
+                      "fixed": 18,
+                      "left": 80,
+                      "lost": 4,
+                      "n": 90,
+                      "right": 66
+                    },
+                    "P vs C A": {
+                      "fixed": 10,
+                      "left": 33,
+                      "lost": 0,
+                      "n": 40,
+                      "right": 23
+                    },
+                    "P vs C B": {
+                      "fixed": 7,
+                      "left": 46,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "P vs C all": {
+                      "fixed": 17,
+                      "left": 79,
+                      "lost": 4,
+                      "n": 90,
+                      "right": 66
+                    },
+                    "P vs D2 A": {
+                      "fixed": 1,
+                      "left": 33,
+                      "lost": 0,
+                      "n": 40,
+                      "right": 32
+                    },
+                    "P vs D2 B": {
+                      "fixed": 1,
+                      "left": 46,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 46
+                    },
+                    "P vs D2 all": {
+                      "fixed": 2,
+                      "left": 79,
+                      "lost": 1,
+                      "n": 90,
+                      "right": 78
+                    },
+                    "P vs H A": {
+                      "fixed": 0,
+                      "left": 33,
+                      "lost": 1,
+                      "n": 40,
+                      "right": 34
+                    },
+                    "P vs H B": {
+                      "fixed": 1,
+                      "left": 46,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 46
+                    },
+                    "P vs H all": {
+                      "fixed": 1,
+                      "left": 79,
+                      "lost": 2,
+                      "n": 90,
+                      "right": 80
+                    },
+                    "P vs M4 A": {
+                      "fixed": 10,
+                      "left": 33,
+                      "lost": 0,
+                      "n": 40,
+                      "right": 23
+                    },
+                    "P vs M4 B": {
+                      "fixed": 7,
+                      "left": 46,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "P vs M4 all": {
+                      "fixed": 17,
+                      "left": 79,
+                      "lost": 4,
+                      "n": 90,
+                      "right": 66
+                    },
+                    "P vs R A": {
+                      "fixed": 7,
+                      "left": 33,
+                      "lost": 0,
+                      "n": 40,
+                      "right": 26
+                    },
+                    "P vs R B": {
+                      "fixed": 6,
+                      "left": 46,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 42
+                    },
+                    "P vs R all": {
+                      "fixed": 13,
+                      "left": 79,
+                      "lost": 2,
+                      "n": 90,
+                      "right": 68
+                    },
+                    "P vs T A": {
+                      "fixed": 6,
+                      "left": 33,
+                      "lost": 0,
+                      "n": 40,
+                      "right": 27
+                    },
+                    "P vs T B": {
                       "fixed": 4,
-                      "left": 25,
+                      "left": 46,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 46
+                    },
+                    "P vs T all": {
+                      "fixed": 10,
+                      "left": 79,
+                      "lost": 4,
+                      "n": 90,
+                      "right": 73
+                    },
+                    "P vs U A": {
+                      "fixed": 10,
+                      "left": 33,
+                      "lost": 0,
+                      "n": 40,
+                      "right": 23
+                    },
+                    "P vs U B": {
+                      "fixed": 7,
+                      "left": 46,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "P vs U all": {
+                      "fixed": 17,
+                      "left": 79,
+                      "lost": 4,
+                      "n": 90,
+                      "right": 66
+                    },
+                    "R vs C A": {
+                      "fixed": 5,
+                      "left": 26,
                       "lost": 2,
                       "n": 40,
                       "right": 23
                     },
-                    "F vs C B": {
-                      "fixed": 3,
-                      "left": 45,
-                      "lost": 1,
+                    "R vs C B": {
+                      "fixed": 4,
+                      "left": 42,
+                      "lost": 5,
                       "n": 50,
                       "right": 43
                     },
-                    "F vs C all": {
-                      "fixed": 7,
-                      "left": 70,
-                      "lost": 3,
-                      "n": 90,
-                      "right": 66
-                    },
-                    "F vs N A": {
-                      "fixed": 2,
-                      "left": 25,
-                      "lost": 4,
-                      "n": 40,
-                      "right": 27
-                    },
-                    "F vs N B": {
-                      "fixed": 3,
-                      "left": 45,
-                      "lost": 2,
-                      "n": 50,
-                      "right": 44
-                    },
-                    "F vs N all": {
-                      "fixed": 5,
-                      "left": 70,
-                      "lost": 6,
-                      "n": 90,
-                      "right": 71
-                    },
-                    "F vs SF A": {
-                      "fixed": 2,
-                      "left": 25,
-                      "lost": 1,
-                      "n": 40,
-                      "right": 24
-                    },
-                    "F vs SF B": {
-                      "fixed": 1,
-                      "left": 45,
-                      "lost": 0,
-                      "n": 50,
-                      "right": 44
-                    },
-                    "F vs SF all": {
-                      "fixed": 3,
-                      "left": 70,
-                      "lost": 1,
-                      "n": 90,
-                      "right": 68
-                    },
-                    "F vs SN A": {
-                      "fixed": 1,
-                      "left": 25,
-                      "lost": 5,
-                      "n": 40,
-                      "right": 29
-                    },
-                    "F vs SN B": {
-                      "fixed": 1,
-                      "left": 45,
-                      "lost": 2,
-                      "n": 50,
-                      "right": 46
-                    },
-                    "F vs SN all": {
-                      "fixed": 2,
-                      "left": 70,
+                    "R vs C all": {
+                      "fixed": 9,
+                      "left": 68,
                       "lost": 7,
                       "n": 90,
-                      "right": 75
+                      "right": 66
                     },
-                    "F vs ST A": {
+                    "R vs D2 A": {
                       "fixed": 1,
-                      "left": 25,
-                      "lost": 5,
+                      "left": 26,
+                      "lost": 7,
                       "n": 40,
-                      "right": 29
+                      "right": 32
                     },
-                    "F vs ST B": {
-                      "fixed": 0,
-                      "left": 45,
-                      "lost": 1,
-                      "n": 50,
-                      "right": 46
-                    },
-                    "F vs ST all": {
-                      "fixed": 1,
-                      "left": 70,
+                    "R vs D2 B": {
+                      "fixed": 2,
+                      "left": 42,
                       "lost": 6,
-                      "n": 90,
-                      "right": 75
+                      "n": 50,
+                      "right": 46
                     },
-                    "F vs U A": {
-                      "fixed": 4,
-                      "left": 25,
-                      "lost": 2,
-                      "n": 40,
-                      "right": 23
-                    },
-                    "F vs U B": {
+                    "R vs D2 all": {
                       "fixed": 3,
-                      "left": 45,
-                      "lost": 1,
-                      "n": 50,
-                      "right": 43
-                    },
-                    "F vs U all": {
-                      "fixed": 7,
-                      "left": 70,
-                      "lost": 3,
-                      "n": 90,
-                      "right": 66
-                    },
-                    "G vs C A": {
-                      "fixed": 6,
-                      "left": 27,
-                      "lost": 2,
-                      "n": 40,
-                      "right": 23
-                    },
-                    "G vs C B": {
-                      "fixed": 4,
-                      "left": 46,
-                      "lost": 1,
-                      "n": 50,
-                      "right": 43
-                    },
-                    "G vs C all": {
-                      "fixed": 10,
-                      "left": 73,
-                      "lost": 3,
-                      "n": 90,
-                      "right": 66
-                    },
-                    "G vs F A": {
-                      "fixed": 4,
-                      "left": 27,
-                      "lost": 2,
-                      "n": 40,
-                      "right": 25
-                    },
-                    "G vs F B": {
-                      "fixed": 1,
-                      "left": 46,
-                      "lost": 0,
-                      "n": 50,
-                      "right": 45
-                    },
-                    "G vs F all": {
-                      "fixed": 5,
-                      "left": 73,
-                      "lost": 2,
-                      "n": 90,
-                      "right": 70
-                    },
-                    "G vs N A": {
-                      "fixed": 1,
-                      "left": 27,
-                      "lost": 1,
-                      "n": 40,
-                      "right": 27
-                    },
-                    "G vs N B": {
-                      "fixed": 4,
-                      "left": 46,
-                      "lost": 2,
-                      "n": 50,
-                      "right": 44
-                    },
-                    "G vs N all": {
-                      "fixed": 5,
-                      "left": 73,
-                      "lost": 3,
-                      "n": 90,
-                      "right": 71
-                    },
-                    "G vs SF A": {
-                      "fixed": 4,
-                      "left": 27,
-                      "lost": 1,
-                      "n": 40,
-                      "right": 24
-                    },
-                    "G vs SF B": {
-                      "fixed": 2,
-                      "left": 46,
-                      "lost": 0,
-                      "n": 50,
-                      "right": 44
-                    },
-                    "G vs SF all": {
-                      "fixed": 6,
-                      "left": 73,
-                      "lost": 1,
-                      "n": 90,
-                      "right": 68
-                    },
-                    "G vs SN A": {
-                      "fixed": 0,
-                      "left": 27,
-                      "lost": 2,
-                      "n": 40,
-                      "right": 29
-                    },
-                    "G vs SN B": {
-                      "fixed": 2,
-                      "left": 46,
-                      "lost": 2,
-                      "n": 50,
-                      "right": 46
-                    },
-                    "G vs SN all": {
-                      "fixed": 2,
-                      "left": 73,
-                      "lost": 4,
-                      "n": 90,
-                      "right": 75
-                    },
-                    "G vs ST A": {
-                      "fixed": 0,
-                      "left": 27,
-                      "lost": 2,
-                      "n": 40,
-                      "right": 29
-                    },
-                    "G vs ST B": {
-                      "fixed": 0,
-                      "left": 46,
-                      "lost": 0,
-                      "n": 50,
-                      "right": 46
-                    },
-                    "G vs ST all": {
-                      "fixed": 0,
-                      "left": 73,
-                      "lost": 2,
-                      "n": 90,
-                      "right": 75
-                    },
-                    "G vs U A": {
-                      "fixed": 6,
-                      "left": 27,
-                      "lost": 2,
-                      "n": 40,
-                      "right": 23
-                    },
-                    "G vs U B": {
-                      "fixed": 4,
-                      "left": 46,
-                      "lost": 1,
-                      "n": 50,
-                      "right": 43
-                    },
-                    "G vs U all": {
-                      "fixed": 10,
-                      "left": 73,
-                      "lost": 3,
-                      "n": 90,
-                      "right": 66
-                    },
-                    "N vs C A": {
-                      "fixed": 5,
-                      "left": 27,
-                      "lost": 1,
-                      "n": 40,
-                      "right": 23
-                    },
-                    "N vs C B": {
-                      "fixed": 4,
-                      "left": 44,
-                      "lost": 3,
-                      "n": 50,
-                      "right": 43
-                    },
-                    "N vs C all": {
-                      "fixed": 9,
-                      "left": 71,
-                      "lost": 4,
-                      "n": 90,
-                      "right": 66
-                    },
-                    "N vs SF A": {
-                      "fixed": 3,
-                      "left": 27,
-                      "lost": 0,
-                      "n": 40,
-                      "right": 24
-                    },
-                    "N vs SF B": {
-                      "fixed": 3,
-                      "left": 44,
-                      "lost": 3,
-                      "n": 50,
-                      "right": 44
-                    },
-                    "N vs SF all": {
-                      "fixed": 6,
-                      "left": 71,
-                      "lost": 3,
-                      "n": 90,
-                      "right": 68
-                    },
-                    "N vs SN A": {
-                      "fixed": 0,
-                      "left": 27,
-                      "lost": 2,
-                      "n": 40,
-                      "right": 29
-                    },
-                    "N vs SN B": {
-                      "fixed": 2,
-                      "left": 44,
-                      "lost": 4,
-                      "n": 50,
-                      "right": 46
-                    },
-                    "N vs SN all": {
-                      "fixed": 2,
-                      "left": 71,
-                      "lost": 6,
-                      "n": 90,
-                      "right": 75
-                    },
-                    "N vs ST A": {
-                      "fixed": 0,
-                      "left": 27,
-                      "lost": 2,
-                      "n": 40,
-                      "right": 29
-                    },
-                    "N vs ST B": {
-                      "fixed": 2,
-                      "left": 44,
-                      "lost": 4,
-                      "n": 50,
-                      "right": 46
-                    },
-                    "N vs ST all": {
-                      "fixed": 2,
-                      "left": 71,
-                      "lost": 6,
-                      "n": 90,
-                      "right": 75
-                    },
-                    "N vs U A": {
-                      "fixed": 5,
-                      "left": 27,
-                      "lost": 1,
-                      "n": 40,
-                      "right": 23
-                    },
-                    "N vs U B": {
-                      "fixed": 4,
-                      "left": 44,
-                      "lost": 3,
-                      "n": 50,
-                      "right": 43
-                    },
-                    "N vs U all": {
-                      "fixed": 9,
-                      "left": 71,
-                      "lost": 4,
-                      "n": 90,
-                      "right": 66
-                    },
-                    "SF vs C A": {
-                      "fixed": 2,
-                      "left": 24,
-                      "lost": 1,
-                      "n": 40,
-                      "right": 23
-                    },
-                    "SF vs C B": {
-                      "fixed": 2,
-                      "left": 44,
-                      "lost": 1,
-                      "n": 50,
-                      "right": 43
-                    },
-                    "SF vs C all": {
-                      "fixed": 4,
                       "left": 68,
-                      "lost": 2,
+                      "lost": 13,
                       "n": 90,
-                      "right": 66
+                      "right": 78
                     },
-                    "SF vs SN A": {
+                    "R vs H A": {
                       "fixed": 0,
-                      "left": 24,
-                      "lost": 5,
-                      "n": 40,
-                      "right": 29
-                    },
-                    "SF vs SN B": {
-                      "fixed": 1,
-                      "left": 44,
-                      "lost": 3,
-                      "n": 50,
-                      "right": 46
-                    },
-                    "SF vs SN all": {
-                      "fixed": 1,
-                      "left": 68,
+                      "left": 26,
                       "lost": 8,
-                      "n": 90,
-                      "right": 75
+                      "n": 40,
+                      "right": 34
                     },
-                    "SF vs U A": {
+                    "R vs H B": {
                       "fixed": 2,
-                      "left": 24,
-                      "lost": 1,
-                      "n": 40,
-                      "right": 23
-                    },
-                    "SF vs U B": {
-                      "fixed": 2,
-                      "left": 44,
-                      "lost": 1,
-                      "n": 50,
-                      "right": 43
-                    },
-                    "SF vs U all": {
-                      "fixed": 4,
-                      "left": 68,
-                      "lost": 2,
-                      "n": 90,
-                      "right": 66
-                    },
-                    "SN vs C A": {
-                      "fixed": 7,
-                      "left": 29,
-                      "lost": 1,
-                      "n": 40,
-                      "right": 23
-                    },
-                    "SN vs C B": {
-                      "fixed": 4,
-                      "left": 46,
-                      "lost": 1,
-                      "n": 50,
-                      "right": 43
-                    },
-                    "SN vs C all": {
-                      "fixed": 11,
-                      "left": 75,
-                      "lost": 2,
-                      "n": 90,
-                      "right": 66
-                    },
-                    "SN vs U A": {
-                      "fixed": 7,
-                      "left": 29,
-                      "lost": 1,
-                      "n": 40,
-                      "right": 23
-                    },
-                    "SN vs U B": {
-                      "fixed": 4,
-                      "left": 46,
-                      "lost": 1,
-                      "n": 50,
-                      "right": 43
-                    },
-                    "SN vs U all": {
-                      "fixed": 11,
-                      "left": 75,
-                      "lost": 2,
-                      "n": 90,
-                      "right": 66
-                    },
-                    "ST vs C A": {
-                      "fixed": 7,
-                      "left": 29,
-                      "lost": 1,
-                      "n": 40,
-                      "right": 23
-                    },
-                    "ST vs C B": {
-                      "fixed": 4,
-                      "left": 46,
-                      "lost": 1,
-                      "n": 50,
-                      "right": 43
-                    },
-                    "ST vs C all": {
-                      "fixed": 11,
-                      "left": 75,
-                      "lost": 2,
-                      "n": 90,
-                      "right": 66
-                    },
-                    "ST vs SF A": {
-                      "fixed": 5,
-                      "left": 29,
-                      "lost": 0,
-                      "n": 40,
-                      "right": 24
-                    },
-                    "ST vs SF B": {
-                      "fixed": 2,
-                      "left": 46,
-                      "lost": 0,
-                      "n": 50,
-                      "right": 44
-                    },
-                    "ST vs SF all": {
-                      "fixed": 7,
-                      "left": 75,
-                      "lost": 0,
-                      "n": 90,
-                      "right": 68
-                    },
-                    "ST vs SN A": {
-                      "fixed": 1,
-                      "left": 29,
-                      "lost": 1,
-                      "n": 40,
-                      "right": 29
-                    },
-                    "ST vs SN B": {
-                      "fixed": 2,
-                      "left": 46,
-                      "lost": 2,
+                      "left": 42,
+                      "lost": 6,
                       "n": 50,
                       "right": 46
                     },
-                    "ST vs SN all": {
-                      "fixed": 3,
-                      "left": 75,
-                      "lost": 3,
+                    "R vs H all": {
+                      "fixed": 2,
+                      "left": 68,
+                      "lost": 14,
                       "n": 90,
-                      "right": 75
+                      "right": 80
                     },
-                    "ST vs U A": {
-                      "fixed": 7,
-                      "left": 29,
-                      "lost": 1,
+                    "R vs M4 A": {
+                      "fixed": 5,
+                      "left": 26,
+                      "lost": 2,
                       "n": 40,
                       "right": 23
                     },
-                    "ST vs U B": {
+                    "R vs M4 B": {
                       "fixed": 4,
-                      "left": 46,
-                      "lost": 1,
+                      "left": 42,
+                      "lost": 5,
                       "n": 50,
                       "right": 43
                     },
-                    "ST vs U all": {
-                      "fixed": 11,
-                      "left": 75,
+                    "R vs M4 all": {
+                      "fixed": 9,
+                      "left": 68,
+                      "lost": 7,
+                      "n": 90,
+                      "right": 66
+                    },
+                    "R vs U A": {
+                      "fixed": 5,
+                      "left": 26,
                       "lost": 2,
+                      "n": 40,
+                      "right": 23
+                    },
+                    "R vs U B": {
+                      "fixed": 4,
+                      "left": 42,
+                      "lost": 5,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "R vs U all": {
+                      "fixed": 9,
+                      "left": 68,
+                      "lost": 7,
                       "n": 90,
                       "right": 66
                     },
@@ -1790,131 +8558,89 @@
                       "n": 90,
                       "right": 66
                     },
-                    "T vs F A": {
-                      "fixed": 4,
-                      "left": 27,
-                      "lost": 2,
-                      "n": 40,
-                      "right": 25
-                    },
-                    "T vs F B": {
-                      "fixed": 2,
-                      "left": 46,
-                      "lost": 1,
-                      "n": 50,
-                      "right": 45
-                    },
-                    "T vs F all": {
-                      "fixed": 6,
-                      "left": 73,
-                      "lost": 3,
-                      "n": 90,
-                      "right": 70
-                    },
-                    "T vs G A": {
-                      "fixed": 0,
-                      "left": 27,
-                      "lost": 0,
-                      "n": 40,
-                      "right": 27
-                    },
-                    "T vs G B": {
+                    "T vs D2 A": {
                       "fixed": 1,
+                      "left": 27,
+                      "lost": 6,
+                      "n": 40,
+                      "right": 32
+                    },
+                    "T vs D2 B": {
+                      "fixed": 4,
                       "left": 46,
-                      "lost": 1,
+                      "lost": 4,
                       "n": 50,
                       "right": 46
                     },
-                    "T vs G all": {
-                      "fixed": 1,
-                      "left": 73,
-                      "lost": 1,
-                      "n": 90,
-                      "right": 73
-                    },
-                    "T vs N A": {
-                      "fixed": 1,
-                      "left": 27,
-                      "lost": 1,
-                      "n": 40,
-                      "right": 27
-                    },
-                    "T vs N B": {
-                      "fixed": 4,
-                      "left": 46,
-                      "lost": 2,
-                      "n": 50,
-                      "right": 44
-                    },
-                    "T vs N all": {
+                    "T vs D2 all": {
                       "fixed": 5,
                       "left": 73,
-                      "lost": 3,
+                      "lost": 10,
                       "n": 90,
-                      "right": 71
+                      "right": 78
                     },
-                    "T vs SF A": {
-                      "fixed": 4,
+                    "T vs H A": {
+                      "fixed": 0,
                       "left": 27,
-                      "lost": 1,
+                      "lost": 7,
                       "n": 40,
-                      "right": 24
+                      "right": 34
                     },
-                    "T vs SF B": {
-                      "fixed": 3,
+                    "T vs H B": {
+                      "fixed": 4,
+                      "left": 46,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 46
+                    },
+                    "T vs H all": {
+                      "fixed": 4,
+                      "left": 73,
+                      "lost": 11,
+                      "n": 90,
+                      "right": 80
+                    },
+                    "T vs M4 A": {
+                      "fixed": 6,
+                      "left": 27,
+                      "lost": 2,
+                      "n": 40,
+                      "right": 23
+                    },
+                    "T vs M4 B": {
+                      "fixed": 4,
                       "left": 46,
                       "lost": 1,
                       "n": 50,
-                      "right": 44
+                      "right": 43
                     },
-                    "T vs SF all": {
-                      "fixed": 7,
+                    "T vs M4 all": {
+                      "fixed": 10,
                       "left": 73,
+                      "lost": 3,
+                      "n": 90,
+                      "right": 66
+                    },
+                    "T vs R A": {
+                      "fixed": 5,
+                      "left": 27,
+                      "lost": 4,
+                      "n": 40,
+                      "right": 26
+                    },
+                    "T vs R B": {
+                      "fixed": 6,
+                      "left": 46,
                       "lost": 2,
+                      "n": 50,
+                      "right": 42
+                    },
+                    "T vs R all": {
+                      "fixed": 11,
+                      "left": 73,
+                      "lost": 6,
                       "n": 90,
                       "right": 68
-                    },
-                    "T vs SN A": {
-                      "fixed": 0,
-                      "left": 27,
-                      "lost": 2,
-                      "n": 40,
-                      "right": 29
-                    },
-                    "T vs SN B": {
-                      "fixed": 2,
-                      "left": 46,
-                      "lost": 2,
-                      "n": 50,
-                      "right": 46
-                    },
-                    "T vs SN all": {
-                      "fixed": 2,
-                      "left": 73,
-                      "lost": 4,
-                      "n": 90,
-                      "right": 75
-                    },
-                    "T vs ST A": {
-                      "fixed": 0,
-                      "left": 27,
-                      "lost": 2,
-                      "n": 40,
-                      "right": 29
-                    },
-                    "T vs ST B": {
-                      "fixed": 1,
-                      "left": 46,
-                      "lost": 1,
-                      "n": 50,
-                      "right": 46
-                    },
-                    "T vs ST all": {
-                      "fixed": 1,
-                      "left": 73,
-                      "lost": 3,
-                      "n": 90,
-                      "right": 75
                     },
                     "T vs U A": {
                       "fixed": 6,
@@ -1936,6 +8662,27 @@
                       "lost": 3,
                       "n": 90,
                       "right": 66
+                    },
+                    "U vs M4 A": {
+                      "fixed": 0,
+                      "left": 23,
+                      "lost": 0,
+                      "n": 40,
+                      "right": 23
+                    },
+                    "U vs M4 B": {
+                      "fixed": 0,
+                      "left": 43,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "U vs M4 all": {
+                      "fixed": 0,
+                      "left": 66,
+                      "lost": 0,
+                      "n": 90,
+                      "right": 66
                     }
                   },
                   "seed": 4,
@@ -1948,53 +8695,45 @@
                       "L": 0.8444444444444444,
                       "R": 0.6222222222222222
                     },
-                    "F": {
-                      "ACC": 77.77777777777777,
-                      "AUC": 0.8350617283950618,
-                      "F1": 0.7777777777777778,
-                      "Kappa": 0.5555555555555556,
-                      "L": 0.7777777777777778,
-                      "R": 0.7777777777777778
-                    },
-                    "G": {
-                      "ACC": 81.11111111111111,
-                      "AUC": 0.9017283950617284,
-                      "F1": 0.8110877886158785,
-                      "Kappa": 0.6222222222222222,
-                      "L": 0.8,
-                      "R": 0.8222222222222222
-                    },
-                    "N": {
-                      "ACC": 78.88888888888889,
-                      "AUC": 0.8671604938271605,
-                      "F1": 0.7876040243448019,
-                      "Kappa": 0.5777777777777777,
+                    "D2": {
+                      "ACC": 86.66666666666667,
+                      "AUC": 0.9387654320987654,
+                      "F1": 0.8666666666666667,
+                      "Kappa": 0.7333333333333334,
                       "L": 0.8666666666666667,
-                      "R": 0.7111111111111111
+                      "R": 0.8666666666666667
                     },
-                    "SF": {
+                    "H": {
+                      "ACC": 88.88888888888889,
+                      "AUC": 0.9446913580246914,
+                      "F1": 0.8888339920948616,
+                      "Kappa": 0.7777777777777777,
+                      "L": 0.8666666666666667,
+                      "R": 0.9111111111111111
+                    },
+                    "M4": {
+                      "ACC": 73.33333333333333,
+                      "AUC": 0.8158024691358025,
+                      "F1": 0.73,
+                      "Kappa": 0.46666666666666656,
+                      "L": 0.8444444444444444,
+                      "R": 0.6222222222222222
+                    },
+                    "P": {
+                      "ACC": 87.77777777777777,
+                      "AUC": 0.9239506172839507,
+                      "F1": 0.8777626867514507,
+                      "Kappa": 0.7555555555555555,
+                      "L": 0.8888888888888888,
+                      "R": 0.8666666666666667
+                    },
+                    "R": {
                       "ACC": 75.55555555555556,
-                      "AUC": 0.8439506172839506,
-                      "F1": 0.7550717466600693,
+                      "AUC": 0.8222222222222222,
+                      "F1": 0.7536087605774017,
                       "Kappa": 0.5111111111111111,
-                      "L": 0.8,
-                      "R": 0.7111111111111111
-                    },
-                    "SN": {
-                      "ACC": 83.33333333333333,
-                      "AUC": 0.8893827160493827,
-                      "F1": 0.8333127546610692,
-                      "Kappa": 0.6666666666666667,
-                      "L": 0.8222222222222222,
-                      "R": 0.8444444444444444
-                    },
-                    "ST": {
-                      "ACC": 83.33333333333333,
-                      "AUC": 0.9180246913580247,
-                      "F1": 0.8333127546610692,
-                      "Kappa": 0.6666666666666667,
-                      "L": 0.8222222222222222,
-                      "R": 0.8444444444444444
+                      "L": 0.8444444444444444,
+                      "R": 0.6666666666666666
                     },
                     "T": {
                       "ACC": 81.11111111111111,
@@ -2014,12 +8753,11 @@
                     }
                   },
                   "values": {
-                    "C-F": -4.444444444444445,
-                    "C-G": -7.777777777777778,
-                    "C-N": -5.555555555555555,
-                    "C-SF": -2.2222222222222223,
-                    "C-SN": -10.0,
-                    "C-ST": -10.0,
+                    "C-D2": -13.333333333333334,
+                    "C-H": -15.555555555555555,
+                    "C-M4": 0.0,
+                    "C-P": -14.444444444444445,
+                    "C-R": -2.2222222222222223,
                     "C-T": -7.777777777777778,
                     "C-U": 0.0,
                     "C_ACC": 73.33333333333333,
@@ -2028,97 +8766,78 @@
                     "C_Kappa": 0.46666666666666656,
                     "C_L": 0.8444444444444444,
                     "C_R": 0.6222222222222222,
-                    "F-C": 4.444444444444445,
-                    "F-G": -3.3333333333333335,
-                    "F-N": -1.1111111111111112,
-                    "F-SF": 2.2222222222222223,
-                    "F-SN": -5.555555555555555,
-                    "F-ST": -5.555555555555555,
-                    "F-T": -3.3333333333333335,
-                    "F-U": 4.444444444444445,
-                    "F_ACC": 77.77777777777777,
-                    "F_AUC": 0.8350617283950618,
-                    "F_F1": 0.7777777777777778,
-                    "F_Kappa": 0.5555555555555556,
-                    "F_L": 0.7777777777777778,
-                    "F_R": 0.7777777777777778,
-                    "G-C": 7.777777777777778,
-                    "G-F": 3.3333333333333335,
-                    "G-N": 2.2222222222222223,
-                    "G-SF": 5.555555555555555,
-                    "G-SN": -2.2222222222222223,
-                    "G-ST": -2.2222222222222223,
-                    "G-T": 0.0,
-                    "G-U": 7.777777777777778,
-                    "G_ACC": 81.11111111111111,
-                    "G_AUC": 0.9017283950617284,
-                    "G_F1": 0.8110877886158785,
-                    "G_Kappa": 0.6222222222222222,
-                    "G_L": 0.8,
-                    "G_R": 0.8222222222222222,
-                    "N-C": 5.555555555555555,
-                    "N-F": 1.1111111111111112,
-                    "N-G": -2.2222222222222223,
-                    "N-SF": 3.3333333333333335,
-                    "N-SN": -4.444444444444445,
-                    "N-ST": -4.444444444444445,
-                    "N-T": -2.2222222222222223,
-                    "N-U": 5.555555555555555,
-                    "N_ACC": 78.88888888888889,
-                    "N_AUC": 0.8671604938271605,
-                    "N_F1": 0.7876040243448019,
-                    "N_Kappa": 0.5777777777777777,
-                    "N_L": 0.8666666666666667,
-                    "N_R": 0.7111111111111111,
-                    "SF-C": 2.2222222222222223,
-                    "SF-F": -2.2222222222222223,
-                    "SF-G": -5.555555555555555,
-                    "SF-N": -3.3333333333333335,
-                    "SF-SN": -7.777777777777778,
-                    "SF-ST": -7.777777777777778,
-                    "SF-T": -5.555555555555555,
-                    "SF-U": 2.2222222222222223,
-                    "SF_ACC": 75.55555555555556,
-                    "SF_AUC": 0.8439506172839506,
-                    "SF_F1": 0.7550717466600693,
-                    "SF_Kappa": 0.5111111111111111,
-                    "SF_L": 0.8,
-                    "SF_R": 0.7111111111111111,
-                    "SN-C": 10.0,
-                    "SN-F": 5.555555555555555,
-                    "SN-G": 2.2222222222222223,
-                    "SN-N": 4.444444444444445,
-                    "SN-SF": 7.777777777777778,
-                    "SN-ST": 0.0,
-                    "SN-T": 2.2222222222222223,
-                    "SN-U": 10.0,
-                    "SN_ACC": 83.33333333333333,
-                    "SN_AUC": 0.8893827160493827,
-                    "SN_F1": 0.8333127546610692,
-                    "SN_Kappa": 0.6666666666666667,
-                    "SN_L": 0.8222222222222222,
-                    "SN_R": 0.8444444444444444,
-                    "ST-C": 10.0,
-                    "ST-F": 5.555555555555555,
-                    "ST-G": 2.2222222222222223,
-                    "ST-N": 4.444444444444445,
-                    "ST-SF": 7.777777777777778,
-                    "ST-SN": 0.0,
-                    "ST-T": 2.2222222222222223,
-                    "ST-U": 10.0,
-                    "ST_ACC": 83.33333333333333,
-                    "ST_AUC": 0.9180246913580247,
-                    "ST_F1": 0.8333127546610692,
-                    "ST_Kappa": 0.6666666666666667,
-                    "ST_L": 0.8222222222222222,
-                    "ST_R": 0.8444444444444444,
+                    "D2-C": 13.333333333333334,
+                    "D2-H": -2.2222222222222223,
+                    "D2-M4": 13.333333333333334,
+                    "D2-P": -1.1111111111111112,
+                    "D2-R": 11.11111111111111,
+                    "D2-T": 5.555555555555555,
+                    "D2-U": 13.333333333333334,
+                    "D2_ACC": 86.66666666666667,
+                    "D2_AUC": 0.9387654320987654,
+                    "D2_F1": 0.8666666666666667,
+                    "D2_Kappa": 0.7333333333333334,
+                    "D2_L": 0.8666666666666667,
+                    "D2_R": 0.8666666666666667,
+                    "H-C": 15.555555555555555,
+                    "H-D2": 2.2222222222222223,
+                    "H-M4": 15.555555555555555,
+                    "H-P": 1.1111111111111112,
+                    "H-R": 13.333333333333334,
+                    "H-T": 7.777777777777778,
+                    "H-U": 15.555555555555555,
+                    "H_ACC": 88.88888888888889,
+                    "H_AUC": 0.9446913580246914,
+                    "H_F1": 0.8888339920948616,
+                    "H_Kappa": 0.7777777777777777,
+                    "H_L": 0.8666666666666667,
+                    "H_R": 0.9111111111111111,
+                    "I": -1.1111111111111112,
+                    "M4-C": 0.0,
+                    "M4-D2": -13.333333333333334,
+                    "M4-H": -15.555555555555555,
+                    "M4-P": -14.444444444444445,
+                    "M4-R": -2.2222222222222223,
+                    "M4-T": -7.777777777777778,
+                    "M4-U": 0.0,
+                    "M4_ACC": 73.33333333333333,
+                    "M4_AUC": 0.8158024691358025,
+                    "M4_F1": 0.73,
+                    "M4_Kappa": 0.46666666666666656,
+                    "M4_L": 0.8444444444444444,
+                    "M4_R": 0.6222222222222222,
+                    "P-C": 14.444444444444445,
+                    "P-D2": 1.1111111111111112,
+                    "P-H": -1.1111111111111112,
+                    "P-M4": 14.444444444444445,
+                    "P-R": 12.222222222222221,
+                    "P-T": 6.666666666666667,
+                    "P-U": 14.444444444444445,
+                    "P_ACC": 87.77777777777777,
+                    "P_AUC": 0.9239506172839507,
+                    "P_F1": 0.8777626867514507,
+                    "P_Kappa": 0.7555555555555555,
+                    "P_L": 0.8888888888888888,
+                    "P_R": 0.8666666666666667,
+                    "R-C": 2.2222222222222223,
+                    "R-D2": -11.11111111111111,
+                    "R-H": -13.333333333333334,
+                    "R-M4": 2.2222222222222223,
+                    "R-P": -12.222222222222221,
+                    "R-T": -5.555555555555555,
+                    "R-U": 2.2222222222222223,
+                    "R_ACC": 75.55555555555556,
+                    "R_AUC": 0.8222222222222222,
+                    "R_F1": 0.7536087605774017,
+                    "R_Kappa": 0.5111111111111111,
+                    "R_L": 0.8444444444444444,
+                    "R_R": 0.6666666666666666,
                     "T-C": 7.777777777777778,
-                    "T-F": 3.3333333333333335,
-                    "T-G": 0.0,
-                    "T-N": 2.2222222222222223,
-                    "T-SF": 5.555555555555555,
-                    "T-SN": -2.2222222222222223,
-                    "T-ST": -2.2222222222222223,
+                    "T-D2": -5.555555555555555,
+                    "T-H": -7.777777777777778,
+                    "T-M4": 7.777777777777778,
+                    "T-P": -6.666666666666667,
+                    "T-R": 5.555555555555555,
                     "T-U": 7.777777777777778,
                     "T_ACC": 81.11111111111111,
                     "T_AUC": 0.8967901234567901,
@@ -2127,12 +8846,11 @@
                     "T_L": 0.8,
                     "T_R": 0.8222222222222222,
                     "U-C": 0.0,
-                    "U-F": -4.444444444444445,
-                    "U-G": -7.777777777777778,
-                    "U-N": -5.555555555555555,
-                    "U-SF": -2.2222222222222223,
-                    "U-SN": -10.0,
-                    "U-ST": -10.0,
+                    "U-D2": -13.333333333333334,
+                    "U-H": -15.555555555555555,
+                    "U-M4": 0.0,
+                    "U-P": -14.444444444444445,
+                    "U-R": -2.2222222222222223,
                     "U-T": -7.777777777777778,
                     "U_ACC": 73.33333333333333,
                     "U_AUC": 0.8158024691358025,
@@ -2140,137 +8858,112 @@
                     "U_Kappa": 0.46666666666666656,
                     "U_L": 0.8444444444444444,
                     "U_R": 0.6222222222222222,
-                    "bn_specificity": -2.2222222222222223,
-                    "neg_shared": 8.88888888888889,
-                    "neg_split": 4.444444444444445,
-                    "shared_interaction": -2.2222222222222223,
-                    "shift_shared": 1.1111111111111112,
-                    "shift_split": 3.3333333333333335,
-                    "split_interaction": -2.2222222222222223,
-                    "three_way": 0.0
+                    "augmentation": 15.0,
+                    "bn": -0.5555555555555556,
+                    "mirror_x_temporal": 4.444444444444445
                   }
                 }
               ],
               "contrasts": {
-                "C-F": {
-                  "mean": -1.2591036414565826,
-                  "min_loo": -1.8788048552754435,
+                "C-D2": {
+                  "mean": -6.457749766573296,
+                  "min_loo": -8.610333022097729,
                   "people": [
-                    -4.369747899159663,
-                    0.6,
-                    -0.6,
-                    -0.6666666666666666
-                  ],
-                  "positive_people": 1,
-                  "positive_seeds": 1,
-                  "seeds": [
-                    -1.158029878618114,
-                    -1.4897292250233427,
-                    -1.7205882352941178,
-                    -2.145891690009337,
-                    0.21872082166199813
-                  ],
-                  "worst": -4.369747899159663
-                },
-                "C-G": {
-                  "mean": -6.593183940242763,
-                  "min_loo": -8.790911920323685,
-                  "people": [
-                    -7.394957983193278,
-                    -11.2,
-                    0.0,
-                    -7.777777777777778
-                  ],
-                  "positive_people": 0,
-                  "positive_seeds": 0,
-                  "seeds": [
-                    -3.9862278244631186,
-                    -7.453314659197012,
-                    -7.057422969187675,
-                    -7.514005602240896,
-                    -6.954948646125117
-                  ],
-                  "worst": -11.2
-                },
-                "C-N": {
-                  "mean": -6.544584500466853,
-                  "min_loo": -8.659446000622472,
-                  "people": [
-                    -8.067226890756302,
-                    -10.8,
-                    -0.2,
-                    -7.111111111111111
-                  ],
-                  "positive_people": 0,
-                  "positive_seeds": 0,
-                  "seeds": [
-                    -6.437675070028011,
-                    -6.909897292250234,
-                    -5.665032679738562,
-                    -7.600840336134453,
-                    -6.109477124183006
-                  ],
-                  "worst": -10.8
-                },
-                "C-SF": {
-                  "mean": -2.0753968253968256,
-                  "min_loo": -2.5005291005291004,
-                  "people": [
-                    -2.857142857142857,
-                    -2.2,
-                    -0.8,
-                    -2.4444444444444446
-                  ],
-                  "positive_people": 0,
-                  "positive_seeds": 0,
-                  "seeds": [
-                    -1.8211951447245565,
-                    -2.823062558356676,
-                    -2.145891690009337,
-                    -2.5711951447245567,
-                    -1.0156395891690009
-                  ],
-                  "worst": -2.857142857142857
-                },
-                "C-SN": {
-                  "mean": -6.50046685340803,
-                  "min_loo": -8.33395580454404,
-                  "people": [
-                    -6.890756302521009,
+                    -6.38655462184874,
                     -11.0,
-                    -1.0,
-                    -7.111111111111111
+                    0.0,
+                    -8.444444444444445
                   ],
                   "positive_people": 0,
                   "positive_seeds": 0,
                   "seeds": [
-                    -6.342203548085901,
-                    -6.199813258636788,
-                    -6.137254901960785,
-                    -7.993230625583567,
-                    -5.829831932773109
+                    -5.310924369747899,
+                    -8.0765639589169,
+                    -4.9792250233426705,
+                    -7.248366013071895,
+                    -6.673669467787115
                   ],
                   "worst": -11.0
                 },
-                "C-ST": {
-                  "mean": -7.076190476190476,
-                  "min_loo": -9.301587301587302,
+                "C-H": {
+                  "mean": -5.958450046685341,
+                  "min_loo": -8.211266728913788,
                   "people": [
-                    -8.571428571428571,
-                    -10.0,
+                    -6.722689075630252,
+                    -8.8,
+                    0.8,
+                    -9.11111111111111
+                  ],
+                  "positive_people": 1,
+                  "positive_seeds": 0,
+                  "seeds": [
+                    -6.857843137254902,
+                    -5.536647992530345,
+                    -3.8333333333333335,
+                    -6.415032679738562,
+                    -7.1493930905695615
+                  ],
+                  "worst": -9.11111111111111
+                },
+                "C-M4": {
+                  "mean": 0.45485527544351073,
+                  "min_loo": 0.08795518207282914,
+                  "people": [
+                    -0.33613445378151263,
                     -0.4,
-                    -9.333333333333334
+                    1.0,
+                    1.5555555555555556
+                  ],
+                  "positive_people": 2,
+                  "positive_seeds": 3,
+                  "seeds": [
+                    1.4288048552754435,
+                    -0.18930905695611577,
+                    0.46008403361344535,
+                    -0.1753034547152194,
+                    0.75
+                  ],
+                  "worst": -0.4
+                },
+                "C-P": {
+                  "mean": -6.246638655462185,
+                  "min_loo": -8.195518207282912,
+                  "people": [
+                    -6.38655462184874,
+                    -10.2,
+                    -0.4,
+                    -8.0
                   ],
                   "positive_people": 0,
                   "positive_seeds": 0,
                   "seeds": [
-                    -6.425536881419235,
-                    -7.758870214752568,
-                    -6.137254901960785,
-                    -7.248366013071895,
-                    -7.810924369747899
+                    -7.580065359477124,
+                    -4.795284780578898,
+                    -5.9792250233426705,
+                    -6.637254901960785,
+                    -6.241363211951447
                   ],
-                  "worst": -10.0
+                  "worst": -10.2
+                },
+                "C-R": {
+                  "mean": -1.2642390289449112,
+                  "min_loo": -2.0560224089635852,
+                  "people": [
+                    -0.16806722689075632,
+                    -7.0,
+                    1.0,
+                    1.1111111111111112
+                  ],
+                  "positive_people": 2,
+                  "positive_seeds": 1,
+                  "seeds": [
+                    1.4565826330532212,
+                    -2.3004201680672267,
+                    -1.9444444444444444,
+                    -1.857609710550887,
+                    -1.6753034547152195
+                  ],
+                  "worst": -7.0
                 },
                 "C-T": {
                   "mean": -7.000840336134454,
@@ -2432,1685 +9125,1325 @@
                   ],
                   "worst": 0.6881355932203389
                 },
-                "F-C": {
-                  "mean": 1.2591036414565826,
-                  "min_loo": 0.2222222222222222,
+                "D2-C": {
+                  "mean": 6.457749766573296,
+                  "min_loo": 4.943666355431061,
                   "people": [
-                    4.369747899159663,
-                    -0.6,
-                    0.6,
-                    0.6666666666666666
-                  ],
-                  "positive_people": 3,
-                  "positive_seeds": 4,
-                  "seeds": [
-                    1.158029878618114,
-                    1.4897292250233427,
-                    1.7205882352941178,
-                    2.145891690009337,
-                    -0.21872082166199813
-                  ],
-                  "worst": -0.6
-                },
-                "F-G": {
-                  "mean": -5.334080298786181,
-                  "min_loo": -7.312107065048242,
-                  "people": [
-                    -3.0252100840336134,
-                    -11.8,
-                    0.6,
-                    -7.111111111111111
-                  ],
-                  "positive_people": 1,
-                  "positive_seeds": 0,
-                  "seeds": [
-                    -2.828197945845005,
-                    -5.96358543417367,
-                    -5.336834733893557,
-                    -5.368113912231559,
-                    -7.173669467787115
-                  ],
-                  "worst": -11.8
-                },
-                "F-N": {
-                  "mean": -5.285480859010271,
-                  "min_loo": -7.180641145347027,
-                  "people": [
-                    -3.697478991596639,
-                    -11.4,
-                    0.4,
-                    -6.444444444444445
-                  ],
-                  "positive_people": 1,
-                  "positive_seeds": 0,
-                  "seeds": [
-                    -5.279645191409897,
-                    -5.420168067226891,
-                    -3.9444444444444446,
-                    -5.454948646125117,
-                    -6.328197945845004
-                  ],
-                  "worst": -11.4
-                },
-                "F-SF": {
-                  "mean": -0.8162931839402428,
-                  "min_loo": -1.5925925925925926,
-                  "people": [
-                    1.5126050420168067,
-                    -2.8,
-                    -0.2,
-                    -1.7777777777777777
-                  ],
-                  "positive_people": 1,
-                  "positive_seeds": 0,
-                  "seeds": [
-                    -0.6631652661064426,
-                    -1.3333333333333333,
-                    -0.4253034547152194,
-                    -0.4253034547152194,
-                    -1.2343604108309991
-                  ],
-                  "worst": -2.8
-                },
-                "F-SN": {
-                  "mean": -5.241363211951447,
-                  "min_loo": -6.855150949268596,
-                  "people": [
-                    -2.5210084033613445,
-                    -11.6,
-                    -0.4,
-                    -6.444444444444445
-                  ],
-                  "positive_people": 0,
-                  "positive_seeds": 0,
-                  "seeds": [
-                    -5.184173669467787,
-                    -4.7100840336134455,
-                    -4.416666666666667,
-                    -5.847338935574229,
-                    -6.048552754435107
-                  ],
-                  "worst": -11.6
-                },
-                "F-ST": {
-                  "mean": -5.817086834733893,
-                  "min_loo": -7.822782446311858,
-                  "people": [
-                    -4.201680672268908,
-                    -10.6,
-                    0.2,
-                    -8.666666666666666
-                  ],
-                  "positive_people": 1,
-                  "positive_seeds": 0,
-                  "seeds": [
-                    -5.26750700280112,
-                    -6.269140989729225,
-                    -4.416666666666667,
-                    -5.102474323062558,
-                    -8.029645191409898
-                  ],
-                  "worst": -10.6
-                },
-                "F-T": {
-                  "mean": -5.741736694677871,
-                  "min_loo": -7.722315592903828,
-                  "people": [
-                    -4.033613445378151,
-                    -11.8,
-                    0.2,
-                    -7.333333333333333
-                  ],
-                  "positive_people": 1,
-                  "positive_seeds": 0,
-                  "seeds": [
-                    -3.28828197945845,
-                    -5.96358543417367,
-                    -5.65452847805789,
-                    -6.498366013071895,
-                    -7.303921568627451
-                  ],
-                  "worst": -11.8
-                },
-                "F-U": {
-                  "mean": 1.7747432306255835,
-                  "min_loo": 0.6296296296296297,
-                  "people": [
-                    5.2100840336134455,
-                    -0.4,
-                    1.4,
-                    0.8888888888888888
-                  ],
-                  "positive_people": 3,
-                  "positive_seeds": 5,
-                  "seeds": [
-                    2.4201680672268906,
-                    2.7033146591970123,
-                    1.430672268907563,
-                    1.5382819794584501,
-                    0.7812791783380019
-                  ],
-                  "worst": -0.4
-                },
-                "F_ACC": {
-                  "mean": 80.446918767507,
-                  "min_loo": 76.99589169000933,
-                  "people": [
-                    82.52100840336135,
-                    71.8,
-                    90.8,
-                    76.66666666666667
-                  ],
-                  "positive_people": 4,
-                  "positive_seeds": 5,
-                  "seeds": [
-                    81.55345471521942,
-                    80.03618113912232,
-                    80.71498599439776,
-                    80.39729225023342,
-                    79.5326797385621
-                  ],
-                  "worst": 71.8
-                },
-                "F_AUC": {
-                  "mean": 0.8734628960033479,
-                  "min_loo": 0.8408838613377974,
-                  "people": [
-                    0.8821468926553673,
-                    0.8104800000000001,
-                    0.9712,
-                    0.8300246913580247
-                  ],
-                  "positive_people": 4,
-                  "positive_seeds": 5,
-                  "seeds": [
-                    0.867290332705587,
-                    0.8735691148775894,
-                    0.8730909813768571,
-                    0.8666754551161331,
-                    0.8866885959405734
-                  ],
-                  "worst": 0.8104800000000001
-                },
-                "F_F1": {
-                  "mean": 0.8015481033649603,
-                  "min_loo": 0.7661639863073404,
-                  "people": [
-                    0.8234020801702566,
-                    0.7087963745122956,
-                    0.9077004545378194,
-                    0.7662935042394692
-                  ],
-                  "positive_people": 4,
-                  "positive_seeds": 5,
-                  "seeds": [
-                    0.8137693851724171,
-                    0.7968395175458141,
-                    0.8052173236944756,
-                    0.8018710929876388,
-                    0.7900431974244555
-                  ],
-                  "worst": 0.7087963745122956
-                },
-                "F_Kappa": {
-                  "mean": 0.6088014195090907,
-                  "min_loo": 0.539735226012121,
-                  "people": [
-                    0.6498723447030293,
-                    0.43599999999999994,
-                    0.8160000000000001,
-                    0.5333333333333334
-                  ],
-                  "positive_people": 4,
-                  "positive_seeds": 5,
-                  "seeds": [
-                    0.630868433878905,
-                    0.600571120859079,
-                    0.614198717948718,
-                    0.6078837848449157,
-                    0.5904850400138358
-                  ],
-                  "worst": 0.43599999999999994
-                },
-                "F_L": {
-                  "mean": 0.7733333333333332,
-                  "min_loo": 0.7266666666666666,
-                  "people": [
-                    0.9133333333333333,
-                    0.548,
-                    0.8719999999999999,
-                    0.76
-                  ],
-                  "positive_people": 4,
-                  "positive_seeds": 5,
-                  "seeds": [
-                    0.8061111111111111,
-                    0.7713888888888889,
-                    0.7577777777777778,
-                    0.7536111111111111,
-                    0.7777777777777777
-                  ],
-                  "worst": 0.548
-                },
-                "F_R": {
-                  "mean": 0.8352316384180791,
-                  "min_loo": 0.798975517890772,
-                  "people": [
-                    0.735593220338983,
-                    0.8879999999999999,
-                    0.944,
-                    0.7733333333333332
-                  ],
-                  "positive_people": 4,
-                  "positive_seeds": 5,
-                  "seeds": [
-                    0.8244915254237288,
-                    0.828870056497175,
-                    0.8562335216572505,
-                    0.8541525423728813,
-                    0.8124105461393597
-                  ],
-                  "worst": 0.735593220338983
-                },
-                "G-C": {
-                  "mean": 6.593183940242763,
-                  "min_loo": 5.057578586990352,
-                  "people": [
-                    7.394957983193278,
-                    11.2,
+                    6.38655462184874,
+                    11.0,
                     0.0,
-                    7.777777777777778
+                    8.444444444444445
                   ],
                   "positive_people": 3,
                   "positive_seeds": 5,
                   "seeds": [
-                    3.9862278244631186,
-                    7.453314659197012,
-                    7.057422969187675,
-                    7.514005602240896,
-                    6.954948646125117
+                    5.310924369747899,
+                    8.0765639589169,
+                    4.9792250233426705,
+                    7.248366013071895,
+                    6.673669467787115
                   ],
                   "worst": 0.0
                 },
-                "G-F": {
-                  "mean": 5.334080298786181,
-                  "min_loo": 3.1787737317149083,
-                  "people": [
-                    3.0252100840336134,
-                    11.8,
-                    -0.6,
-                    7.111111111111111
-                  ],
-                  "positive_people": 3,
-                  "positive_seeds": 5,
-                  "seeds": [
-                    2.828197945845005,
-                    5.96358543417367,
-                    5.336834733893557,
-                    5.368113912231559,
-                    7.173669467787115
-                  ],
-                  "worst": -0.6
-                },
-                "G-N": {
-                  "mean": 0.048599439775910365,
-                  "min_loo": -0.15742296918767507,
-                  "people": [
-                    -0.6722689075630253,
-                    0.4,
-                    -0.2,
-                    0.6666666666666666
-                  ],
-                  "positive_people": 2,
-                  "positive_seeds": 3,
-                  "seeds": [
-                    -2.451447245564893,
-                    0.5434173669467787,
-                    1.392390289449113,
-                    -0.08683473389355742,
-                    0.8454715219421102
-                  ],
-                  "worst": -0.6722689075630253
-                },
-                "G-SF": {
-                  "mean": 4.517787114845938,
-                  "min_loo": 3.0237161531279177,
-                  "people": [
-                    4.53781512605042,
-                    9.0,
-                    -0.8,
-                    5.333333333333333
-                  ],
-                  "positive_people": 3,
-                  "positive_seeds": 5,
-                  "seeds": [
-                    2.165032679738562,
-                    4.630252100840337,
-                    4.911531279178338,
-                    4.94281045751634,
-                    5.939309056956116
-                  ],
-                  "worst": -0.8
-                },
-                "G-SN": {
-                  "mean": 0.0927170868347339,
-                  "min_loo": -0.09859943977591036,
-                  "people": [
-                    0.5042016806722689,
-                    0.2,
-                    -1.0,
-                    0.6666666666666666
-                  ],
-                  "positive_people": 3,
-                  "positive_seeds": 3,
-                  "seeds": [
-                    -2.3559757236227825,
-                    1.253501400560224,
-                    0.9201680672268907,
-                    -0.4792250233426704,
-                    1.1251167133520075
-                  ],
-                  "worst": -1.0
-                },
-                "G-ST": {
-                  "mean": -0.4830065359477124,
-                  "min_loo": -1.0440087145969499,
-                  "people": [
-                    -1.1764705882352942,
-                    1.2,
-                    -0.4,
-                    -1.5555555555555556
-                  ],
-                  "positive_people": 1,
-                  "positive_seeds": 2,
-                  "seeds": [
-                    -2.439309056956116,
-                    -0.3055555555555556,
-                    0.9201680672268907,
-                    0.26563958916900093,
-                    -0.8559757236227824
-                  ],
-                  "worst": -1.5555555555555556
-                },
-                "G-T": {
-                  "mean": -0.40765639589169,
-                  "min_loo": -0.54354186118892,
-                  "people": [
-                    -1.0084033613445378,
-                    0.0,
-                    -0.4,
-                    -0.2222222222222222
-                  ],
-                  "positive_people": 0,
-                  "positive_seeds": 0,
-                  "seeds": [
-                    -0.46008403361344535,
-                    0.0,
-                    -0.3176937441643324,
-                    -1.1302521008403361,
-                    -0.13025210084033614
-                  ],
-                  "worst": -1.0084033613445378
-                },
-                "G-U": {
-                  "mean": 7.108823529411764,
-                  "min_loo": 5.67843137254902,
-                  "people": [
-                    8.235294117647058,
-                    11.4,
-                    0.8,
-                    8.0
-                  ],
-                  "positive_people": 4,
-                  "positive_seeds": 5,
-                  "seeds": [
-                    5.248366013071895,
-                    8.666900093370682,
-                    6.76750700280112,
-                    6.90639589169001,
-                    7.954948646125117
-                  ],
-                  "worst": 0.8
-                },
-                "G_ACC": {
-                  "mean": 85.78099906629319,
-                  "min_loo": 84.30799875505758,
-                  "people": [
-                    85.54621848739495,
-                    83.6,
-                    90.2,
-                    83.77777777777777
-                  ],
-                  "positive_people": 4,
-                  "positive_seeds": 5,
-                  "seeds": [
-                    84.38165266106442,
-                    85.99976657329599,
-                    86.05182072829132,
-                    85.76540616246498,
-                    86.7063492063492
-                  ],
-                  "worst": 83.6
-                },
-                "G_AUC": {
-                  "mean": 0.929163753923415,
-                  "min_loo": 0.91600500523122,
-                  "people": [
-                    0.9333898305084745,
-                    0.90144,
-                    0.9686400000000001,
-                    0.9131851851851852
-                  ],
-                  "positive_people": 4,
-                  "positive_seeds": 5,
-                  "seeds": [
-                    0.9286970705168445,
-                    0.9271713119899561,
-                    0.934687235823394,
-                    0.9239180581711656,
-                    0.9313450931157146
-                  ],
-                  "worst": 0.90144
-                },
-                "G_F1": {
-                  "mean": 0.8573712050938755,
-                  "min_loo": 0.8426410259890417,
-                  "people": [
-                    0.8552420663695324,
-                    0.8354328787429754,
-                    0.9015617424083769,
-                    0.8372481328546174
-                  ],
-                  "positive_people": 4,
-                  "positive_seeds": 5,
-                  "seeds": [
-                    0.842812352631798,
-                    0.8596317836486325,
-                    0.860291588714033,
-                    0.8572345142968499,
-                    0.8668857861780642
-                  ],
-                  "worst": 0.8354328787429754
-                },
-                "G_Kappa": {
-                  "mean": 0.7156146106986095,
-                  "min_loo": 0.6861528142648128,
-                  "people": [
-                    0.7109028872388826,
-                    0.672,
-                    0.804,
-                    0.6755555555555556
-                  ],
-                  "positive_people": 4,
-                  "positive_seeds": 5,
-                  "seeds": [
-                    0.6875796118334276,
-                    0.7199525783556311,
-                    0.7211164409330324,
-                    0.7153125735536412,
-                    0.7341118488173156
-                  ],
-                  "worst": 0.672
-                },
-                "G_L": {
-                  "mean": 0.8334999999999999,
-                  "min_loo": 0.8257777777777777,
-                  "people": [
-                    0.8566666666666667,
-                    0.7799999999999999,
-                    0.844,
-                    0.8533333333333333
-                  ],
-                  "positive_people": 4,
-                  "positive_seeds": 5,
-                  "seeds": [
-                    0.8505555555555556,
-                    0.8305555555555555,
-                    0.821388888888889,
-                    0.8183333333333334,
-                    0.8466666666666667
-                  ],
-                  "worst": 0.7799999999999999
-                },
-                "G_R": {
-                  "mean": 0.882114877589454,
-                  "min_loo": 0.856153170119272,
-                  "people": [
-                    0.8542372881355933,
-                    0.892,
-                    0.96,
-                    0.8222222222222223
-                  ],
-                  "positive_people": 4,
-                  "positive_seeds": 5,
-                  "seeds": [
-                    0.8369303201506592,
-                    0.8892937853107344,
-                    0.8999246704331451,
-                    0.8970056497175142,
-                    0.8874199623352166
-                  ],
-                  "worst": 0.8222222222222223
-                },
-                "N-C": {
-                  "mean": 6.544584500466853,
-                  "min_loo": 5.126112667289138,
-                  "people": [
-                    8.067226890756302,
-                    10.8,
-                    0.2,
-                    7.111111111111111
-                  ],
-                  "positive_people": 4,
-                  "positive_seeds": 5,
-                  "seeds": [
-                    6.437675070028011,
-                    6.909897292250234,
-                    5.665032679738562,
-                    7.600840336134453,
-                    6.109477124183006
-                  ],
-                  "worst": 0.2
-                },
-                "N-F": {
-                  "mean": 5.285480859010271,
-                  "min_loo": 3.2473078120136942,
-                  "people": [
-                    3.697478991596639,
-                    11.4,
-                    -0.4,
-                    6.444444444444445
-                  ],
-                  "positive_people": 3,
-                  "positive_seeds": 5,
-                  "seeds": [
-                    5.279645191409897,
-                    5.420168067226891,
-                    3.9444444444444446,
-                    5.454948646125117,
-                    6.328197945845004
-                  ],
-                  "worst": -0.4
-                },
-                "N-G": {
-                  "mean": -0.048599439775910365,
-                  "min_loo": -0.28888888888888886,
-                  "people": [
-                    0.6722689075630253,
-                    -0.4,
-                    0.2,
-                    -0.6666666666666666
-                  ],
-                  "positive_people": 2,
-                  "positive_seeds": 2,
-                  "seeds": [
-                    2.451447245564893,
-                    -0.5434173669467787,
-                    -1.392390289449113,
-                    0.08683473389355742,
-                    -0.8454715219421102
-                  ],
-                  "worst": -0.6666666666666666
-                },
-                "N-SF": {
-                  "mean": 4.469187675070028,
-                  "min_loo": 3.092250233426704,
-                  "people": [
-                    5.2100840336134455,
-                    8.6,
-                    -0.6,
-                    4.666666666666667
-                  ],
-                  "positive_people": 3,
-                  "positive_seeds": 5,
-                  "seeds": [
-                    4.616479925303454,
-                    4.086834733893557,
-                    3.519140989729225,
-                    5.029645191409897,
-                    5.093837535014005
-                  ],
-                  "worst": -0.6
-                },
-                "N-SN": {
-                  "mean": 0.04411764705882353,
-                  "min_loo": -0.3333333333333333,
-                  "people": [
-                    1.1764705882352942,
-                    -0.2,
-                    -0.8,
-                    0.0
-                  ],
-                  "positive_people": 1,
-                  "positive_seeds": 3,
-                  "seeds": [
-                    0.09547152194211017,
-                    0.7100840336134454,
-                    -0.4722222222222222,
-                    -0.392390289449113,
-                    0.2796451914098973
-                  ],
-                  "worst": -0.8
-                },
-                "N-ST": {
-                  "mean": -0.5316059757236228,
-                  "min_loo": -0.9754746342981637,
-                  "people": [
-                    -0.5042016806722689,
-                    0.8,
-                    -0.2,
-                    -2.2222222222222223
-                  ],
-                  "positive_people": 1,
-                  "positive_seeds": 2,
-                  "seeds": [
-                    0.012138188608776844,
-                    -0.8489729225023342,
-                    -0.4722222222222222,
-                    0.3524743230625584,
-                    -1.7014472455648926
-                  ],
-                  "worst": -2.2222222222222223
-                },
-                "N-T": {
-                  "mean": -0.45625583566760036,
-                  "min_loo": -0.5416744475568005,
+                "D2-H": {
+                  "mean": 0.4992997198879552,
+                  "min_loo": -0.06760037348272642,
                   "people": [
                     -0.33613445378151263,
-                    -0.4,
-                    -0.2,
-                    -0.8888888888888888
-                  ],
-                  "positive_people": 0,
-                  "positive_seeds": 1,
-                  "seeds": [
-                    1.9913632119514473,
-                    -0.5434173669467787,
-                    -1.7100840336134453,
-                    -1.0434173669467788,
-                    -0.9757236227824463
-                  ],
-                  "worst": -0.8888888888888888
-                },
-                "N-U": {
-                  "mean": 7.060224089635854,
-                  "min_loo": 5.746965452847806,
-                  "people": [
-                    8.907563025210084,
-                    11.0,
-                    1.0,
-                    7.333333333333333
-                  ],
-                  "positive_people": 4,
-                  "positive_seeds": 5,
-                  "seeds": [
-                    7.699813258636788,
-                    8.123482726423903,
-                    5.375116713352008,
-                    6.993230625583567,
-                    7.109477124183006
-                  ],
-                  "worst": 1.0
-                },
-                "N_ACC": {
-                  "mean": 85.73239962651728,
-                  "min_loo": 84.17653283535637,
-                  "people": [
-                    86.21848739495799,
-                    83.2,
-                    90.4,
-                    83.11111111111111
-                  ],
-                  "positive_people": 4,
-                  "positive_seeds": 5,
-                  "seeds": [
-                    86.83309990662931,
-                    85.4563492063492,
-                    84.65943043884221,
-                    85.85224089635854,
-                    85.8608776844071
-                  ],
-                  "worst": 83.11111111111111
-                },
-                "N_AUC": {
-                  "mean": 0.9249007449257167,
-                  "min_loo": 0.9090676599009555,
-                  "people": [
-                    0.9302824858757063,
-                    0.8977599999999999,
-                    0.9724,
-                    0.8991604938271605
-                  ],
-                  "positive_people": 4,
-                  "positive_seeds": 5,
-                  "seeds": [
-                    0.9299833019460139,
-                    0.9243732998535259,
-                    0.9253980539861896,
-                    0.9225962335216573,
-                    0.922152835321197
-                  ],
-                  "worst": 0.8977599999999999
-                },
-                "N_F1": {
-                  "mean": 0.8570289959968515,
-                  "min_loo": 0.8414846283667486,
-                  "people": [
-                    0.8619310554376591,
-                    0.8317531510883575,
-                    0.9036620988871602,
-                    0.8307696785742295
-                  ],
-                  "positive_people": 4,
-                  "positive_seeds": 5,
-                  "seeds": [
-                    0.8681226396419102,
-                    0.8540632128935144,
-                    0.8464451305674842,
-                    0.8583078915058575,
-                    0.8582061053754917
-                  ],
-                  "worst": 0.8307696785742295
-                },
-                "N_Kappa": {
-                  "mean": 0.7146523477908512,
-                  "min_loo": 0.6835364637211349,
-                  "people": [
-                    0.7243871689411824,
-                    0.6639999999999999,
-                    0.808,
-                    0.6622222222222222
-                  ],
-                  "positive_people": 4,
-                  "positive_seeds": 5,
-                  "seeds": [
-                    0.7366382531160718,
-                    0.709051243382503,
-                    0.6932538338507857,
-                    0.7170486748576004,
-                    0.7172697337472951
-                  ],
-                  "worst": 0.6622222222222222
-                },
-                "N_L": {
-                  "mean": 0.8526111111111112,
-                  "min_loo": 0.8474814814814815,
-                  "people": [
-                    0.8566666666666667,
-                    0.8280000000000001,
-                    0.868,
-                    0.857777777777778
-                  ],
-                  "positive_people": 4,
-                  "positive_seeds": 5,
-                  "seeds": [
-                    0.8891666666666667,
-                    0.8341666666666667,
-                    0.8419444444444445,
-                    0.8319444444444445,
-                    0.8658333333333333
-                  ],
-                  "worst": 0.8280000000000001
-                },
-                "N_R": {
-                  "mean": 0.862060263653484,
-                  "min_loo": 0.8360803515379787,
-                  "people": [
-                    0.8677966101694915,
-                    0.836,
-                    0.9400000000000001,
-                    0.8044444444444444
-                  ],
-                  "positive_people": 4,
-                  "positive_seeds": 5,
-                  "seeds": [
-                    0.8474199623352165,
-                    0.874708097928437,
-                    0.8514500941619586,
-                    0.8851318267419963,
-                    0.8515913370998117
-                  ],
-                  "worst": 0.8044444444444444
-                },
-                "SF-C": {
-                  "mean": 2.0753968253968256,
-                  "min_loo": 1.8148148148148149,
-                  "people": [
-                    2.857142857142857,
                     2.2,
                     0.8,
-                    2.4444444444444446
-                  ],
-                  "positive_people": 4,
-                  "positive_seeds": 5,
-                  "seeds": [
-                    1.8211951447245565,
-                    2.823062558356676,
-                    2.145891690009337,
-                    2.5711951447245567,
-                    1.0156395891690009
-                  ],
-                  "worst": 0.8
-                },
-                "SF-F": {
-                  "mean": 0.8162931839402428,
-                  "min_loo": 0.15505757858699035,
-                  "people": [
-                    -1.5126050420168067,
-                    2.8,
-                    0.2,
-                    1.7777777777777777
-                  ],
-                  "positive_people": 3,
-                  "positive_seeds": 5,
-                  "seeds": [
-                    0.6631652661064426,
-                    1.3333333333333333,
-                    0.4253034547152194,
-                    0.4253034547152194,
-                    1.2343604108309991
-                  ],
-                  "worst": -1.5126050420168067
-                },
-                "SF-G": {
-                  "mean": -4.517787114845938,
-                  "min_loo": -6.290382819794584,
-                  "people": [
-                    -4.53781512605042,
-                    -9.0,
-                    0.8,
-                    -5.333333333333333
-                  ],
-                  "positive_people": 1,
-                  "positive_seeds": 0,
-                  "seeds": [
-                    -2.165032679738562,
-                    -4.630252100840337,
-                    -4.911531279178338,
-                    -4.94281045751634,
-                    -5.939309056956116
-                  ],
-                  "worst": -9.0
-                },
-                "SF-N": {
-                  "mean": -4.469187675070028,
-                  "min_loo": -6.158916900093371,
-                  "people": [
-                    -5.2100840336134455,
-                    -8.6,
-                    0.6,
-                    -4.666666666666667
-                  ],
-                  "positive_people": 1,
-                  "positive_seeds": 0,
-                  "seeds": [
-                    -4.616479925303454,
-                    -4.086834733893557,
-                    -3.519140989729225,
-                    -5.029645191409897,
-                    -5.093837535014005
-                  ],
-                  "worst": -8.6
-                },
-                "SF-SN": {
-                  "mean": -4.425070028011205,
-                  "min_loo": -5.833426704014939,
-                  "people": [
-                    -4.033613445378151,
-                    -8.8,
-                    -0.2,
-                    -4.666666666666667
-                  ],
-                  "positive_people": 0,
-                  "positive_seeds": 0,
-                  "seeds": [
-                    -4.5210084033613445,
-                    -3.376750700280112,
-                    -3.9913632119514473,
-                    -5.4220354808590105,
-                    -4.814192343604108
-                  ],
-                  "worst": -8.8
-                },
-                "SF-ST": {
-                  "mean": -5.000793650793651,
-                  "min_loo": -6.8010582010582015,
-                  "people": [
-                    -5.714285714285714,
-                    -7.8,
-                    0.4,
-                    -6.888888888888889
-                  ],
-                  "positive_people": 1,
-                  "positive_seeds": 0,
-                  "seeds": [
-                    -4.6043417366946775,
-                    -4.935807656395892,
-                    -3.9913632119514473,
-                    -4.677170868347339,
-                    -6.795284780578898
-                  ],
-                  "worst": -7.8
-                },
-                "SF-T": {
-                  "mean": -4.925443510737629,
-                  "min_loo": -6.700591347650171,
-                  "people": [
-                    -5.546218487394958,
-                    -9.0,
-                    0.4,
-                    -5.555555555555555
-                  ],
-                  "positive_people": 1,
-                  "positive_seeds": 0,
-                  "seeds": [
-                    -2.6251167133520075,
-                    -4.630252100840337,
-                    -5.2292250233426705,
-                    -6.073062558356676,
-                    -6.069561157796452
-                  ],
-                  "worst": -9.0
-                },
-                "SF-U": {
-                  "mean": 2.5910364145658265,
-                  "min_loo": 2.2222222222222223,
-                  "people": [
-                    3.697478991596639,
-                    2.4,
-                    1.6,
-                    2.6666666666666665
-                  ],
-                  "positive_people": 4,
-                  "positive_seeds": 5,
-                  "seeds": [
-                    3.0833333333333335,
-                    4.036647992530345,
-                    1.8559757236227825,
-                    1.9635854341736694,
-                    2.015639589169001
-                  ],
-                  "worst": 1.6
-                },
-                "SF_ACC": {
-                  "mean": 81.26321195144725,
-                  "min_loo": 78.017615935263,
-                  "people": [
-                    81.00840336134453,
-                    74.6,
-                    91.0,
-                    78.44444444444444
-                  ],
-                  "positive_people": 4,
-                  "positive_seeds": 5,
-                  "seeds": [
-                    82.21661998132586,
-                    81.36951447245565,
-                    81.14028944911298,
-                    80.82259570494864,
-                    80.7670401493931
-                  ],
-                  "worst": 74.6
-                },
-                "SF_AUC": {
-                  "mean": 0.875246574597196,
-                  "min_loo": 0.8440354327962615,
-                  "people": [
-                    0.88045197740113,
-                    0.8160000000000001,
-                    0.9688800000000001,
-                    0.8356543209876544
-                  ],
-                  "positive_people": 4,
-                  "positive_seeds": 5,
-                  "seeds": [
-                    0.8720015693659762,
-                    0.870533417032852,
-                    0.8749650136011717,
-                    0.867375727139569,
-                    0.8913571458464115
-                  ],
-                  "worst": 0.8160000000000001
-                },
-                "SF_F1": {
-                  "mean": 0.8103763281854093,
-                  "min_loo": 0.7772510585289893,
-                  "people": [
-                    0.8074669268681586,
-                    0.7406148241042898,
-                    0.9097521371546691,
-                    0.7836714246145193
-                  ],
-                  "positive_people": 4,
-                  "positive_seeds": 5,
-                  "seeds": [
-                    0.819691041864929,
-                    0.8108172346649529,
-                    0.8095562012952702,
-                    0.8065657248484629,
-                    0.8052514382534312
-                  ],
-                  "worst": 0.7406148241042898
-                },
-                "SF_Kappa": {
-                  "mean": 0.6250954294034572,
-                  "min_loo": 0.5601272392046096,
-                  "people": [
-                    0.6194928287249402,
-                    0.492,
-                    0.82,
-                    0.5688888888888888
-                  ],
-                  "positive_people": 4,
-                  "positive_seeds": 5,
-                  "seeds": [
-                    0.6440191033690539,
-                    0.6272377875257458,
-                    0.6226759534247867,
-                    0.6163669776646876,
-                    0.6151773250330126
-                  ],
-                  "worst": 0.492
-                },
-                "SF_L": {
-                  "mean": 0.7908333333333333,
-                  "min_loo": 0.751111111111111,
-                  "people": [
-                    0.9099999999999999,
-                    0.604,
-                    0.876,
-                    0.7733333333333332
-                  ],
-                  "positive_people": 4,
-                  "positive_seeds": 5,
-                  "seeds": [
-                    0.8194444444444444,
-                    0.7925,
-                    0.7680555555555555,
-                    0.76,
-                    0.8141666666666667
-                  ],
-                  "worst": 0.604
-                },
-                "SF_R": {
-                  "mean": 0.8340075329566854,
-                  "min_loo": 0.7973433772755806,
-                  "people": [
-                    0.7084745762711864,
-                    0.8879999999999999,
-                    0.944,
-                    0.7955555555555556
-                  ],
-                  "positive_people": 4,
-                  "positive_seeds": 5,
-                  "seeds": [
-                    0.8242090395480226,
-                    0.8344256120527307,
-                    0.8544256120527306,
-                    0.8562335216572505,
-                    0.8007438794726931
-                  ],
-                  "worst": 0.7084745762711864
-                },
-                "SN-C": {
-                  "mean": 6.50046685340803,
-                  "min_loo": 5.000622471210707,
-                  "people": [
-                    6.890756302521009,
-                    11.0,
-                    1.0,
-                    7.111111111111111
-                  ],
-                  "positive_people": 4,
-                  "positive_seeds": 5,
-                  "seeds": [
-                    6.342203548085901,
-                    6.199813258636788,
-                    6.137254901960785,
-                    7.993230625583567,
-                    5.829831932773109
-                  ],
-                  "worst": 1.0
-                },
-                "SN-F": {
-                  "mean": 5.241363211951447,
-                  "min_loo": 3.121817615935263,
-                  "people": [
-                    2.5210084033613445,
-                    11.6,
-                    0.4,
-                    6.444444444444445
-                  ],
-                  "positive_people": 4,
-                  "positive_seeds": 5,
-                  "seeds": [
-                    5.184173669467787,
-                    4.7100840336134455,
-                    4.416666666666667,
-                    5.847338935574229,
-                    6.048552754435107
-                  ],
-                  "worst": 0.4
-                },
-                "SN-G": {
-                  "mean": -0.0927170868347339,
-                  "min_loo": -0.4569561157796452,
-                  "people": [
-                    -0.5042016806722689,
-                    -0.2,
-                    1.0,
                     -0.6666666666666666
                   ],
-                  "positive_people": 1,
-                  "positive_seeds": 2,
+                  "positive_people": 2,
+                  "positive_seeds": 3,
                   "seeds": [
-                    2.3559757236227825,
-                    -1.253501400560224,
-                    -0.9201680672268907,
-                    0.4792250233426704,
-                    -1.1251167133520075
+                    -1.5469187675070029,
+                    2.5399159663865545,
+                    1.145891690009337,
+                    0.8333333333333334,
+                    -0.4757236227824463
                   ],
                   "worst": -0.6666666666666666
                 },
-                "SN-N": {
-                  "mean": -0.04411764705882353,
-                  "min_loo": -0.3254901960784314,
+                "D2-M4": {
+                  "mean": 6.912605042016807,
+                  "min_loo": 5.6834733893557425,
                   "people": [
-                    -1.1764705882352942,
-                    0.2,
-                    0.8,
-                    0.0
-                  ],
-                  "positive_people": 2,
-                  "positive_seeds": 2,
-                  "seeds": [
-                    -0.09547152194211017,
-                    -0.7100840336134454,
-                    0.4722222222222222,
-                    0.392390289449113,
-                    -0.2796451914098973
-                  ],
-                  "worst": -1.1764705882352942
-                },
-                "SN-SF": {
-                  "mean": 4.425070028011205,
-                  "min_loo": 2.9667600373482728,
-                  "people": [
-                    4.033613445378151,
-                    8.8,
-                    0.2,
-                    4.666666666666667
-                  ],
-                  "positive_people": 4,
-                  "positive_seeds": 5,
-                  "seeds": [
-                    4.5210084033613445,
-                    3.376750700280112,
-                    3.9913632119514473,
-                    5.4220354808590105,
-                    4.814192343604108
-                  ],
-                  "worst": 0.2
-                },
-                "SN-ST": {
-                  "mean": -0.5757236227824463,
-                  "min_loo": -1.100964830376595,
-                  "people": [
-                    -1.680672268907563,
-                    1.0,
-                    0.6,
-                    -2.2222222222222223
-                  ],
-                  "positive_people": 2,
-                  "positive_seeds": 1,
-                  "seeds": [
-                    -0.08333333333333333,
-                    -1.5590569561157797,
-                    0.0,
-                    0.7448646125116714,
-                    -1.98109243697479
-                  ],
-                  "worst": -2.2222222222222223
-                },
-                "SN-T": {
-                  "mean": -0.5003734827264239,
-                  "min_loo": -0.8671646436352318,
-                  "people": [
-                    -1.5126050420168067,
-                    -0.2,
-                    0.6,
-                    -0.8888888888888888
-                  ],
-                  "positive_people": 1,
-                  "positive_seeds": 1,
-                  "seeds": [
-                    1.895891690009337,
-                    -1.253501400560224,
-                    -1.2378618113912232,
-                    -0.6510270774976658,
-                    -1.2553688141923436
-                  ],
-                  "worst": -1.5126050420168067
-                },
-                "SN-U": {
-                  "mean": 7.016106442577031,
-                  "min_loo": 5.621475256769374,
-                  "people": [
-                    7.73109243697479,
-                    11.2,
-                    1.8,
-                    7.333333333333333
-                  ],
-                  "positive_people": 4,
-                  "positive_seeds": 5,
-                  "seeds": [
-                    7.6043417366946775,
-                    7.413398692810458,
-                    5.847338935574229,
-                    7.38562091503268,
-                    6.829831932773109
-                  ],
-                  "worst": 1.8
-                },
-                "SN_ACC": {
-                  "mean": 85.68828197945845,
-                  "min_loo": 83.85104263927794,
-                  "people": [
-                    85.04201680672269,
-                    83.4,
-                    91.2,
-                    83.11111111111111
-                  ],
-                  "positive_people": 4,
-                  "positive_seeds": 5,
-                  "seeds": [
-                    86.73762838468721,
-                    84.74626517273576,
-                    85.13165266106442,
-                    86.24463118580766,
-                    85.5812324929972
-                  ],
-                  "worst": 83.11111111111111
-                },
-                "SN_AUC": {
-                  "mean": 0.9288637832182465,
-                  "min_loo": 0.9142183776243287,
-                  "people": [
-                    0.9353672316384181,
-                    0.90072,
-                    0.9728000000000001,
-                    0.906567901234568
-                  ],
-                  "positive_people": 4,
-                  "positive_seeds": 5,
-                  "seeds": [
-                    0.9376300899769827,
-                    0.9216717932621887,
-                    0.9283762502615611,
-                    0.928138606403013,
-                    0.928502176187487
-                  ],
-                  "worst": 0.90072
-                },
-                "SN_F1": {
-                  "mean": 0.8563832775503519,
-                  "min_loo": 0.8379731828293098,
-                  "people": [
-                    0.8491077495118734,
-                    0.8338799748427487,
-                    0.9116135617134784,
-                    0.830931824133307
-                  ],
-                  "positive_people": 4,
-                  "positive_seeds": 5,
-                  "seeds": [
-                    0.8671286025544123,
-                    0.8469856235943429,
-                    0.8512171530432565,
-                    0.8623094913486763,
-                    0.8542755172110714
-                  ],
-                  "worst": 0.830931824133307
-                },
-                "SN_Kappa": {
-                  "mean": 0.7138345831990827,
-                  "min_loo": 0.677112777598777,
-                  "people": [
-                    0.7011161105741087,
-                    0.6679999999999999,
-                    0.8239999999999998,
-                    0.6622222222222222
-                  ],
-                  "positive_people": 4,
-                  "positive_seeds": 5,
-                  "seeds": [
-                    0.7348103726698336,
-                    0.6948985903111362,
-                    0.7026271186440678,
-                    0.7249089368911478,
-                    0.7119278974792282
-                  ],
-                  "worst": 0.6622222222222222
-                },
-                "SN_L": {
-                  "mean": 0.8300555555555557,
-                  "min_loo": 0.8187407407407408,
-                  "people": [
-                    0.8033333333333333,
-                    0.8440000000000001,
-                    0.8640000000000001,
-                    0.8088888888888889
-                  ],
-                  "positive_people": 4,
-                  "positive_seeds": 5,
-                  "seeds": [
-                    0.8558333333333333,
-                    0.8105555555555555,
-                    0.8383333333333334,
-                    0.8308333333333333,
-                    0.8147222222222221
-                  ],
-                  "worst": 0.8033333333333333
-                },
-                "SN_R": {
-                  "mean": 0.8839096045197741,
-                  "min_loo": 0.8585461393596988,
-                  "people": [
-                    0.8983050847457628,
-                    0.8240000000000001,
-                    0.96,
-                    0.8533333333333333
-                  ],
-                  "positive_people": 4,
-                  "positive_seeds": 5,
-                  "seeds": [
-                    0.8791619585687382,
-                    0.8842937853107344,
-                    0.8642937853107345,
-                    0.8941619585687383,
-                    0.8976365348399247
-                  ],
-                  "worst": 0.8240000000000001
-                },
-                "ST-C": {
-                  "mean": 7.076190476190476,
-                  "min_loo": 6.101587301587301,
-                  "people": [
-                    8.571428571428571,
-                    10.0,
-                    0.4,
-                    9.333333333333334
-                  ],
-                  "positive_people": 4,
-                  "positive_seeds": 5,
-                  "seeds": [
-                    6.425536881419235,
-                    7.758870214752568,
-                    6.137254901960785,
-                    7.248366013071895,
-                    7.810924369747899
-                  ],
-                  "worst": 0.4
-                },
-                "ST-F": {
-                  "mean": 5.817086834733893,
-                  "min_loo": 4.222782446311858,
-                  "people": [
-                    4.201680672268908,
+                    6.050420168067227,
                     10.6,
-                    -0.2,
-                    8.666666666666666
+                    1.0,
+                    10.0
                   ],
-                  "positive_people": 3,
+                  "positive_people": 4,
                   "positive_seeds": 5,
                   "seeds": [
-                    5.26750700280112,
-                    6.269140989729225,
-                    4.416666666666667,
-                    5.102474323062558,
-                    8.029645191409898
+                    6.739729225023343,
+                    7.887254901960785,
+                    5.439309056956116,
+                    7.073062558356676,
+                    7.423669467787115
                   ],
-                  "worst": -0.2
+                  "worst": 1.0
                 },
-                "ST-G": {
-                  "mean": 0.4830065359477124,
-                  "min_loo": 0.12549019607843137,
+                "D2-P": {
+                  "mean": 0.2111111111111111,
+                  "min_loo": 0.014814814814814815,
                   "people": [
-                    1.1764705882352942,
-                    -1.2,
-                    0.4,
-                    1.5555555555555556
-                  ],
-                  "positive_people": 3,
-                  "positive_seeds": 3,
-                  "seeds": [
-                    2.439309056956116,
-                    0.3055555555555556,
-                    -0.9201680672268907,
-                    -0.26563958916900093,
-                    0.8559757236227824
-                  ],
-                  "worst": -1.2
-                },
-                "ST-N": {
-                  "mean": 0.5316059757236228,
-                  "min_loo": -0.031932773109243695,
-                  "people": [
-                    0.5042016806722689,
-                    -0.8,
-                    0.2,
-                    2.2222222222222223
-                  ],
-                  "positive_people": 3,
-                  "positive_seeds": 3,
-                  "seeds": [
-                    -0.012138188608776844,
-                    0.8489729225023342,
-                    0.4722222222222222,
-                    -0.3524743230625584,
-                    1.7014472455648926
-                  ],
-                  "worst": -0.8
-                },
-                "ST-SF": {
-                  "mean": 5.000793650793651,
-                  "min_loo": 4.067724867724868,
-                  "people": [
-                    5.714285714285714,
-                    7.8,
+                    0.0,
+                    0.8,
                     -0.4,
-                    6.888888888888889
+                    0.4444444444444444
                   ],
-                  "positive_people": 3,
-                  "positive_seeds": 5,
+                  "positive_people": 2,
+                  "positive_seeds": 3,
                   "seeds": [
-                    4.6043417366946775,
-                    4.935807656395892,
-                    3.9913632119514473,
-                    4.677170868347339,
-                    6.795284780578898
+                    -2.269140989729225,
+                    3.2812791783380018,
+                    -1.0,
+                    0.6111111111111112,
+                    0.4323062558356676
                   ],
                   "worst": -0.4
                 },
-                "ST-SN": {
-                  "mean": 0.5757236227824463,
-                  "min_loo": 0.02689075630252101,
+                "D2-R": {
+                  "mean": 5.193510737628385,
+                  "min_loo": 3.7394957983193278,
                   "people": [
-                    1.680672268907563,
-                    -1.0,
-                    -0.6,
-                    2.2222222222222223
-                  ],
-                  "positive_people": 2,
-                  "positive_seeds": 3,
-                  "seeds": [
-                    0.08333333333333333,
-                    1.5590569561157797,
-                    0.0,
-                    -0.7448646125116714,
-                    1.98109243697479
-                  ],
-                  "worst": -1.0
-                },
-                "ST-T": {
-                  "mean": 0.0753501400560224,
-                  "min_loo": -0.34397759103641457,
-                  "people": [
-                    0.16806722689075632,
-                    -1.2,
-                    0.0,
-                    1.3333333333333333
-                  ],
-                  "positive_people": 2,
-                  "positive_seeds": 3,
-                  "seeds": [
-                    1.9792250233426705,
-                    0.3055555555555556,
-                    -1.2378618113912232,
-                    -1.395891690009337,
-                    0.7257236227824463
-                  ],
-                  "worst": -1.2
-                },
-                "ST-U": {
-                  "mean": 7.591830065359477,
-                  "min_loo": 6.722440087145969,
-                  "people": [
-                    9.411764705882353,
-                    10.2,
-                    1.2,
+                    6.218487394957983,
+                    4.0,
+                    1.0,
                     9.555555555555555
                   ],
                   "positive_people": 4,
                   "positive_seeds": 5,
                   "seeds": [
-                    7.687675070028011,
-                    8.972455648926237,
-                    5.847338935574229,
+                    6.76750700280112,
+                    5.776143790849673,
+                    3.034780578898226,
+                    5.390756302521009,
+                    4.998366013071895
+                  ],
+                  "worst": 1.0
+                },
+                "D2-T": {
+                  "mean": -0.5430905695611578,
+                  "min_loo": -0.8722689075630252,
+                  "people": [
+                    -2.0168067226890756,
+                    -0.2,
+                    -0.4,
+                    0.4444444444444444
+                  ],
+                  "positive_people": 1,
+                  "positive_seeds": 2,
+                  "seeds": [
+                    0.8646125116713352,
+                    0.623249299719888,
+                    -2.395891690009337,
+                    -1.395891690009337,
+                    -0.411531279178338
+                  ],
+                  "worst": -2.0168067226890756
+                },
+                "D2-U": {
+                  "mean": 6.973389355742297,
+                  "min_loo": 5.564519140989729,
+                  "people": [
+                    7.226890756302521,
+                    11.2,
+                    0.8,
+                    8.666666666666666
+                  ],
+                  "positive_people": 4,
+                  "positive_seeds": 5,
+                  "seeds": [
+                    6.573062558356676,
+                    9.29014939309057,
+                    4.689309056956116,
                     6.640756302521009,
-                    8.8109243697479
+                    7.673669467787115
+                  ],
+                  "worst": 0.8
+                },
+                "D2_ACC": {
+                  "mean": 85.64556489262371,
+                  "min_loo": 84.12741985683162,
+                  "people": [
+                    84.53781512605042,
+                    83.4,
+                    90.2,
+                    84.44444444444444
+                  ],
+                  "positive_people": 4,
+                  "positive_seeds": 5,
+                  "seeds": [
+                    85.7063492063492,
+                    86.62301587301587,
+                    83.97362278244631,
+                    85.49976657329599,
+                    86.4250700280112
+                  ],
+                  "worst": 83.4
+                },
+                "D2_AUC": {
+                  "mean": 0.9325611424984306,
+                  "min_loo": 0.9176281899979074,
+                  "people": [
+                    0.9237853107344632,
+                    0.9058400000000001,
+                    0.97736,
+                    0.9232592592592592
+                  ],
+                  "positive_people": 4,
+                  "positive_seeds": 5,
+                  "seeds": [
+                    0.94466907302783,
+                    0.9323150868382507,
+                    0.9183836576689683,
+                    0.9305832600962545,
+                    0.9368546348608495
+                  ],
+                  "worst": 0.9058400000000001
+                },
+                "D2_F1": {
+                  "mean": 0.855880670166097,
+                  "min_loo": 0.8407804445697448,
+                  "people": [
+                    0.8449740000594316,
+                    0.8336572046375418,
+                    0.9011813469551543,
+                    0.8437101290122608
+                  ],
+                  "positive_people": 4,
+                  "positive_seeds": 5,
+                  "seeds": [
+                    0.8560101980556236,
+                    0.8654858435737336,
+                    0.8393544959450145,
+                    0.8545621486132475,
+                    0.8639906646428664
+                  ],
+                  "worst": 0.8336572046375418
+                },
+                "D2_Kappa": {
+                  "mean": 0.7128678094334455,
+                  "min_loo": 0.6824904125779273,
+                  "people": [
+                    0.6905823488448927,
+                    0.6679999999999999,
+                    0.804,
+                    0.6888888888888889
+                  ],
+                  "positive_people": 4,
+                  "positive_seeds": 5,
+                  "seeds": [
+                    0.7140512433825031,
+                    0.7324047899489595,
+                    0.6793699828769814,
+                    0.7100285463328941,
+                    0.7284844846258889
+                  ],
+                  "worst": 0.6679999999999999
+                },
+                "D2_L": {
+                  "mean": 0.8406666666666667,
+                  "min_loo": 0.8297777777777778,
+                  "people": [
+                    0.8733333333333334,
+                    0.8160000000000001,
+                    0.82,
+                    0.8533333333333333
+                  ],
+                  "positive_people": 4,
+                  "positive_seeds": 5,
+                  "seeds": [
+                    0.8875,
+                    0.8305555555555555,
+                    0.836111111111111,
+                    0.815,
+                    0.8341666666666666
+                  ],
+                  "worst": 0.8160000000000001
+                },
+                "D2_R": {
+                  "mean": 0.8721261770244821,
+                  "min_loo": 0.8348349026993095,
+                  "people": [
+                    0.816949152542373,
+                    0.852,
+                    0.984,
+                    0.8355555555555554
+                  ],
+                  "positive_people": 4,
+                  "positive_seeds": 5,
+                  "seeds": [
+                    0.8263747645951036,
+                    0.901723163841808,
+                    0.8431073446327684,
+                    0.8951318267419963,
+                    0.8942937853107344
+                  ],
+                  "worst": 0.816949152542373
+                },
+                "H-C": {
+                  "mean": 5.958450046685341,
+                  "min_loo": 4.907563025210084,
+                  "people": [
+                    6.722689075630252,
+                    8.8,
+                    -0.8,
+                    9.11111111111111
+                  ],
+                  "positive_people": 3,
+                  "positive_seeds": 5,
+                  "seeds": [
+                    6.857843137254902,
+                    5.536647992530345,
+                    3.8333333333333335,
+                    6.415032679738562,
+                    7.1493930905695615
+                  ],
+                  "worst": -0.8
+                },
+                "H-D2": {
+                  "mean": -0.4992997198879552,
+                  "min_loo": -0.8879551820728291,
+                  "people": [
+                    0.33613445378151263,
+                    -2.2,
+                    -0.8,
+                    0.6666666666666666
+                  ],
+                  "positive_people": 2,
+                  "positive_seeds": 2,
+                  "seeds": [
+                    1.5469187675070029,
+                    -2.5399159663865545,
+                    -1.145891690009337,
+                    -0.8333333333333334,
+                    0.4757236227824463
+                  ],
+                  "worst": -2.2
+                },
+                "H-M4": {
+                  "mean": 6.413305322128852,
+                  "min_loo": 4.995518207282913,
+                  "people": [
+                    6.38655462184874,
+                    8.4,
+                    0.2,
+                    10.666666666666666
+                  ],
+                  "positive_people": 4,
+                  "positive_seeds": 5,
+                  "seeds": [
+                    8.286647992530346,
+                    5.347338935574229,
+                    4.293417366946779,
+                    6.239729225023343,
+                    7.8993930905695615
+                  ],
+                  "worst": 0.2
+                },
+                "H-P": {
+                  "mean": -0.28818860877684405,
+                  "min_loo": -0.7546218487394958,
+                  "people": [
+                    0.33613445378151263,
+                    -1.4,
+                    -1.2,
+                    1.1111111111111112
+                  ],
+                  "positive_people": 2,
+                  "positive_seeds": 2,
+                  "seeds": [
+                    -0.7222222222222222,
+                    0.7413632119514473,
+                    -2.145891690009337,
+                    -0.2222222222222222,
+                    0.9080298786181139
+                  ],
+                  "worst": -1.4
+                },
+                "H-R": {
+                  "mean": 4.69421101774043,
+                  "min_loo": 2.8515406162464987,
+                  "people": [
+                    6.554621848739496,
+                    1.8,
+                    0.2,
+                    10.222222222222221
+                  ],
+                  "positive_people": 4,
+                  "positive_seeds": 5,
+                  "seeds": [
+                    8.314425770308123,
+                    3.2362278244631186,
+                    1.8888888888888888,
+                    4.557422969187675,
+                    5.474089635854342
+                  ],
+                  "worst": 0.2
+                },
+                "H-T": {
+                  "mean": -1.042390289449113,
+                  "min_loo": -1.7602240896358543,
+                  "people": [
+                    -1.680672268907563,
+                    -2.4,
+                    -1.2,
+                    1.1111111111111112
+                  ],
+                  "positive_people": 1,
+                  "positive_seeds": 2,
+                  "seeds": [
+                    2.411531279178338,
+                    -1.9166666666666667,
+                    -3.541783380018674,
+                    -2.2292250233426705,
+                    0.0641923436041083
+                  ],
+                  "worst": -2.4
+                },
+                "H-U": {
+                  "mean": 6.474089635854342,
+                  "min_loo": 5.5210084033613445,
+                  "people": [
+                    7.563025210084033,
+                    9.0,
+                    0.0,
+                    9.333333333333334
+                  ],
+                  "positive_people": 3,
+                  "positive_seeds": 5,
+                  "seeds": [
+                    8.119981325863678,
+                    6.750233426704015,
+                    3.5434173669467786,
+                    5.807422969187675,
+                    8.14939309056956
+                  ],
+                  "worst": 0.0
+                },
+                "H_ACC": {
+                  "mean": 85.14626517273577,
+                  "min_loo": 83.72835356364769,
+                  "people": [
+                    84.87394957983193,
+                    81.2,
+                    89.4,
+                    85.11111111111111
+                  ],
+                  "positive_people": 4,
+                  "positive_seeds": 5,
+                  "seeds": [
+                    87.25326797385621,
+                    84.08309990662931,
+                    82.82773109243698,
+                    84.66643323996266,
+                    86.90079365079364
+                  ],
+                  "worst": 81.2
+                },
+                "H_AUC": {
+                  "mean": 0.9314788491316175,
+                  "min_loo": 0.91546513217549,
+                  "people": [
+                    0.9156497175141244,
+                    0.8984,
+                    0.9795200000000002,
+                    0.9323456790123457
+                  ],
+                  "positive_people": 4,
+                  "positive_seeds": 5,
+                  "seeds": [
+                    0.9455196484620213,
+                    0.9314835111948105,
+                    0.9108791378949571,
+                    0.9299470182046454,
+                    0.9395649299016531
+                  ],
+                  "worst": 0.8984
+                },
+                "H_F1": {
+                  "mean": 0.8501045369394392,
+                  "min_loo": 0.8359434052404197,
+                  "people": [
+                    0.8485337162940428,
+                    0.8098771402390199,
+                    0.8925879320364979,
+                    0.8494193591881961
+                  ],
+                  "positive_people": 4,
+                  "positive_seeds": 5,
+                  "seeds": [
+                    0.8718162157484792,
+                    0.8390562122315881,
+                    0.8264579981779006,
+                    0.8448380305975158,
+                    0.8683542279417122
+                  ],
+                  "worst": 0.8098771402390199
+                },
+                "H_Kappa": {
+                  "mean": 0.7029598068610651,
+                  "min_loo": 0.6746130758147535,
+                  "people": [
+                    0.6976170052220383,
+                    0.624,
+                    0.788,
+                    0.7022222222222222
+                  ],
+                  "positive_people": 4,
+                  "positive_seeds": 5,
+                  "seeds": [
+                    0.7450612052730696,
+                    0.6816952129995608,
+                    0.6565626323965542,
+                    0.6934187431437079,
+                    0.7380612404924332
+                  ],
+                  "worst": 0.624
+                },
+                "H_L": {
+                  "mean": 0.772611111111111,
+                  "min_loo": 0.7579259259259259,
+                  "people": [
+                    0.8166666666666667,
+                    0.708,
+                    0.7879999999999999,
+                    0.7777777777777778
+                  ],
+                  "positive_people": 4,
+                  "positive_seeds": 5,
+                  "seeds": [
+                    0.8280555555555555,
+                    0.7483333333333333,
+                    0.7383333333333333,
+                    0.7425,
+                    0.8058333333333333
+                  ],
+                  "worst": 0.708
+                },
+                "H_R": {
+                  "mean": 0.9304500941619587,
+                  "min_loo": 0.9072667922159449,
+                  "people": [
+                    0.8813559322033899,
+                    0.916,
+                    1.0,
+                    0.9244444444444445
+                  ],
+                  "positive_people": 4,
+                  "positive_seeds": 5,
+                  "seeds": [
+                    0.9170056497175142,
+                    0.9334651600753296,
+                    0.9182485875706214,
+                    0.9511770244821093,
+                    0.9323540489642185
+                  ],
+                  "worst": 0.8813559322033899
+                },
+                "I": {
+                  "mean": -0.22745098039215686,
+                  "min_loo": -0.7032679738562092,
+                  "people": [
+                    -1.1764705882352942,
+                    1.2,
+                    0.4,
+                    -1.3333333333333333
+                  ],
+                  "positive_people": 2,
+                  "positive_seeds": 2,
+                  "seeds": [
+                    -0.5399159663865546,
+                    -1.9549486461251167,
+                    2.4358076563958915,
+                    0.8298319327731093,
+                    -1.908029878618114
+                  ],
+                  "worst": -1.3333333333333333
+                },
+                "M4-C": {
+                  "mean": -0.45485527544351073,
+                  "min_loo": -0.739807033924681,
+                  "people": [
+                    0.33613445378151263,
+                    0.4,
+                    -1.0,
+                    -1.5555555555555556
+                  ],
+                  "positive_people": 2,
+                  "positive_seeds": 2,
+                  "seeds": [
+                    -1.4288048552754435,
+                    0.18930905695611577,
+                    -0.46008403361344535,
+                    0.1753034547152194,
+                    -0.75
+                  ],
+                  "worst": -1.5555555555555556
+                },
+                "M4-D2": {
+                  "mean": -6.912605042016807,
+                  "min_loo": -8.883473389355743,
+                  "people": [
+                    -6.050420168067227,
+                    -10.6,
+                    -1.0,
+                    -10.0
+                  ],
+                  "positive_people": 0,
+                  "positive_seeds": 0,
+                  "seeds": [
+                    -6.739729225023343,
+                    -7.887254901960785,
+                    -5.439309056956116,
+                    -7.073062558356676,
+                    -7.423669467787115
+                  ],
+                  "worst": -10.6
+                },
+                "M4-H": {
+                  "mean": -6.413305322128852,
+                  "min_loo": -8.484407096171802,
+                  "people": [
+                    -6.38655462184874,
+                    -8.4,
+                    -0.2,
+                    -10.666666666666666
+                  ],
+                  "positive_people": 0,
+                  "positive_seeds": 0,
+                  "seeds": [
+                    -8.286647992530346,
+                    -5.347338935574229,
+                    -4.293417366946779,
+                    -6.239729225023343,
+                    -7.8993930905695615
+                  ],
+                  "worst": -10.666666666666666
+                },
+                "M4-P": {
+                  "mean": -6.701493930905696,
+                  "min_loo": -8.468658574540928,
+                  "people": [
+                    -6.050420168067227,
+                    -9.8,
+                    -1.4,
+                    -9.555555555555555
+                  ],
+                  "positive_people": 0,
+                  "positive_seeds": 0,
+                  "seeds": [
+                    -9.008870214752568,
+                    -4.605975723622782,
+                    -6.439309056956116,
+                    -6.461951447245565,
+                    -6.991363211951447
+                  ],
+                  "worst": -9.8
+                },
+                "M4-R": {
+                  "mean": -1.7190943043884221,
+                  "min_loo": -2.348148148148148,
+                  "people": [
+                    0.16806722689075632,
+                    -6.6,
+                    0.0,
+                    -0.4444444444444444
+                  ],
+                  "positive_people": 1,
+                  "positive_seeds": 1,
+                  "seeds": [
+                    0.027777777777777776,
+                    -2.111111111111111,
+                    -2.4045284780578897,
+                    -1.6823062558356676,
+                    -2.4253034547152192
+                  ],
+                  "worst": -6.6
+                },
+                "M4-T": {
+                  "mean": -7.455695611577965,
+                  "min_loo": -9.474260815437287,
+                  "people": [
+                    -8.067226890756302,
+                    -10.8,
+                    -1.4,
+                    -9.555555555555555
+                  ],
+                  "positive_people": 0,
+                  "positive_seeds": 0,
+                  "seeds": [
+                    -5.875116713352008,
+                    -7.264005602240896,
+                    -7.8352007469654525,
+                    -8.468954248366012,
+                    -7.8352007469654525
+                  ],
+                  "worst": -10.8
+                },
+                "M4-U": {
+                  "mean": 0.060784313725490195,
+                  "min_loo": -0.3111111111111111,
+                  "people": [
+                    1.1764705882352942,
+                    0.6,
+                    -0.2,
+                    -1.3333333333333333
+                  ],
+                  "positive_people": 2,
+                  "positive_seeds": 2,
+                  "seeds": [
+                    -0.16666666666666666,
+                    1.4028944911297851,
+                    -0.75,
+                    -0.4323062558356676,
+                    0.25
+                  ],
+                  "worst": -1.3333333333333333
+                },
+                "M4_ACC": {
+                  "mean": 78.7329598506069,
+                  "min_loo": 75.24394646747588,
+                  "people": [
+                    78.4873949579832,
+                    72.8,
+                    89.2,
+                    74.44444444444444
+                  ],
+                  "positive_people": 4,
+                  "positive_seeds": 5,
+                  "seeds": [
+                    78.96661998132586,
+                    78.73576097105509,
+                    78.5343137254902,
+                    78.4267040149393,
+                    79.00140056022408
+                  ],
+                  "worst": 72.8
+                },
+                "M4_AUC": {
+                  "mean": 0.8456455492780917,
+                  "min_loo": 0.8053140657041222,
+                  "people": [
+                    0.827909604519774,
+                    0.78744,
+                    0.9666399999999999,
+                    0.8005925925925925
+                  ],
+                  "positive_people": 4,
+                  "positive_seeds": 5,
+                  "seeds": [
+                    0.8418744297970286,
+                    0.8403801422891819,
+                    0.8483843691148776,
+                    0.8347331031596569,
+                    0.8628557020297133
+                  ],
+                  "worst": 0.78744
+                },
+                "M4_F1": {
+                  "mean": 0.784641240956625,
+                  "min_loo": 0.7490898453707769,
+                  "people": [
+                    0.7822848587189963,
+                    0.7220417850705994,
+                    0.8912954277141697,
+                    0.7429428923227348
+                  ],
+                  "positive_people": 4,
+                  "positive_seeds": 5,
+                  "seeds": [
+                    0.7883466950229558,
+                    0.7847160501260387,
+                    0.783539996995523,
+                    0.7806236377771936,
+                    0.7859798248614139
+                  ],
+                  "worst": 0.7220417850705994
+                },
+                "M4_Kappa": {
+                  "mean": 0.5744810751142237,
+                  "min_loo": 0.5046414334856316,
+                  "people": [
+                    0.5690354115680059,
+                    0.45600000000000007,
+                    0.784,
+                    0.48888888888888893
+                  ],
+                  "positive_people": 4,
+                  "positive_seeds": 5,
+                  "seeds": [
+                    0.5791156863669953,
+                    0.5744510525818938,
+                    0.5705448717948718,
+                    0.568340879079419,
+                    0.5799528857479388
+                  ],
+                  "worst": 0.45600000000000007
+                },
+                "M4_L": {
+                  "mean": 0.7786666666666667,
+                  "min_loo": 0.7448888888888888,
+                  "people": [
+                    0.8799999999999999,
+                    0.6,
+                    0.8480000000000001,
+                    0.7866666666666666
+                  ],
+                  "positive_people": 4,
+                  "positive_seeds": 5,
+                  "seeds": [
+                    0.8063888888888888,
+                    0.7813888888888889,
+                    0.7355555555555555,
+                    0.7713888888888889,
+                    0.7986111111111112
+                  ],
+                  "worst": 0.6
+                },
+                "M4_R": {
+                  "mean": 0.7955894538606403,
+                  "min_loo": 0.7487859384808537,
+                  "people": [
+                    0.6881355932203389,
+                    0.8560000000000001,
+                    0.9359999999999999,
+                    0.7022222222222223
+                  ],
+                  "positive_people": 4,
+                  "positive_seeds": 5,
+                  "seeds": [
+                    0.7724764595103579,
+                    0.792683615819209,
+                    0.8348399246704331,
+                    0.7967137476459509,
+                    0.7812335216572505
+                  ],
+                  "worst": 0.6881355932203389
+                },
+                "P-C": {
+                  "mean": 6.246638655462185,
+                  "min_loo": 4.928851540616247,
+                  "people": [
+                    6.38655462184874,
+                    10.2,
+                    0.4,
+                    8.0
+                  ],
+                  "positive_people": 4,
+                  "positive_seeds": 5,
+                  "seeds": [
+                    7.580065359477124,
+                    4.795284780578898,
+                    5.9792250233426705,
+                    6.637254901960785,
+                    6.241363211951447
+                  ],
+                  "worst": 0.4
+                },
+                "P-D2": {
+                  "mean": -0.2111111111111111,
+                  "min_loo": -0.4148148148148148,
+                  "people": [
+                    0.0,
+                    -0.8,
+                    0.4,
+                    -0.4444444444444444
+                  ],
+                  "positive_people": 1,
+                  "positive_seeds": 2,
+                  "seeds": [
+                    2.269140989729225,
+                    -3.2812791783380018,
+                    1.0,
+                    -0.6111111111111112,
+                    -0.4323062558356676
+                  ],
+                  "worst": -0.8
+                },
+                "P-H": {
+                  "mean": 0.28818860877684405,
+                  "min_loo": -0.08241518829754124,
+                  "people": [
+                    -0.33613445378151263,
+                    1.4,
+                    1.2,
+                    -1.1111111111111112
+                  ],
+                  "positive_people": 2,
+                  "positive_seeds": 3,
+                  "seeds": [
+                    0.7222222222222222,
+                    -0.7413632119514473,
+                    2.145891690009337,
+                    0.2222222222222222,
+                    -0.9080298786181139
+                  ],
+                  "worst": -1.1111111111111112
+                },
+                "P-M4": {
+                  "mean": 6.701493930905696,
+                  "min_loo": 5.6686585745409275,
+                  "people": [
+                    6.050420168067227,
+                    9.8,
+                    1.4,
+                    9.555555555555555
+                  ],
+                  "positive_people": 4,
+                  "positive_seeds": 5,
+                  "seeds": [
+                    9.008870214752568,
+                    4.605975723622782,
+                    6.439309056956116,
+                    6.461951447245565,
+                    6.991363211951447
+                  ],
+                  "worst": 1.4
+                },
+                "P-R": {
+                  "mean": 4.982399626517274,
+                  "min_loo": 3.6061624649859945,
+                  "people": [
+                    6.218487394957983,
+                    3.2,
+                    1.4,
+                    9.11111111111111
+                  ],
+                  "positive_people": 4,
+                  "positive_seeds": 5,
+                  "seeds": [
+                    9.036647992530346,
+                    2.4948646125116714,
+                    4.034780578898226,
+                    4.779645191409897,
+                    4.566059757236228
+                  ],
+                  "worst": 1.4
+                },
+                "P-T": {
+                  "mean": -0.7542016806722689,
+                  "min_loo": -1.0056022408963585,
+                  "people": [
+                    -2.0168067226890756,
+                    -1.0,
+                    0.0,
+                    0.0
+                  ],
+                  "positive_people": 0,
+                  "positive_seeds": 1,
+                  "seeds": [
+                    3.13375350140056,
+                    -2.658029878618114,
+                    -1.395891690009337,
+                    -2.007002801120448,
+                    -0.8438375350140056
+                  ],
+                  "worst": -2.0168067226890756
+                },
+                "P-U": {
+                  "mean": 6.762278244631186,
+                  "min_loo": 5.549704326174915,
+                  "people": [
+                    7.226890756302521,
+                    10.4,
+                    1.2,
+                    8.222222222222221
+                  ],
+                  "positive_people": 4,
+                  "positive_seeds": 5,
+                  "seeds": [
+                    8.842203548085902,
+                    6.008870214752568,
+                    5.689309056956116,
+                    6.029645191409897,
+                    7.241363211951447
                   ],
                   "worst": 1.2
                 },
-                "ST_ACC": {
-                  "mean": 86.2640056022409,
-                  "min_loo": 84.81867413632119,
+                "P_ACC": {
+                  "mean": 85.4344537815126,
+                  "min_loo": 83.7126050420168,
                   "people": [
-                    86.72268907563026,
-                    82.4,
+                    84.53781512605042,
+                    82.6,
                     90.6,
-                    85.33333333333333
+                    84.0
                   ],
                   "positive_people": 4,
                   "positive_seeds": 5,
                   "seeds": [
-                    86.82096171802054,
-                    86.30532212885154,
-                    85.13165266106442,
-                    85.49976657329599,
-                    87.562324929972
+                    87.97549019607843,
+                    83.34173669467788,
+                    84.97362278244631,
+                    84.88865546218487,
+                    85.99276377217554
                   ],
-                  "worst": 82.4
+                  "worst": 82.6
                 },
-                "ST_AUC": {
-                  "mean": 0.9349895250052312,
-                  "min_loo": 0.9222793666736417,
+                "P_AUC": {
+                  "mean": 0.9282491650973007,
+                  "min_loo": 0.910678886796401,
                   "people": [
-                    0.9429378531073447,
-                    0.9023200000000001,
-                    0.97312,
-                    0.9215802469135804
+                    0.9219774011299435,
+                    0.9028,
+                    0.9809599999999999,
+                    0.9072592592592592
                   ],
                   "positive_people": 4,
                   "positive_seeds": 5,
                   "seeds": [
-                    0.9374843900397573,
-                    0.9309088512241055,
-                    0.9385516844528143,
-                    0.9301637581083909,
-                    0.937838941201088
+                    0.9472744925716677,
+                    0.91739012345679,
+                    0.9153167608286252,
+                    0.9308914835739694,
+                    0.930372965055451
                   ],
-                  "worst": 0.9023200000000001
+                  "worst": 0.9028
                 },
-                "ST_F1": {
-                  "mean": 0.8622846405908599,
-                  "min_loo": 0.847827553640223,
+                "P_F1": {
+                  "mean": 0.8537959715645399,
+                  "min_loo": 0.8366636509263609,
                   "people": [
-                    0.8671185163465076,
-                    0.823244570404278,
-                    0.9056559014427707,
-                    0.8531195741698833
+                    0.8448573944388589,
+                    0.825596722226026,
+                    0.905192933479077,
+                    0.8395368361141978
                   ],
                   "positive_people": 4,
                   "positive_seeds": 5,
                   "seeds": [
-                    0.8678196315747749,
-                    0.8623391250890042,
-                    0.8512020830807927,
-                    0.8546769970850452,
-                    0.8753853661246822
+                    0.879446114510843,
+                    0.8323124768488666,
+                    0.8492124061417978,
+                    0.8484071756130119,
+                    0.8596016847081804
                   ],
-                  "worst": 0.823244570404278
+                  "worst": 0.825596722226026
                 },
-                "ST_Kappa": {
-                  "mean": 0.7252757657631721,
-                  "min_loo": 0.6963676876842295,
+                "P_Kappa": {
+                  "mean": 0.7086356028852809,
+                  "min_loo": 0.6741808038470415,
                   "people": [
-                    0.7344363963860218,
-                    0.648,
+                    0.6905424115411243,
+                    0.6519999999999999,
                     0.8119999999999999,
-                    0.7066666666666668
+                    0.6799999999999999
                   ],
                   "positive_people": 4,
                   "positive_seeds": 5,
                   "seeds": [
-                    0.7363880646224861,
-                    0.726063689466742,
-                    0.7026271186440678,
-                    0.7100285463328941,
-                    0.7512714097496707
+                    0.7594723949500659,
+                    0.6667274784330364,
+                    0.6993699828769814,
+                    0.6978063241106719,
+                    0.7198018340556498
                   ],
-                  "worst": 0.648
+                  "worst": 0.6519999999999999
                 },
-                "ST_L": {
-                  "mean": 0.8395555555555556,
-                  "min_loo": 0.8275555555555556,
+                "P_L": {
+                  "mean": 0.8305555555555555,
+                  "min_loo": 0.8140740740740741,
                   "people": [
-                    0.8666666666666668,
-                    0.768,
-                    0.8480000000000001,
-                    0.8755555555555556
-                  ],
-                  "positive_people": 4,
-                  "positive_seeds": 5,
-                  "seeds": [
-                    0.8744444444444445,
-                    0.8372222222222222,
-                    0.8288888888888888,
-                    0.82,
-                    0.8372222222222223
-                  ],
-                  "worst": 0.768
-                },
-                "ST_R": {
-                  "mean": 0.8857269303201506,
-                  "min_loo": 0.8596359070935341,
-                  "people": [
-                    0.8677966101694915,
                     0.8800000000000001,
-                    0.9640000000000001,
-                    0.831111111111111
+                    0.7959999999999999,
+                    0.8240000000000001,
+                    0.8222222222222222
                   ],
                   "positive_people": 4,
                   "positive_seeds": 5,
                   "seeds": [
-                    0.861864406779661,
-                    0.8887382297551789,
-                    0.8737382297551789,
-                    0.8901318267419962,
-                    0.9141619585687383
+                    0.9025000000000001,
+                    0.793611111111111,
+                    0.8255555555555555,
+                    0.7922222222222222,
+                    0.8388888888888889
                   ],
-                  "worst": 0.831111111111111
+                  "worst": 0.7959999999999999
+                },
+                "P_R": {
+                  "mean": 0.8779868173258004,
+                  "min_loo": 0.8413157564344006,
+                  "people": [
+                    0.8101694915254237,
+                    0.8560000000000001,
+                    0.9879999999999999,
+                    0.8577777777777778
+                  ],
+                  "positive_people": 4,
+                  "positive_seeds": 5,
+                  "seeds": [
+                    0.8568644067796609,
+                    0.8729001883239171,
+                    0.8736629001883239,
+                    0.9056873822975519,
+                    0.880819209039548
+                  ],
+                  "worst": 0.8101694915254237
+                },
+                "R-C": {
+                  "mean": 1.2642390289449112,
+                  "min_loo": -0.6476812947401183,
+                  "people": [
+                    0.16806722689075632,
+                    7.0,
+                    -1.0,
+                    -1.1111111111111112
+                  ],
+                  "positive_people": 2,
+                  "positive_seeds": 4,
+                  "seeds": [
+                    -1.4565826330532212,
+                    2.3004201680672267,
+                    1.9444444444444444,
+                    1.857609710550887,
+                    1.6753034547152195
+                  ],
+                  "worst": -1.1111111111111112
+                },
+                "R-D2": {
+                  "mean": -5.193510737628385,
+                  "min_loo": -6.59134765017118,
+                  "people": [
+                    -6.218487394957983,
+                    -4.0,
+                    -1.0,
+                    -9.555555555555555
+                  ],
+                  "positive_people": 0,
+                  "positive_seeds": 0,
+                  "seeds": [
+                    -6.76750700280112,
+                    -5.776143790849673,
+                    -3.034780578898226,
+                    -5.390756302521009,
+                    -4.998366013071895
+                  ],
+                  "worst": -9.555555555555555
+                },
+                "R-H": {
+                  "mean": -4.69421101774043,
+                  "min_loo": -6.192281356987239,
+                  "people": [
+                    -6.554621848739496,
+                    -1.8,
+                    -0.2,
+                    -10.222222222222221
+                  ],
+                  "positive_people": 0,
+                  "positive_seeds": 0,
+                  "seeds": [
+                    -8.314425770308123,
+                    -3.2362278244631186,
+                    -1.8888888888888888,
+                    -4.557422969187675,
+                    -5.474089635854342
+                  ],
+                  "worst": -10.222222222222221
+                },
+                "R-M4": {
+                  "mean": 1.7190943043884221,
+                  "min_loo": 0.09212573918456271,
+                  "people": [
+                    -0.16806722689075632,
+                    6.6,
+                    0.0,
+                    0.4444444444444444
+                  ],
+                  "positive_people": 2,
+                  "positive_seeds": 4,
+                  "seeds": [
+                    -0.027777777777777776,
+                    2.111111111111111,
+                    2.4045284780578897,
+                    1.6823062558356676,
+                    2.4253034547152192
+                  ],
+                  "worst": -0.16806722689075632
+                },
+                "R-P": {
+                  "mean": -4.982399626517274,
+                  "min_loo": -6.176532835356364,
+                  "people": [
+                    -6.218487394957983,
+                    -3.2,
+                    -1.4,
+                    -9.11111111111111
+                  ],
+                  "positive_people": 0,
+                  "positive_seeds": 0,
+                  "seeds": [
+                    -9.036647992530346,
+                    -2.4948646125116714,
+                    -4.034780578898226,
+                    -4.779645191409897,
+                    -4.566059757236228
+                  ],
+                  "worst": -9.11111111111111
+                },
+                "R-T": {
+                  "mean": -5.7366013071895425,
+                  "min_loo": -7.182135076252723,
+                  "people": [
+                    -8.235294117647058,
+                    -4.2,
+                    -1.4,
+                    -9.11111111111111
+                  ],
+                  "positive_people": 0,
+                  "positive_seeds": 0,
+                  "seeds": [
+                    -5.902894491129786,
+                    -5.152894491129786,
+                    -5.430672268907563,
+                    -6.786647992530345,
+                    -5.409897292250234
+                  ],
+                  "worst": -9.11111111111111
+                },
+                "R-U": {
+                  "mean": 1.7798786181139121,
+                  "min_loo": -0.02682850918145036,
+                  "people": [
+                    1.0084033613445378,
+                    7.2,
+                    -0.2,
+                    -0.8888888888888888
+                  ],
+                  "positive_people": 2,
+                  "positive_seeds": 4,
+                  "seeds": [
+                    -0.19444444444444445,
+                    3.5140056022408963,
+                    1.6545284780578897,
+                    1.25,
+                    2.6753034547152192
+                  ],
+                  "worst": -0.8888888888888888
+                },
+                "R_ACC": {
+                  "mean": 80.45205415499534,
+                  "min_loo": 77.53607220666044,
+                  "people": [
+                    78.31932773109244,
+                    79.4,
+                    89.2,
+                    74.88888888888889
+                  ],
+                  "positive_people": 4,
+                  "positive_seeds": 5,
+                  "seeds": [
+                    78.93884220354809,
+                    80.8468720821662,
+                    80.93884220354809,
+                    80.10901027077497,
+                    81.4267040149393
+                  ],
+                  "worst": 74.88888888888889
+                },
+                "R_AUC": {
+                  "mean": 0.8771387152123875,
+                  "min_loo": 0.8439716202831834,
+                  "people": [
+                    0.8466101694915255,
+                    0.8632799999999999,
+                    0.9766400000000001,
+                    0.8220246913580247
+                  ],
+                  "positive_people": 4,
+                  "positive_seeds": 5,
+                  "seeds": [
+                    0.8729198577108181,
+                    0.8879929273906675,
+                    0.8797625444653694,
+                    0.863269470600544,
+                    0.8817487758945386
+                  ],
+                  "worst": 0.8220246913580247
+                },
+                "R_F1": {
+                  "mean": 0.8032122814443559,
+                  "min_loo": 0.7739576740972648,
+                  "people": [
+                    0.7824247494871502,
+                    0.7921159134303541,
+                    0.8909761034856292,
+                    0.74733235937429
+                  ],
+                  "positive_people": 4,
+                  "positive_seeds": 5,
+                  "seeds": [
+                    0.7869492357601682,
+                    0.8075412769833121,
+                    0.8088825007884253,
+                    0.7996750221235732,
+                    0.8130133715663006
+                  ],
+                  "worst": 0.74733235937429
+                },
+                "R_Kappa": {
+                  "mean": 0.6089437283798134,
+                  "min_loo": 0.5505916378397512,
+                  "people": [
+                    0.5659971357414758,
+                    0.5880000000000001,
+                    0.784,
+                    0.49777777777777776
+                  ],
+                  "positive_people": 4,
+                  "positive_seeds": 5,
+                  "seeds": [
+                    0.578624428416537,
+                    0.6168733119778909,
+                    0.6186886533176286,
+                    0.6020985473105616,
+                    0.628433700876449
+                  ],
+                  "worst": 0.49777777777777776
+                },
+                "R_L": {
+                  "mean": 0.7887777777777778,
+                  "min_loo": 0.7739259259259259,
+                  "people": [
+                    0.8333333333333334,
+                    0.7,
+                    0.804,
+                    0.8177777777777777
+                  ],
+                  "positive_people": 4,
+                  "positive_seeds": 5,
+                  "seeds": [
+                    0.7841666666666667,
+                    0.7727777777777778,
+                    0.798611111111111,
+                    0.778888888888889,
+                    0.8094444444444444
+                  ],
+                  "worst": 0.7
+                },
+                "R_R": {
+                  "mean": 0.8200508474576271,
+                  "min_loo": 0.7667344632768361,
+                  "people": [
+                    0.7322033898305085,
+                    0.8880000000000001,
+                    0.9800000000000001,
+                    0.6799999999999999
+                  ],
+                  "positive_people": 4,
+                  "positive_seeds": 5,
+                  "seeds": [
+                    0.7942843691148777,
+                    0.8440112994350283,
+                    0.8199811676082862,
+                    0.8231073446327684,
+                    0.818870056497175
+                  ],
+                  "worst": 0.6799999999999999
                 },
                 "T-C": {
                   "mean": 7.000840336134454,
@@ -4132,125 +10465,105 @@
                   ],
                   "worst": 0.4
                 },
-                "T-F": {
-                  "mean": 5.741736694677871,
-                  "min_loo": 3.7223155929038283,
+                "T-D2": {
+                  "mean": 0.5430905695611578,
+                  "min_loo": 0.05185185185185185,
                   "people": [
-                    4.033613445378151,
-                    11.8,
-                    -0.2,
-                    7.333333333333333
+                    2.0168067226890756,
+                    0.2,
+                    0.4,
+                    -0.4444444444444444
                   ],
                   "positive_people": 3,
+                  "positive_seeds": 3,
+                  "seeds": [
+                    -0.8646125116713352,
+                    -0.623249299719888,
+                    2.395891690009337,
+                    1.395891690009337,
+                    0.411531279178338
+                  ],
+                  "worst": -0.4444444444444444
+                },
+                "T-H": {
+                  "mean": 1.042390289449113,
+                  "min_loo": 0.589853719265484,
+                  "people": [
+                    1.680672268907563,
+                    2.4,
+                    1.2,
+                    -1.1111111111111112
+                  ],
+                  "positive_people": 3,
+                  "positive_seeds": 3,
+                  "seeds": [
+                    -2.411531279178338,
+                    1.9166666666666667,
+                    3.541783380018674,
+                    2.2292250233426705,
+                    -0.0641923436041083
+                  ],
+                  "worst": -1.1111111111111112
+                },
+                "T-M4": {
+                  "mean": 7.455695611577965,
+                  "min_loo": 6.340927482103953,
+                  "people": [
+                    8.067226890756302,
+                    10.8,
+                    1.4,
+                    9.555555555555555
+                  ],
+                  "positive_people": 4,
                   "positive_seeds": 5,
                   "seeds": [
-                    3.28828197945845,
-                    5.96358543417367,
-                    5.65452847805789,
-                    6.498366013071895,
-                    7.303921568627451
+                    5.875116713352008,
+                    7.264005602240896,
+                    7.8352007469654525,
+                    8.468954248366012,
+                    7.8352007469654525
                   ],
-                  "worst": -0.2
+                  "worst": 1.4
                 },
-                "T-G": {
-                  "mean": 0.40765639589169,
-                  "min_loo": 0.2074074074074074,
+                "T-P": {
+                  "mean": 0.7542016806722689,
+                  "min_loo": 0.3333333333333333,
                   "people": [
-                    1.0084033613445378,
+                    2.0168067226890756,
+                    1.0,
                     0.0,
-                    0.4,
-                    0.2222222222222222
+                    0.0
                   ],
-                  "positive_people": 3,
+                  "positive_people": 2,
                   "positive_seeds": 4,
                   "seeds": [
-                    0.46008403361344535,
-                    0.0,
-                    0.3176937441643324,
-                    1.1302521008403361,
-                    0.13025210084033614
+                    -3.13375350140056,
+                    2.658029878618114,
+                    1.395891690009337,
+                    2.007002801120448,
+                    0.8438375350140056
                   ],
                   "worst": 0.0
                 },
-                "T-N": {
-                  "mean": 0.45625583566760036,
-                  "min_loo": 0.31204481792717087,
+                "T-R": {
+                  "mean": 5.7366013071895425,
+                  "min_loo": 4.6117647058823525,
                   "people": [
-                    0.33613445378151263,
-                    0.4,
-                    0.2,
-                    0.8888888888888888
+                    8.235294117647058,
+                    4.2,
+                    1.4,
+                    9.11111111111111
                   ],
                   "positive_people": 4,
-                  "positive_seeds": 4,
-                  "seeds": [
-                    -1.9913632119514473,
-                    0.5434173669467787,
-                    1.7100840336134453,
-                    1.0434173669467788,
-                    0.9757236227824463
-                  ],
-                  "worst": 0.2
-                },
-                "T-SF": {
-                  "mean": 4.925443510737629,
-                  "min_loo": 3.5672580143168378,
-                  "people": [
-                    5.546218487394958,
-                    9.0,
-                    -0.4,
-                    5.555555555555555
-                  ],
-                  "positive_people": 3,
                   "positive_seeds": 5,
                   "seeds": [
-                    2.6251167133520075,
-                    4.630252100840337,
-                    5.2292250233426705,
-                    6.073062558356676,
-                    6.069561157796452
+                    5.902894491129786,
+                    5.152894491129786,
+                    5.430672268907563,
+                    6.786647992530345,
+                    5.409897292250234
                   ],
-                  "worst": -0.4
-                },
-                "T-SN": {
-                  "mean": 0.5003734827264239,
-                  "min_loo": 0.16296296296296298,
-                  "people": [
-                    1.5126050420168067,
-                    0.2,
-                    -0.6,
-                    0.8888888888888888
-                  ],
-                  "positive_people": 3,
-                  "positive_seeds": 4,
-                  "seeds": [
-                    -1.895891690009337,
-                    1.253501400560224,
-                    1.2378618113912232,
-                    0.6510270774976658,
-                    1.2553688141923436
-                  ],
-                  "worst": -0.6
-                },
-                "T-ST": {
-                  "mean": -0.0753501400560224,
-                  "min_loo": -0.5004668534080299,
-                  "people": [
-                    -0.16806722689075632,
-                    1.2,
-                    0.0,
-                    -1.3333333333333333
-                  ],
-                  "positive_people": 1,
-                  "positive_seeds": 2,
-                  "seeds": [
-                    -1.9792250233426705,
-                    -0.3055555555555556,
-                    1.2378618113912232,
-                    1.395891690009337,
-                    -0.7257236227824463
-                  ],
-                  "worst": -1.3333333333333333
+                  "worst": 1.4
                 },
                 "T-U": {
                   "mean": 7.516479925303455,
@@ -4412,125 +10725,105 @@
                   ],
                   "worst": -0.8403361344537815
                 },
-                "U-F": {
-                  "mean": -1.7747432306255835,
-                  "min_loo": -2.4996576408341116,
+                "U-D2": {
+                  "mean": -6.973389355742297,
+                  "min_loo": -9.031185807656396,
                   "people": [
-                    -5.2100840336134455,
-                    0.4,
-                    -1.4,
-                    -0.8888888888888888
-                  ],
-                  "positive_people": 1,
-                  "positive_seeds": 0,
-                  "seeds": [
-                    -2.4201680672268906,
-                    -2.7033146591970123,
-                    -1.430672268907563,
-                    -1.5382819794584501,
-                    -0.7812791783380019
-                  ],
-                  "worst": -5.2100840336134455
-                },
-                "U-G": {
-                  "mean": -7.108823529411764,
-                  "min_loo": -9.211764705882352,
-                  "people": [
-                    -8.235294117647058,
-                    -11.4,
-                    -0.8,
-                    -8.0
-                  ],
-                  "positive_people": 0,
-                  "positive_seeds": 0,
-                  "seeds": [
-                    -5.248366013071895,
-                    -8.666900093370682,
-                    -6.76750700280112,
-                    -6.90639589169001,
-                    -7.954948646125117
-                  ],
-                  "worst": -11.4
-                },
-                "U-N": {
-                  "mean": -7.060224089635854,
-                  "min_loo": -9.080298786181139,
-                  "people": [
-                    -8.907563025210084,
-                    -11.0,
-                    -1.0,
-                    -7.333333333333333
-                  ],
-                  "positive_people": 0,
-                  "positive_seeds": 0,
-                  "seeds": [
-                    -7.699813258636788,
-                    -8.123482726423903,
-                    -5.375116713352008,
-                    -6.993230625583567,
-                    -7.109477124183006
-                  ],
-                  "worst": -11.0
-                },
-                "U-SF": {
-                  "mean": -2.5910364145658265,
-                  "min_loo": -2.9213818860877683,
-                  "people": [
-                    -3.697478991596639,
-                    -2.4,
-                    -1.6,
-                    -2.6666666666666665
-                  ],
-                  "positive_people": 0,
-                  "positive_seeds": 0,
-                  "seeds": [
-                    -3.0833333333333335,
-                    -4.036647992530345,
-                    -1.8559757236227825,
-                    -1.9635854341736694,
-                    -2.015639589169001
-                  ],
-                  "worst": -3.697478991596639
-                },
-                "U-SN": {
-                  "mean": -7.016106442577031,
-                  "min_loo": -8.754808590102709,
-                  "people": [
-                    -7.73109243697479,
+                    -7.226890756302521,
                     -11.2,
-                    -1.8,
-                    -7.333333333333333
+                    -0.8,
+                    -8.666666666666666
                   ],
                   "positive_people": 0,
                   "positive_seeds": 0,
                   "seeds": [
-                    -7.6043417366946775,
-                    -7.413398692810458,
-                    -5.847338935574229,
-                    -7.38562091503268,
-                    -6.829831932773109
+                    -6.573062558356676,
+                    -9.29014939309057,
+                    -4.689309056956116,
+                    -6.640756302521009,
+                    -7.673669467787115
                   ],
                   "worst": -11.2
                 },
-                "U-ST": {
-                  "mean": -7.591830065359477,
-                  "min_loo": -9.72244008714597,
+                "U-H": {
+                  "mean": -6.474089635854342,
+                  "min_loo": -8.632119514472455,
                   "people": [
-                    -9.411764705882353,
-                    -10.2,
-                    -1.2,
-                    -9.555555555555555
+                    -7.563025210084033,
+                    -9.0,
+                    0.0,
+                    -9.333333333333334
                   ],
                   "positive_people": 0,
                   "positive_seeds": 0,
                   "seeds": [
-                    -7.687675070028011,
-                    -8.972455648926237,
-                    -5.847338935574229,
-                    -6.640756302521009,
-                    -8.8109243697479
+                    -8.119981325863678,
+                    -6.750233426704015,
+                    -3.5434173669467786,
+                    -5.807422969187675,
+                    -8.14939309056956
                   ],
-                  "worst": -10.2
+                  "worst": -9.333333333333334
+                },
+                "U-M4": {
+                  "mean": -0.060784313725490195,
+                  "min_loo": -0.5254901960784314,
+                  "people": [
+                    -1.1764705882352942,
+                    -0.6,
+                    0.2,
+                    1.3333333333333333
+                  ],
+                  "positive_people": 2,
+                  "positive_seeds": 3,
+                  "seeds": [
+                    0.16666666666666666,
+                    -1.4028944911297851,
+                    0.75,
+                    0.4323062558356676,
+                    -0.25
+                  ],
+                  "worst": -1.1764705882352942
+                },
+                "U-P": {
+                  "mean": -6.762278244631186,
+                  "min_loo": -8.616370992841581,
+                  "people": [
+                    -7.226890756302521,
+                    -10.4,
+                    -1.2,
+                    -8.222222222222221
+                  ],
+                  "positive_people": 0,
+                  "positive_seeds": 0,
+                  "seeds": [
+                    -8.842203548085902,
+                    -6.008870214752568,
+                    -5.689309056956116,
+                    -6.029645191409897,
+                    -7.241363211951447
+                  ],
+                  "worst": -10.4
+                },
+                "U-R": {
+                  "mean": -1.7798786181139121,
+                  "min_loo": -2.669467787114846,
+                  "people": [
+                    -1.0084033613445378,
+                    -7.2,
+                    0.2,
+                    0.8888888888888888
+                  ],
+                  "positive_people": 2,
+                  "positive_seeds": 1,
+                  "seeds": [
+                    0.19444444444444445,
+                    -3.5140056022408963,
+                    -1.6545284780578897,
+                    -1.25,
+                    -2.6753034547152192
+                  ],
+                  "worst": -7.2
                 },
                 "U-T": {
                   "mean": -7.516479925303455,
@@ -4672,172 +10965,72 @@
                   ],
                   "worst": 0.6644067796610169
                 },
-                "bn_specificity": {
-                  "mean": -0.5909897292250234,
-                  "min_loo": -1.1213196389666977,
+                "augmentation": {
+                  "mean": 6.360364145658263,
+                  "min_loo": 5.280485527544351,
                   "people": [
-                    -1.0084033613445378,
+                    6.974789915966387,
+                    9.6,
+                    0.2,
+                    8.666666666666666
+                  ],
+                  "positive_people": 4,
+                  "positive_seeds": 5,
+                  "seeds": [
+                    7.850023342670402,
+                    5.772759103641457,
+                    4.761321195144725,
+                    6.222338935574229,
+                    7.195378151260504
+                  ],
+                  "worst": 0.2
+                },
+                "bn": {
+                  "mean": 0.4019140989729225,
+                  "min_loo": 0.20255213196389668,
+                  "people": [
+                    0.25210084033613445,
+                    0.8,
                     1.0,
-                    -0.8,
-                    -1.5555555555555556
-                  ],
-                  "positive_people": 1,
-                  "positive_seeds": 2,
-                  "seeds": [
-                    -3.2413632119514473,
-                    -1.519140989729225,
-                    1.5277777777777777,
-                    2.003501400560224,
-                    -1.7257236227824464
-                  ],
-                  "worst": -1.5555555555555556
-                },
-                "neg_shared": {
-                  "mean": 6.008450046685341,
-                  "min_loo": 4.844600062247121,
-                  "people": [
-                    6.722689075630252,
-                    9.5,
-                    0.7,
-                    7.111111111111111
-                  ],
-                  "positive_people": 4,
-                  "positive_seeds": 5,
-                  "seeds": [
-                    6.1043417366946775,
-                    6.174603174603175,
-                    4.919351073762838,
-                    6.03139589169001,
-                    6.8125583566760035
-                  ],
-                  "worst": 0.7
-                },
-                "neg_split": {
-                  "mean": 6.143160597572362,
-                  "min_loo": 4.424214130096483,
-                  "people": [
-                    6.050420168067227,
-                    11.3,
-                    0.0,
-                    7.222222222222222
-                  ],
-                  "positive_people": 3,
-                  "positive_seeds": 5,
-                  "seeds": [
-                    4.86297852474323,
-                    6.436741363211952,
-                    5.659780578898226,
-                    7.049603174603175,
-                    6.7066993464052285
-                  ],
-                  "worst": 0.0
-                },
-                "shared_interaction": {
-                  "mean": -2.01531279178338,
-                  "min_loo": -2.5389355742296917,
-                  "people": [
-                    -2.0168067226890756,
-                    -3.4,
-                    -2.2,
                     -0.4444444444444444
-                  ],
-                  "positive_people": 0,
-                  "positive_seeds": 0,
-                  "seeds": [
-                    -3.0,
-                    -2.477591036414566,
-                    -1.8559757236227825,
-                    -2.708450046685341,
-                    -0.03454715219421102
-                  ],
-                  "worst": -3.4
-                },
-                "shift_shared": {
-                  "mean": 1.5833800186741362,
-                  "min_loo": 1.2148148148148148,
-                  "people": [
-                    2.689075630252101,
-                    0.7,
-                    0.5,
-                    2.4444444444444446
-                  ],
-                  "positive_people": 4,
-                  "positive_seeds": 5,
-                  "seeds": [
-                    1.5833333333333333,
-                    2.7978524743230624,
-                    0.9279878618113913,
-                    0.609360410830999,
-                    1.9983660130718954
-                  ],
-                  "worst": 0.5
-                },
-                "shift_split": {
-                  "mean": 0.8576797385620915,
-                  "min_loo": 0.3592592592592593,
-                  "people": [
-                    2.3529411764705883,
-                    -0.1,
-                    0.4,
-                    0.7777777777777778
                   ],
                   "positive_people": 3,
                   "positive_seeds": 4,
                   "seeds": [
-                    -0.4166666666666667,
-                    1.0165732959850606,
-                    1.7153361344537814,
-                    1.594654528478058,
-                    0.3785014005602241
+                    0.9921802054154996,
+                    0.2361111111111111,
+                    0.9279878618113913,
+                    -0.1926937441643324,
+                    0.04598506069094305
                   ],
-                  "worst": -0.1
+                  "worst": -0.4444444444444444
                 },
-                "split_interaction": {
-                  "mean": -0.8028478057889823,
-                  "min_loo": -1.4037970743853097,
+                "mirror_x_temporal": {
+                  "mean": -2.01844070961718,
+                  "min_loo": -3.0616246498599438,
                   "people": [
-                    -4.033613445378151,
+                    -2.1848739495798317,
+                    -8.0,
                     1.0,
-                    -0.4,
-                    0.2222222222222222
+                    1.1111111111111112
                   ],
                   "positive_people": 2,
                   "positive_seeds": 1,
                   "seeds": [
-                    -3.149393090569561,
-                    -0.9463118580765639,
-                    -0.01050420168067227,
-                    -1.1024743230625584,
-                    1.1944444444444444
+                    4.590336134453781,
+                    -4.958450046685341,
+                    -3.3403361344537816,
+                    -3.8646125116713352,
+                    -2.519140989729225
                   ],
-                  "worst": -4.033613445378151
-                },
-                "three_way": {
-                  "mean": 1.2124649859943977,
-                  "min_loo": 0.149953314659197,
-                  "people": [
-                    -2.0168067226890756,
-                    4.4,
-                    1.8,
-                    0.6666666666666666
-                  ],
-                  "positive_people": 3,
-                  "positive_seeds": 4,
-                  "seeds": [
-                    -0.14939309056956115,
-                    1.531279178338002,
-                    1.8454715219421103,
-                    1.6059757236227825,
-                    1.2289915966386555
-                  ],
-                  "worst": -2.0168067226890756
+                  "worst": -8.0
                 }
               },
               "development_review": {
                 "flags": [],
                 "fresh": 120,
                 "matched_training_and_evaluation": true,
-                "old_run": "2026-12-24_mvcnet_zhou_factor_lab10-full-w1",
+                "old_run": "2026-12-23_mvcnet_zhou_clock_lab10-full-w1",
                 "scope": "CURRENT_WITH_EXACT_REFERENCES",
                 "single_class": [],
                 "status": "NO_EXACT_ALERT",
@@ -4890,291 +11083,243 @@
                       }
                     }
                   },
-                  "F": {
+                  "D2": {
                     "selected": {
-                      "gradient_l2": 8.784936690330506,
-                      "train_acc": 0.9803856658536653,
-                      "train_loss": 0.4208029372617602,
-                      "val_acc": 0.9153234496662959,
-                      "val_ce_original": 0.3160442151129246
+                      "gradient_l2": 9.683507227897644,
+                      "train_acc": 0.9483817130789214,
+                      "train_loss": 0.7339497394859791,
+                      "val_acc": 0.9610365684093436,
+                      "val_ce_original": 0.1966132629662752
                     },
-                    "selected_epoch_median": 81.0,
+                    "selected_epoch_median": 75.0,
                     "spikes": {},
                     "time_course": {
                       "1-10": {
-                        "gradient_l2": 9.63502385854721,
-                        "train_acc": 0.7491817954740181,
-                        "train_loss": 2.185919721871614,
-                        "val_acc": 0.6199377780867632,
-                        "val_ce_original": 0.6760171461105347
+                        "gradient_l2": 6.750346868038176,
+                        "train_acc": 0.7009681855012003,
+                        "train_loss": 2.4418903420865536,
+                        "val_acc": 0.579696190211346,
+                        "val_ce_original": 0.6841965132951737
                       },
                       "11-20": {
-                        "gradient_l2": 10.867131807804107,
-                        "train_acc": 0.8894954583466781,
-                        "train_loss": 1.4125941886752844,
-                        "val_acc": 0.7708345209955506,
-                        "val_ce_original": 0.516369035989046
+                        "gradient_l2": 7.0811339974403396,
+                        "train_acc": 0.878269158228697,
+                        "train_loss": 1.6562060590088368,
+                        "val_acc": 0.8581025792547272,
+                        "val_ce_original": 0.49358062312006956
                       },
                       "21-30": {
-                        "gradient_l2": 11.573963673114777,
-                        "train_acc": 0.9382157358894976,
-                        "train_loss": 1.0111801356077195,
-                        "val_acc": 0.8364314516129031,
-                        "val_ce_original": 0.3998331807553768
+                        "gradient_l2": 8.298175039291381,
+                        "train_acc": 0.9193491136367993,
+                        "train_loss": 1.1802197615802288,
+                        "val_acc": 0.9180585198832036,
+                        "val_ce_original": 0.29315127186477186
                       },
                       "81-90": {
-                        "gradient_l2": 9.736307363510132,
-                        "train_acc": 0.9832992043809007,
-                        "train_loss": 0.37551768396049734,
-                        "val_acc": 0.8878587319243604,
-                        "val_ce_original": 0.3416342388093471
+                        "gradient_l2": 9.60667831659317,
+                        "train_acc": 0.9547950459605874,
+                        "train_loss": 0.6097583761438728,
+                        "val_acc": 0.9317985261401558,
+                        "val_ce_original": 0.19321751657873393
                       },
                       "91-100": {
-                        "gradient_l2": 9.775960671901704,
-                        "train_acc": 0.9838423636032662,
-                        "train_loss": 0.3447547278180718,
-                        "val_acc": 0.8883813612347051,
-                        "val_ce_original": 0.34919883623719217
+                        "gradient_l2": 9.646301470994949,
+                        "train_acc": 0.9559440777497654,
+                        "train_loss": 0.5847595710121095,
+                        "val_acc": 0.9322113980812012,
+                        "val_ce_original": 0.19367879785597325
                       }
                     }
                   },
-                  "G": {
+                  "H": {
                     "selected": {
-                      "gradient_l2": 9.766803216934203,
-                      "train_acc": 0.9707902606805672,
-                      "train_loss": 0.5609497632831335,
-                      "val_acc": 0.9455115058398217,
-                      "val_ce_original": 0.23139280788600444
+                      "gradient_l2": 9.240028524398804,
+                      "train_acc": 0.9462055552361948,
+                      "train_loss": 0.737075961753726,
+                      "val_acc": 0.949543763904338,
+                      "val_ce_original": 0.21015602797269822
                     },
-                    "selected_epoch_median": 78.5,
+                    "selected_epoch_median": 82.0,
                     "spikes": {},
                     "time_course": {
                       "1-10": {
-                        "gradient_l2": 7.576592404842375,
-                        "train_acc": 0.7293800042703106,
-                        "train_loss": 2.4046650591492655,
-                        "val_acc": 0.6442061491935483,
-                        "val_ce_original": 0.6451295721530913
+                        "gradient_l2": 6.7498024606704705,
+                        "train_acc": 0.7009814039604394,
+                        "train_loss": 2.4422686161100864,
+                        "val_acc": 0.7162149784482759,
+                        "val_ce_original": 0.5957686500251294
                       },
                       "11-20": {
-                        "gradient_l2": 8.574660403728485,
-                        "train_acc": 0.8971076217517581,
-                        "train_loss": 1.657476329281926,
-                        "val_acc": 0.8510237937986652,
-                        "val_ce_original": 0.4373669062554836
+                        "gradient_l2": 7.084326815605164,
+                        "train_acc": 0.8778986690865095,
+                        "train_loss": 1.6572544677555558,
+                        "val_acc": 0.8854150444938822,
+                        "val_ce_original": 0.39412099882960316
                       },
                       "21-30": {
-                        "gradient_l2": 9.40440925359726,
-                        "train_acc": 0.9391915196694341,
-                        "train_loss": 1.1642127527296542,
-                        "val_acc": 0.8890718854282535,
-                        "val_ce_original": 0.33922463953495025
+                        "gradient_l2": 8.293855190277098,
+                        "train_acc": 0.9191343861291548,
+                        "train_loss": 1.1815567908436062,
+                        "val_acc": 0.9076846669911014,
+                        "val_ce_original": 0.29571756564080715
                       },
                       "81-90": {
-                        "gradient_l2": 9.942783892154695,
-                        "train_acc": 0.9757673142620165,
-                        "train_loss": 0.486158998645842,
-                        "val_acc": 0.9180475702169077,
-                        "val_ce_original": 0.25056664261966943
+                        "gradient_l2": 9.711327412128448,
+                        "train_acc": 0.9547250638493565,
+                        "train_loss": 0.6149495568498968,
+                        "val_acc": 0.9144990093159067,
+                        "val_ce_original": 0.2148059839010239
                       },
                       "91-100": {
-                        "gradient_l2": 9.476249737739563,
-                        "train_acc": 0.9763764230947161,
-                        "train_loss": 0.45213192654773593,
-                        "val_acc": 0.9187077655728588,
-                        "val_ce_original": 0.24479045562446117
+                        "gradient_l2": 9.951155664920808,
+                        "train_acc": 0.9558475307476055,
+                        "train_loss": 0.5924148872680962,
+                        "val_acc": 0.9169118464961068,
+                        "val_ce_original": 0.2162436357140541
                       }
                     }
                   },
-                  "N": {
+                  "M4": {
                     "selected": {
-                      "gradient_l2": 11.006480956077576,
-                      "train_acc": 0.9773675074525133,
-                      "train_loss": 0.5202207788825035,
-                      "val_acc": 0.9372245203003337,
-                      "val_ce_original": 0.2567624464631081
+                      "gradient_l2": 10.506042885780335,
+                      "train_acc": 0.9794635901268227,
+                      "train_loss": 0.40040584541857244,
+                      "val_acc": 0.887786776974416,
+                      "val_ce_original": 0.38649448826909066
                     },
-                    "selected_epoch_median": 85.5,
+                    "selected_epoch_median": 68.5,
                     "spikes": {},
                     "time_course": {
                       "1-10": {
-                        "gradient_l2": 8.049278841018676,
-                        "train_acc": 0.7414837683712323,
-                        "train_loss": 2.383247378319502,
-                        "val_acc": 0.58340534621802,
-                        "val_ce_original": 0.6846238967776299
+                        "gradient_l2": 10.63134087562561,
+                        "train_acc": 0.7481297746726778,
+                        "train_loss": 2.1260125829279426,
+                        "val_acc": 0.6162911916017797,
+                        "val_ce_original": 0.675769815146923
                       },
                       "11-20": {
-                        "gradient_l2": 9.061147902011871,
-                        "train_acc": 0.9048841849318254,
-                        "train_loss": 1.658583049401641,
-                        "val_acc": 0.7981969549499442,
-                        "val_ce_original": 0.5387663196027279
+                        "gradient_l2": 12.37941502571106,
+                        "train_acc": 0.89018376159622,
+                        "train_loss": 1.322761251181364,
+                        "val_acc": 0.7689153747219133,
+                        "val_ce_original": 0.532297443151474
                       },
                       "21-30": {
-                        "gradient_l2": 9.92472767114639,
-                        "train_acc": 0.9444585136581507,
-                        "train_loss": 1.174507597833872,
-                        "val_acc": 0.876675646551724,
-                        "val_ce_original": 0.3698506325483322
+                        "gradient_l2": 13.199658896923063,
+                        "train_acc": 0.939041469575405,
+                        "train_loss": 0.9238522906601428,
+                        "val_acc": 0.8166514008620689,
+                        "val_ce_original": 0.4420685164630413
                       },
                       "81-90": {
-                        "gradient_l2": 9.775071253776549,
-                        "train_acc": 0.9806499149359592,
-                        "train_loss": 0.4753777047991753,
-                        "val_acc": 0.9110191010845385,
-                        "val_ce_original": 0.2852316935360432
+                        "gradient_l2": 9.878815665245055,
+                        "train_acc": 0.98608211485767,
+                        "train_loss": 0.30141788106411693,
+                        "val_acc": 0.857996558676307,
+                        "val_ce_original": 0.42563762381672854
                       },
                       "91-100": {
-                        "gradient_l2": 9.773262343406678,
-                        "train_acc": 0.9810757141820851,
-                        "train_loss": 0.4422895935177803,
-                        "val_acc": 0.9113941706062292,
-                        "val_ce_original": 0.28039515115320685
+                        "gradient_l2": 9.735023140907286,
+                        "train_acc": 0.9857793669401307,
+                        "train_loss": 0.2743167573679238,
+                        "val_acc": 0.858017762791991,
+                        "val_ce_original": 0.43178617589175705
                       }
                     }
                   },
-                  "SF": {
+                  "P": {
                     "selected": {
-                      "gradient_l2": 11.577861428260803,
-                      "train_acc": 0.9814176370673916,
-                      "train_loss": 0.4231079678982496,
-                      "val_acc": 0.9128180617352614,
-                      "val_ce_original": 0.3052470117807388
+                      "gradient_l2": 9.285829901695251,
+                      "train_acc": 0.9497061834645907,
+                      "train_loss": 0.7182411581277848,
+                      "val_acc": 0.9610669841490544,
+                      "val_ce_original": 0.1958201438188553
                     },
-                    "selected_epoch_median": 85.0,
+                    "selected_epoch_median": 83.5,
                     "spikes": {},
                     "time_course": {
                       "1-10": {
-                        "gradient_l2": 9.64640277862549,
-                        "train_acc": 0.749290396865154,
-                        "train_loss": 2.1857651919126506,
-                        "val_acc": 0.6928601223581756,
-                        "val_ce_original": 0.5919272311031818
+                        "gradient_l2": 6.751290519237517,
+                        "train_acc": 0.7011739446721029,
+                        "train_loss": 2.440863384306431,
+                        "val_acc": 0.5796019014182424,
+                        "val_ce_original": 0.6841652318835257
                       },
                       "11-20": {
-                        "gradient_l2": 10.905911931991577,
-                        "train_acc": 0.8895039849389427,
-                        "train_loss": 1.411017889752984,
-                        "val_acc": 0.7945355082035592,
-                        "val_ce_original": 0.4549243907630444
+                        "gradient_l2": 7.063104939460755,
+                        "train_acc": 0.8783056645944711,
+                        "train_loss": 1.6556918537616727,
+                        "val_acc": 0.8562320112625139,
+                        "val_ce_original": 0.49325851246714586
                       },
                       "21-30": {
-                        "gradient_l2": 11.624193739891052,
-                        "train_acc": 0.9380023171910116,
-                        "train_loss": 1.0090324240922928,
-                        "val_acc": 0.8379652739154617,
-                        "val_ce_original": 0.3971800105273724
+                        "gradient_l2": 8.240912041664123,
+                        "train_acc": 0.9204107114994541,
+                        "train_loss": 1.1807589197903874,
+                        "val_acc": 0.9192818409343717,
+                        "val_ce_original": 0.29213570185005666
                       },
                       "81-90": {
-                        "gradient_l2": 9.752662358283997,
-                        "train_acc": 0.9836650403215872,
-                        "train_loss": 0.3733704487234354,
-                        "val_acc": 0.8887709434093436,
-                        "val_ce_original": 0.3362479873001575
+                        "gradient_l2": 9.41212914466858,
+                        "train_acc": 0.95639337704927,
+                        "train_loss": 0.6023757575824857,
+                        "val_acc": 0.9337060275305896,
+                        "val_ce_original": 0.1921887008100748
                       },
                       "91-100": {
-                        "gradient_l2": 9.627479612827303,
-                        "train_acc": 0.9846745619509845,
-                        "train_loss": 0.3415333168581128,
-                        "val_acc": 0.8884079532814239,
-                        "val_ce_original": 0.34426263153553005
+                        "gradient_l2": 9.520398224592208,
+                        "train_acc": 0.9577616735511739,
+                        "train_loss": 0.5773021171800792,
+                        "val_acc": 0.9352070008342602,
+                        "val_ce_original": 0.19048204582184552
                       }
                     }
                   },
-                  "SN": {
+                  "R": {
                     "selected": {
-                      "gradient_l2": 9.073175430297852,
-                      "train_acc": 0.9755465621261769,
-                      "train_loss": 0.5558609422296286,
-                      "val_acc": 0.9406423804226917,
-                      "val_ce_original": 0.2491495855152607
+                      "gradient_l2": 10.480545163154602,
+                      "train_acc": 0.9712407339733324,
+                      "train_loss": 0.5657844409346581,
+                      "val_acc": 0.9322137444382645,
+                      "val_ce_original": 0.2566530525684357
                     },
-                    "selected_epoch_median": 74.5,
+                    "selected_epoch_median": 80.5,
                     "spikes": {},
                     "time_course": {
                       "1-10": {
-                        "gradient_l2": 8.041747145652772,
-                        "train_acc": 0.7413779922970165,
-                        "train_loss": 2.385618571192026,
-                        "val_acc": 0.6926487764182425,
-                        "val_ce_original": 0.6176897482573988
+                        "gradient_l2": 8.441923315525056,
+                        "train_acc": 0.7548786277110315,
+                        "train_loss": 2.211462400406599,
+                        "val_acc": 0.6277369820634038,
+                        "val_ce_original": 0.6725887444615365
                       },
                       "11-20": {
-                        "gradient_l2": 9.041193294525145,
-                        "train_acc": 0.905402967113133,
-                        "train_loss": 1.6669860945641992,
-                        "val_acc": 0.8381022316462736,
-                        "val_ce_original": 0.4613000337779522
+                        "gradient_l2": 9.131145660877225,
+                        "train_acc": 0.8927193245928832,
+                        "train_loss": 1.45774196267128,
+                        "val_acc": 0.8116056034482758,
+                        "val_ce_original": 0.48177559763193134
                       },
                       "21-30": {
-                        "gradient_l2": 9.967177138328552,
-                        "train_acc": 0.9438647317505812,
-                        "train_loss": 1.184056973606348,
-                        "val_acc": 0.8805808537263626,
-                        "val_ce_original": 0.36547228850424285
+                        "gradient_l2": 9.978399047851564,
+                        "train_acc": 0.936419488219691,
+                        "train_loss": 1.0745178654044867,
+                        "val_acc": 0.8750291991101223,
+                        "val_ce_original": 0.3435521178692579
                       },
                       "81-90": {
-                        "gradient_l2": 10.1719464468956,
-                        "train_acc": 0.9802886791600628,
-                        "train_loss": 0.489450203999877,
-                        "val_acc": 0.9103322267797553,
-                        "val_ce_original": 0.2739662589877844
+                        "gradient_l2": 9.849841101169588,
+                        "train_acc": 0.9754990757925395,
+                        "train_loss": 0.5041106063500047,
+                        "val_acc": 0.905244977057842,
+                        "val_ce_original": 0.2862962029129267
                       },
                       "91-100": {
-                        "gradient_l2": 10.084392890930175,
-                        "train_acc": 0.9807950226928688,
-                        "train_loss": 0.4537070648185909,
-                        "val_acc": 0.9107932424916573,
-                        "val_ce_original": 0.2736229194700718
-                      }
-                    }
-                  },
-                  "ST": {
-                    "selected": {
-                      "gradient_l2": 11.417485475540161,
-                      "train_acc": 0.9730312293841173,
-                      "train_loss": 0.5595722168684005,
-                      "val_acc": 0.9496045953837596,
-                      "val_ce_original": 0.2359807126224041
-                    },
-                    "selected_epoch_median": 79.5,
-                    "spikes": {},
-                    "time_course": {
-                      "1-10": {
-                        "gradient_l2": 7.576026079654694,
-                        "train_acc": 0.7293700771667037,
-                        "train_loss": 2.4056852945685385,
-                        "val_acc": 0.6865363424638486,
-                        "val_ce_original": 0.6133720499277115
-                      },
-                      "11-20": {
-                        "gradient_l2": 8.593035616874696,
-                        "train_acc": 0.8973459752321981,
-                        "train_loss": 1.6601265797019007,
-                        "val_acc": 0.8509485365684093,
-                        "val_ce_original": 0.4384959442913532
-                      },
-                      "21-30": {
-                        "gradient_l2": 9.461051192283632,
-                        "train_acc": 0.9395515239671187,
-                        "train_loss": 1.166655526906252,
-                        "val_acc": 0.8888536742213569,
-                        "val_ce_original": 0.3400624396651983
-                      },
-                      "81-90": {
-                        "gradient_l2": 10.028639342784881,
-                        "train_acc": 0.9758347030491661,
-                        "train_loss": 0.4866922559402882,
-                        "val_acc": 0.9142291782536149,
-                        "val_ce_original": 0.2564227032288909
-                      },
-                      "91-100": {
-                        "gradient_l2": 9.834365532398225,
-                        "train_acc": 0.9766930389145747,
-                        "train_loss": 0.4555727305263281,
-                        "val_acc": 0.916376529477197,
-                        "val_ce_original": 0.247160013243556
+                        "gradient_l2": 10.134528107643128,
+                        "train_acc": 0.9762460503048072,
+                        "train_loss": 0.4775743530504406,
+                        "val_acc": 0.9061300750834258,
+                        "val_ce_original": 0.28081730589270587
                       }
                     }
                   },
@@ -5275,16 +11420,16 @@
                     }
                   }
                 },
-                "verified_historical": 60
+                "verified_historical": 40
               },
-              "old_run": "2026-12-24_mvcnet_zhou_factor_lab10-full-w1",
-              "reference_count": 60,
-              "target_provenance": "local historical U C T, six new arms; four people, repeated trials"
+              "old_run": "2026-12-23_mvcnet_zhou_clock_lab10-full-w1",
+              "reference_count": 40,
+              "target_provenance": "local historical M4 P, six new arms; four people, repeated trials"
             }
           },
-          "disposition": "NO_ADVANTAGE_OVER_SIMPLER vs ST | no-mirror development only. No automatic promotion, further run or paper claim.",
+          "disposition": "NO_ADVANTAGE_OVER_SIMPLER vs T | development only. No automatic promotion, further run or paper claim.",
           "fit_count": 120,
-          "fit_seal_sha256": "1e8faa3e2407985ac96f5680bba85153373bcd41a6405d815ab66431dd358f0b",
+          "fit_seal_sha256": "f679de9541ff4b43903d443b3a49c26122c22ea28e59a6a5d226fbcdd0db6db3",
           "gates": {
             "gain": false,
             "harm": true,
@@ -5294,309 +11439,163 @@
           },
           "hosts_sha256": "cf17feeb91c4a14e36954f88a7221ce2b2cfb291f2d435636621ee73797412a5",
           "intake_proof": {
-            "analysis_receipt_sha256": "1ce64f96ab271c840abe445ed772e037a8b52c64a20ad12adb603d3aab9fd25f",
-            "artifact_manifest_sha256": "8027f05993e134381cf1402d3045ca238bfb857d93aa3ff851ffc412f594179b",
-            "contract_sha256": "2e32a879b7b4ea756f5167b96a47098b07fe77034522713ef573aa171d0dbafc",
+            "analysis_receipt_sha256": "7ca82add304c4cf8a66ad79af9633a8254250441f37cb132b63544d87cc9cbda",
+            "artifact_manifest_sha256": "2a141e52919c8f95dd8ef6ed56ec0ecb40ccce1300ca98e641680cb26fa76d28",
+            "contract_sha256": "ee1e84bad1fe940c5f00bef083c0530ecf39a8c5c56ef0de8e15b1d618590205",
             "full_payload_local": false,
             "intake_scope": "analysis_v1",
-            "run_id": "2026-12-24_mvcnet_zhou_temporal_lab10-full-w1",
-            "transaction_id": "2026-12-24_mvcnet_zhou_temporal_lab10-tx",
-            "transfer_bytes": 27410510,
+            "run_id": "2026-12-24_mvcnet_zhou_factor_lab10-full-w1",
+            "transaction_id": "2026-12-24_mvcnet_zhou_factor_lab10-tx",
+            "transfer_bytes": 27434027,
             "verified": true
           },
           "interaction_checks": {
-            "bn_specificity": {
-              "first_marginal": false,
-              "loo": false,
-              "mean": false,
-              "people": false,
-              "second_marginal": true,
-              "seeds": false
-            },
-            "shared_interaction": {
-              "first_marginal": false,
-              "loo": false,
-              "mean": false,
-              "people": false,
-              "second_marginal": true,
-              "seeds": false
-            },
-            "split_interaction": {
-              "first_marginal": false,
-              "loo": false,
-              "mean": false,
-              "people": false,
-              "second_marginal": true,
-              "seeds": false
-            }
+            "loo": false,
+            "mean": false,
+            "over_repeated": true,
+            "over_shared": false,
+            "people": false,
+            "seeds": false
           },
-          "interaction_support": {
-            "bn_specificity": false,
-            "shared_interaction": false,
-            "split_interaction": false
-          },
+          "interaction_support": false,
           "leave_one_reselect_sensitivity": [
             {
-              "control": "ST",
-              "gain": -0.044444444444444446,
+              "control": "T",
+              "gain": -0.3333333333333333,
               "removed_zero_based": 0
             },
             {
-              "control": "ST",
-              "gain": -0.5004668534080299,
+              "control": "T",
+              "gain": -0.6722689075630253,
               "removed_zero_based": 1
             },
             {
-              "control": "ST",
-              "gain": -0.10046685340802988,
+              "control": "T",
+              "gain": -1.0056022408963585,
               "removed_zero_based": 2
             },
             {
-              "control": "N",
-              "gain": 0.31204481792717087,
+              "control": "T",
+              "gain": -1.0056022408963585,
               "removed_zero_based": 3
             }
           ],
           "outcome": "NO_SIGNAL",
           "primary": {
-            "mean": -0.0753501400560224,
-            "min_loo": -0.5004668534080299,
+            "mean": -0.7542016806722689,
+            "min_loo": -1.0056022408963585,
             "people": [
-              -0.16806722689075632,
-              1.2,
+              -2.0168067226890756,
+              -1.0,
               0.0,
-              -1.3333333333333333
+              0.0
             ],
-            "positive_people": 1,
-            "positive_seeds": 2,
+            "positive_people": 0,
+            "positive_seeds": 1,
             "seeds": [
-              -1.9792250233426705,
-              -0.3055555555555556,
-              1.2378618113912232,
-              1.395891690009337,
-              -0.7257236227824463
+              3.13375350140056,
+              -2.658029878618114,
+              -1.395891690009337,
+              -2.007002801120448,
+              -0.8438375350140056
             ],
-            "worst": -1.3333333333333333
+            "worst": -2.0168067226890756
           },
-          "round_id": "mvcnet-zhou-temporal-v1",
-          "run_id": "2026-12-24_mvcnet_zhou_temporal_lab10-full-w1",
-          "secondary_checks": {
-            "F-C": {
-              "gain": true,
-              "harm": true,
-              "loo": true,
-              "people": true,
-              "seed": true
-            },
-            "F-SF": {
-              "gain": false,
-              "harm": true,
-              "loo": false,
-              "people": false,
-              "seed": false
-            },
-            "G-ST": {
-              "gain": false,
-              "harm": true,
-              "loo": false,
-              "people": false,
-              "seed": false
-            },
-            "N-C": {
-              "gain": true,
-              "harm": true,
-              "loo": true,
-              "people": true,
-              "seed": true
-            },
-            "N-SN": {
-              "gain": false,
-              "harm": true,
-              "loo": false,
-              "people": false,
-              "seed": false
-            },
-            "SF-U": {
-              "gain": true,
-              "harm": true,
-              "loo": true,
-              "people": true,
-              "seed": true
-            },
-            "SN-U": {
-              "gain": true,
-              "harm": true,
-              "loo": true,
-              "people": true,
-              "seed": true
-            },
-            "ST-SF": {
-              "gain": true,
-              "harm": true,
-              "loo": true,
-              "people": true,
-              "seed": true
-            },
-            "ST-SN": {
-              "gain": false,
-              "harm": true,
-              "loo": true,
-              "people": false,
-              "seed": false
-            },
-            "ST-U": {
-              "gain": true,
-              "harm": true,
-              "loo": true,
-              "people": true,
-              "seed": true
-            },
-            "T-C": {
-              "gain": true,
-              "harm": true,
-              "loo": true,
-              "people": true,
-              "seed": true
-            },
-            "T-F": {
-              "gain": true,
-              "harm": true,
-              "loo": true,
-              "people": true,
-              "seed": true
-            },
-            "T-G": {
-              "gain": false,
-              "harm": true,
-              "loo": true,
-              "people": true,
-              "seed": true
-            },
-            "T-N": {
-              "gain": false,
-              "harm": true,
-              "loo": true,
-              "people": true,
-              "seed": true
-            },
-            "T-ST": {
-              "gain": false,
-              "harm": true,
-              "loo": false,
-              "people": false,
-              "seed": false
-            }
-          },
-          "secondary_support": {
-            "F-C": true,
-            "F-SF": false,
-            "G-ST": false,
-            "N-C": true,
-            "N-SN": false,
-            "SF-U": true,
-            "SN-U": true,
-            "ST-SF": true,
-            "ST-SN": false,
-            "ST-U": true,
-            "T-C": true,
-            "T-F": true,
-            "T-G": false,
-            "T-N": false,
-            "T-ST": false
-          },
+          "round_id": "mvcnet-zhou-factor-v1",
+          "run_id": "2026-12-24_mvcnet_zhou_factor_lab10-full-w1",
           "source_only_weighted_ce_selection_changes": [],
-          "strongest_control": "ST",
-          "transaction_id": "2026-12-24_mvcnet_zhou_temporal_lab10-tx",
+          "strongest_control": "T",
+          "transaction_id": "2026-12-24_mvcnet_zhou_factor_lab10-tx",
           "utility_pass": false
         },
         "next_training_authorized": false,
-        "reason": "NO_ADVANTAGE_OVER_SIMPLER vs ST | no-mirror development only. No automatic promotion, further run or paper claim.",
-        "round_id": "mvcnet-zhou-temporal-v1",
+        "reason": "NO_ADVANTAGE_OVER_SIMPLER vs T | development only. No automatic promotion, further run or paper claim.",
+        "round_id": "mvcnet-zhou-factor-v1",
         "run_action": "STOP"
       },
-      "decision_record": "ai4s/programs/mvcnet/research/mvcnet-zhou-temporal-v1_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-zhou-temporal-v1",
-      "round_id": "mvcnet-zhou-temporal-v1",
+      "decision_record": "ai4s/programs/mvcnet/research/mvcnet-zhou-factor-v1_decision.yaml",
+      "evidence_id": "AI4S-MVCNET-mvcnet-zhou-factor-v1",
+      "round_id": "mvcnet-zhou-factor-v1",
       "run": {
-        "bundle_id": "2026-12-24_mvcnet_zhou_temporal_lab10-bundle",
+        "bundle_id": "2026-12-24_mvcnet_zhou_factor_lab10-bundle",
         "dispatch_status": "REMOTE_ACCEPTED",
         "estimated_training_hours": 18.0,
         "execution_mode": "user_managed",
         "executor_id": "lab10",
         "planned_units": 246,
-        "recorded_at": "2026-12-24T01:42:07.290038+00:00",
-        "round_id": "mvcnet-zhou-temporal-v1",
-        "run_prefix": "2026-12-24_mvcnet_zhou_temporal_lab10",
+        "recorded_at": "2026-12-23T17:52:53.276321+00:00",
+        "round_id": "mvcnet-zhou-factor-v1",
+        "run_prefix": "2026-12-24_mvcnet_zhou_factor_lab10",
         "transaction_operations": [
           {
             "operation": "upload",
-            "recorded_at": "2026-12-24T01:44:50.605891+00:00",
+            "recorded_at": "2026-12-23T17:55:12.052480+00:00",
             "result": {
               "action": "UPLOADED",
               "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-12-24_mvcnet_zhou_temporal_lab10-full-w1"
+              "run_id": "2026-12-24_mvcnet_zhou_factor_lab10-full-w1"
             }
           },
           {
             "operation": "launch",
-            "recorded_at": "2026-12-24T01:45:33.977198+00:00",
+            "recorded_at": "2026-12-23T17:55:51.621500+00:00",
             "result": {
               "action": "SUBMISSION_SENT_NOT_VERIFIED",
               "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-12-24_mvcnet_zhou_temporal_lab10-full-w1"
+              "run_id": "2026-12-24_mvcnet_zhou_factor_lab10-full-w1"
             }
           },
           {
             "operation": "probe",
-            "recorded_at": "2026-12-24T01:46:19.538409+00:00",
+            "recorded_at": "2026-12-23T17:56:39.323488+00:00",
             "result": {
               "action": "RECONCILE_SAME_NODE",
               "node_id": "qualification",
-              "run_id": "2026-12-24_mvcnet_zhou_temporal_lab10-full-w1",
+              "run_id": "2026-12-24_mvcnet_zhou_factor_lab10-full-w1",
               "status": "RUNNING",
               "timing": {
-                "contract_sha256": "2e32a879b7b4ea756f5167b96a47098b07fe77034522713ef573aa171d0dbafc",
-                "execution_seconds": 39.1231415271759,
-                "queue_seconds": 3.8108413219451904,
+                "contract_sha256": "ee1e84bad1fe940c5f00bef083c0530ecf39a8c5c56ef0de8e15b1d618590205",
+                "execution_seconds": 38.22610592842102,
+                "queue_seconds": 6.642613172531128,
                 "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-12-24_mvcnet_zhou_temporal_lab10-full-w1",
-                "transaction_id": "2026-12-24_mvcnet_zhou_temporal_lab10-tx",
+                "run_id": "2026-12-24_mvcnet_zhou_factor_lab10-full-w1",
+                "transaction_id": "2026-12-24_mvcnet_zhou_factor_lab10-tx",
                 "waiting_for_resources": false,
-                "wall_seconds": 42.933982849121094
+                "wall_seconds": 44.86871910095215
               }
             }
           },
           {
             "operation": "probe",
-            "recorded_at": "2026-12-24T02:06:58.289218+00:00",
+            "recorded_at": "2026-12-24T01:14:28.152669+00:00",
             "result": {
               "action": "FETCH_VERIFY_INTAKE",
-              "run_id": "2026-12-24_mvcnet_zhou_temporal_lab10-full-w1",
+              "run_id": "2026-12-24_mvcnet_zhou_factor_lab10-full-w1",
               "scientific_stop_boundary": "NEXT_SCIENTIFIC_DECISION",
               "timing": {
-                "contract_sha256": "2e32a879b7b4ea756f5167b96a47098b07fe77034522713ef573aa171d0dbafc",
-                "execution_seconds": 1127.2962613105774,
-                "queue_seconds": 12.313205480575562,
+                "contract_sha256": "ee1e84bad1fe940c5f00bef083c0530ecf39a8c5c56ef0de8e15b1d618590205",
+                "execution_seconds": 1424.4910624027252,
+                "queue_seconds": 19.581138610839844,
                 "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-12-24_mvcnet_zhou_temporal_lab10-full-w1",
-                "transaction_id": "2026-12-24_mvcnet_zhou_temporal_lab10-tx",
+                "run_id": "2026-12-24_mvcnet_zhou_factor_lab10-full-w1",
+                "transaction_id": "2026-12-24_mvcnet_zhou_factor_lab10-tx",
                 "waiting_for_resources": false,
-                "wall_seconds": 1139.609466791153
+                "wall_seconds": 1444.072201013565
               }
             }
           },
           {
             "operation": "fetch",
-            "recorded_at": "2026-12-24T02:12:19.102246+00:00",
+            "recorded_at": "2026-12-24T01:20:39.323642+00:00",
             "result": {
-              "analysis_receipt_sha256": "1ce64f96ab271c840abe445ed772e037a8b52c64a20ad12adb603d3aab9fd25f",
-              "artifact_manifest_sha256": "8027f05993e134381cf1402d3045ca238bfb857d93aa3ff851ffc412f594179b",
-              "contract_sha256": "2e32a879b7b4ea756f5167b96a47098b07fe77034522713ef573aa171d0dbafc",
+              "analysis_receipt_sha256": "7ca82add304c4cf8a66ad79af9633a8254250441f37cb132b63544d87cc9cbda",
+              "artifact_manifest_sha256": "2a141e52919c8f95dd8ef6ed56ec0ecb40ccce1300ca98e641680cb26fa76d28",
+              "contract_sha256": "ee1e84bad1fe940c5f00bef083c0530ecf39a8c5c56ef0de8e15b1d618590205",
               "full_payload_local": false,
               "intake_scope": "analysis_v1",
-              "run_id": "2026-12-24_mvcnet_zhou_temporal_lab10-full-w1",
-              "transaction_id": "2026-12-24_mvcnet_zhou_temporal_lab10-tx",
-              "transfer_bytes": 27410510,
+              "run_id": "2026-12-24_mvcnet_zhou_factor_lab10-full-w1",
+              "transaction_id": "2026-12-24_mvcnet_zhou_factor_lab10-tx",
+              "transfer_bytes": 27434027,
               "verified": true
             }
           }
@@ -5607,8792 +11606,3125 @@
       "decision": {
         "claim_status": "no_paper_claim",
         "decision": "NO_SIGNAL",
-        "mvcnet_polarity_004_analysis": {
-          "check_count": 135,
-          "contract_sha256": "a3ac0230461bc518c0debde25240ac071751ae9e0b89090a9a0ebffd115fbb09",
+        "mvcnet_zhou_temporal_analysis": {
+          "check_count": 120,
+          "contract_sha256": "2e32a879b7b4ea756f5167b96a47098b07fe77034522713ef573aa171d0dbafc",
           "datasets": {
-            "BNCI2014004": {
+            "Zhou2016": {
               "cells": [
                 {
                   "costs": {
-                    "SN": [
-                      170.846,
-                      1555,
+                    "F": [
+                      43.038,
+                      1573,
+                      false,
+                      4
+                    ],
+                    "G": [
+                      42.432,
+                      1573,
                       false,
                       8
                     ],
-                    "ST": [
-                      248.416,
-                      1555,
+                    "N": [
+                      25.784,
+                      1573,
                       false,
-                      6
+                      2
                     ],
-                    "U": [
-                      173.051,
-                      1553,
+                    "SF": [
+                      40.705,
+                      1573,
+                      false,
+                      7
+                    ],
+                    "SN": [
+                      31.705,
+                      1573,
                       false,
                       3
+                    ],
+                    "ST": [
+                      45.306,
+                      1573,
+                      false,
+                      9
                     ]
                   },
                   "outer": 0,
                   "pairs": {
-                    "SN vs M4 0": {
-                      "fixed": 3,
-                      "left": 84,
-                      "lost": 4,
-                      "n": 120,
-                      "right": 85
-                    },
-                    "SN vs M4 1": {
-                      "fixed": 8,
-                      "left": 74,
-                      "lost": 5,
-                      "n": 120,
-                      "right": 71
-                    },
-                    "SN vs M4 2": {
-                      "fixed": 15,
-                      "left": 117,
+                    "C vs U A": {
+                      "fixed": 0,
+                      "left": 44,
                       "lost": 1,
-                      "n": 160,
-                      "right": 103
+                      "n": 60,
+                      "right": 45
                     },
-                    "SN vs M4 3": {
-                      "fixed": 14,
-                      "left": 110,
-                      "lost": 5,
-                      "n": 160,
-                      "right": 101
-                    },
-                    "SN vs M4 4": {
-                      "fixed": 14,
-                      "left": 86,
-                      "lost": 9,
-                      "n": 160,
-                      "right": 81
-                    },
-                    "SN vs M4 all": {
-                      "fixed": 54,
-                      "left": 471,
-                      "lost": 24,
-                      "n": 720,
-                      "right": 441
-                    },
-                    "SN vs U 0": {
-                      "fixed": 3,
-                      "left": 84,
-                      "lost": 4,
-                      "n": 120,
-                      "right": 85
-                    },
-                    "SN vs U 1": {
-                      "fixed": 8,
-                      "left": 74,
-                      "lost": 5,
-                      "n": 120,
-                      "right": 71
-                    },
-                    "SN vs U 2": {
-                      "fixed": 16,
-                      "left": 117,
-                      "lost": 2,
-                      "n": 160,
-                      "right": 103
-                    },
-                    "SN vs U 3": {
-                      "fixed": 14,
-                      "left": 110,
-                      "lost": 6,
-                      "n": 160,
-                      "right": 102
-                    },
-                    "SN vs U 4": {
-                      "fixed": 16,
-                      "left": 86,
-                      "lost": 9,
-                      "n": 160,
-                      "right": 79
-                    },
-                    "SN vs U all": {
-                      "fixed": 57,
-                      "left": 471,
-                      "lost": 26,
-                      "n": 720,
-                      "right": 440
-                    },
-                    "ST vs M4 0": {
-                      "fixed": 9,
-                      "left": 88,
-                      "lost": 6,
-                      "n": 120,
-                      "right": 85
-                    },
-                    "ST vs M4 1": {
-                      "fixed": 8,
-                      "left": 71,
-                      "lost": 8,
-                      "n": 120,
-                      "right": 71
-                    },
-                    "ST vs M4 2": {
-                      "fixed": 20,
-                      "left": 120,
-                      "lost": 3,
-                      "n": 160,
-                      "right": 103
-                    },
-                    "ST vs M4 3": {
-                      "fixed": 19,
-                      "left": 114,
-                      "lost": 6,
-                      "n": 160,
-                      "right": 101
-                    },
-                    "ST vs M4 4": {
-                      "fixed": 17,
-                      "left": 86,
-                      "lost": 12,
-                      "n": 160,
-                      "right": 81
-                    },
-                    "ST vs M4 all": {
-                      "fixed": 73,
-                      "left": 479,
-                      "lost": 35,
-                      "n": 720,
-                      "right": 441
-                    },
-                    "ST vs SN 0": {
-                      "fixed": 8,
-                      "left": 88,
-                      "lost": 4,
-                      "n": 120,
-                      "right": 84
-                    },
-                    "ST vs SN 1": {
-                      "fixed": 3,
-                      "left": 71,
-                      "lost": 6,
-                      "n": 120,
-                      "right": 74
-                    },
-                    "ST vs SN 2": {
-                      "fixed": 7,
-                      "left": 120,
-                      "lost": 4,
-                      "n": 160,
-                      "right": 117
-                    },
-                    "ST vs SN 3": {
-                      "fixed": 7,
-                      "left": 114,
-                      "lost": 3,
-                      "n": 160,
-                      "right": 110
-                    },
-                    "ST vs SN 4": {
-                      "fixed": 4,
-                      "left": 86,
-                      "lost": 4,
-                      "n": 160,
-                      "right": 86
-                    },
-                    "ST vs SN all": {
-                      "fixed": 29,
-                      "left": 479,
-                      "lost": 21,
-                      "n": 720,
-                      "right": 471
-                    },
-                    "ST vs U 0": {
-                      "fixed": 9,
-                      "left": 88,
-                      "lost": 6,
-                      "n": 120,
-                      "right": 85
-                    },
-                    "ST vs U 1": {
-                      "fixed": 8,
-                      "left": 71,
-                      "lost": 8,
-                      "n": 120,
-                      "right": 71
-                    },
-                    "ST vs U 2": {
-                      "fixed": 21,
-                      "left": 120,
-                      "lost": 4,
-                      "n": 160,
-                      "right": 103
-                    },
-                    "ST vs U 3": {
-                      "fixed": 19,
-                      "left": 114,
-                      "lost": 7,
-                      "n": 160,
-                      "right": 102
-                    },
-                    "ST vs U 4": {
-                      "fixed": 18,
-                      "left": 86,
-                      "lost": 11,
-                      "n": 160,
-                      "right": 79
-                    },
-                    "ST vs U all": {
-                      "fixed": 75,
-                      "left": 479,
-                      "lost": 36,
-                      "n": 720,
-                      "right": 440
-                    },
-                    "U vs M4 0": {
+                    "C vs U B": {
                       "fixed": 0,
-                      "left": 85,
+                      "left": 47,
                       "lost": 0,
-                      "n": 120,
-                      "right": 85
+                      "n": 59,
+                      "right": 47
                     },
-                    "U vs M4 1": {
+                    "C vs U all": {
                       "fixed": 0,
-                      "left": 71,
-                      "lost": 0,
-                      "n": 120,
-                      "right": 71
-                    },
-                    "U vs M4 2": {
-                      "fixed": 1,
-                      "left": 103,
+                      "left": 91,
                       "lost": 1,
-                      "n": 160,
-                      "right": 103
-                    },
-                    "U vs M4 3": {
-                      "fixed": 1,
-                      "left": 102,
-                      "lost": 0,
-                      "n": 160,
-                      "right": 101
-                    },
-                    "U vs M4 4": {
-                      "fixed": 0,
-                      "left": 79,
-                      "lost": 2,
-                      "n": 160,
-                      "right": 81
-                    },
-                    "U vs M4 all": {
-                      "fixed": 2,
-                      "left": 440,
-                      "lost": 3,
-                      "n": 720,
-                      "right": 441
-                    }
-                  },
-                  "seed": 0,
-                  "stats": {
-                    "M4": {
-                      "ACC": 61.25,
-                      "AUC": 0.6811111111111111,
-                      "F1": 0.604721772376569,
-                      "Kappa": 0.2250000000000001,
-                      "L": 0.4722222222222222,
-                      "R": 0.7527777777777778
-                    },
-                    "SN": {
-                      "ACC": 65.41666666666667,
-                      "AUC": 0.7154861111111112,
-                      "F1": 0.6480392638036809,
-                      "Kappa": 0.30833333333333335,
-                      "L": 0.5222222222222223,
-                      "R": 0.7861111111111111
-                    },
-                    "ST": {
-                      "ACC": 66.52777777777777,
-                      "AUC": 0.7101929012345679,
-                      "F1": 0.6616059675296182,
-                      "Kappa": 0.3305555555555555,
-                      "L": 0.5611111111111111,
-                      "R": 0.7694444444444445
-                    },
-                    "U": {
-                      "ACC": 61.111111111111114,
-                      "AUC": 0.6817206790123457,
-                      "F1": 0.6040723981900453,
-                      "Kappa": 0.22222222222222232,
-                      "L": 0.4777777777777778,
-                      "R": 0.7444444444444445
-                    }
-                  },
-                  "values": {
-                    "M4-SN": -4.166666666666667,
-                    "M4-ST": -5.277777777777778,
-                    "M4-U": 0.1388888888888889,
-                    "M4_ACC": 61.25,
-                    "M4_AUC": 0.6811111111111111,
-                    "M4_F1": 0.604721772376569,
-                    "M4_Kappa": 0.2250000000000001,
-                    "M4_L": 0.4722222222222222,
-                    "M4_R": 0.7527777777777778,
-                    "SN-M4": 4.166666666666667,
-                    "SN-ST": -1.1111111111111112,
-                    "SN-U": 4.305555555555555,
-                    "SN_ACC": 65.41666666666667,
-                    "SN_AUC": 0.7154861111111112,
-                    "SN_F1": 0.6480392638036809,
-                    "SN_Kappa": 0.30833333333333335,
-                    "SN_L": 0.5222222222222223,
-                    "SN_R": 0.7861111111111111,
-                    "ST-M4": 5.277777777777778,
-                    "ST-SN": 1.1111111111111112,
-                    "ST-U": 5.416666666666667,
-                    "ST_ACC": 66.52777777777777,
-                    "ST_AUC": 0.7101929012345679,
-                    "ST_F1": 0.6616059675296182,
-                    "ST_Kappa": 0.3305555555555555,
-                    "ST_L": 0.5611111111111111,
-                    "ST_R": 0.7694444444444445,
-                    "U-M4": -0.1388888888888889,
-                    "U-SN": -4.305555555555555,
-                    "U-ST": -5.416666666666667,
-                    "U_ACC": 61.111111111111114,
-                    "U_AUC": 0.6817206790123457,
-                    "U_F1": 0.6040723981900453,
-                    "U_Kappa": 0.22222222222222232,
-                    "U_L": 0.4777777777777778,
-                    "U_R": 0.7444444444444445
-                  }
-                },
-                {
-                  "costs": {
-                    "SN": [
-                      179.119,
-                      1555,
-                      false,
-                      8
-                    ],
-                    "ST": [
-                      303.5,
-                      1555,
-                      false,
-                      4
-                    ],
-                    "U": [
-                      174.733,
-                      1553,
-                      false,
-                      3
-                    ]
-                  },
-                  "outer": 1,
-                  "pairs": {
-                    "SN vs M4 0": {
-                      "fixed": 8,
-                      "left": 91,
-                      "lost": 9,
-                      "n": 120,
+                      "n": 119,
                       "right": 92
                     },
-                    "SN vs M4 1": {
-                      "fixed": 7,
-                      "left": 81,
-                      "lost": 8,
-                      "n": 120,
-                      "right": 82
-                    },
-                    "SN vs M4 2": {
-                      "fixed": 10,
-                      "left": 104,
-                      "lost": 10,
-                      "n": 160,
-                      "right": 104
-                    },
-                    "SN vs M4 3": {
-                      "fixed": 4,
-                      "left": 71,
-                      "lost": 11,
-                      "n": 120,
-                      "right": 78
-                    },
-                    "SN vs M4 4": {
-                      "fixed": 9,
-                      "left": 99,
-                      "lost": 15,
-                      "n": 160,
-                      "right": 105
-                    },
-                    "SN vs M4 all": {
-                      "fixed": 38,
-                      "left": 446,
-                      "lost": 53,
-                      "n": 680,
-                      "right": 461
-                    },
-                    "SN vs U 0": {
-                      "fixed": 6,
-                      "left": 91,
-                      "lost": 7,
-                      "n": 120,
-                      "right": 92
-                    },
-                    "SN vs U 1": {
-                      "fixed": 6,
-                      "left": 81,
-                      "lost": 8,
-                      "n": 120,
-                      "right": 83
-                    },
-                    "SN vs U 2": {
-                      "fixed": 9,
-                      "left": 104,
-                      "lost": 14,
-                      "n": 160,
-                      "right": 109
-                    },
-                    "SN vs U 3": {
-                      "fixed": 3,
-                      "left": 71,
-                      "lost": 11,
-                      "n": 120,
-                      "right": 79
-                    },
-                    "SN vs U 4": {
-                      "fixed": 8,
-                      "left": 99,
-                      "lost": 14,
-                      "n": 160,
-                      "right": 105
-                    },
-                    "SN vs U all": {
-                      "fixed": 32,
-                      "left": 446,
-                      "lost": 54,
-                      "n": 680,
-                      "right": 468
-                    },
-                    "ST vs M4 0": {
-                      "fixed": 9,
-                      "left": 85,
-                      "lost": 16,
-                      "n": 120,
-                      "right": 92
-                    },
-                    "ST vs M4 1": {
-                      "fixed": 6,
-                      "left": 80,
-                      "lost": 8,
-                      "n": 120,
-                      "right": 82
-                    },
-                    "ST vs M4 2": {
-                      "fixed": 13,
-                      "left": 101,
-                      "lost": 16,
-                      "n": 160,
-                      "right": 104
-                    },
-                    "ST vs M4 3": {
+                    "F vs C A": {
                       "fixed": 5,
-                      "left": 72,
-                      "lost": 11,
-                      "n": 120,
-                      "right": 78
+                      "left": 46,
+                      "lost": 3,
+                      "n": 60,
+                      "right": 44
                     },
-                    "ST vs M4 4": {
-                      "fixed": 10,
-                      "left": 100,
-                      "lost": 15,
-                      "n": 160,
-                      "right": 105
+                    "F vs C B": {
+                      "fixed": 2,
+                      "left": 48,
+                      "lost": 1,
+                      "n": 59,
+                      "right": 47
                     },
-                    "ST vs M4 all": {
-                      "fixed": 43,
-                      "left": 438,
-                      "lost": 66,
-                      "n": 680,
-                      "right": 461
-                    },
-                    "ST vs SN 0": {
-                      "fixed": 1,
-                      "left": 85,
-                      "lost": 7,
-                      "n": 120,
+                    "F vs C all": {
+                      "fixed": 7,
+                      "left": 94,
+                      "lost": 4,
+                      "n": 119,
                       "right": 91
                     },
-                    "ST vs SN 1": {
-                      "fixed": 3,
-                      "left": 80,
-                      "lost": 4,
-                      "n": 120,
-                      "right": 81
-                    },
-                    "ST vs SN 2": {
-                      "fixed": 6,
-                      "left": 101,
-                      "lost": 9,
-                      "n": 160,
-                      "right": 104
-                    },
-                    "ST vs SN 3": {
-                      "fixed": 4,
-                      "left": 72,
-                      "lost": 3,
-                      "n": 120,
-                      "right": 71
-                    },
-                    "ST vs SN 4": {
-                      "fixed": 9,
-                      "left": 100,
+                    "F vs N A": {
+                      "fixed": 2,
+                      "left": 46,
                       "lost": 8,
-                      "n": 160,
-                      "right": 99
+                      "n": 60,
+                      "right": 52
                     },
-                    "ST vs SN all": {
-                      "fixed": 23,
-                      "left": 438,
-                      "lost": 31,
-                      "n": 680,
-                      "right": 446
+                    "F vs N B": {
+                      "fixed": 2,
+                      "left": 48,
+                      "lost": 5,
+                      "n": 59,
+                      "right": 51
                     },
-                    "ST vs U 0": {
-                      "fixed": 6,
-                      "left": 85,
+                    "F vs N all": {
+                      "fixed": 4,
+                      "left": 94,
                       "lost": 13,
-                      "n": 120,
+                      "n": 119,
+                      "right": 103
+                    },
+                    "F vs SF A": {
+                      "fixed": 2,
+                      "left": 46,
+                      "lost": 2,
+                      "n": 60,
+                      "right": 46
+                    },
+                    "F vs SF B": {
+                      "fixed": 2,
+                      "left": 48,
+                      "lost": 0,
+                      "n": 59,
+                      "right": 46
+                    },
+                    "F vs SF all": {
+                      "fixed": 4,
+                      "left": 94,
+                      "lost": 2,
+                      "n": 119,
                       "right": 92
                     },
-                    "ST vs U 1": {
+                    "F vs SN A": {
+                      "fixed": 3,
+                      "left": 46,
+                      "lost": 10,
+                      "n": 60,
+                      "right": 53
+                    },
+                    "F vs SN B": {
+                      "fixed": 3,
+                      "left": 48,
+                      "lost": 6,
+                      "n": 59,
+                      "right": 51
+                    },
+                    "F vs SN all": {
                       "fixed": 6,
-                      "left": 80,
-                      "lost": 9,
-                      "n": 120,
-                      "right": 83
+                      "left": 94,
+                      "lost": 16,
+                      "n": 119,
+                      "right": 104
                     },
-                    "ST vs U 2": {
-                      "fixed": 13,
-                      "left": 101,
-                      "lost": 21,
-                      "n": 160,
-                      "right": 109
+                    "F vs ST A": {
+                      "fixed": 2,
+                      "left": 46,
+                      "lost": 10,
+                      "n": 60,
+                      "right": 54
                     },
-                    "ST vs U 3": {
+                    "F vs ST B": {
+                      "fixed": 2,
+                      "left": 48,
+                      "lost": 4,
+                      "n": 59,
+                      "right": 50
+                    },
+                    "F vs ST all": {
                       "fixed": 4,
-                      "left": 72,
-                      "lost": 11,
-                      "n": 120,
-                      "right": 79
+                      "left": 94,
+                      "lost": 14,
+                      "n": 119,
+                      "right": 104
                     },
-                    "ST vs U 4": {
+                    "F vs U A": {
+                      "fixed": 5,
+                      "left": 46,
+                      "lost": 4,
+                      "n": 60,
+                      "right": 45
+                    },
+                    "F vs U B": {
+                      "fixed": 2,
+                      "left": 48,
+                      "lost": 1,
+                      "n": 59,
+                      "right": 47
+                    },
+                    "F vs U all": {
+                      "fixed": 7,
+                      "left": 94,
+                      "lost": 5,
+                      "n": 119,
+                      "right": 92
+                    },
+                    "G vs C A": {
                       "fixed": 10,
-                      "left": 100,
-                      "lost": 15,
-                      "n": 160,
-                      "right": 105
+                      "left": 50,
+                      "lost": 4,
+                      "n": 60,
+                      "right": 44
                     },
-                    "ST vs U all": {
-                      "fixed": 39,
-                      "left": 438,
-                      "lost": 69,
-                      "n": 680,
-                      "right": 468
+                    "G vs C B": {
+                      "fixed": 5,
+                      "left": 49,
+                      "lost": 3,
+                      "n": 59,
+                      "right": 47
                     },
-                    "U vs M4 0": {
+                    "G vs C all": {
+                      "fixed": 15,
+                      "left": 99,
+                      "lost": 7,
+                      "n": 119,
+                      "right": 91
+                    },
+                    "G vs F A": {
+                      "fixed": 8,
+                      "left": 50,
+                      "lost": 4,
+                      "n": 60,
+                      "right": 46
+                    },
+                    "G vs F B": {
+                      "fixed": 3,
+                      "left": 49,
+                      "lost": 2,
+                      "n": 59,
+                      "right": 48
+                    },
+                    "G vs F all": {
+                      "fixed": 11,
+                      "left": 99,
+                      "lost": 6,
+                      "n": 119,
+                      "right": 94
+                    },
+                    "G vs N A": {
+                      "fixed": 3,
+                      "left": 50,
+                      "lost": 5,
+                      "n": 60,
+                      "right": 52
+                    },
+                    "G vs N B": {
+                      "fixed": 0,
+                      "left": 49,
+                      "lost": 2,
+                      "n": 59,
+                      "right": 51
+                    },
+                    "G vs N all": {
+                      "fixed": 3,
+                      "left": 99,
+                      "lost": 7,
+                      "n": 119,
+                      "right": 103
+                    },
+                    "G vs SF A": {
+                      "fixed": 9,
+                      "left": 50,
+                      "lost": 5,
+                      "n": 60,
+                      "right": 46
+                    },
+                    "G vs SF B": {
                       "fixed": 4,
+                      "left": 49,
+                      "lost": 1,
+                      "n": 59,
+                      "right": 46
+                    },
+                    "G vs SF all": {
+                      "fixed": 13,
+                      "left": 99,
+                      "lost": 6,
+                      "n": 119,
+                      "right": 92
+                    },
+                    "G vs SN A": {
+                      "fixed": 3,
+                      "left": 50,
+                      "lost": 6,
+                      "n": 60,
+                      "right": 53
+                    },
+                    "G vs SN B": {
+                      "fixed": 2,
+                      "left": 49,
+                      "lost": 4,
+                      "n": 59,
+                      "right": 51
+                    },
+                    "G vs SN all": {
+                      "fixed": 5,
+                      "left": 99,
+                      "lost": 10,
+                      "n": 119,
+                      "right": 104
+                    },
+                    "G vs ST A": {
+                      "fixed": 0,
+                      "left": 50,
+                      "lost": 4,
+                      "n": 60,
+                      "right": 54
+                    },
+                    "G vs ST B": {
+                      "fixed": 0,
+                      "left": 49,
+                      "lost": 1,
+                      "n": 59,
+                      "right": 50
+                    },
+                    "G vs ST all": {
+                      "fixed": 0,
+                      "left": 99,
+                      "lost": 5,
+                      "n": 119,
+                      "right": 104
+                    },
+                    "G vs U A": {
+                      "fixed": 9,
+                      "left": 50,
+                      "lost": 4,
+                      "n": 60,
+                      "right": 45
+                    },
+                    "G vs U B": {
+                      "fixed": 5,
+                      "left": 49,
+                      "lost": 3,
+                      "n": 59,
+                      "right": 47
+                    },
+                    "G vs U all": {
+                      "fixed": 14,
+                      "left": 99,
+                      "lost": 7,
+                      "n": 119,
+                      "right": 92
+                    },
+                    "N vs C A": {
+                      "fixed": 9,
+                      "left": 52,
+                      "lost": 1,
+                      "n": 60,
+                      "right": 44
+                    },
+                    "N vs C B": {
+                      "fixed": 6,
+                      "left": 51,
+                      "lost": 2,
+                      "n": 59,
+                      "right": 47
+                    },
+                    "N vs C all": {
+                      "fixed": 15,
+                      "left": 103,
+                      "lost": 3,
+                      "n": 119,
+                      "right": 91
+                    },
+                    "N vs SF A": {
+                      "fixed": 10,
+                      "left": 52,
+                      "lost": 4,
+                      "n": 60,
+                      "right": 46
+                    },
+                    "N vs SF B": {
+                      "fixed": 6,
+                      "left": 51,
+                      "lost": 1,
+                      "n": 59,
+                      "right": 46
+                    },
+                    "N vs SF all": {
+                      "fixed": 16,
+                      "left": 103,
+                      "lost": 5,
+                      "n": 119,
+                      "right": 92
+                    },
+                    "N vs SN A": {
+                      "fixed": 2,
+                      "left": 52,
+                      "lost": 3,
+                      "n": 60,
+                      "right": 53
+                    },
+                    "N vs SN B": {
+                      "fixed": 2,
+                      "left": 51,
+                      "lost": 2,
+                      "n": 59,
+                      "right": 51
+                    },
+                    "N vs SN all": {
+                      "fixed": 4,
+                      "left": 103,
+                      "lost": 5,
+                      "n": 119,
+                      "right": 104
+                    },
+                    "N vs ST A": {
+                      "fixed": 3,
+                      "left": 52,
+                      "lost": 5,
+                      "n": 60,
+                      "right": 54
+                    },
+                    "N vs ST B": {
+                      "fixed": 2,
+                      "left": 51,
+                      "lost": 1,
+                      "n": 59,
+                      "right": 50
+                    },
+                    "N vs ST all": {
+                      "fixed": 5,
+                      "left": 103,
+                      "lost": 6,
+                      "n": 119,
+                      "right": 104
+                    },
+                    "N vs U A": {
+                      "fixed": 8,
+                      "left": 52,
+                      "lost": 1,
+                      "n": 60,
+                      "right": 45
+                    },
+                    "N vs U B": {
+                      "fixed": 6,
+                      "left": 51,
+                      "lost": 2,
+                      "n": 59,
+                      "right": 47
+                    },
+                    "N vs U all": {
+                      "fixed": 14,
+                      "left": 103,
+                      "lost": 3,
+                      "n": 119,
+                      "right": 92
+                    },
+                    "SF vs C A": {
+                      "fixed": 7,
+                      "left": 46,
+                      "lost": 5,
+                      "n": 60,
+                      "right": 44
+                    },
+                    "SF vs C B": {
+                      "fixed": 2,
+                      "left": 46,
+                      "lost": 3,
+                      "n": 59,
+                      "right": 47
+                    },
+                    "SF vs C all": {
+                      "fixed": 9,
                       "left": 92,
-                      "lost": 4,
-                      "n": 120,
+                      "lost": 8,
+                      "n": 119,
+                      "right": 91
+                    },
+                    "SF vs SN A": {
+                      "fixed": 5,
+                      "left": 46,
+                      "lost": 12,
+                      "n": 60,
+                      "right": 53
+                    },
+                    "SF vs SN B": {
+                      "fixed": 2,
+                      "left": 46,
+                      "lost": 7,
+                      "n": 59,
+                      "right": 51
+                    },
+                    "SF vs SN all": {
+                      "fixed": 7,
+                      "left": 92,
+                      "lost": 19,
+                      "n": 119,
+                      "right": 104
+                    },
+                    "SF vs U A": {
+                      "fixed": 7,
+                      "left": 46,
+                      "lost": 6,
+                      "n": 60,
+                      "right": 45
+                    },
+                    "SF vs U B": {
+                      "fixed": 2,
+                      "left": 46,
+                      "lost": 3,
+                      "n": 59,
+                      "right": 47
+                    },
+                    "SF vs U all": {
+                      "fixed": 9,
+                      "left": 92,
+                      "lost": 9,
+                      "n": 119,
                       "right": 92
                     },
-                    "U vs M4 1": {
-                      "fixed": 4,
-                      "left": 83,
-                      "lost": 3,
-                      "n": 120,
-                      "right": 82
-                    },
-                    "U vs M4 2": {
-                      "fixed": 8,
-                      "left": 109,
-                      "lost": 3,
-                      "n": 160,
-                      "right": 104
-                    },
-                    "U vs M4 3": {
-                      "fixed": 4,
-                      "left": 79,
-                      "lost": 3,
-                      "n": 120,
-                      "right": 78
-                    },
-                    "U vs M4 4": {
-                      "fixed": 5,
-                      "left": 105,
-                      "lost": 5,
-                      "n": 160,
-                      "right": 105
-                    },
-                    "U vs M4 all": {
-                      "fixed": 25,
-                      "left": 468,
-                      "lost": 18,
-                      "n": 680,
-                      "right": 461
-                    }
-                  },
-                  "seed": 0,
-                  "stats": {
-                    "M4": {
-                      "ACC": 67.79411764705883,
-                      "AUC": 0.7559688581314878,
-                      "F1": 0.6745906708125837,
-                      "Kappa": 0.35588235294117654,
-                      "L": 0.7794117647058824,
-                      "R": 0.5764705882352941
-                    },
-                    "SN": {
-                      "ACC": 65.58823529411765,
-                      "AUC": 0.7222058823529411,
-                      "F1": 0.6544355259043052,
-                      "Kappa": 0.31176470588235294,
-                      "L": 0.7205882352941176,
-                      "R": 0.5911764705882353
-                    },
-                    "ST": {
-                      "ACC": 64.41176470588235,
-                      "AUC": 0.7175173010380623,
-                      "F1": 0.6403060109289618,
-                      "Kappa": 0.28823529411764715,
-                      "L": 0.7470588235294118,
-                      "R": 0.5411764705882353
-                    },
-                    "U": {
-                      "ACC": 68.82352941176471,
-                      "AUC": 0.7644204152249134,
-                      "F1": 0.6869244935543277,
-                      "Kappa": 0.3764705882352941,
-                      "L": 0.7529411764705882,
-                      "R": 0.6235294117647059
-                    }
-                  },
-                  "values": {
-                    "M4-SN": 2.2058823529411766,
-                    "M4-ST": 3.3823529411764706,
-                    "M4-U": -1.0294117647058822,
-                    "M4_ACC": 67.79411764705883,
-                    "M4_AUC": 0.7559688581314878,
-                    "M4_F1": 0.6745906708125837,
-                    "M4_Kappa": 0.35588235294117654,
-                    "M4_L": 0.7794117647058824,
-                    "M4_R": 0.5764705882352941,
-                    "SN-M4": -2.2058823529411766,
-                    "SN-ST": 1.1764705882352942,
-                    "SN-U": -3.235294117647059,
-                    "SN_ACC": 65.58823529411765,
-                    "SN_AUC": 0.7222058823529411,
-                    "SN_F1": 0.6544355259043052,
-                    "SN_Kappa": 0.31176470588235294,
-                    "SN_L": 0.7205882352941176,
-                    "SN_R": 0.5911764705882353,
-                    "ST-M4": -3.3823529411764706,
-                    "ST-SN": -1.1764705882352942,
-                    "ST-U": -4.411764705882353,
-                    "ST_ACC": 64.41176470588235,
-                    "ST_AUC": 0.7175173010380623,
-                    "ST_F1": 0.6403060109289618,
-                    "ST_Kappa": 0.28823529411764715,
-                    "ST_L": 0.7470588235294118,
-                    "ST_R": 0.5411764705882353,
-                    "U-M4": 1.0294117647058822,
-                    "U-SN": 3.235294117647059,
-                    "U-ST": 4.411764705882353,
-                    "U_ACC": 68.82352941176471,
-                    "U_AUC": 0.7644204152249134,
-                    "U_F1": 0.6869244935543277,
-                    "U_Kappa": 0.3764705882352941,
-                    "U_L": 0.7529411764705882,
-                    "U_R": 0.6235294117647059
-                  }
-                },
-                {
-                  "costs": {
-                    "SN": [
-                      176.556,
-                      1555,
-                      false,
-                      9
-                    ],
-                    "ST": [
-                      256.494,
-                      1555,
-                      false,
-                      6
-                    ],
-                    "U": [
-                      177.535,
-                      1553,
-                      false,
-                      1
-                    ]
-                  },
-                  "outer": 2,
-                  "pairs": {
-                    "SN vs M4 0": {
+                    "SN vs C A": {
                       "fixed": 12,
-                      "left": 67,
-                      "lost": 11,
-                      "n": 120,
-                      "right": 66
+                      "left": 53,
+                      "lost": 3,
+                      "n": 60,
+                      "right": 44
                     },
-                    "SN vs M4 1": {
-                      "fixed": 6,
-                      "left": 60,
-                      "lost": 13,
-                      "n": 120,
-                      "right": 67
+                    "SN vs C B": {
+                      "fixed": 7,
+                      "left": 51,
+                      "lost": 3,
+                      "n": 59,
+                      "right": 47
                     },
-                    "SN vs M4 2": {
-                      "fixed": 4,
-                      "left": 110,
-                      "lost": 10,
-                      "n": 160,
-                      "right": 116
+                    "SN vs C all": {
+                      "fixed": 19,
+                      "left": 104,
+                      "lost": 6,
+                      "n": 119,
+                      "right": 91
                     },
-                    "SN vs M4 3": {
+                    "SN vs U A": {
                       "fixed": 11,
-                      "left": 103,
-                      "lost": 20,
-                      "n": 160,
-                      "right": 112
+                      "left": 53,
+                      "lost": 3,
+                      "n": 60,
+                      "right": 45
                     },
-                    "SN vs M4 4": {
-                      "fixed": 4,
-                      "left": 80,
-                      "lost": 22,
-                      "n": 160,
-                      "right": 98
-                    },
-                    "SN vs M4 all": {
-                      "fixed": 37,
-                      "left": 420,
-                      "lost": 76,
-                      "n": 720,
-                      "right": 459
-                    },
-                    "SN vs U 0": {
-                      "fixed": 18,
-                      "left": 67,
-                      "lost": 11,
-                      "n": 120,
-                      "right": 60
-                    },
-                    "SN vs U 1": {
-                      "fixed": 10,
-                      "left": 60,
-                      "lost": 16,
-                      "n": 120,
-                      "right": 66
-                    },
-                    "SN vs U 2": {
-                      "fixed": 8,
-                      "left": 110,
-                      "lost": 11,
-                      "n": 160,
-                      "right": 113
-                    },
-                    "SN vs U 3": {
-                      "fixed": 12,
-                      "left": 103,
-                      "lost": 18,
-                      "n": 160,
-                      "right": 109
-                    },
-                    "SN vs U 4": {
-                      "fixed": 10,
-                      "left": 80,
-                      "lost": 12,
-                      "n": 160,
-                      "right": 82
+                    "SN vs U B": {
+                      "fixed": 7,
+                      "left": 51,
+                      "lost": 3,
+                      "n": 59,
+                      "right": 47
                     },
                     "SN vs U all": {
-                      "fixed": 58,
-                      "left": 420,
-                      "lost": 68,
-                      "n": 720,
-                      "right": 430
-                    },
-                    "ST vs M4 0": {
-                      "fixed": 17,
-                      "left": 70,
-                      "lost": 13,
-                      "n": 120,
-                      "right": 66
-                    },
-                    "ST vs M4 1": {
-                      "fixed": 7,
-                      "left": 57,
-                      "lost": 17,
-                      "n": 120,
-                      "right": 67
-                    },
-                    "ST vs M4 2": {
-                      "fixed": 8,
-                      "left": 111,
-                      "lost": 13,
-                      "n": 160,
-                      "right": 116
-                    },
-                    "ST vs M4 3": {
-                      "fixed": 16,
-                      "left": 105,
-                      "lost": 23,
-                      "n": 160,
-                      "right": 112
-                    },
-                    "ST vs M4 4": {
-                      "fixed": 11,
-                      "left": 85,
-                      "lost": 24,
-                      "n": 160,
-                      "right": 98
-                    },
-                    "ST vs M4 all": {
-                      "fixed": 59,
-                      "left": 428,
-                      "lost": 90,
-                      "n": 720,
-                      "right": 459
-                    },
-                    "ST vs SN 0": {
-                      "fixed": 5,
-                      "left": 70,
-                      "lost": 2,
-                      "n": 120,
-                      "right": 67
-                    },
-                    "ST vs SN 1": {
-                      "fixed": 2,
-                      "left": 57,
-                      "lost": 5,
-                      "n": 120,
-                      "right": 60
-                    },
-                    "ST vs SN 2": {
-                      "fixed": 7,
-                      "left": 111,
+                      "fixed": 18,
+                      "left": 104,
                       "lost": 6,
-                      "n": 160,
-                      "right": 110
+                      "n": 119,
+                      "right": 92
                     },
-                    "ST vs SN 3": {
+                    "ST vs C A": {
                       "fixed": 13,
-                      "left": 105,
-                      "lost": 11,
-                      "n": 160,
+                      "left": 54,
+                      "lost": 3,
+                      "n": 60,
+                      "right": 44
+                    },
+                    "ST vs C B": {
+                      "fixed": 6,
+                      "left": 50,
+                      "lost": 3,
+                      "n": 59,
+                      "right": 47
+                    },
+                    "ST vs C all": {
+                      "fixed": 19,
+                      "left": 104,
+                      "lost": 6,
+                      "n": 119,
+                      "right": 91
+                    },
+                    "ST vs SF A": {
+                      "fixed": 10,
+                      "left": 54,
+                      "lost": 2,
+                      "n": 60,
+                      "right": 46
+                    },
+                    "ST vs SF B": {
+                      "fixed": 5,
+                      "left": 50,
+                      "lost": 1,
+                      "n": 59,
+                      "right": 46
+                    },
+                    "ST vs SF all": {
+                      "fixed": 15,
+                      "left": 104,
+                      "lost": 3,
+                      "n": 119,
+                      "right": 92
+                    },
+                    "ST vs SN A": {
+                      "fixed": 4,
+                      "left": 54,
+                      "lost": 3,
+                      "n": 60,
+                      "right": 53
+                    },
+                    "ST vs SN B": {
+                      "fixed": 3,
+                      "left": 50,
+                      "lost": 4,
+                      "n": 59,
+                      "right": 51
+                    },
+                    "ST vs SN all": {
+                      "fixed": 7,
+                      "left": 104,
+                      "lost": 7,
+                      "n": 119,
+                      "right": 104
+                    },
+                    "ST vs U A": {
+                      "fixed": 12,
+                      "left": 54,
+                      "lost": 3,
+                      "n": 60,
+                      "right": 45
+                    },
+                    "ST vs U B": {
+                      "fixed": 6,
+                      "left": 50,
+                      "lost": 3,
+                      "n": 59,
+                      "right": 47
+                    },
+                    "ST vs U all": {
+                      "fixed": 18,
+                      "left": 104,
+                      "lost": 6,
+                      "n": 119,
+                      "right": 92
+                    },
+                    "T vs C A": {
+                      "fixed": 8,
+                      "left": 50,
+                      "lost": 2,
+                      "n": 60,
+                      "right": 44
+                    },
+                    "T vs C B": {
+                      "fixed": 5,
+                      "left": 50,
+                      "lost": 2,
+                      "n": 59,
+                      "right": 47
+                    },
+                    "T vs C all": {
+                      "fixed": 13,
+                      "left": 100,
+                      "lost": 4,
+                      "n": 119,
+                      "right": 91
+                    },
+                    "T vs F A": {
+                      "fixed": 6,
+                      "left": 50,
+                      "lost": 2,
+                      "n": 60,
+                      "right": 46
+                    },
+                    "T vs F B": {
+                      "fixed": 3,
+                      "left": 50,
+                      "lost": 1,
+                      "n": 59,
+                      "right": 48
+                    },
+                    "T vs F all": {
+                      "fixed": 9,
+                      "left": 100,
+                      "lost": 3,
+                      "n": 119,
+                      "right": 94
+                    },
+                    "T vs G A": {
+                      "fixed": 2,
+                      "left": 50,
+                      "lost": 2,
+                      "n": 60,
+                      "right": 50
+                    },
+                    "T vs G B": {
+                      "fixed": 1,
+                      "left": 50,
+                      "lost": 0,
+                      "n": 59,
+                      "right": 49
+                    },
+                    "T vs G all": {
+                      "fixed": 3,
+                      "left": 100,
+                      "lost": 2,
+                      "n": 119,
+                      "right": 99
+                    },
+                    "T vs N A": {
+                      "fixed": 3,
+                      "left": 50,
+                      "lost": 5,
+                      "n": 60,
+                      "right": 52
+                    },
+                    "T vs N B": {
+                      "fixed": 1,
+                      "left": 50,
+                      "lost": 2,
+                      "n": 59,
+                      "right": 51
+                    },
+                    "T vs N all": {
+                      "fixed": 4,
+                      "left": 100,
+                      "lost": 7,
+                      "n": 119,
                       "right": 103
                     },
-                    "ST vs SN 4": {
-                      "fixed": 13,
-                      "left": 85,
-                      "lost": 8,
-                      "n": 160,
-                      "right": 80
-                    },
-                    "ST vs SN all": {
-                      "fixed": 40,
-                      "left": 428,
-                      "lost": 32,
-                      "n": 720,
-                      "right": 420
-                    },
-                    "ST vs U 0": {
-                      "fixed": 21,
-                      "left": 70,
-                      "lost": 11,
-                      "n": 120,
-                      "right": 60
-                    },
-                    "ST vs U 1": {
-                      "fixed": 8,
-                      "left": 57,
-                      "lost": 17,
-                      "n": 120,
-                      "right": 66
-                    },
-                    "ST vs U 2": {
-                      "fixed": 12,
-                      "left": 111,
-                      "lost": 14,
-                      "n": 160,
-                      "right": 113
-                    },
-                    "ST vs U 3": {
-                      "fixed": 18,
-                      "left": 105,
-                      "lost": 22,
-                      "n": 160,
-                      "right": 109
-                    },
-                    "ST vs U 4": {
-                      "fixed": 20,
-                      "left": 85,
-                      "lost": 17,
-                      "n": 160,
-                      "right": 82
-                    },
-                    "ST vs U all": {
-                      "fixed": 79,
-                      "left": 428,
-                      "lost": 81,
-                      "n": 720,
-                      "right": 430
-                    },
-                    "U vs M4 0": {
-                      "fixed": 4,
-                      "left": 60,
-                      "lost": 10,
-                      "n": 120,
-                      "right": 66
-                    },
-                    "U vs M4 1": {
+                    "T vs SF A": {
                       "fixed": 7,
-                      "left": 66,
-                      "lost": 8,
-                      "n": 120,
-                      "right": 67
+                      "left": 50,
+                      "lost": 3,
+                      "n": 60,
+                      "right": 46
                     },
-                    "U vs M4 2": {
+                    "T vs SF B": {
+                      "fixed": 4,
+                      "left": 50,
+                      "lost": 0,
+                      "n": 59,
+                      "right": 46
+                    },
+                    "T vs SF all": {
+                      "fixed": 11,
+                      "left": 100,
+                      "lost": 3,
+                      "n": 119,
+                      "right": 92
+                    },
+                    "T vs SN A": {
                       "fixed": 3,
-                      "left": 113,
+                      "left": 50,
                       "lost": 6,
-                      "n": 160,
-                      "right": 116
+                      "n": 60,
+                      "right": 53
                     },
-                    "U vs M4 3": {
+                    "T vs SN B": {
+                      "fixed": 3,
+                      "left": 50,
+                      "lost": 4,
+                      "n": 59,
+                      "right": 51
+                    },
+                    "T vs SN all": {
                       "fixed": 6,
-                      "left": 109,
-                      "lost": 9,
-                      "n": 160,
-                      "right": 112
+                      "left": 100,
+                      "lost": 10,
+                      "n": 119,
+                      "right": 104
                     },
-                    "U vs M4 4": {
+                    "T vs ST A": {
                       "fixed": 1,
-                      "left": 82,
-                      "lost": 17,
-                      "n": 160,
-                      "right": 98
+                      "left": 50,
+                      "lost": 5,
+                      "n": 60,
+                      "right": 54
                     },
-                    "U vs M4 all": {
-                      "fixed": 21,
-                      "left": 430,
-                      "lost": 50,
-                      "n": 720,
-                      "right": 459
+                    "T vs ST B": {
+                      "fixed": 1,
+                      "left": 50,
+                      "lost": 1,
+                      "n": 59,
+                      "right": 50
+                    },
+                    "T vs ST all": {
+                      "fixed": 2,
+                      "left": 100,
+                      "lost": 6,
+                      "n": 119,
+                      "right": 104
+                    },
+                    "T vs U A": {
+                      "fixed": 8,
+                      "left": 50,
+                      "lost": 3,
+                      "n": 60,
+                      "right": 45
+                    },
+                    "T vs U B": {
+                      "fixed": 5,
+                      "left": 50,
+                      "lost": 2,
+                      "n": 59,
+                      "right": 47
+                    },
+                    "T vs U all": {
+                      "fixed": 13,
+                      "left": 100,
+                      "lost": 5,
+                      "n": 119,
+                      "right": 92
                     }
                   },
                   "seed": 0,
                   "stats": {
-                    "M4": {
-                      "ACC": 63.75,
-                      "AUC": 0.6923533950617284,
-                      "F1": 0.634703196347032,
-                      "Kappa": 0.2749999999999999,
-                      "L": 0.55,
-                      "R": 0.725
+                    "C": {
+                      "ACC": 76.47058823529412,
+                      "AUC": 0.8101694915254237,
+                      "F1": 0.7609070034443168,
+                      "Kappa": 0.5284460798188507,
+                      "L": 0.8833333333333333,
+                      "R": 0.6440677966101694
+                    },
+                    "F": {
+                      "ACC": 78.99159663865547,
+                      "AUC": 0.8641242937853107,
+                      "F1": 0.7869674185463659,
+                      "Kappa": 0.5790292910711758,
+                      "L": 0.9,
+                      "R": 0.6779661016949152
+                    },
+                    "G": {
+                      "ACC": 83.19327731092437,
+                      "AUC": 0.9355932203389831,
+                      "F1": 0.8316355404640634,
+                      "Kappa": 0.6636517806670437,
+                      "L": 0.8666666666666667,
+                      "R": 0.7966101694915254
+                    },
+                    "N": {
+                      "ACC": 86.5546218487395,
+                      "AUC": 0.9228813559322034,
+                      "F1": 0.8654607122668174,
+                      "Kappa": 0.7309974569087313,
+                      "L": 0.8833333333333333,
+                      "R": 0.847457627118644
+                    },
+                    "SF": {
+                      "ACC": 77.3109243697479,
+                      "AUC": 0.8559322033898306,
+                      "F1": 0.7665140614780903,
+                      "Kappa": 0.5449653023651042,
+                      "L": 0.9333333333333333,
+                      "R": 0.6101694915254238
                     },
                     "SN": {
-                      "ACC": 58.333333333333336,
-                      "AUC": 0.607175925925926,
-                      "F1": 0.5747998015732407,
-                      "Kappa": 0.16666666666666674,
-                      "L": 0.44166666666666665,
-                      "R": 0.725
+                      "ACC": 87.39495798319328,
+                      "AUC": 0.9310734463276836,
+                      "F1": 0.8736283185840708,
+                      "Kappa": 0.7481303795682235,
+                      "L": 0.8166666666666667,
+                      "R": 0.9322033898305084
                     },
                     "ST": {
-                      "ACC": 59.44444444444444,
-                      "AUC": 0.6276543209876543,
-                      "F1": 0.5927822671242959,
-                      "Kappa": 0.18888888888888888,
-                      "L": 0.5305555555555556,
-                      "R": 0.6583333333333333
+                      "ACC": 87.39495798319328,
+                      "AUC": 0.9463276836158192,
+                      "F1": 0.8738069989395546,
+                      "Kappa": 0.7477744807121661,
+                      "L": 0.9,
+                      "R": 0.847457627118644
+                    },
+                    "T": {
+                      "ACC": 84.03361344537815,
+                      "AUC": 0.9350282485875706,
+                      "F1": 0.8392006258445346,
+                      "Kappa": 0.6802432470654787,
+                      "L": 0.9166666666666666,
+                      "R": 0.7627118644067796
                     },
                     "U": {
-                      "ACC": 59.72222222222222,
-                      "AUC": 0.6363888888888889,
-                      "F1": 0.5965217391304347,
-                      "Kappa": 0.19444444444444442,
-                      "L": 0.5555555555555556,
-                      "R": 0.6388888888888888
+                      "ACC": 77.3109243697479,
+                      "AUC": 0.8067796610169492,
+                      "F1": 0.7699248120300752,
+                      "Kappa": 0.5453516343568701,
+                      "L": 0.8833333333333333,
+                      "R": 0.6610169491525424
                     }
                   },
                   "values": {
-                    "M4-SN": 5.416666666666667,
-                    "M4-ST": 4.305555555555555,
-                    "M4-U": 4.027777777777778,
-                    "M4_ACC": 63.75,
-                    "M4_AUC": 0.6923533950617284,
-                    "M4_F1": 0.634703196347032,
-                    "M4_Kappa": 0.2749999999999999,
-                    "M4_L": 0.55,
-                    "M4_R": 0.725,
-                    "SN-M4": -5.416666666666667,
-                    "SN-ST": -1.1111111111111112,
-                    "SN-U": -1.3888888888888888,
-                    "SN_ACC": 58.333333333333336,
-                    "SN_AUC": 0.607175925925926,
-                    "SN_F1": 0.5747998015732407,
-                    "SN_Kappa": 0.16666666666666674,
-                    "SN_L": 0.44166666666666665,
-                    "SN_R": 0.725,
-                    "ST-M4": -4.305555555555555,
-                    "ST-SN": 1.1111111111111112,
-                    "ST-U": -0.2777777777777778,
-                    "ST_ACC": 59.44444444444444,
-                    "ST_AUC": 0.6276543209876543,
-                    "ST_F1": 0.5927822671242959,
-                    "ST_Kappa": 0.18888888888888888,
-                    "ST_L": 0.5305555555555556,
-                    "ST_R": 0.6583333333333333,
-                    "U-M4": -4.027777777777778,
-                    "U-SN": 1.3888888888888888,
-                    "U-ST": 0.2777777777777778,
-                    "U_ACC": 59.72222222222222,
-                    "U_AUC": 0.6363888888888889,
-                    "U_F1": 0.5965217391304347,
-                    "U_Kappa": 0.19444444444444442,
-                    "U_L": 0.5555555555555556,
-                    "U_R": 0.6388888888888888
+                    "C-F": -2.5210084033613445,
+                    "C-G": -6.722689075630252,
+                    "C-N": -10.084033613445378,
+                    "C-SF": -0.8403361344537815,
+                    "C-SN": -10.92436974789916,
+                    "C-ST": -10.92436974789916,
+                    "C-T": -7.563025210084033,
+                    "C-U": -0.8403361344537815,
+                    "C_ACC": 76.47058823529412,
+                    "C_AUC": 0.8101694915254237,
+                    "C_F1": 0.7609070034443168,
+                    "C_Kappa": 0.5284460798188507,
+                    "C_L": 0.8833333333333333,
+                    "C_R": 0.6440677966101694,
+                    "F-C": 2.5210084033613445,
+                    "F-G": -4.201680672268908,
+                    "F-N": -7.563025210084033,
+                    "F-SF": 1.680672268907563,
+                    "F-SN": -8.403361344537815,
+                    "F-ST": -8.403361344537815,
+                    "F-T": -5.042016806722689,
+                    "F-U": 1.680672268907563,
+                    "F_ACC": 78.99159663865547,
+                    "F_AUC": 0.8641242937853107,
+                    "F_F1": 0.7869674185463659,
+                    "F_Kappa": 0.5790292910711758,
+                    "F_L": 0.9,
+                    "F_R": 0.6779661016949152,
+                    "G-C": 6.722689075630252,
+                    "G-F": 4.201680672268908,
+                    "G-N": -3.361344537815126,
+                    "G-SF": 5.882352941176471,
+                    "G-SN": -4.201680672268908,
+                    "G-ST": -4.201680672268908,
+                    "G-T": -0.8403361344537815,
+                    "G-U": 5.882352941176471,
+                    "G_ACC": 83.19327731092437,
+                    "G_AUC": 0.9355932203389831,
+                    "G_F1": 0.8316355404640634,
+                    "G_Kappa": 0.6636517806670437,
+                    "G_L": 0.8666666666666667,
+                    "G_R": 0.7966101694915254,
+                    "N-C": 10.084033613445378,
+                    "N-F": 7.563025210084033,
+                    "N-G": 3.361344537815126,
+                    "N-SF": 9.243697478991596,
+                    "N-SN": -0.8403361344537815,
+                    "N-ST": -0.8403361344537815,
+                    "N-T": 2.5210084033613445,
+                    "N-U": 9.243697478991596,
+                    "N_ACC": 86.5546218487395,
+                    "N_AUC": 0.9228813559322034,
+                    "N_F1": 0.8654607122668174,
+                    "N_Kappa": 0.7309974569087313,
+                    "N_L": 0.8833333333333333,
+                    "N_R": 0.847457627118644,
+                    "SF-C": 0.8403361344537815,
+                    "SF-F": -1.680672268907563,
+                    "SF-G": -5.882352941176471,
+                    "SF-N": -9.243697478991596,
+                    "SF-SN": -10.084033613445378,
+                    "SF-ST": -10.084033613445378,
+                    "SF-T": -6.722689075630252,
+                    "SF-U": 0.0,
+                    "SF_ACC": 77.3109243697479,
+                    "SF_AUC": 0.8559322033898306,
+                    "SF_F1": 0.7665140614780903,
+                    "SF_Kappa": 0.5449653023651042,
+                    "SF_L": 0.9333333333333333,
+                    "SF_R": 0.6101694915254238,
+                    "SN-C": 10.92436974789916,
+                    "SN-F": 8.403361344537815,
+                    "SN-G": 4.201680672268908,
+                    "SN-N": 0.8403361344537815,
+                    "SN-SF": 10.084033613445378,
+                    "SN-ST": 0.0,
+                    "SN-T": 3.361344537815126,
+                    "SN-U": 10.084033613445378,
+                    "SN_ACC": 87.39495798319328,
+                    "SN_AUC": 0.9310734463276836,
+                    "SN_F1": 0.8736283185840708,
+                    "SN_Kappa": 0.7481303795682235,
+                    "SN_L": 0.8166666666666667,
+                    "SN_R": 0.9322033898305084,
+                    "ST-C": 10.92436974789916,
+                    "ST-F": 8.403361344537815,
+                    "ST-G": 4.201680672268908,
+                    "ST-N": 0.8403361344537815,
+                    "ST-SF": 10.084033613445378,
+                    "ST-SN": 0.0,
+                    "ST-T": 3.361344537815126,
+                    "ST-U": 10.084033613445378,
+                    "ST_ACC": 87.39495798319328,
+                    "ST_AUC": 0.9463276836158192,
+                    "ST_F1": 0.8738069989395546,
+                    "ST_Kappa": 0.7477744807121661,
+                    "ST_L": 0.9,
+                    "ST_R": 0.847457627118644,
+                    "T-C": 7.563025210084033,
+                    "T-F": 5.042016806722689,
+                    "T-G": 0.8403361344537815,
+                    "T-N": -2.5210084033613445,
+                    "T-SF": 6.722689075630252,
+                    "T-SN": -3.361344537815126,
+                    "T-ST": -3.361344537815126,
+                    "T-U": 6.722689075630252,
+                    "T_ACC": 84.03361344537815,
+                    "T_AUC": 0.9350282485875706,
+                    "T_F1": 0.8392006258445346,
+                    "T_Kappa": 0.6802432470654787,
+                    "T_L": 0.9166666666666666,
+                    "T_R": 0.7627118644067796,
+                    "U-C": 0.8403361344537815,
+                    "U-F": -1.680672268907563,
+                    "U-G": -5.882352941176471,
+                    "U-N": -9.243697478991596,
+                    "U-SF": 0.0,
+                    "U-SN": -10.084033613445378,
+                    "U-ST": -10.084033613445378,
+                    "U-T": -6.722689075630252,
+                    "U_ACC": 77.3109243697479,
+                    "U_AUC": 0.8067796610169492,
+                    "U_F1": 0.7699248120300752,
+                    "U_Kappa": 0.5453516343568701,
+                    "U_L": 0.8833333333333333,
+                    "U_R": 0.6610169491525424,
+                    "bn_specificity": -2.5210084033613445,
+                    "neg_shared": 10.084033613445378,
+                    "neg_split": 7.563025210084033,
+                    "shared_interaction": 0.0,
+                    "shift_shared": 0.0,
+                    "shift_split": 0.0,
+                    "split_interaction": -5.042016806722689,
+                    "three_way": -5.042016806722689
                   }
                 },
                 {
                   "costs": {
-                    "SN": [
-                      171.373,
-                      1555,
-                      false,
-                      8
-                    ],
-                    "ST": [
-                      426.941,
-                      1555,
+                    "F": [
+                      59.191,
+                      1573,
                       false,
                       6
                     ],
-                    "U": [
-                      177.982,
-                      1555,
-                      false,
-                      3
-                    ]
-                  },
-                  "outer": 3,
-                  "pairs": {
-                    "SN vs M4 0": {
-                      "fixed": 11,
-                      "left": 78,
-                      "lost": 6,
-                      "n": 120,
-                      "right": 73
-                    },
-                    "SN vs M4 1": {
-                      "fixed": 8,
-                      "left": 95,
-                      "lost": 11,
-                      "n": 140,
-                      "right": 98
-                    },
-                    "SN vs M4 2": {
-                      "fixed": 15,
-                      "left": 132,
-                      "lost": 4,
-                      "n": 160,
-                      "right": 121
-                    },
-                    "SN vs M4 3": {
-                      "fixed": 8,
-                      "left": 139,
-                      "lost": 2,
-                      "n": 160,
-                      "right": 133
-                    },
-                    "SN vs M4 4": {
-                      "fixed": 12,
-                      "left": 120,
-                      "lost": 7,
-                      "n": 160,
-                      "right": 115
-                    },
-                    "SN vs M4 all": {
-                      "fixed": 54,
-                      "left": 564,
-                      "lost": 30,
-                      "n": 740,
-                      "right": 540
-                    },
-                    "SN vs U 0": {
-                      "fixed": 10,
-                      "left": 78,
-                      "lost": 5,
-                      "n": 120,
-                      "right": 73
-                    },
-                    "SN vs U 1": {
-                      "fixed": 10,
-                      "left": 95,
-                      "lost": 12,
-                      "n": 140,
-                      "right": 97
-                    },
-                    "SN vs U 2": {
-                      "fixed": 10,
-                      "left": 132,
-                      "lost": 5,
-                      "n": 160,
-                      "right": 127
-                    },
-                    "SN vs U 3": {
-                      "fixed": 8,
-                      "left": 139,
-                      "lost": 2,
-                      "n": 160,
-                      "right": 133
-                    },
-                    "SN vs U 4": {
-                      "fixed": 11,
-                      "left": 120,
-                      "lost": 10,
-                      "n": 160,
-                      "right": 119
-                    },
-                    "SN vs U all": {
-                      "fixed": 49,
-                      "left": 564,
-                      "lost": 34,
-                      "n": 740,
-                      "right": 549
-                    },
-                    "ST vs M4 0": {
-                      "fixed": 12,
-                      "left": 78,
-                      "lost": 7,
-                      "n": 120,
-                      "right": 73
-                    },
-                    "ST vs M4 1": {
-                      "fixed": 12,
-                      "left": 99,
-                      "lost": 11,
-                      "n": 140,
-                      "right": 98
-                    },
-                    "ST vs M4 2": {
-                      "fixed": 17,
-                      "left": 133,
-                      "lost": 5,
-                      "n": 160,
-                      "right": 121
-                    },
-                    "ST vs M4 3": {
-                      "fixed": 13,
-                      "left": 143,
-                      "lost": 3,
-                      "n": 160,
-                      "right": 133
-                    },
-                    "ST vs M4 4": {
-                      "fixed": 12,
-                      "left": 114,
-                      "lost": 13,
-                      "n": 160,
-                      "right": 115
-                    },
-                    "ST vs M4 all": {
-                      "fixed": 66,
-                      "left": 567,
-                      "lost": 39,
-                      "n": 740,
-                      "right": 540
-                    },
-                    "ST vs SN 0": {
-                      "fixed": 3,
-                      "left": 78,
-                      "lost": 3,
-                      "n": 120,
-                      "right": 78
-                    },
-                    "ST vs SN 1": {
-                      "fixed": 6,
-                      "left": 99,
-                      "lost": 2,
-                      "n": 140,
-                      "right": 95
-                    },
-                    "ST vs SN 2": {
-                      "fixed": 5,
-                      "left": 133,
-                      "lost": 4,
-                      "n": 160,
-                      "right": 132
-                    },
-                    "ST vs SN 3": {
-                      "fixed": 8,
-                      "left": 143,
-                      "lost": 4,
-                      "n": 160,
-                      "right": 139
-                    },
-                    "ST vs SN 4": {
-                      "fixed": 3,
-                      "left": 114,
-                      "lost": 9,
-                      "n": 160,
-                      "right": 120
-                    },
-                    "ST vs SN all": {
-                      "fixed": 25,
-                      "left": 567,
-                      "lost": 22,
-                      "n": 740,
-                      "right": 564
-                    },
-                    "ST vs U 0": {
-                      "fixed": 11,
-                      "left": 78,
-                      "lost": 6,
-                      "n": 120,
-                      "right": 73
-                    },
-                    "ST vs U 1": {
-                      "fixed": 14,
-                      "left": 99,
-                      "lost": 12,
-                      "n": 140,
-                      "right": 97
-                    },
-                    "ST vs U 2": {
-                      "fixed": 15,
-                      "left": 133,
-                      "lost": 9,
-                      "n": 160,
-                      "right": 127
-                    },
-                    "ST vs U 3": {
-                      "fixed": 14,
-                      "left": 143,
-                      "lost": 4,
-                      "n": 160,
-                      "right": 133
-                    },
-                    "ST vs U 4": {
-                      "fixed": 11,
-                      "left": 114,
-                      "lost": 16,
-                      "n": 160,
-                      "right": 119
-                    },
-                    "ST vs U all": {
-                      "fixed": 65,
-                      "left": 567,
-                      "lost": 47,
-                      "n": 740,
-                      "right": 549
-                    },
-                    "U vs M4 0": {
-                      "fixed": 2,
-                      "left": 73,
-                      "lost": 2,
-                      "n": 120,
-                      "right": 73
-                    },
-                    "U vs M4 1": {
-                      "fixed": 2,
-                      "left": 97,
-                      "lost": 3,
-                      "n": 140,
-                      "right": 98
-                    },
-                    "U vs M4 2": {
-                      "fixed": 9,
-                      "left": 127,
-                      "lost": 3,
-                      "n": 160,
-                      "right": 121
-                    },
-                    "U vs M4 3": {
-                      "fixed": 1,
-                      "left": 133,
-                      "lost": 1,
-                      "n": 160,
-                      "right": 133
-                    },
-                    "U vs M4 4": {
-                      "fixed": 5,
-                      "left": 119,
-                      "lost": 1,
-                      "n": 160,
-                      "right": 115
-                    },
-                    "U vs M4 all": {
-                      "fixed": 19,
-                      "left": 549,
-                      "lost": 10,
-                      "n": 740,
-                      "right": 540
-                    }
-                  },
-                  "seed": 0,
-                  "stats": {
-                    "M4": {
-                      "ACC": 72.97297297297297,
-                      "AUC": 0.8128049671292914,
-                      "F1": 0.7285877761802764,
-                      "Kappa": 0.45945945945945943,
-                      "L": 0.7945945945945946,
-                      "R": 0.6648648648648648
-                    },
-                    "SN": {
-                      "ACC": 76.21621621621621,
-                      "AUC": 0.8543535427319211,
-                      "F1": 0.7601367279585102,
-                      "Kappa": 0.5243243243243243,
-                      "L": 0.8540540540540541,
-                      "R": 0.6702702702702703
-                    },
-                    "ST": {
-                      "ACC": 76.62162162162163,
-                      "AUC": 0.8628195763330898,
-                      "F1": 0.7637898427049219,
-                      "Kappa": 0.5324324324324323,
-                      "L": 0.8675675675675676,
-                      "R": 0.6648648648648648
-                    },
-                    "U": {
-                      "ACC": 74.1891891891892,
-                      "AUC": 0.8170854638422206,
-                      "F1": 0.7405610591951777,
-                      "Kappa": 0.4837837837837837,
-                      "L": 0.8135135135135135,
-                      "R": 0.6702702702702703
-                    }
-                  },
-                  "values": {
-                    "M4-SN": -3.2432432432432434,
-                    "M4-ST": -3.6486486486486487,
-                    "M4-U": -1.2162162162162162,
-                    "M4_ACC": 72.97297297297297,
-                    "M4_AUC": 0.8128049671292914,
-                    "M4_F1": 0.7285877761802764,
-                    "M4_Kappa": 0.45945945945945943,
-                    "M4_L": 0.7945945945945946,
-                    "M4_R": 0.6648648648648648,
-                    "SN-M4": 3.2432432432432434,
-                    "SN-ST": -0.40540540540540543,
-                    "SN-U": 2.027027027027027,
-                    "SN_ACC": 76.21621621621621,
-                    "SN_AUC": 0.8543535427319211,
-                    "SN_F1": 0.7601367279585102,
-                    "SN_Kappa": 0.5243243243243243,
-                    "SN_L": 0.8540540540540541,
-                    "SN_R": 0.6702702702702703,
-                    "ST-M4": 3.6486486486486487,
-                    "ST-SN": 0.40540540540540543,
-                    "ST-U": 2.4324324324324325,
-                    "ST_ACC": 76.62162162162163,
-                    "ST_AUC": 0.8628195763330898,
-                    "ST_F1": 0.7637898427049219,
-                    "ST_Kappa": 0.5324324324324323,
-                    "ST_L": 0.8675675675675676,
-                    "ST_R": 0.6648648648648648,
-                    "U-M4": 1.2162162162162162,
-                    "U-SN": -2.027027027027027,
-                    "U-ST": -2.4324324324324325,
-                    "U_ACC": 74.1891891891892,
-                    "U_AUC": 0.8170854638422206,
-                    "U_F1": 0.7405610591951777,
-                    "U_Kappa": 0.4837837837837837,
-                    "U_L": 0.8135135135135135,
-                    "U_R": 0.6702702702702703
-                  }
-                },
-                {
-                  "costs": {
-                    "SN": [
-                      275.459,
-                      1555,
-                      false,
-                      9
-                    ],
-                    "ST": [
-                      370.16,
-                      1555,
-                      false,
-                      5
-                    ],
-                    "U": [
-                      181.32,
-                      1555,
+                    "G": [
+                      65.047,
+                      1573,
                       false,
                       7
-                    ]
-                  },
-                  "outer": 4,
-                  "pairs": {
-                    "SN vs M4 0": {
-                      "fixed": 10,
-                      "left": 84,
-                      "lost": 4,
-                      "n": 120,
-                      "right": 78
-                    },
-                    "SN vs M4 1": {
-                      "fixed": 9,
-                      "left": 108,
-                      "lost": 1,
-                      "n": 140,
-                      "right": 100
-                    },
-                    "SN vs M4 2": {
-                      "fixed": 1,
-                      "left": 115,
-                      "lost": 9,
-                      "n": 160,
-                      "right": 123
-                    },
-                    "SN vs M4 3": {
-                      "fixed": 0,
-                      "left": 159,
-                      "lost": 1,
-                      "n": 160,
-                      "right": 160
-                    },
-                    "SN vs M4 4": {
-                      "fixed": 1,
-                      "left": 157,
-                      "lost": 3,
-                      "n": 160,
-                      "right": 159
-                    },
-                    "SN vs M4 all": {
-                      "fixed": 21,
-                      "left": 623,
-                      "lost": 18,
-                      "n": 740,
-                      "right": 620
-                    },
-                    "SN vs U 0": {
-                      "fixed": 10,
-                      "left": 84,
-                      "lost": 3,
-                      "n": 120,
-                      "right": 77
-                    },
-                    "SN vs U 1": {
-                      "fixed": 9,
-                      "left": 108,
-                      "lost": 1,
-                      "n": 140,
-                      "right": 100
-                    },
-                    "SN vs U 2": {
-                      "fixed": 1,
-                      "left": 115,
-                      "lost": 9,
-                      "n": 160,
-                      "right": 123
-                    },
-                    "SN vs U 3": {
-                      "fixed": 0,
-                      "left": 159,
-                      "lost": 1,
-                      "n": 160,
-                      "right": 160
-                    },
-                    "SN vs U 4": {
-                      "fixed": 1,
-                      "left": 157,
-                      "lost": 3,
-                      "n": 160,
-                      "right": 159
-                    },
-                    "SN vs U all": {
-                      "fixed": 21,
-                      "left": 623,
-                      "lost": 17,
-                      "n": 740,
-                      "right": 619
-                    },
-                    "ST vs M4 0": {
-                      "fixed": 11,
-                      "left": 79,
-                      "lost": 10,
-                      "n": 120,
-                      "right": 78
-                    },
-                    "ST vs M4 1": {
-                      "fixed": 11,
-                      "left": 106,
-                      "lost": 5,
-                      "n": 140,
-                      "right": 100
-                    },
-                    "ST vs M4 2": {
-                      "fixed": 7,
-                      "left": 110,
-                      "lost": 20,
-                      "n": 160,
-                      "right": 123
-                    },
-                    "ST vs M4 3": {
-                      "fixed": 0,
-                      "left": 157,
-                      "lost": 3,
-                      "n": 160,
-                      "right": 160
-                    },
-                    "ST vs M4 4": {
-                      "fixed": 1,
-                      "left": 157,
-                      "lost": 3,
-                      "n": 160,
-                      "right": 159
-                    },
-                    "ST vs M4 all": {
-                      "fixed": 30,
-                      "left": 609,
-                      "lost": 41,
-                      "n": 740,
-                      "right": 620
-                    },
-                    "ST vs SN 0": {
-                      "fixed": 3,
-                      "left": 79,
-                      "lost": 8,
-                      "n": 120,
-                      "right": 84
-                    },
-                    "ST vs SN 1": {
-                      "fixed": 5,
-                      "left": 106,
-                      "lost": 7,
-                      "n": 140,
-                      "right": 108
-                    },
-                    "ST vs SN 2": {
-                      "fixed": 8,
-                      "left": 110,
-                      "lost": 13,
-                      "n": 160,
-                      "right": 115
-                    },
-                    "ST vs SN 3": {
-                      "fixed": 0,
-                      "left": 157,
-                      "lost": 2,
-                      "n": 160,
-                      "right": 159
-                    },
-                    "ST vs SN 4": {
-                      "fixed": 1,
-                      "left": 157,
-                      "lost": 1,
-                      "n": 160,
-                      "right": 157
-                    },
-                    "ST vs SN all": {
-                      "fixed": 17,
-                      "left": 609,
-                      "lost": 31,
-                      "n": 740,
-                      "right": 623
-                    },
-                    "ST vs U 0": {
-                      "fixed": 10,
-                      "left": 79,
-                      "lost": 8,
-                      "n": 120,
-                      "right": 77
-                    },
-                    "ST vs U 1": {
-                      "fixed": 11,
-                      "left": 106,
-                      "lost": 5,
-                      "n": 140,
-                      "right": 100
-                    },
-                    "ST vs U 2": {
-                      "fixed": 7,
-                      "left": 110,
-                      "lost": 20,
-                      "n": 160,
-                      "right": 123
-                    },
-                    "ST vs U 3": {
-                      "fixed": 0,
-                      "left": 157,
-                      "lost": 3,
-                      "n": 160,
-                      "right": 160
-                    },
-                    "ST vs U 4": {
-                      "fixed": 1,
-                      "left": 157,
-                      "lost": 3,
-                      "n": 160,
-                      "right": 159
-                    },
-                    "ST vs U all": {
-                      "fixed": 29,
-                      "left": 609,
-                      "lost": 39,
-                      "n": 740,
-                      "right": 619
-                    },
-                    "U vs M4 0": {
-                      "fixed": 1,
-                      "left": 77,
-                      "lost": 2,
-                      "n": 120,
-                      "right": 78
-                    },
-                    "U vs M4 1": {
-                      "fixed": 0,
-                      "left": 100,
-                      "lost": 0,
-                      "n": 140,
-                      "right": 100
-                    },
-                    "U vs M4 2": {
-                      "fixed": 0,
-                      "left": 123,
-                      "lost": 0,
-                      "n": 160,
-                      "right": 123
-                    },
-                    "U vs M4 3": {
-                      "fixed": 0,
-                      "left": 160,
-                      "lost": 0,
-                      "n": 160,
-                      "right": 160
-                    },
-                    "U vs M4 4": {
-                      "fixed": 0,
-                      "left": 159,
-                      "lost": 0,
-                      "n": 160,
-                      "right": 159
-                    },
-                    "U vs M4 all": {
-                      "fixed": 1,
-                      "left": 619,
-                      "lost": 2,
-                      "n": 740,
-                      "right": 620
-                    }
-                  },
-                  "seed": 0,
-                  "stats": {
-                    "M4": {
-                      "ACC": 83.78378378378379,
-                      "AUC": 0.9028268809349891,
-                      "F1": 0.8376943829096571,
-                      "Kappa": 0.6756756756756757,
-                      "L": 0.8081081081081081,
-                      "R": 0.8675675675675676
-                    },
-                    "SN": {
-                      "ACC": 84.1891891891892,
-                      "AUC": 0.9004017531044558,
-                      "F1": 0.8418685013670759,
-                      "Kappa": 0.6837837837837837,
-                      "L": 0.8297297297297297,
-                      "R": 0.8540540540540541
-                    },
-                    "ST": {
-                      "ACC": 82.29729729729729,
-                      "AUC": 0.8987874360847333,
-                      "F1": 0.8229338476909617,
-                      "Kappa": 0.645945945945946,
-                      "L": 0.8081081081081081,
-                      "R": 0.8378378378378378
-                    },
-                    "U": {
-                      "ACC": 83.64864864864865,
-                      "AUC": 0.9024689554419284,
-                      "F1": 0.8363283741964023,
-                      "Kappa": 0.672972972972973,
-                      "L": 0.8054054054054054,
-                      "R": 0.8675675675675676
-                    }
-                  },
-                  "values": {
-                    "M4-SN": -0.40540540540540543,
-                    "M4-ST": 1.4864864864864864,
-                    "M4-U": 0.13513513513513514,
-                    "M4_ACC": 83.78378378378379,
-                    "M4_AUC": 0.9028268809349891,
-                    "M4_F1": 0.8376943829096571,
-                    "M4_Kappa": 0.6756756756756757,
-                    "M4_L": 0.8081081081081081,
-                    "M4_R": 0.8675675675675676,
-                    "SN-M4": 0.40540540540540543,
-                    "SN-ST": 1.8918918918918919,
-                    "SN-U": 0.5405405405405406,
-                    "SN_ACC": 84.1891891891892,
-                    "SN_AUC": 0.9004017531044558,
-                    "SN_F1": 0.8418685013670759,
-                    "SN_Kappa": 0.6837837837837837,
-                    "SN_L": 0.8297297297297297,
-                    "SN_R": 0.8540540540540541,
-                    "ST-M4": -1.4864864864864864,
-                    "ST-SN": -1.8918918918918919,
-                    "ST-U": -1.3513513513513513,
-                    "ST_ACC": 82.29729729729729,
-                    "ST_AUC": 0.8987874360847333,
-                    "ST_F1": 0.8229338476909617,
-                    "ST_Kappa": 0.645945945945946,
-                    "ST_L": 0.8081081081081081,
-                    "ST_R": 0.8378378378378378,
-                    "U-M4": -0.13513513513513514,
-                    "U-SN": -0.5405405405405406,
-                    "U-ST": 1.3513513513513513,
-                    "U_ACC": 83.64864864864865,
-                    "U_AUC": 0.9024689554419284,
-                    "U_F1": 0.8363283741964023,
-                    "U_Kappa": 0.672972972972973,
-                    "U_L": 0.8054054054054054,
-                    "U_R": 0.8675675675675676
-                  }
-                },
-                {
-                  "costs": {
-                    "SN": [
-                      277.782,
-                      1555,
-                      false,
-                      1
                     ],
-                    "ST": [
-                      438.781,
-                      1555,
-                      false,
-                      3
-                    ],
-                    "U": [
-                      274.796,
-                      1553,
-                      false,
-                      1
-                    ]
-                  },
-                  "outer": 5,
-                  "pairs": {
-                    "SN vs M4 0": {
-                      "fixed": 7,
-                      "left": 79,
-                      "lost": 10,
-                      "n": 120,
-                      "right": 82
-                    },
-                    "SN vs M4 1": {
-                      "fixed": 6,
-                      "left": 79,
-                      "lost": 8,
-                      "n": 120,
-                      "right": 81
-                    },
-                    "SN vs M4 2": {
-                      "fixed": 13,
-                      "left": 114,
-                      "lost": 3,
-                      "n": 160,
-                      "right": 104
-                    },
-                    "SN vs M4 3": {
-                      "fixed": 20,
-                      "left": 112,
-                      "lost": 5,
-                      "n": 160,
-                      "right": 97
-                    },
-                    "SN vs M4 4": {
-                      "fixed": 14,
-                      "left": 108,
-                      "lost": 4,
-                      "n": 160,
-                      "right": 98
-                    },
-                    "SN vs M4 all": {
-                      "fixed": 60,
-                      "left": 492,
-                      "lost": 30,
-                      "n": 720,
-                      "right": 462
-                    },
-                    "SN vs U 0": {
-                      "fixed": 6,
-                      "left": 79,
-                      "lost": 14,
-                      "n": 120,
-                      "right": 87
-                    },
-                    "SN vs U 1": {
-                      "fixed": 6,
-                      "left": 79,
-                      "lost": 18,
-                      "n": 120,
-                      "right": 91
-                    },
-                    "SN vs U 2": {
-                      "fixed": 16,
-                      "left": 114,
-                      "lost": 8,
-                      "n": 160,
-                      "right": 106
-                    },
-                    "SN vs U 3": {
-                      "fixed": 10,
-                      "left": 112,
-                      "lost": 6,
-                      "n": 160,
-                      "right": 108
-                    },
-                    "SN vs U 4": {
-                      "fixed": 12,
-                      "left": 108,
-                      "lost": 10,
-                      "n": 160,
-                      "right": 106
-                    },
-                    "SN vs U all": {
-                      "fixed": 50,
-                      "left": 492,
-                      "lost": 56,
-                      "n": 720,
-                      "right": 498
-                    },
-                    "ST vs M4 0": {
-                      "fixed": 11,
-                      "left": 80,
-                      "lost": 13,
-                      "n": 120,
-                      "right": 82
-                    },
-                    "ST vs M4 1": {
-                      "fixed": 12,
-                      "left": 79,
-                      "lost": 14,
-                      "n": 120,
-                      "right": 81
-                    },
-                    "ST vs M4 2": {
-                      "fixed": 12,
-                      "left": 106,
-                      "lost": 10,
-                      "n": 160,
-                      "right": 104
-                    },
-                    "ST vs M4 3": {
-                      "fixed": 30,
-                      "left": 120,
-                      "lost": 7,
-                      "n": 160,
-                      "right": 97
-                    },
-                    "ST vs M4 4": {
-                      "fixed": 19,
-                      "left": 111,
-                      "lost": 6,
-                      "n": 160,
-                      "right": 98
-                    },
-                    "ST vs M4 all": {
-                      "fixed": 84,
-                      "left": 496,
-                      "lost": 50,
-                      "n": 720,
-                      "right": 462
-                    },
-                    "ST vs SN 0": {
-                      "fixed": 6,
-                      "left": 80,
-                      "lost": 5,
-                      "n": 120,
-                      "right": 79
-                    },
-                    "ST vs SN 1": {
-                      "fixed": 8,
-                      "left": 79,
-                      "lost": 8,
-                      "n": 120,
-                      "right": 79
-                    },
-                    "ST vs SN 2": {
-                      "fixed": 7,
-                      "left": 106,
-                      "lost": 15,
-                      "n": 160,
-                      "right": 114
-                    },
-                    "ST vs SN 3": {
-                      "fixed": 12,
-                      "left": 120,
-                      "lost": 4,
-                      "n": 160,
-                      "right": 112
-                    },
-                    "ST vs SN 4": {
-                      "fixed": 9,
-                      "left": 111,
-                      "lost": 6,
-                      "n": 160,
-                      "right": 108
-                    },
-                    "ST vs SN all": {
-                      "fixed": 42,
-                      "left": 496,
-                      "lost": 38,
-                      "n": 720,
-                      "right": 492
-                    },
-                    "ST vs U 0": {
-                      "fixed": 7,
-                      "left": 80,
-                      "lost": 14,
-                      "n": 120,
-                      "right": 87
-                    },
-                    "ST vs U 1": {
-                      "fixed": 4,
-                      "left": 79,
-                      "lost": 16,
-                      "n": 120,
-                      "right": 91
-                    },
-                    "ST vs U 2": {
-                      "fixed": 13,
-                      "left": 106,
-                      "lost": 13,
-                      "n": 160,
-                      "right": 106
-                    },
-                    "ST vs U 3": {
-                      "fixed": 19,
-                      "left": 120,
-                      "lost": 7,
-                      "n": 160,
-                      "right": 108
-                    },
-                    "ST vs U 4": {
-                      "fixed": 16,
-                      "left": 111,
-                      "lost": 11,
-                      "n": 160,
-                      "right": 106
-                    },
-                    "ST vs U all": {
-                      "fixed": 59,
-                      "left": 496,
-                      "lost": 61,
-                      "n": 720,
-                      "right": 498
-                    },
-                    "U vs M4 0": {
-                      "fixed": 12,
-                      "left": 87,
-                      "lost": 7,
-                      "n": 120,
-                      "right": 82
-                    },
-                    "U vs M4 1": {
-                      "fixed": 15,
-                      "left": 91,
-                      "lost": 5,
-                      "n": 120,
-                      "right": 81
-                    },
-                    "U vs M4 2": {
-                      "fixed": 9,
-                      "left": 106,
-                      "lost": 7,
-                      "n": 160,
-                      "right": 104
-                    },
-                    "U vs M4 3": {
-                      "fixed": 13,
-                      "left": 108,
-                      "lost": 2,
-                      "n": 160,
-                      "right": 97
-                    },
-                    "U vs M4 4": {
-                      "fixed": 10,
-                      "left": 106,
-                      "lost": 2,
-                      "n": 160,
-                      "right": 98
-                    },
-                    "U vs M4 all": {
-                      "fixed": 59,
-                      "left": 498,
-                      "lost": 23,
-                      "n": 720,
-                      "right": 462
-                    }
-                  },
-                  "seed": 0,
-                  "stats": {
-                    "M4": {
-                      "ACC": 64.16666666666667,
-                      "AUC": 0.7364737654320987,
-                      "F1": 0.6188944327731092,
-                      "Kappa": 0.28333333333333344,
-                      "L": 0.8861111111111111,
-                      "R": 0.3972222222222222
-                    },
-                    "SN": {
-                      "ACC": 68.33333333333333,
-                      "AUC": 0.7604706790123457,
-                      "F1": 0.6693628951693468,
-                      "Kappa": 0.3666666666666667,
-                      "L": 0.8888888888888888,
-                      "R": 0.4777777777777778
-                    },
-                    "ST": {
-                      "ACC": 68.88888888888889,
-                      "AUC": 0.7774228395061729,
-                      "F1": 0.6799999999999999,
-                      "Kappa": 0.37777777777777777,
-                      "L": 0.8555555555555555,
-                      "R": 0.5222222222222223
-                    },
-                    "U": {
-                      "ACC": 69.16666666666667,
-                      "AUC": 0.7825617283950618,
-                      "F1": 0.6837381579884607,
-                      "Kappa": 0.3833333333333333,
-                      "L": 0.85,
-                      "R": 0.5333333333333333
-                    }
-                  },
-                  "values": {
-                    "M4-SN": -4.166666666666667,
-                    "M4-ST": -4.722222222222222,
-                    "M4-U": -5.0,
-                    "M4_ACC": 64.16666666666667,
-                    "M4_AUC": 0.7364737654320987,
-                    "M4_F1": 0.6188944327731092,
-                    "M4_Kappa": 0.28333333333333344,
-                    "M4_L": 0.8861111111111111,
-                    "M4_R": 0.3972222222222222,
-                    "SN-M4": 4.166666666666667,
-                    "SN-ST": -0.5555555555555556,
-                    "SN-U": -0.8333333333333334,
-                    "SN_ACC": 68.33333333333333,
-                    "SN_AUC": 0.7604706790123457,
-                    "SN_F1": 0.6693628951693468,
-                    "SN_Kappa": 0.3666666666666667,
-                    "SN_L": 0.8888888888888888,
-                    "SN_R": 0.4777777777777778,
-                    "ST-M4": 4.722222222222222,
-                    "ST-SN": 0.5555555555555556,
-                    "ST-U": -0.2777777777777778,
-                    "ST_ACC": 68.88888888888889,
-                    "ST_AUC": 0.7774228395061729,
-                    "ST_F1": 0.6799999999999999,
-                    "ST_Kappa": 0.37777777777777777,
-                    "ST_L": 0.8555555555555555,
-                    "ST_R": 0.5222222222222223,
-                    "U-M4": 5.0,
-                    "U-SN": 0.8333333333333334,
-                    "U-ST": 0.2777777777777778,
-                    "U_ACC": 69.16666666666667,
-                    "U_AUC": 0.7825617283950618,
-                    "U_F1": 0.6837381579884607,
-                    "U_Kappa": 0.3833333333333333,
-                    "U_L": 0.85,
-                    "U_R": 0.5333333333333333
-                  }
-                },
-                {
-                  "costs": {
-                    "SN": [
-                      275.722,
-                      1555,
-                      false,
-                      9
-                    ],
-                    "ST": [
-                      458.743,
-                      1555,
-                      false,
-                      6
-                    ],
-                    "U": [
-                      224.298,
-                      1553,
-                      false,
-                      4
-                    ]
-                  },
-                  "outer": 6,
-                  "pairs": {
-                    "SN vs M4 0": {
-                      "fixed": 7,
-                      "left": 80,
-                      "lost": 15,
-                      "n": 120,
-                      "right": 88
-                    },
-                    "SN vs M4 1": {
-                      "fixed": 17,
-                      "left": 83,
-                      "lost": 20,
-                      "n": 120,
-                      "right": 86
-                    },
-                    "SN vs M4 2": {
-                      "fixed": 7,
-                      "left": 146,
-                      "lost": 6,
-                      "n": 160,
-                      "right": 145
-                    },
-                    "SN vs M4 3": {
-                      "fixed": 10,
-                      "left": 140,
-                      "lost": 10,
-                      "n": 160,
-                      "right": 140
-                    },
-                    "SN vs M4 4": {
-                      "fixed": 6,
-                      "left": 134,
-                      "lost": 8,
-                      "n": 160,
-                      "right": 136
-                    },
-                    "SN vs M4 all": {
-                      "fixed": 47,
-                      "left": 583,
-                      "lost": 59,
-                      "n": 720,
-                      "right": 595
-                    },
-                    "SN vs U 0": {
-                      "fixed": 7,
-                      "left": 80,
-                      "lost": 16,
-                      "n": 120,
-                      "right": 89
-                    },
-                    "SN vs U 1": {
-                      "fixed": 17,
-                      "left": 83,
-                      "lost": 20,
-                      "n": 120,
-                      "right": 86
-                    },
-                    "SN vs U 2": {
-                      "fixed": 7,
-                      "left": 146,
-                      "lost": 6,
-                      "n": 160,
-                      "right": 145
-                    },
-                    "SN vs U 3": {
-                      "fixed": 11,
-                      "left": 140,
-                      "lost": 10,
-                      "n": 160,
-                      "right": 139
-                    },
-                    "SN vs U 4": {
-                      "fixed": 6,
-                      "left": 134,
-                      "lost": 9,
-                      "n": 160,
-                      "right": 137
-                    },
-                    "SN vs U all": {
-                      "fixed": 48,
-                      "left": 583,
-                      "lost": 61,
-                      "n": 720,
-                      "right": 596
-                    },
-                    "ST vs M4 0": {
-                      "fixed": 5,
-                      "left": 80,
-                      "lost": 13,
-                      "n": 120,
-                      "right": 88
-                    },
-                    "ST vs M4 1": {
-                      "fixed": 9,
-                      "left": 82,
-                      "lost": 13,
-                      "n": 120,
-                      "right": 86
-                    },
-                    "ST vs M4 2": {
-                      "fixed": 4,
-                      "left": 142,
-                      "lost": 7,
-                      "n": 160,
-                      "right": 145
-                    },
-                    "ST vs M4 3": {
-                      "fixed": 7,
-                      "left": 129,
-                      "lost": 18,
-                      "n": 160,
-                      "right": 140
-                    },
-                    "ST vs M4 4": {
-                      "fixed": 3,
-                      "left": 131,
-                      "lost": 8,
-                      "n": 160,
-                      "right": 136
-                    },
-                    "ST vs M4 all": {
-                      "fixed": 28,
-                      "left": 564,
-                      "lost": 59,
-                      "n": 720,
-                      "right": 595
-                    },
-                    "ST vs SN 0": {
-                      "fixed": 8,
-                      "left": 80,
-                      "lost": 8,
-                      "n": 120,
-                      "right": 80
-                    },
-                    "ST vs SN 1": {
-                      "fixed": 10,
-                      "left": 82,
-                      "lost": 11,
-                      "n": 120,
-                      "right": 83
-                    },
-                    "ST vs SN 2": {
-                      "fixed": 4,
-                      "left": 142,
-                      "lost": 8,
-                      "n": 160,
-                      "right": 146
-                    },
-                    "ST vs SN 3": {
-                      "fixed": 3,
-                      "left": 129,
-                      "lost": 14,
-                      "n": 160,
-                      "right": 140
-                    },
-                    "ST vs SN 4": {
-                      "fixed": 4,
-                      "left": 131,
-                      "lost": 7,
-                      "n": 160,
-                      "right": 134
-                    },
-                    "ST vs SN all": {
-                      "fixed": 29,
-                      "left": 564,
-                      "lost": 48,
-                      "n": 720,
-                      "right": 583
-                    },
-                    "ST vs U 0": {
-                      "fixed": 5,
-                      "left": 80,
-                      "lost": 14,
-                      "n": 120,
-                      "right": 89
-                    },
-                    "ST vs U 1": {
-                      "fixed": 9,
-                      "left": 82,
-                      "lost": 13,
-                      "n": 120,
-                      "right": 86
-                    },
-                    "ST vs U 2": {
-                      "fixed": 4,
-                      "left": 142,
-                      "lost": 7,
-                      "n": 160,
-                      "right": 145
-                    },
-                    "ST vs U 3": {
-                      "fixed": 7,
-                      "left": 129,
-                      "lost": 17,
-                      "n": 160,
-                      "right": 139
-                    },
-                    "ST vs U 4": {
-                      "fixed": 2,
-                      "left": 131,
-                      "lost": 8,
-                      "n": 160,
-                      "right": 137
-                    },
-                    "ST vs U all": {
-                      "fixed": 27,
-                      "left": 564,
-                      "lost": 59,
-                      "n": 720,
-                      "right": 596
-                    },
-                    "U vs M4 0": {
-                      "fixed": 1,
-                      "left": 89,
-                      "lost": 0,
-                      "n": 120,
-                      "right": 88
-                    },
-                    "U vs M4 1": {
-                      "fixed": 1,
-                      "left": 86,
-                      "lost": 1,
-                      "n": 120,
-                      "right": 86
-                    },
-                    "U vs M4 2": {
-                      "fixed": 0,
-                      "left": 145,
-                      "lost": 0,
-                      "n": 160,
-                      "right": 145
-                    },
-                    "U vs M4 3": {
-                      "fixed": 0,
-                      "left": 139,
-                      "lost": 1,
-                      "n": 160,
-                      "right": 140
-                    },
-                    "U vs M4 4": {
-                      "fixed": 1,
-                      "left": 137,
-                      "lost": 0,
-                      "n": 160,
-                      "right": 136
-                    },
-                    "U vs M4 all": {
-                      "fixed": 3,
-                      "left": 596,
-                      "lost": 2,
-                      "n": 720,
-                      "right": 595
-                    }
-                  },
-                  "seed": 0,
-                  "stats": {
-                    "M4": {
-                      "ACC": 82.63888888888889,
-                      "AUC": 0.9116049382716049,
-                      "F1": 0.8253698763036623,
-                      "Kappa": 0.6527777777777777,
-                      "L": 0.9027777777777778,
-                      "R": 0.75
-                    },
-                    "SN": {
-                      "ACC": 80.97222222222223,
-                      "AUC": 0.8980246913580247,
-                      "F1": 0.8090411208186606,
-                      "Kappa": 0.6194444444444445,
-                      "L": 0.75,
-                      "R": 0.8694444444444445
-                    },
-                    "ST": {
-                      "ACC": 78.33333333333333,
-                      "AUC": 0.8627083333333333,
-                      "F1": 0.7831978319783197,
-                      "Kappa": 0.5666666666666667,
-                      "L": 0.8083333333333333,
-                      "R": 0.7583333333333333
-                    },
-                    "U": {
-                      "ACC": 82.77777777777777,
-                      "AUC": 0.910625,
-                      "F1": 0.8266528941666214,
-                      "Kappa": 0.6555555555555554,
-                      "L": 0.9083333333333333,
-                      "R": 0.7472222222222222
-                    }
-                  },
-                  "values": {
-                    "M4-SN": 1.6666666666666667,
-                    "M4-ST": 4.305555555555555,
-                    "M4-U": -0.1388888888888889,
-                    "M4_ACC": 82.63888888888889,
-                    "M4_AUC": 0.9116049382716049,
-                    "M4_F1": 0.8253698763036623,
-                    "M4_Kappa": 0.6527777777777777,
-                    "M4_L": 0.9027777777777778,
-                    "M4_R": 0.75,
-                    "SN-M4": -1.6666666666666667,
-                    "SN-ST": 2.638888888888889,
-                    "SN-U": -1.8055555555555556,
-                    "SN_ACC": 80.97222222222223,
-                    "SN_AUC": 0.8980246913580247,
-                    "SN_F1": 0.8090411208186606,
-                    "SN_Kappa": 0.6194444444444445,
-                    "SN_L": 0.75,
-                    "SN_R": 0.8694444444444445,
-                    "ST-M4": -4.305555555555555,
-                    "ST-SN": -2.638888888888889,
-                    "ST-U": -4.444444444444445,
-                    "ST_ACC": 78.33333333333333,
-                    "ST_AUC": 0.8627083333333333,
-                    "ST_F1": 0.7831978319783197,
-                    "ST_Kappa": 0.5666666666666667,
-                    "ST_L": 0.8083333333333333,
-                    "ST_R": 0.7583333333333333,
-                    "U-M4": 0.1388888888888889,
-                    "U-SN": 1.8055555555555556,
-                    "U-ST": 4.444444444444445,
-                    "U_ACC": 82.77777777777777,
-                    "U_AUC": 0.910625,
-                    "U_F1": 0.8266528941666214,
-                    "U_Kappa": 0.6555555555555554,
-                    "U_L": 0.9083333333333333,
-                    "U_R": 0.7472222222222222
-                  }
-                },
-                {
-                  "costs": {
-                    "SN": [
-                      306.52,
-                      1555,
-                      false,
-                      8
-                    ],
-                    "ST": [
-                      450.087,
-                      1555,
+                    "N": [
+                      42.911,
+                      1573,
                       false,
                       2
                     ],
-                    "U": [
-                      310.558,
-                      1553,
-                      false,
-                      8
-                    ]
-                  },
-                  "outer": 7,
-                  "pairs": {
-                    "SN vs M4 0": {
-                      "fixed": 7,
-                      "left": 94,
-                      "lost": 10,
-                      "n": 160,
-                      "right": 97
-                    },
-                    "SN vs M4 1": {
-                      "fixed": 5,
-                      "left": 65,
-                      "lost": 9,
-                      "n": 120,
-                      "right": 69
-                    },
-                    "SN vs M4 2": {
-                      "fixed": 1,
-                      "left": 127,
-                      "lost": 1,
-                      "n": 160,
-                      "right": 127
-                    },
-                    "SN vs M4 3": {
-                      "fixed": 4,
-                      "left": 120,
-                      "lost": 5,
-                      "n": 160,
-                      "right": 121
-                    },
-                    "SN vs M4 4": {
-                      "fixed": 0,
-                      "left": 148,
-                      "lost": 4,
-                      "n": 160,
-                      "right": 152
-                    },
-                    "SN vs M4 all": {
-                      "fixed": 17,
-                      "left": 554,
-                      "lost": 29,
-                      "n": 760,
-                      "right": 566
-                    },
-                    "SN vs U 0": {
-                      "fixed": 6,
-                      "left": 94,
-                      "lost": 8,
-                      "n": 160,
-                      "right": 96
-                    },
-                    "SN vs U 1": {
-                      "fixed": 4,
-                      "left": 65,
-                      "lost": 9,
-                      "n": 120,
-                      "right": 70
-                    },
-                    "SN vs U 2": {
-                      "fixed": 1,
-                      "left": 127,
-                      "lost": 1,
-                      "n": 160,
-                      "right": 127
-                    },
-                    "SN vs U 3": {
-                      "fixed": 4,
-                      "left": 120,
-                      "lost": 3,
-                      "n": 160,
-                      "right": 119
-                    },
-                    "SN vs U 4": {
-                      "fixed": 0,
-                      "left": 148,
-                      "lost": 4,
-                      "n": 160,
-                      "right": 152
-                    },
-                    "SN vs U all": {
-                      "fixed": 15,
-                      "left": 554,
-                      "lost": 25,
-                      "n": 760,
-                      "right": 564
-                    },
-                    "ST vs M4 0": {
-                      "fixed": 4,
-                      "left": 87,
-                      "lost": 14,
-                      "n": 160,
-                      "right": 97
-                    },
-                    "ST vs M4 1": {
-                      "fixed": 6,
-                      "left": 65,
-                      "lost": 10,
-                      "n": 120,
-                      "right": 69
-                    },
-                    "ST vs M4 2": {
-                      "fixed": 2,
-                      "left": 126,
-                      "lost": 3,
-                      "n": 160,
-                      "right": 127
-                    },
-                    "ST vs M4 3": {
-                      "fixed": 2,
-                      "left": 115,
-                      "lost": 8,
-                      "n": 160,
-                      "right": 121
-                    },
-                    "ST vs M4 4": {
-                      "fixed": 0,
-                      "left": 144,
-                      "lost": 8,
-                      "n": 160,
-                      "right": 152
-                    },
-                    "ST vs M4 all": {
-                      "fixed": 14,
-                      "left": 537,
-                      "lost": 43,
-                      "n": 760,
-                      "right": 566
-                    },
-                    "ST vs SN 0": {
-                      "fixed": 4,
-                      "left": 87,
-                      "lost": 11,
-                      "n": 160,
-                      "right": 94
-                    },
-                    "ST vs SN 1": {
-                      "fixed": 6,
-                      "left": 65,
-                      "lost": 6,
-                      "n": 120,
-                      "right": 65
-                    },
-                    "ST vs SN 2": {
-                      "fixed": 2,
-                      "left": 126,
-                      "lost": 3,
-                      "n": 160,
-                      "right": 127
-                    },
-                    "ST vs SN 3": {
-                      "fixed": 2,
-                      "left": 115,
-                      "lost": 7,
-                      "n": 160,
-                      "right": 120
-                    },
-                    "ST vs SN 4": {
-                      "fixed": 1,
-                      "left": 144,
-                      "lost": 5,
-                      "n": 160,
-                      "right": 148
-                    },
-                    "ST vs SN all": {
-                      "fixed": 15,
-                      "left": 537,
-                      "lost": 32,
-                      "n": 760,
-                      "right": 554
-                    },
-                    "ST vs U 0": {
-                      "fixed": 3,
-                      "left": 87,
-                      "lost": 12,
-                      "n": 160,
-                      "right": 96
-                    },
-                    "ST vs U 1": {
-                      "fixed": 7,
-                      "left": 65,
-                      "lost": 12,
-                      "n": 120,
-                      "right": 70
-                    },
-                    "ST vs U 2": {
-                      "fixed": 2,
-                      "left": 126,
-                      "lost": 3,
-                      "n": 160,
-                      "right": 127
-                    },
-                    "ST vs U 3": {
-                      "fixed": 4,
-                      "left": 115,
-                      "lost": 8,
-                      "n": 160,
-                      "right": 119
-                    },
-                    "ST vs U 4": {
-                      "fixed": 0,
-                      "left": 144,
-                      "lost": 8,
-                      "n": 160,
-                      "right": 152
-                    },
-                    "ST vs U all": {
-                      "fixed": 16,
-                      "left": 537,
-                      "lost": 43,
-                      "n": 760,
-                      "right": 564
-                    },
-                    "U vs M4 0": {
-                      "fixed": 2,
-                      "left": 96,
-                      "lost": 3,
-                      "n": 160,
-                      "right": 97
-                    },
-                    "U vs M4 1": {
-                      "fixed": 5,
-                      "left": 70,
-                      "lost": 4,
-                      "n": 120,
-                      "right": 69
-                    },
-                    "U vs M4 2": {
-                      "fixed": 1,
-                      "left": 127,
-                      "lost": 1,
-                      "n": 160,
-                      "right": 127
-                    },
-                    "U vs M4 3": {
-                      "fixed": 0,
-                      "left": 119,
-                      "lost": 2,
-                      "n": 160,
-                      "right": 121
-                    },
-                    "U vs M4 4": {
-                      "fixed": 0,
-                      "left": 152,
-                      "lost": 0,
-                      "n": 160,
-                      "right": 152
-                    },
-                    "U vs M4 all": {
-                      "fixed": 8,
-                      "left": 564,
-                      "lost": 10,
-                      "n": 760,
-                      "right": 566
-                    }
-                  },
-                  "seed": 0,
-                  "stats": {
-                    "M4": {
-                      "ACC": 74.47368421052632,
-                      "AUC": 0.8259764542936288,
-                      "F1": 0.7372847531075379,
-                      "Kappa": 0.4894736842105263,
-                      "L": 0.5763157894736842,
-                      "R": 0.9131578947368421
-                    },
-                    "SN": {
-                      "ACC": 72.89473684210526,
-                      "AUC": 0.811426592797784,
-                      "F1": 0.7224822031254432,
-                      "Kappa": 0.45789473684210535,
-                      "L": 0.5763157894736842,
-                      "R": 0.881578947368421
-                    },
-                    "ST": {
-                      "ACC": 70.65789473684211,
-                      "AUC": 0.7996260387811635,
-                      "F1": 0.696724054320537,
-                      "Kappa": 0.41315789473684217,
-                      "L": 0.5263157894736842,
-                      "R": 0.8868421052631579
-                    },
-                    "U": {
-                      "ACC": 74.21052631578948,
-                      "AUC": 0.824376731301939,
-                      "F1": 0.7343320848938826,
-                      "Kappa": 0.4842105263157894,
-                      "L": 0.5710526315789474,
-                      "R": 0.9131578947368421
-                    }
-                  },
-                  "values": {
-                    "M4-SN": 1.5789473684210527,
-                    "M4-ST": 3.8157894736842106,
-                    "M4-U": 0.2631578947368421,
-                    "M4_ACC": 74.47368421052632,
-                    "M4_AUC": 0.8259764542936288,
-                    "M4_F1": 0.7372847531075379,
-                    "M4_Kappa": 0.4894736842105263,
-                    "M4_L": 0.5763157894736842,
-                    "M4_R": 0.9131578947368421,
-                    "SN-M4": -1.5789473684210527,
-                    "SN-ST": 2.236842105263158,
-                    "SN-U": -1.3157894736842106,
-                    "SN_ACC": 72.89473684210526,
-                    "SN_AUC": 0.811426592797784,
-                    "SN_F1": 0.7224822031254432,
-                    "SN_Kappa": 0.45789473684210535,
-                    "SN_L": 0.5763157894736842,
-                    "SN_R": 0.881578947368421,
-                    "ST-M4": -3.8157894736842106,
-                    "ST-SN": -2.236842105263158,
-                    "ST-U": -3.5526315789473686,
-                    "ST_ACC": 70.65789473684211,
-                    "ST_AUC": 0.7996260387811635,
-                    "ST_F1": 0.696724054320537,
-                    "ST_Kappa": 0.41315789473684217,
-                    "ST_L": 0.5263157894736842,
-                    "ST_R": 0.8868421052631579,
-                    "U-M4": -0.2631578947368421,
-                    "U-SN": 1.3157894736842106,
-                    "U-ST": 3.5526315789473686,
-                    "U_ACC": 74.21052631578948,
-                    "U_AUC": 0.824376731301939,
-                    "U_F1": 0.7343320848938826,
-                    "U_Kappa": 0.4842105263157894,
-                    "U_L": 0.5710526315789474,
-                    "U_R": 0.9131578947368421
-                  }
-                },
-                {
-                  "costs": {
-                    "SN": [
-                      286.521,
-                      1555,
-                      false,
-                      5
-                    ],
-                    "ST": [
-                      468.433,
-                      1555,
-                      false,
-                      3
-                    ],
-                    "U": [
-                      184.564,
-                      1553,
-                      false,
-                      7
-                    ]
-                  },
-                  "outer": 8,
-                  "pairs": {
-                    "SN vs M4 0": {
-                      "fixed": 7,
-                      "left": 72,
-                      "lost": 9,
-                      "n": 120,
-                      "right": 74
-                    },
-                    "SN vs M4 1": {
-                      "fixed": 13,
-                      "left": 75,
-                      "lost": 5,
-                      "n": 120,
-                      "right": 67
-                    },
-                    "SN vs M4 2": {
-                      "fixed": 11,
-                      "left": 119,
-                      "lost": 9,
-                      "n": 160,
-                      "right": 117
-                    },
-                    "SN vs M4 3": {
-                      "fixed": 8,
-                      "left": 109,
-                      "lost": 6,
-                      "n": 160,
-                      "right": 107
-                    },
-                    "SN vs M4 4": {
-                      "fixed": 12,
-                      "left": 98,
-                      "lost": 6,
-                      "n": 160,
-                      "right": 92
-                    },
-                    "SN vs M4 all": {
-                      "fixed": 51,
-                      "left": 473,
-                      "lost": 35,
-                      "n": 720,
-                      "right": 457
-                    },
-                    "SN vs U 0": {
-                      "fixed": 8,
-                      "left": 72,
-                      "lost": 9,
-                      "n": 120,
-                      "right": 73
-                    },
-                    "SN vs U 1": {
-                      "fixed": 10,
-                      "left": 75,
-                      "lost": 5,
-                      "n": 120,
-                      "right": 70
-                    },
-                    "SN vs U 2": {
-                      "fixed": 10,
-                      "left": 119,
-                      "lost": 7,
-                      "n": 160,
-                      "right": 116
-                    },
-                    "SN vs U 3": {
-                      "fixed": 6,
-                      "left": 109,
-                      "lost": 8,
-                      "n": 160,
-                      "right": 111
-                    },
-                    "SN vs U 4": {
-                      "fixed": 10,
-                      "left": 98,
-                      "lost": 7,
-                      "n": 160,
-                      "right": 95
-                    },
-                    "SN vs U all": {
-                      "fixed": 44,
-                      "left": 473,
-                      "lost": 36,
-                      "n": 720,
-                      "right": 465
-                    },
-                    "ST vs M4 0": {
-                      "fixed": 8,
-                      "left": 71,
-                      "lost": 11,
-                      "n": 120,
-                      "right": 74
-                    },
-                    "ST vs M4 1": {
-                      "fixed": 15,
-                      "left": 76,
-                      "lost": 6,
-                      "n": 120,
-                      "right": 67
-                    },
-                    "ST vs M4 2": {
-                      "fixed": 10,
-                      "left": 115,
-                      "lost": 12,
-                      "n": 160,
-                      "right": 117
-                    },
-                    "ST vs M4 3": {
-                      "fixed": 15,
-                      "left": 114,
-                      "lost": 8,
-                      "n": 160,
-                      "right": 107
-                    },
-                    "ST vs M4 4": {
-                      "fixed": 16,
-                      "left": 101,
-                      "lost": 7,
-                      "n": 160,
-                      "right": 92
-                    },
-                    "ST vs M4 all": {
-                      "fixed": 64,
-                      "left": 477,
-                      "lost": 44,
-                      "n": 720,
-                      "right": 457
-                    },
-                    "ST vs SN 0": {
-                      "fixed": 4,
-                      "left": 71,
-                      "lost": 5,
-                      "n": 120,
-                      "right": 72
-                    },
-                    "ST vs SN 1": {
-                      "fixed": 8,
-                      "left": 76,
-                      "lost": 7,
-                      "n": 120,
-                      "right": 75
-                    },
-                    "ST vs SN 2": {
-                      "fixed": 2,
-                      "left": 115,
-                      "lost": 6,
-                      "n": 160,
-                      "right": 119
-                    },
-                    "ST vs SN 3": {
-                      "fixed": 8,
-                      "left": 114,
-                      "lost": 3,
-                      "n": 160,
-                      "right": 109
-                    },
-                    "ST vs SN 4": {
-                      "fixed": 7,
-                      "left": 101,
-                      "lost": 4,
-                      "n": 160,
-                      "right": 98
-                    },
-                    "ST vs SN all": {
-                      "fixed": 29,
-                      "left": 477,
-                      "lost": 25,
-                      "n": 720,
-                      "right": 473
-                    },
-                    "ST vs U 0": {
-                      "fixed": 8,
-                      "left": 71,
-                      "lost": 10,
-                      "n": 120,
-                      "right": 73
-                    },
-                    "ST vs U 1": {
-                      "fixed": 15,
-                      "left": 76,
-                      "lost": 9,
-                      "n": 120,
-                      "right": 70
-                    },
-                    "ST vs U 2": {
-                      "fixed": 9,
-                      "left": 115,
-                      "lost": 10,
-                      "n": 160,
-                      "right": 116
-                    },
-                    "ST vs U 3": {
-                      "fixed": 13,
-                      "left": 114,
-                      "lost": 10,
-                      "n": 160,
-                      "right": 111
-                    },
-                    "ST vs U 4": {
-                      "fixed": 14,
-                      "left": 101,
-                      "lost": 8,
-                      "n": 160,
-                      "right": 95
-                    },
-                    "ST vs U all": {
-                      "fixed": 59,
-                      "left": 477,
-                      "lost": 47,
-                      "n": 720,
-                      "right": 465
-                    },
-                    "U vs M4 0": {
-                      "fixed": 3,
-                      "left": 73,
-                      "lost": 4,
-                      "n": 120,
-                      "right": 74
-                    },
-                    "U vs M4 1": {
-                      "fixed": 5,
-                      "left": 70,
-                      "lost": 2,
-                      "n": 120,
-                      "right": 67
-                    },
-                    "U vs M4 2": {
-                      "fixed": 3,
-                      "left": 116,
-                      "lost": 4,
-                      "n": 160,
-                      "right": 117
-                    },
-                    "U vs M4 3": {
-                      "fixed": 4,
-                      "left": 111,
-                      "lost": 0,
-                      "n": 160,
-                      "right": 107
-                    },
-                    "U vs M4 4": {
-                      "fixed": 3,
-                      "left": 95,
-                      "lost": 0,
-                      "n": 160,
-                      "right": 92
-                    },
-                    "U vs M4 all": {
-                      "fixed": 18,
-                      "left": 465,
-                      "lost": 10,
-                      "n": 720,
-                      "right": 457
-                    }
-                  },
-                  "seed": 0,
-                  "stats": {
-                    "M4": {
-                      "ACC": 63.47222222222222,
-                      "AUC": 0.6962191358024692,
-                      "F1": 0.6338570116498283,
-                      "Kappa": 0.2694444444444444,
-                      "L": 0.6833333333333333,
-                      "R": 0.5861111111111111
-                    },
-                    "SN": {
-                      "ACC": 65.69444444444444,
-                      "AUC": 0.7066512345679012,
-                      "F1": 0.6568908336372002,
-                      "Kappa": 0.3138888888888889,
-                      "L": 0.6444444444444445,
-                      "R": 0.6694444444444444
-                    },
-                    "ST": {
-                      "ACC": 66.25,
-                      "AUC": 0.7050694444444444,
-                      "F1": 0.6623534520191054,
-                      "Kappa": 0.32499999999999996,
-                      "L": 0.6833333333333333,
-                      "R": 0.6416666666666667
-                    },
-                    "U": {
-                      "ACC": 64.58333333333333,
-                      "AUC": 0.7009876543209876,
-                      "F1": 0.6455865291995391,
-                      "Kappa": 0.29166666666666674,
-                      "L": 0.6722222222222223,
-                      "R": 0.6194444444444445
-                    }
-                  },
-                  "values": {
-                    "M4-SN": -2.2222222222222223,
-                    "M4-ST": -2.7777777777777777,
-                    "M4-U": -1.1111111111111112,
-                    "M4_ACC": 63.47222222222222,
-                    "M4_AUC": 0.6962191358024692,
-                    "M4_F1": 0.6338570116498283,
-                    "M4_Kappa": 0.2694444444444444,
-                    "M4_L": 0.6833333333333333,
-                    "M4_R": 0.5861111111111111,
-                    "SN-M4": 2.2222222222222223,
-                    "SN-ST": -0.5555555555555556,
-                    "SN-U": 1.1111111111111112,
-                    "SN_ACC": 65.69444444444444,
-                    "SN_AUC": 0.7066512345679012,
-                    "SN_F1": 0.6568908336372002,
-                    "SN_Kappa": 0.3138888888888889,
-                    "SN_L": 0.6444444444444445,
-                    "SN_R": 0.6694444444444444,
-                    "ST-M4": 2.7777777777777777,
-                    "ST-SN": 0.5555555555555556,
-                    "ST-U": 1.6666666666666667,
-                    "ST_ACC": 66.25,
-                    "ST_AUC": 0.7050694444444444,
-                    "ST_F1": 0.6623534520191054,
-                    "ST_Kappa": 0.32499999999999996,
-                    "ST_L": 0.6833333333333333,
-                    "ST_R": 0.6416666666666667,
-                    "U-M4": 1.1111111111111112,
-                    "U-SN": -1.1111111111111112,
-                    "U-ST": -1.6666666666666667,
-                    "U_ACC": 64.58333333333333,
-                    "U_AUC": 0.7009876543209876,
-                    "U_F1": 0.6455865291995391,
-                    "U_Kappa": 0.29166666666666674,
-                    "U_L": 0.6722222222222223,
-                    "U_R": 0.6194444444444445
-                  }
-                },
-                {
-                  "costs": {
-                    "SN": [
-                      322.621,
-                      1555,
-                      false,
-                      8
-                    ],
-                    "ST": [
-                      454.292,
-                      1555,
-                      false,
-                      6
-                    ],
-                    "U": [
-                      306.038,
-                      1553,
-                      false,
-                      3
-                    ]
-                  },
-                  "outer": 0,
-                  "pairs": {
-                    "SN vs M4 0": {
-                      "fixed": 7,
-                      "left": 84,
-                      "lost": 5,
-                      "n": 120,
-                      "right": 82
-                    },
-                    "SN vs M4 1": {
-                      "fixed": 6,
-                      "left": 70,
-                      "lost": 8,
-                      "n": 120,
-                      "right": 72
-                    },
-                    "SN vs M4 2": {
-                      "fixed": 12,
-                      "left": 115,
-                      "lost": 5,
-                      "n": 160,
-                      "right": 108
-                    },
-                    "SN vs M4 3": {
-                      "fixed": 13,
-                      "left": 111,
-                      "lost": 3,
-                      "n": 160,
-                      "right": 101
-                    },
-                    "SN vs M4 4": {
-                      "fixed": 17,
-                      "left": 86,
-                      "lost": 9,
-                      "n": 160,
-                      "right": 78
-                    },
-                    "SN vs M4 all": {
-                      "fixed": 55,
-                      "left": 466,
-                      "lost": 30,
-                      "n": 720,
-                      "right": 441
-                    },
-                    "SN vs U 0": {
-                      "fixed": 8,
-                      "left": 84,
-                      "lost": 6,
-                      "n": 120,
-                      "right": 82
-                    },
-                    "SN vs U 1": {
-                      "fixed": 6,
-                      "left": 70,
-                      "lost": 8,
-                      "n": 120,
-                      "right": 72
-                    },
-                    "SN vs U 2": {
-                      "fixed": 14,
-                      "left": 115,
-                      "lost": 5,
-                      "n": 160,
-                      "right": 106
-                    },
-                    "SN vs U 3": {
-                      "fixed": 13,
-                      "left": 111,
-                      "lost": 3,
-                      "n": 160,
-                      "right": 101
-                    },
-                    "SN vs U 4": {
-                      "fixed": 19,
-                      "left": 86,
-                      "lost": 9,
-                      "n": 160,
-                      "right": 76
-                    },
-                    "SN vs U all": {
-                      "fixed": 60,
-                      "left": 466,
-                      "lost": 31,
-                      "n": 720,
-                      "right": 437
-                    },
-                    "ST vs M4 0": {
-                      "fixed": 16,
-                      "left": 87,
-                      "lost": 11,
-                      "n": 120,
-                      "right": 82
-                    },
-                    "ST vs M4 1": {
-                      "fixed": 10,
-                      "left": 74,
-                      "lost": 8,
-                      "n": 120,
-                      "right": 72
-                    },
-                    "ST vs M4 2": {
-                      "fixed": 17,
-                      "left": 117,
-                      "lost": 8,
-                      "n": 160,
-                      "right": 108
-                    },
-                    "ST vs M4 3": {
-                      "fixed": 16,
-                      "left": 109,
-                      "lost": 8,
-                      "n": 160,
-                      "right": 101
-                    },
-                    "ST vs M4 4": {
-                      "fixed": 18,
-                      "left": 84,
-                      "lost": 12,
-                      "n": 160,
-                      "right": 78
-                    },
-                    "ST vs M4 all": {
-                      "fixed": 77,
-                      "left": 471,
-                      "lost": 47,
-                      "n": 720,
-                      "right": 441
-                    },
-                    "ST vs SN 0": {
-                      "fixed": 11,
-                      "left": 87,
-                      "lost": 8,
-                      "n": 120,
-                      "right": 84
-                    },
-                    "ST vs SN 1": {
-                      "fixed": 7,
-                      "left": 74,
-                      "lost": 3,
-                      "n": 120,
-                      "right": 70
-                    },
-                    "ST vs SN 2": {
-                      "fixed": 8,
-                      "left": 117,
-                      "lost": 6,
-                      "n": 160,
-                      "right": 115
-                    },
-                    "ST vs SN 3": {
-                      "fixed": 3,
-                      "left": 109,
-                      "lost": 5,
-                      "n": 160,
-                      "right": 111
-                    },
-                    "ST vs SN 4": {
-                      "fixed": 7,
-                      "left": 84,
-                      "lost": 9,
-                      "n": 160,
-                      "right": 86
-                    },
-                    "ST vs SN all": {
-                      "fixed": 36,
-                      "left": 471,
-                      "lost": 31,
-                      "n": 720,
-                      "right": 466
-                    },
-                    "ST vs U 0": {
-                      "fixed": 15,
-                      "left": 87,
-                      "lost": 10,
-                      "n": 120,
-                      "right": 82
-                    },
-                    "ST vs U 1": {
-                      "fixed": 10,
-                      "left": 74,
-                      "lost": 8,
-                      "n": 120,
-                      "right": 72
-                    },
-                    "ST vs U 2": {
-                      "fixed": 19,
-                      "left": 117,
-                      "lost": 8,
-                      "n": 160,
-                      "right": 106
-                    },
-                    "ST vs U 3": {
-                      "fixed": 16,
-                      "left": 109,
-                      "lost": 8,
-                      "n": 160,
-                      "right": 101
-                    },
-                    "ST vs U 4": {
-                      "fixed": 20,
-                      "left": 84,
-                      "lost": 12,
-                      "n": 160,
-                      "right": 76
-                    },
-                    "ST vs U all": {
-                      "fixed": 80,
-                      "left": 471,
-                      "lost": 46,
-                      "n": 720,
-                      "right": 437
-                    },
-                    "U vs M4 0": {
-                      "fixed": 1,
-                      "left": 82,
-                      "lost": 1,
-                      "n": 120,
-                      "right": 82
-                    },
-                    "U vs M4 1": {
-                      "fixed": 0,
-                      "left": 72,
-                      "lost": 0,
-                      "n": 120,
-                      "right": 72
-                    },
-                    "U vs M4 2": {
-                      "fixed": 0,
-                      "left": 106,
-                      "lost": 2,
-                      "n": 160,
-                      "right": 108
-                    },
-                    "U vs M4 3": {
-                      "fixed": 0,
-                      "left": 101,
-                      "lost": 0,
-                      "n": 160,
-                      "right": 101
-                    },
-                    "U vs M4 4": {
-                      "fixed": 0,
-                      "left": 76,
-                      "lost": 2,
-                      "n": 160,
-                      "right": 78
-                    },
-                    "U vs M4 all": {
-                      "fixed": 1,
-                      "left": 437,
-                      "lost": 5,
-                      "n": 720,
-                      "right": 441
-                    }
-                  },
-                  "seed": 1,
-                  "stats": {
-                    "M4": {
-                      "ACC": 61.25,
-                      "AUC": 0.68,
-                      "F1": 0.6037486857704196,
-                      "Kappa": 0.2250000000000001,
-                      "L": 0.4638888888888889,
-                      "R": 0.7611111111111111
-                    },
-                    "SN": {
-                      "ACC": 64.72222222222223,
-                      "AUC": 0.716766975308642,
-                      "F1": 0.6411049446193215,
-                      "Kappa": 0.2944444444444445,
-                      "L": 0.5166666666666667,
-                      "R": 0.7777777777777778
-                    },
-                    "ST": {
-                      "ACC": 65.41666666666667,
-                      "AUC": 0.7169907407407408,
-                      "F1": 0.6526866993031649,
-                      "Kappa": 0.30833333333333335,
-                      "L": 0.5888888888888889,
-                      "R": 0.7194444444444444
-                    },
-                    "U": {
-                      "ACC": 60.69444444444444,
-                      "AUC": 0.6792283950617284,
-                      "F1": 0.5984035476718403,
-                      "Kappa": 0.2138888888888888,
-                      "L": 0.46111111111111114,
-                      "R": 0.7527777777777778
-                    }
-                  },
-                  "values": {
-                    "M4-SN": -3.4722222222222223,
-                    "M4-ST": -4.166666666666667,
-                    "M4-U": 0.5555555555555556,
-                    "M4_ACC": 61.25,
-                    "M4_AUC": 0.68,
-                    "M4_F1": 0.6037486857704196,
-                    "M4_Kappa": 0.2250000000000001,
-                    "M4_L": 0.4638888888888889,
-                    "M4_R": 0.7611111111111111,
-                    "SN-M4": 3.4722222222222223,
-                    "SN-ST": -0.6944444444444444,
-                    "SN-U": 4.027777777777778,
-                    "SN_ACC": 64.72222222222223,
-                    "SN_AUC": 0.716766975308642,
-                    "SN_F1": 0.6411049446193215,
-                    "SN_Kappa": 0.2944444444444445,
-                    "SN_L": 0.5166666666666667,
-                    "SN_R": 0.7777777777777778,
-                    "ST-M4": 4.166666666666667,
-                    "ST-SN": 0.6944444444444444,
-                    "ST-U": 4.722222222222222,
-                    "ST_ACC": 65.41666666666667,
-                    "ST_AUC": 0.7169907407407408,
-                    "ST_F1": 0.6526866993031649,
-                    "ST_Kappa": 0.30833333333333335,
-                    "ST_L": 0.5888888888888889,
-                    "ST_R": 0.7194444444444444,
-                    "U-M4": -0.5555555555555556,
-                    "U-SN": -4.027777777777778,
-                    "U-ST": -4.722222222222222,
-                    "U_ACC": 60.69444444444444,
-                    "U_AUC": 0.6792283950617284,
-                    "U_F1": 0.5984035476718403,
-                    "U_Kappa": 0.2138888888888888,
-                    "U_L": 0.46111111111111114,
-                    "U_R": 0.7527777777777778
-                  }
-                },
-                {
-                  "costs": {
-                    "SN": [
-                      379.887,
-                      1555,
+                    "SF": [
+                      49.822,
+                      1573,
                       false,
                       4
                     ],
-                    "ST": [
-                      449.107,
-                      1555,
+                    "SN": [
+                      34.05,
+                      1573,
                       false,
-                      0
+                      3
                     ],
-                    "U": [
-                      314.756,
-                      1553,
+                    "ST": [
+                      47.116,
+                      1573,
                       false,
                       6
                     ]
                   },
                   "outer": 1,
                   "pairs": {
-                    "SN vs M4 0": {
-                      "fixed": 5,
-                      "left": 89,
-                      "lost": 10,
-                      "n": 120,
-                      "right": 94
-                    },
-                    "SN vs M4 1": {
-                      "fixed": 7,
-                      "left": 85,
-                      "lost": 6,
-                      "n": 120,
-                      "right": 84
-                    },
-                    "SN vs M4 2": {
-                      "fixed": 7,
-                      "left": 95,
-                      "lost": 26,
-                      "n": 160,
-                      "right": 114
-                    },
-                    "SN vs M4 3": {
-                      "fixed": 9,
-                      "left": 70,
-                      "lost": 16,
-                      "n": 120,
-                      "right": 77
-                    },
-                    "SN vs M4 4": {
-                      "fixed": 16,
-                      "left": 100,
-                      "lost": 19,
-                      "n": 160,
-                      "right": 103
-                    },
-                    "SN vs M4 all": {
-                      "fixed": 44,
-                      "left": 439,
-                      "lost": 77,
-                      "n": 680,
-                      "right": 472
-                    },
-                    "SN vs U 0": {
-                      "fixed": 7,
-                      "left": 89,
-                      "lost": 8,
-                      "n": 120,
-                      "right": 90
-                    },
-                    "SN vs U 1": {
-                      "fixed": 6,
-                      "left": 85,
-                      "lost": 5,
-                      "n": 120,
-                      "right": 84
-                    },
-                    "SN vs U 2": {
-                      "fixed": 9,
-                      "left": 95,
-                      "lost": 24,
-                      "n": 160,
-                      "right": 110
-                    },
-                    "SN vs U 3": {
+                    "C vs U A": {
                       "fixed": 4,
-                      "left": 70,
-                      "lost": 15,
-                      "n": 120,
-                      "right": 81
-                    },
-                    "SN vs U 4": {
-                      "fixed": 12,
-                      "left": 100,
-                      "lost": 16,
-                      "n": 160,
-                      "right": 104
-                    },
-                    "SN vs U all": {
-                      "fixed": 38,
-                      "left": 439,
-                      "lost": 68,
-                      "n": 680,
-                      "right": 469
-                    },
-                    "ST vs M4 0": {
-                      "fixed": 6,
-                      "left": 84,
-                      "lost": 16,
-                      "n": 120,
-                      "right": 94
-                    },
-                    "ST vs M4 1": {
-                      "fixed": 7,
-                      "left": 77,
-                      "lost": 14,
-                      "n": 120,
-                      "right": 84
-                    },
-                    "ST vs M4 2": {
-                      "fixed": 14,
-                      "left": 96,
-                      "lost": 32,
-                      "n": 160,
-                      "right": 114
-                    },
-                    "ST vs M4 3": {
-                      "fixed": 11,
-                      "left": 66,
-                      "lost": 22,
-                      "n": 120,
-                      "right": 77
-                    },
-                    "ST vs M4 4": {
-                      "fixed": 22,
-                      "left": 95,
-                      "lost": 30,
-                      "n": 160,
-                      "right": 103
-                    },
-                    "ST vs M4 all": {
-                      "fixed": 60,
-                      "left": 418,
-                      "lost": 114,
-                      "n": 680,
-                      "right": 472
-                    },
-                    "ST vs SN 0": {
-                      "fixed": 3,
-                      "left": 84,
-                      "lost": 8,
-                      "n": 120,
-                      "right": 89
-                    },
-                    "ST vs SN 1": {
-                      "fixed": 3,
-                      "left": 77,
-                      "lost": 11,
-                      "n": 120,
-                      "right": 85
-                    },
-                    "ST vs SN 2": {
-                      "fixed": 11,
-                      "left": 96,
-                      "lost": 10,
-                      "n": 160,
-                      "right": 95
-                    },
-                    "ST vs SN 3": {
-                      "fixed": 5,
-                      "left": 66,
-                      "lost": 9,
-                      "n": 120,
-                      "right": 70
-                    },
-                    "ST vs SN 4": {
-                      "fixed": 10,
-                      "left": 95,
-                      "lost": 15,
-                      "n": 160,
-                      "right": 100
-                    },
-                    "ST vs SN all": {
-                      "fixed": 32,
-                      "left": 418,
-                      "lost": 53,
-                      "n": 680,
-                      "right": 439
-                    },
-                    "ST vs U 0": {
-                      "fixed": 8,
-                      "left": 84,
-                      "lost": 14,
-                      "n": 120,
-                      "right": 90
-                    },
-                    "ST vs U 1": {
-                      "fixed": 6,
-                      "left": 77,
-                      "lost": 13,
-                      "n": 120,
-                      "right": 84
-                    },
-                    "ST vs U 2": {
-                      "fixed": 17,
-                      "left": 96,
-                      "lost": 31,
-                      "n": 160,
-                      "right": 110
-                    },
-                    "ST vs U 3": {
-                      "fixed": 6,
-                      "left": 66,
-                      "lost": 21,
-                      "n": 120,
-                      "right": 81
-                    },
-                    "ST vs U 4": {
-                      "fixed": 17,
-                      "left": 95,
-                      "lost": 26,
-                      "n": 160,
-                      "right": 104
-                    },
-                    "ST vs U all": {
-                      "fixed": 54,
-                      "left": 418,
-                      "lost": 105,
-                      "n": 680,
-                      "right": 469
-                    },
-                    "U vs M4 0": {
-                      "fixed": 1,
-                      "left": 90,
-                      "lost": 5,
-                      "n": 120,
-                      "right": 94
-                    },
-                    "U vs M4 1": {
-                      "fixed": 2,
-                      "left": 84,
-                      "lost": 2,
-                      "n": 120,
-                      "right": 84
-                    },
-                    "U vs M4 2": {
-                      "fixed": 4,
-                      "left": 110,
-                      "lost": 8,
-                      "n": 160,
-                      "right": 114
-                    },
-                    "U vs M4 3": {
-                      "fixed": 5,
-                      "left": 81,
+                      "left": 37,
                       "lost": 1,
-                      "n": 120,
-                      "right": 77
+                      "n": 50,
+                      "right": 34
                     },
-                    "U vs M4 4": {
-                      "fixed": 5,
-                      "left": 104,
-                      "lost": 4,
-                      "n": 160,
-                      "right": 103
+                    "C vs U B": {
+                      "fixed": 3,
+                      "left": 37,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 34
                     },
-                    "U vs M4 all": {
-                      "fixed": 17,
-                      "left": 469,
-                      "lost": 20,
-                      "n": 680,
-                      "right": 472
-                    }
-                  },
-                  "seed": 1,
-                  "stats": {
-                    "M4": {
-                      "ACC": 69.41176470588235,
-                      "AUC": 0.7751903114186851,
-                      "F1": 0.6940753045404209,
-                      "Kappa": 0.388235294117647,
-                      "L": 0.7058823529411765,
-                      "R": 0.6823529411764706
-                    },
-                    "SN": {
-                      "ACC": 64.55882352941177,
-                      "AUC": 0.7126297577854671,
-                      "F1": 0.6427130956507711,
-                      "Kappa": 0.29117647058823537,
-                      "L": 0.7352941176470589,
-                      "R": 0.5558823529411765
-                    },
-                    "ST": {
-                      "ACC": 61.470588235294116,
-                      "AUC": 0.7080622837370242,
-                      "F1": 0.6039621567790582,
-                      "Kappa": 0.22941176470588243,
-                      "L": 0.7794117647058824,
-                      "R": 0.45
-                    },
-                    "U": {
-                      "ACC": 68.97058823529412,
-                      "AUC": 0.7730795847750865,
-                      "F1": 0.6891404999144205,
-                      "Kappa": 0.37941176470588234,
-                      "L": 0.7323529411764705,
-                      "R": 0.6470588235294118
-                    }
-                  },
-                  "values": {
-                    "M4-SN": 4.852941176470588,
-                    "M4-ST": 7.9411764705882355,
-                    "M4-U": 0.4411764705882353,
-                    "M4_ACC": 69.41176470588235,
-                    "M4_AUC": 0.7751903114186851,
-                    "M4_F1": 0.6940753045404209,
-                    "M4_Kappa": 0.388235294117647,
-                    "M4_L": 0.7058823529411765,
-                    "M4_R": 0.6823529411764706,
-                    "SN-M4": -4.852941176470588,
-                    "SN-ST": 3.088235294117647,
-                    "SN-U": -4.411764705882353,
-                    "SN_ACC": 64.55882352941177,
-                    "SN_AUC": 0.7126297577854671,
-                    "SN_F1": 0.6427130956507711,
-                    "SN_Kappa": 0.29117647058823537,
-                    "SN_L": 0.7352941176470589,
-                    "SN_R": 0.5558823529411765,
-                    "ST-M4": -7.9411764705882355,
-                    "ST-SN": -3.088235294117647,
-                    "ST-U": -7.5,
-                    "ST_ACC": 61.470588235294116,
-                    "ST_AUC": 0.7080622837370242,
-                    "ST_F1": 0.6039621567790582,
-                    "ST_Kappa": 0.22941176470588243,
-                    "ST_L": 0.7794117647058824,
-                    "ST_R": 0.45,
-                    "U-M4": -0.4411764705882353,
-                    "U-SN": 4.411764705882353,
-                    "U-ST": 7.5,
-                    "U_ACC": 68.97058823529412,
-                    "U_AUC": 0.7730795847750865,
-                    "U_F1": 0.6891404999144205,
-                    "U_Kappa": 0.37941176470588234,
-                    "U_L": 0.7323529411764705,
-                    "U_R": 0.6470588235294118
-                  }
-                },
-                {
-                  "costs": {
-                    "SN": [
-                      190.196,
-                      1555,
-                      false,
-                      1
-                    ],
-                    "ST": [
-                      460.176,
-                      1555,
-                      false,
-                      3
-                    ],
-                    "U": [
-                      325.262,
-                      1553,
-                      false,
-                      4
-                    ]
-                  },
-                  "outer": 2,
-                  "pairs": {
-                    "SN vs M4 0": {
-                      "fixed": 6,
-                      "left": 65,
-                      "lost": 10,
-                      "n": 120,
-                      "right": 69
-                    },
-                    "SN vs M4 1": {
-                      "fixed": 9,
-                      "left": 63,
-                      "lost": 12,
-                      "n": 120,
-                      "right": 66
-                    },
-                    "SN vs M4 2": {
-                      "fixed": 5,
-                      "left": 108,
-                      "lost": 15,
-                      "n": 160,
-                      "right": 118
-                    },
-                    "SN vs M4 3": {
-                      "fixed": 16,
-                      "left": 105,
-                      "lost": 26,
-                      "n": 160,
-                      "right": 115
-                    },
-                    "SN vs M4 4": {
-                      "fixed": 6,
-                      "left": 74,
-                      "lost": 26,
-                      "n": 160,
-                      "right": 94
-                    },
-                    "SN vs M4 all": {
-                      "fixed": 42,
-                      "left": 415,
-                      "lost": 89,
-                      "n": 720,
-                      "right": 462
-                    },
-                    "SN vs U 0": {
-                      "fixed": 5,
-                      "left": 65,
-                      "lost": 10,
-                      "n": 120,
-                      "right": 70
-                    },
-                    "SN vs U 1": {
-                      "fixed": 8,
-                      "left": 63,
-                      "lost": 12,
-                      "n": 120,
-                      "right": 67
-                    },
-                    "SN vs U 2": {
-                      "fixed": 5,
-                      "left": 108,
-                      "lost": 15,
-                      "n": 160,
-                      "right": 118
-                    },
-                    "SN vs U 3": {
-                      "fixed": 16,
-                      "left": 105,
-                      "lost": 25,
-                      "n": 160,
-                      "right": 114
-                    },
-                    "SN vs U 4": {
+                    "C vs U all": {
                       "fixed": 7,
                       "left": 74,
-                      "lost": 27,
-                      "n": 160,
-                      "right": 94
+                      "lost": 1,
+                      "n": 100,
+                      "right": 68
                     },
-                    "SN vs U all": {
-                      "fixed": 41,
-                      "left": 415,
-                      "lost": 89,
-                      "n": 720,
-                      "right": 463
+                    "F vs C A": {
+                      "fixed": 4,
+                      "left": 37,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 37
                     },
-                    "ST vs M4 0": {
-                      "fixed": 14,
-                      "left": 66,
-                      "lost": 17,
-                      "n": 120,
-                      "right": 69
+                    "F vs C B": {
+                      "fixed": 2,
+                      "left": 37,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 37
                     },
-                    "ST vs M4 1": {
-                      "fixed": 10,
-                      "left": 60,
-                      "lost": 16,
-                      "n": 120,
-                      "right": 66
-                    },
-                    "ST vs M4 2": {
-                      "fixed": 8,
-                      "left": 102,
-                      "lost": 24,
-                      "n": 160,
-                      "right": 118
-                    },
-                    "ST vs M4 3": {
-                      "fixed": 16,
-                      "left": 105,
-                      "lost": 26,
-                      "n": 160,
-                      "right": 115
-                    },
-                    "ST vs M4 4": {
-                      "fixed": 12,
-                      "left": 76,
-                      "lost": 30,
-                      "n": 160,
-                      "right": 94
-                    },
-                    "ST vs M4 all": {
-                      "fixed": 60,
-                      "left": 409,
-                      "lost": 113,
-                      "n": 720,
-                      "right": 462
-                    },
-                    "ST vs SN 0": {
-                      "fixed": 10,
-                      "left": 66,
-                      "lost": 9,
-                      "n": 120,
-                      "right": 65
-                    },
-                    "ST vs SN 1": {
+                    "F vs C all": {
                       "fixed": 6,
-                      "left": 60,
-                      "lost": 9,
-                      "n": 120,
-                      "right": 63
-                    },
-                    "ST vs SN 2": {
-                      "fixed": 7,
-                      "left": 102,
-                      "lost": 13,
-                      "n": 160,
-                      "right": 108
-                    },
-                    "ST vs SN 3": {
-                      "fixed": 9,
-                      "left": 105,
-                      "lost": 9,
-                      "n": 160,
-                      "right": 105
-                    },
-                    "ST vs SN 4": {
-                      "fixed": 9,
-                      "left": 76,
-                      "lost": 7,
-                      "n": 160,
+                      "left": 74,
+                      "lost": 6,
+                      "n": 100,
                       "right": 74
                     },
-                    "ST vs SN all": {
-                      "fixed": 41,
-                      "left": 409,
-                      "lost": 47,
-                      "n": 720,
-                      "right": 415
-                    },
-                    "ST vs U 0": {
-                      "fixed": 13,
-                      "left": 66,
-                      "lost": 17,
-                      "n": 120,
-                      "right": 70
-                    },
-                    "ST vs U 1": {
-                      "fixed": 10,
-                      "left": 60,
-                      "lost": 17,
-                      "n": 120,
-                      "right": 67
-                    },
-                    "ST vs U 2": {
-                      "fixed": 8,
-                      "left": 102,
-                      "lost": 24,
-                      "n": 160,
-                      "right": 118
-                    },
-                    "ST vs U 3": {
-                      "fixed": 16,
-                      "left": 105,
-                      "lost": 25,
-                      "n": 160,
-                      "right": 114
-                    },
-                    "ST vs U 4": {
-                      "fixed": 13,
-                      "left": 76,
-                      "lost": 31,
-                      "n": 160,
-                      "right": 94
-                    },
-                    "ST vs U all": {
-                      "fixed": 60,
-                      "left": 409,
-                      "lost": 114,
-                      "n": 720,
-                      "right": 463
-                    },
-                    "U vs M4 0": {
-                      "fixed": 1,
-                      "left": 70,
-                      "lost": 0,
-                      "n": 120,
-                      "right": 69
-                    },
-                    "U vs M4 1": {
+                    "F vs N A": {
                       "fixed": 2,
-                      "left": 67,
-                      "lost": 1,
-                      "n": 120,
-                      "right": 66
+                      "left": 37,
+                      "lost": 7,
+                      "n": 50,
+                      "right": 42
                     },
-                    "U vs M4 2": {
-                      "fixed": 0,
-                      "left": 118,
-                      "lost": 0,
-                      "n": 160,
-                      "right": 118
-                    },
-                    "U vs M4 3": {
-                      "fixed": 0,
-                      "left": 114,
-                      "lost": 1,
-                      "n": 160,
-                      "right": 115
-                    },
-                    "U vs M4 4": {
-                      "fixed": 2,
-                      "left": 94,
-                      "lost": 2,
-                      "n": 160,
-                      "right": 94
-                    },
-                    "U vs M4 all": {
+                    "F vs N B": {
                       "fixed": 5,
-                      "left": 463,
-                      "lost": 4,
-                      "n": 720,
-                      "right": 462
-                    }
-                  },
-                  "seed": 1,
-                  "stats": {
-                    "M4": {
-                      "ACC": 64.16666666666667,
-                      "AUC": 0.7036265432098765,
-                      "F1": 0.6413899613899614,
-                      "Kappa": 0.28333333333333344,
-                      "L": 0.6138888888888889,
-                      "R": 0.6694444444444444
-                    },
-                    "SN": {
-                      "ACC": 57.638888888888886,
-                      "AUC": 0.6160802469135802,
-                      "F1": 0.5762507453239964,
-                      "Kappa": 0.15277777777777768,
-                      "L": 0.5583333333333333,
-                      "R": 0.5944444444444444
-                    },
-                    "ST": {
-                      "ACC": 56.80555555555556,
-                      "AUC": 0.5821064814814815,
-                      "F1": 0.5642825314110809,
-                      "Kappa": 0.13611111111111107,
-                      "L": 0.475,
-                      "R": 0.6611111111111111
-                    },
-                    "U": {
-                      "ACC": 64.30555555555556,
-                      "AUC": 0.711141975308642,
-                      "F1": 0.642751646365832,
-                      "Kappa": 0.2861111111111112,
-                      "L": 0.6138888888888889,
-                      "R": 0.6722222222222223
-                    }
-                  },
-                  "values": {
-                    "M4-SN": 6.527777777777778,
-                    "M4-ST": 7.361111111111111,
-                    "M4-U": -0.1388888888888889,
-                    "M4_ACC": 64.16666666666667,
-                    "M4_AUC": 0.7036265432098765,
-                    "M4_F1": 0.6413899613899614,
-                    "M4_Kappa": 0.28333333333333344,
-                    "M4_L": 0.6138888888888889,
-                    "M4_R": 0.6694444444444444,
-                    "SN-M4": -6.527777777777778,
-                    "SN-ST": 0.8333333333333334,
-                    "SN-U": -6.666666666666667,
-                    "SN_ACC": 57.638888888888886,
-                    "SN_AUC": 0.6160802469135802,
-                    "SN_F1": 0.5762507453239964,
-                    "SN_Kappa": 0.15277777777777768,
-                    "SN_L": 0.5583333333333333,
-                    "SN_R": 0.5944444444444444,
-                    "ST-M4": -7.361111111111111,
-                    "ST-SN": -0.8333333333333334,
-                    "ST-U": -7.5,
-                    "ST_ACC": 56.80555555555556,
-                    "ST_AUC": 0.5821064814814815,
-                    "ST_F1": 0.5642825314110809,
-                    "ST_Kappa": 0.13611111111111107,
-                    "ST_L": 0.475,
-                    "ST_R": 0.6611111111111111,
-                    "U-M4": 0.1388888888888889,
-                    "U-SN": 6.666666666666667,
-                    "U-ST": 7.5,
-                    "U_ACC": 64.30555555555556,
-                    "U_AUC": 0.711141975308642,
-                    "U_F1": 0.642751646365832,
-                    "U_Kappa": 0.2861111111111112,
-                    "U_L": 0.6138888888888889,
-                    "U_R": 0.6722222222222223
-                  }
-                },
-                {
-                  "costs": {
-                    "SN": [
-                      233.905,
-                      1555,
-                      false,
-                      9
-                    ],
-                    "ST": [
-                      452.595,
-                      1555,
-                      false,
-                      4
-                    ],
-                    "U": [
-                      289.944,
-                      1555,
-                      false,
-                      2
-                    ]
-                  },
-                  "outer": 3,
-                  "pairs": {
-                    "SN vs M4 0": {
-                      "fixed": 10,
-                      "left": 80,
-                      "lost": 10,
-                      "n": 120,
-                      "right": 80
-                    },
-                    "SN vs M4 1": {
-                      "fixed": 9,
-                      "left": 99,
-                      "lost": 13,
-                      "n": 140,
-                      "right": 103
-                    },
-                    "SN vs M4 2": {
-                      "fixed": 18,
-                      "left": 132,
-                      "lost": 5,
-                      "n": 160,
-                      "right": 119
-                    },
-                    "SN vs M4 3": {
-                      "fixed": 12,
-                      "left": 142,
-                      "lost": 3,
-                      "n": 160,
-                      "right": 133
-                    },
-                    "SN vs M4 4": {
-                      "fixed": 11,
-                      "left": 118,
-                      "lost": 11,
-                      "n": 160,
-                      "right": 118
-                    },
-                    "SN vs M4 all": {
-                      "fixed": 60,
-                      "left": 571,
-                      "lost": 42,
-                      "n": 740,
-                      "right": 553
-                    },
-                    "SN vs U 0": {
-                      "fixed": 11,
-                      "left": 80,
-                      "lost": 4,
-                      "n": 120,
-                      "right": 73
-                    },
-                    "SN vs U 1": {
-                      "fixed": 5,
-                      "left": 99,
-                      "lost": 9,
-                      "n": 140,
-                      "right": 103
-                    },
-                    "SN vs U 2": {
-                      "fixed": 17,
-                      "left": 132,
-                      "lost": 5,
-                      "n": 160,
-                      "right": 120
-                    },
-                    "SN vs U 3": {
-                      "fixed": 12,
-                      "left": 142,
-                      "lost": 2,
-                      "n": 160,
-                      "right": 132
-                    },
-                    "SN vs U 4": {
-                      "fixed": 11,
-                      "left": 118,
-                      "lost": 11,
-                      "n": 160,
-                      "right": 118
-                    },
-                    "SN vs U all": {
-                      "fixed": 56,
-                      "left": 571,
-                      "lost": 31,
-                      "n": 740,
-                      "right": 546
-                    },
-                    "ST vs M4 0": {
-                      "fixed": 9,
-                      "left": 79,
-                      "lost": 10,
-                      "n": 120,
-                      "right": 80
-                    },
-                    "ST vs M4 1": {
-                      "fixed": 13,
-                      "left": 98,
-                      "lost": 18,
-                      "n": 140,
-                      "right": 103
-                    },
-                    "ST vs M4 2": {
-                      "fixed": 22,
-                      "left": 136,
-                      "lost": 5,
-                      "n": 160,
-                      "right": 119
-                    },
-                    "ST vs M4 3": {
-                      "fixed": 17,
-                      "left": 146,
-                      "lost": 4,
-                      "n": 160,
-                      "right": 133
-                    },
-                    "ST vs M4 4": {
-                      "fixed": 16,
-                      "left": 121,
-                      "lost": 13,
-                      "n": 160,
-                      "right": 118
-                    },
-                    "ST vs M4 all": {
-                      "fixed": 77,
-                      "left": 580,
-                      "lost": 50,
-                      "n": 740,
-                      "right": 553
-                    },
-                    "ST vs SN 0": {
-                      "fixed": 1,
-                      "left": 79,
-                      "lost": 2,
-                      "n": 120,
-                      "right": 80
-                    },
-                    "ST vs SN 1": {
-                      "fixed": 6,
-                      "left": 98,
-                      "lost": 7,
-                      "n": 140,
-                      "right": 99
-                    },
-                    "ST vs SN 2": {
-                      "fixed": 8,
-                      "left": 136,
-                      "lost": 4,
-                      "n": 160,
-                      "right": 132
-                    },
-                    "ST vs SN 3": {
-                      "fixed": 7,
-                      "left": 146,
-                      "lost": 3,
-                      "n": 160,
-                      "right": 142
-                    },
-                    "ST vs SN 4": {
-                      "fixed": 7,
-                      "left": 121,
-                      "lost": 4,
-                      "n": 160,
-                      "right": 118
-                    },
-                    "ST vs SN all": {
-                      "fixed": 29,
-                      "left": 580,
-                      "lost": 20,
-                      "n": 740,
-                      "right": 571
-                    },
-                    "ST vs U 0": {
-                      "fixed": 10,
-                      "left": 79,
-                      "lost": 4,
-                      "n": 120,
-                      "right": 73
-                    },
-                    "ST vs U 1": {
-                      "fixed": 9,
-                      "left": 98,
-                      "lost": 14,
-                      "n": 140,
-                      "right": 103
-                    },
-                    "ST vs U 2": {
-                      "fixed": 22,
-                      "left": 136,
-                      "lost": 6,
-                      "n": 160,
-                      "right": 120
-                    },
-                    "ST vs U 3": {
-                      "fixed": 19,
-                      "left": 146,
-                      "lost": 5,
-                      "n": 160,
-                      "right": 132
-                    },
-                    "ST vs U 4": {
-                      "fixed": 16,
-                      "left": 121,
-                      "lost": 13,
-                      "n": 160,
-                      "right": 118
-                    },
-                    "ST vs U all": {
-                      "fixed": 76,
-                      "left": 580,
-                      "lost": 42,
-                      "n": 740,
-                      "right": 546
-                    },
-                    "U vs M4 0": {
-                      "fixed": 0,
-                      "left": 73,
-                      "lost": 7,
-                      "n": 120,
-                      "right": 80
-                    },
-                    "U vs M4 1": {
-                      "fixed": 4,
-                      "left": 103,
-                      "lost": 4,
-                      "n": 140,
-                      "right": 103
-                    },
-                    "U vs M4 2": {
-                      "fixed": 6,
-                      "left": 120,
-                      "lost": 5,
-                      "n": 160,
-                      "right": 119
-                    },
-                    "U vs M4 3": {
-                      "fixed": 4,
-                      "left": 132,
-                      "lost": 5,
-                      "n": 160,
-                      "right": 133
-                    },
-                    "U vs M4 4": {
-                      "fixed": 2,
-                      "left": 118,
-                      "lost": 2,
-                      "n": 160,
-                      "right": 118
-                    },
-                    "U vs M4 all": {
-                      "fixed": 16,
-                      "left": 546,
-                      "lost": 23,
-                      "n": 740,
-                      "right": 553
-                    }
-                  },
-                  "seed": 1,
-                  "stats": {
-                    "M4": {
-                      "ACC": 74.72972972972973,
-                      "AUC": 0.8159021183345507,
-                      "F1": 0.7467937516353742,
-                      "Kappa": 0.49459459459459465,
-                      "L": 0.7918918918918919,
-                      "R": 0.7027027027027027
-                    },
-                    "SN": {
-                      "ACC": 77.16216216216216,
-                      "AUC": 0.8622132943754566,
-                      "F1": 0.7696186162011204,
-                      "Kappa": 0.5432432432432432,
-                      "L": 0.8648648648648649,
-                      "R": 0.6783783783783783
-                    },
-                    "ST": {
-                      "ACC": 78.37837837837837,
-                      "AUC": 0.8602556610664719,
-                      "F1": 0.7812269031781227,
-                      "Kappa": 0.5675675675675675,
-                      "L": 0.8918918918918919,
-                      "R": 0.6756756756756757
-                    },
-                    "U": {
-                      "ACC": 73.78378378378379,
-                      "AUC": 0.8201460920379839,
-                      "F1": 0.7353322910828589,
-                      "Kappa": 0.4756756756756757,
-                      "L": 0.8351351351351352,
-                      "R": 0.6405405405405405
-                    }
-                  },
-                  "values": {
-                    "M4-SN": -2.4324324324324325,
-                    "M4-ST": -3.6486486486486487,
-                    "M4-U": 0.9459459459459459,
-                    "M4_ACC": 74.72972972972973,
-                    "M4_AUC": 0.8159021183345507,
-                    "M4_F1": 0.7467937516353742,
-                    "M4_Kappa": 0.49459459459459465,
-                    "M4_L": 0.7918918918918919,
-                    "M4_R": 0.7027027027027027,
-                    "SN-M4": 2.4324324324324325,
-                    "SN-ST": -1.2162162162162162,
-                    "SN-U": 3.3783783783783785,
-                    "SN_ACC": 77.16216216216216,
-                    "SN_AUC": 0.8622132943754566,
-                    "SN_F1": 0.7696186162011204,
-                    "SN_Kappa": 0.5432432432432432,
-                    "SN_L": 0.8648648648648649,
-                    "SN_R": 0.6783783783783783,
-                    "ST-M4": 3.6486486486486487,
-                    "ST-SN": 1.2162162162162162,
-                    "ST-U": 4.594594594594595,
-                    "ST_ACC": 78.37837837837837,
-                    "ST_AUC": 0.8602556610664719,
-                    "ST_F1": 0.7812269031781227,
-                    "ST_Kappa": 0.5675675675675675,
-                    "ST_L": 0.8918918918918919,
-                    "ST_R": 0.6756756756756757,
-                    "U-M4": -0.9459459459459459,
-                    "U-SN": -3.3783783783783785,
-                    "U-ST": -4.594594594594595,
-                    "U_ACC": 73.78378378378379,
-                    "U_AUC": 0.8201460920379839,
-                    "U_F1": 0.7353322910828589,
-                    "U_Kappa": 0.4756756756756757,
-                    "U_L": 0.8351351351351352,
-                    "U_R": 0.6405405405405405
-                  }
-                },
-                {
-                  "costs": {
-                    "SN": [
-                      203.121,
-                      1555,
-                      false,
-                      0
-                    ],
-                    "ST": [
-                      458.902,
-                      1555,
-                      false,
-                      6
-                    ],
-                    "U": [
-                      369.044,
-                      1555,
-                      false,
-                      4
-                    ]
-                  },
-                  "outer": 4,
-                  "pairs": {
-                    "SN vs M4 0": {
-                      "fixed": 10,
-                      "left": 77,
-                      "lost": 6,
-                      "n": 120,
-                      "right": 73
-                    },
-                    "SN vs M4 1": {
-                      "fixed": 18,
-                      "left": 103,
-                      "lost": 6,
-                      "n": 140,
-                      "right": 91
-                    },
-                    "SN vs M4 2": {
-                      "fixed": 11,
-                      "left": 122,
-                      "lost": 9,
-                      "n": 160,
-                      "right": 120
-                    },
-                    "SN vs M4 3": {
-                      "fixed": 1,
-                      "left": 158,
-                      "lost": 2,
-                      "n": 160,
-                      "right": 159
-                    },
-                    "SN vs M4 4": {
-                      "fixed": 1,
-                      "left": 156,
-                      "lost": 2,
-                      "n": 160,
-                      "right": 157
-                    },
-                    "SN vs M4 all": {
-                      "fixed": 41,
-                      "left": 616,
-                      "lost": 25,
-                      "n": 740,
-                      "right": 600
-                    },
-                    "SN vs U 0": {
-                      "fixed": 17,
-                      "left": 77,
-                      "lost": 9,
-                      "n": 120,
-                      "right": 69
-                    },
-                    "SN vs U 1": {
-                      "fixed": 20,
-                      "left": 103,
+                      "left": 37,
                       "lost": 8,
-                      "n": 140,
-                      "right": 91
+                      "n": 50,
+                      "right": 40
                     },
-                    "SN vs U 2": {
-                      "fixed": 8,
-                      "left": 122,
-                      "lost": 8,
-                      "n": 160,
-                      "right": 122
-                    },
-                    "SN vs U 3": {
-                      "fixed": 1,
-                      "left": 158,
-                      "lost": 2,
-                      "n": 160,
-                      "right": 159
-                    },
-                    "SN vs U 4": {
-                      "fixed": 4,
-                      "left": 156,
-                      "lost": 3,
-                      "n": 160,
-                      "right": 155
-                    },
-                    "SN vs U all": {
-                      "fixed": 50,
-                      "left": 616,
-                      "lost": 30,
-                      "n": 740,
-                      "right": 596
-                    },
-                    "ST vs M4 0": {
-                      "fixed": 11,
-                      "left": 80,
-                      "lost": 4,
-                      "n": 120,
-                      "right": 73
-                    },
-                    "ST vs M4 1": {
-                      "fixed": 17,
-                      "left": 103,
-                      "lost": 5,
-                      "n": 140,
-                      "right": 91
-                    },
-                    "ST vs M4 2": {
-                      "fixed": 8,
-                      "left": 115,
-                      "lost": 13,
-                      "n": 160,
-                      "right": 120
-                    },
-                    "ST vs M4 3": {
-                      "fixed": 0,
-                      "left": 157,
-                      "lost": 2,
-                      "n": 160,
-                      "right": 159
-                    },
-                    "ST vs M4 4": {
-                      "fixed": 2,
-                      "left": 152,
-                      "lost": 7,
-                      "n": 160,
-                      "right": 157
-                    },
-                    "ST vs M4 all": {
-                      "fixed": 38,
-                      "left": 607,
-                      "lost": 31,
-                      "n": 740,
-                      "right": 600
-                    },
-                    "ST vs SN 0": {
-                      "fixed": 13,
-                      "left": 80,
-                      "lost": 10,
-                      "n": 120,
-                      "right": 77
-                    },
-                    "ST vs SN 1": {
+                    "F vs N all": {
                       "fixed": 7,
-                      "left": 103,
-                      "lost": 7,
-                      "n": 140,
-                      "right": 103
-                    },
-                    "ST vs SN 2": {
-                      "fixed": 4,
-                      "left": 115,
-                      "lost": 11,
-                      "n": 160,
-                      "right": 122
-                    },
-                    "ST vs SN 3": {
-                      "fixed": 2,
-                      "left": 157,
-                      "lost": 3,
-                      "n": 160,
-                      "right": 158
-                    },
-                    "ST vs SN 4": {
-                      "fixed": 2,
-                      "left": 152,
-                      "lost": 6,
-                      "n": 160,
-                      "right": 156
-                    },
-                    "ST vs SN all": {
-                      "fixed": 28,
-                      "left": 607,
-                      "lost": 37,
-                      "n": 740,
-                      "right": 616
-                    },
-                    "ST vs U 0": {
-                      "fixed": 17,
-                      "left": 80,
-                      "lost": 6,
-                      "n": 120,
-                      "right": 69
-                    },
-                    "ST vs U 1": {
-                      "fixed": 20,
-                      "left": 103,
-                      "lost": 8,
-                      "n": 140,
-                      "right": 91
-                    },
-                    "ST vs U 2": {
-                      "fixed": 8,
-                      "left": 115,
+                      "left": 74,
                       "lost": 15,
-                      "n": 160,
-                      "right": 122
+                      "n": 100,
+                      "right": 82
                     },
-                    "ST vs U 3": {
+                    "F vs SF A": {
                       "fixed": 0,
-                      "left": 157,
+                      "left": 37,
                       "lost": 2,
-                      "n": 160,
-                      "right": 159
+                      "n": 50,
+                      "right": 39
                     },
-                    "ST vs U 4": {
-                      "fixed": 3,
-                      "left": 152,
-                      "lost": 6,
-                      "n": 160,
-                      "right": 155
-                    },
-                    "ST vs U all": {
-                      "fixed": 48,
-                      "left": 607,
-                      "lost": 37,
-                      "n": 740,
-                      "right": 596
-                    },
-                    "U vs M4 0": {
-                      "fixed": 5,
-                      "left": 69,
-                      "lost": 9,
-                      "n": 120,
-                      "right": 73
-                    },
-                    "U vs M4 1": {
-                      "fixed": 3,
-                      "left": 91,
-                      "lost": 3,
-                      "n": 140,
-                      "right": 91
-                    },
-                    "U vs M4 2": {
-                      "fixed": 4,
-                      "left": 122,
-                      "lost": 2,
-                      "n": 160,
-                      "right": 120
-                    },
-                    "U vs M4 3": {
-                      "fixed": 0,
-                      "left": 159,
+                    "F vs SF B": {
+                      "fixed": 1,
+                      "left": 37,
                       "lost": 0,
-                      "n": 160,
-                      "right": 159
+                      "n": 50,
+                      "right": 36
                     },
-                    "U vs M4 4": {
+                    "F vs SF all": {
                       "fixed": 1,
-                      "left": 155,
-                      "lost": 3,
-                      "n": 160,
-                      "right": 157
-                    },
-                    "U vs M4 all": {
-                      "fixed": 13,
-                      "left": 596,
-                      "lost": 17,
-                      "n": 740,
-                      "right": 600
-                    }
-                  },
-                  "seed": 1,
-                  "stats": {
-                    "M4": {
-                      "ACC": 81.08108108108108,
-                      "AUC": 0.8906720233747261,
-                      "F1": 0.80987197556965,
-                      "Kappa": 0.6216216216216217,
-                      "L": 0.7405405405405405,
-                      "R": 0.8810810810810811
-                    },
-                    "SN": {
-                      "ACC": 83.24324324324324,
-                      "AUC": 0.9028853177501827,
-                      "F1": 0.8323540588733959,
-                      "Kappa": 0.664864864864865,
-                      "L": 0.8108108108108109,
-                      "R": 0.8540540540540541
-                    },
-                    "ST": {
-                      "ACC": 82.02702702702703,
-                      "AUC": 0.9006135865595325,
-                      "F1": 0.8199543025653127,
-                      "Kappa": 0.6405405405405404,
-                      "L": 0.7783783783783784,
-                      "R": 0.8621621621621621
-                    },
-                    "U": {
-                      "ACC": 80.54054054054055,
-                      "AUC": 0.8956829802775749,
-                      "F1": 0.8031042128603104,
-                      "Kappa": 0.6108108108108108,
-                      "L": 0.6972972972972973,
-                      "R": 0.9135135135135135
-                    }
-                  },
-                  "values": {
-                    "M4-SN": -2.1621621621621623,
-                    "M4-ST": -0.9459459459459459,
-                    "M4-U": 0.5405405405405406,
-                    "M4_ACC": 81.08108108108108,
-                    "M4_AUC": 0.8906720233747261,
-                    "M4_F1": 0.80987197556965,
-                    "M4_Kappa": 0.6216216216216217,
-                    "M4_L": 0.7405405405405405,
-                    "M4_R": 0.8810810810810811,
-                    "SN-M4": 2.1621621621621623,
-                    "SN-ST": 1.2162162162162162,
-                    "SN-U": 2.7027027027027026,
-                    "SN_ACC": 83.24324324324324,
-                    "SN_AUC": 0.9028853177501827,
-                    "SN_F1": 0.8323540588733959,
-                    "SN_Kappa": 0.664864864864865,
-                    "SN_L": 0.8108108108108109,
-                    "SN_R": 0.8540540540540541,
-                    "ST-M4": 0.9459459459459459,
-                    "ST-SN": -1.2162162162162162,
-                    "ST-U": 1.4864864864864864,
-                    "ST_ACC": 82.02702702702703,
-                    "ST_AUC": 0.9006135865595325,
-                    "ST_F1": 0.8199543025653127,
-                    "ST_Kappa": 0.6405405405405404,
-                    "ST_L": 0.7783783783783784,
-                    "ST_R": 0.8621621621621621,
-                    "U-M4": -0.5405405405405406,
-                    "U-SN": -2.7027027027027026,
-                    "U-ST": -1.4864864864864864,
-                    "U_ACC": 80.54054054054055,
-                    "U_AUC": 0.8956829802775749,
-                    "U_F1": 0.8031042128603104,
-                    "U_Kappa": 0.6108108108108108,
-                    "U_L": 0.6972972972972973,
-                    "U_R": 0.9135135135135135
-                  }
-                },
-                {
-                  "costs": {
-                    "SN": [
-                      356.333,
-                      1555,
-                      false,
-                      3
-                    ],
-                    "ST": [
-                      461.387,
-                      1555,
-                      false,
-                      4
-                    ],
-                    "U": [
-                      330.473,
-                      1553,
-                      false,
-                      5
-                    ]
-                  },
-                  "outer": 5,
-                  "pairs": {
-                    "SN vs M4 0": {
-                      "fixed": 9,
-                      "left": 84,
-                      "lost": 11,
-                      "n": 120,
-                      "right": 86
-                    },
-                    "SN vs M4 1": {
-                      "fixed": 6,
-                      "left": 84,
-                      "lost": 12,
-                      "n": 120,
-                      "right": 90
-                    },
-                    "SN vs M4 2": {
-                      "fixed": 10,
-                      "left": 111,
-                      "lost": 14,
-                      "n": 160,
-                      "right": 115
-                    },
-                    "SN vs M4 3": {
-                      "fixed": 22,
-                      "left": 122,
-                      "lost": 8,
-                      "n": 160,
-                      "right": 108
-                    },
-                    "SN vs M4 4": {
-                      "fixed": 12,
-                      "left": 110,
-                      "lost": 7,
-                      "n": 160,
-                      "right": 105
-                    },
-                    "SN vs M4 all": {
-                      "fixed": 59,
-                      "left": 511,
-                      "lost": 52,
-                      "n": 720,
-                      "right": 504
-                    },
-                    "SN vs U 0": {
-                      "fixed": 8,
-                      "left": 84,
-                      "lost": 10,
-                      "n": 120,
-                      "right": 86
-                    },
-                    "SN vs U 1": {
-                      "fixed": 7,
-                      "left": 84,
-                      "lost": 13,
-                      "n": 120,
-                      "right": 90
-                    },
-                    "SN vs U 2": {
-                      "fixed": 15,
-                      "left": 111,
-                      "lost": 12,
-                      "n": 160,
-                      "right": 108
-                    },
-                    "SN vs U 3": {
-                      "fixed": 22,
-                      "left": 122,
-                      "lost": 5,
-                      "n": 160,
-                      "right": 105
-                    },
-                    "SN vs U 4": {
-                      "fixed": 16,
-                      "left": 110,
-                      "lost": 8,
-                      "n": 160,
-                      "right": 102
-                    },
-                    "SN vs U all": {
-                      "fixed": 68,
-                      "left": 511,
-                      "lost": 48,
-                      "n": 720,
-                      "right": 491
-                    },
-                    "ST vs M4 0": {
-                      "fixed": 12,
-                      "left": 83,
-                      "lost": 15,
-                      "n": 120,
-                      "right": 86
-                    },
-                    "ST vs M4 1": {
-                      "fixed": 5,
-                      "left": 77,
-                      "lost": 18,
-                      "n": 120,
-                      "right": 90
-                    },
-                    "ST vs M4 2": {
-                      "fixed": 9,
-                      "left": 106,
-                      "lost": 18,
-                      "n": 160,
-                      "right": 115
-                    },
-                    "ST vs M4 3": {
-                      "fixed": 25,
-                      "left": 125,
-                      "lost": 8,
-                      "n": 160,
-                      "right": 108
-                    },
-                    "ST vs M4 4": {
-                      "fixed": 13,
-                      "left": 107,
-                      "lost": 11,
-                      "n": 160,
-                      "right": 105
-                    },
-                    "ST vs M4 all": {
-                      "fixed": 64,
-                      "left": 498,
-                      "lost": 70,
-                      "n": 720,
-                      "right": 504
-                    },
-                    "ST vs SN 0": {
-                      "fixed": 6,
-                      "left": 83,
-                      "lost": 7,
-                      "n": 120,
-                      "right": 84
-                    },
-                    "ST vs SN 1": {
-                      "fixed": 4,
-                      "left": 77,
-                      "lost": 11,
-                      "n": 120,
-                      "right": 84
-                    },
-                    "ST vs SN 2": {
-                      "fixed": 4,
-                      "left": 106,
-                      "lost": 9,
-                      "n": 160,
-                      "right": 111
-                    },
-                    "ST vs SN 3": {
-                      "fixed": 7,
-                      "left": 125,
-                      "lost": 4,
-                      "n": 160,
-                      "right": 122
-                    },
-                    "ST vs SN 4": {
-                      "fixed": 4,
-                      "left": 107,
-                      "lost": 7,
-                      "n": 160,
-                      "right": 110
-                    },
-                    "ST vs SN all": {
-                      "fixed": 25,
-                      "left": 498,
-                      "lost": 38,
-                      "n": 720,
-                      "right": 511
-                    },
-                    "ST vs U 0": {
-                      "fixed": 11,
-                      "left": 83,
-                      "lost": 14,
-                      "n": 120,
-                      "right": 86
-                    },
-                    "ST vs U 1": {
-                      "fixed": 6,
-                      "left": 77,
-                      "lost": 19,
-                      "n": 120,
-                      "right": 90
-                    },
-                    "ST vs U 2": {
-                      "fixed": 15,
-                      "left": 106,
-                      "lost": 17,
-                      "n": 160,
-                      "right": 108
-                    },
-                    "ST vs U 3": {
-                      "fixed": 27,
-                      "left": 125,
-                      "lost": 7,
-                      "n": 160,
-                      "right": 105
-                    },
-                    "ST vs U 4": {
-                      "fixed": 16,
-                      "left": 107,
-                      "lost": 11,
-                      "n": 160,
-                      "right": 102
-                    },
-                    "ST vs U all": {
-                      "fixed": 75,
-                      "left": 498,
-                      "lost": 68,
-                      "n": 720,
-                      "right": 491
-                    },
-                    "U vs M4 0": {
-                      "fixed": 1,
-                      "left": 86,
-                      "lost": 1,
-                      "n": 120,
-                      "right": 86
-                    },
-                    "U vs M4 1": {
-                      "fixed": 2,
-                      "left": 90,
+                      "left": 74,
                       "lost": 2,
-                      "n": 120,
-                      "right": 90
+                      "n": 100,
+                      "right": 75
                     },
-                    "U vs M4 2": {
-                      "fixed": 1,
-                      "left": 108,
+                    "F vs SN A": {
+                      "fixed": 2,
+                      "left": 37,
                       "lost": 8,
-                      "n": 160,
-                      "right": 115
+                      "n": 50,
+                      "right": 43
                     },
-                    "U vs M4 3": {
+                    "F vs SN B": {
                       "fixed": 5,
-                      "left": 105,
+                      "left": 37,
                       "lost": 8,
-                      "n": 160,
-                      "right": 108
+                      "n": 50,
+                      "right": 40
                     },
-                    "U vs M4 4": {
-                      "fixed": 1,
-                      "left": 102,
-                      "lost": 4,
-                      "n": 160,
-                      "right": 105
-                    },
-                    "U vs M4 all": {
-                      "fixed": 10,
-                      "left": 491,
-                      "lost": 23,
-                      "n": 720,
-                      "right": 504
-                    }
-                  },
-                  "seed": 1,
-                  "stats": {
-                    "M4": {
-                      "ACC": 70.0,
-                      "AUC": 0.7867978395061729,
-                      "F1": 0.6917197250216065,
-                      "Kappa": 0.3999999999999999,
-                      "L": 0.8638888888888889,
-                      "R": 0.5361111111111111
-                    },
-                    "SN": {
-                      "ACC": 70.97222222222223,
-                      "AUC": 0.788449074074074,
-                      "F1": 0.7009960836209517,
-                      "Kappa": 0.4194444444444445,
-                      "L": 0.8805555555555555,
-                      "R": 0.5388888888888889
-                    },
-                    "ST": {
-                      "ACC": 69.16666666666667,
-                      "AUC": 0.7948456790123457,
-                      "F1": 0.6822418015840199,
-                      "Kappa": 0.3833333333333333,
-                      "L": 0.8638888888888889,
-                      "R": 0.5194444444444445
-                    },
-                    "U": {
-                      "ACC": 68.19444444444444,
-                      "AUC": 0.763449074074074,
-                      "F1": 0.6747614660983015,
-                      "Kappa": 0.36388888888888893,
-                      "L": 0.8305555555555556,
-                      "R": 0.5333333333333333
-                    }
-                  },
-                  "values": {
-                    "M4-SN": -0.9722222222222222,
-                    "M4-ST": 0.8333333333333334,
-                    "M4-U": 1.8055555555555556,
-                    "M4_ACC": 70.0,
-                    "M4_AUC": 0.7867978395061729,
-                    "M4_F1": 0.6917197250216065,
-                    "M4_Kappa": 0.3999999999999999,
-                    "M4_L": 0.8638888888888889,
-                    "M4_R": 0.5361111111111111,
-                    "SN-M4": 0.9722222222222222,
-                    "SN-ST": 1.8055555555555556,
-                    "SN-U": 2.7777777777777777,
-                    "SN_ACC": 70.97222222222223,
-                    "SN_AUC": 0.788449074074074,
-                    "SN_F1": 0.7009960836209517,
-                    "SN_Kappa": 0.4194444444444445,
-                    "SN_L": 0.8805555555555555,
-                    "SN_R": 0.5388888888888889,
-                    "ST-M4": -0.8333333333333334,
-                    "ST-SN": -1.8055555555555556,
-                    "ST-U": 0.9722222222222222,
-                    "ST_ACC": 69.16666666666667,
-                    "ST_AUC": 0.7948456790123457,
-                    "ST_F1": 0.6822418015840199,
-                    "ST_Kappa": 0.3833333333333333,
-                    "ST_L": 0.8638888888888889,
-                    "ST_R": 0.5194444444444445,
-                    "U-M4": -1.8055555555555556,
-                    "U-SN": -2.7777777777777777,
-                    "U-ST": -0.9722222222222222,
-                    "U_ACC": 68.19444444444444,
-                    "U_AUC": 0.763449074074074,
-                    "U_F1": 0.6747614660983015,
-                    "U_Kappa": 0.36388888888888893,
-                    "U_L": 0.8305555555555556,
-                    "U_R": 0.5333333333333333
-                  }
-                },
-                {
-                  "costs": {
-                    "SN": [
-                      378.795,
-                      1555,
-                      false,
-                      1
-                    ],
-                    "ST": [
-                      460.367,
-                      1555,
-                      false,
-                      2
-                    ],
-                    "U": [
-                      251.539,
-                      1553,
-                      false,
-                      7
-                    ]
-                  },
-                  "outer": 6,
-                  "pairs": {
-                    "SN vs M4 0": {
-                      "fixed": 9,
-                      "left": 81,
-                      "lost": 7,
-                      "n": 120,
-                      "right": 79
-                    },
-                    "SN vs M4 1": {
-                      "fixed": 4,
-                      "left": 88,
-                      "lost": 10,
-                      "n": 120,
-                      "right": 94
-                    },
-                    "SN vs M4 2": {
-                      "fixed": 4,
-                      "left": 144,
-                      "lost": 8,
-                      "n": 160,
-                      "right": 148
-                    },
-                    "SN vs M4 3": {
-                      "fixed": 6,
-                      "left": 139,
-                      "lost": 12,
-                      "n": 160,
-                      "right": 145
-                    },
-                    "SN vs M4 4": {
-                      "fixed": 0,
-                      "left": 129,
-                      "lost": 11,
-                      "n": 160,
-                      "right": 140
-                    },
-                    "SN vs M4 all": {
-                      "fixed": 23,
-                      "left": 581,
-                      "lost": 48,
-                      "n": 720,
-                      "right": 606
-                    },
-                    "SN vs U 0": {
-                      "fixed": 4,
-                      "left": 81,
-                      "lost": 7,
-                      "n": 120,
-                      "right": 84
-                    },
-                    "SN vs U 1": {
-                      "fixed": 10,
-                      "left": 88,
-                      "lost": 13,
-                      "n": 120,
-                      "right": 91
-                    },
-                    "SN vs U 2": {
-                      "fixed": 5,
-                      "left": 144,
-                      "lost": 7,
-                      "n": 160,
-                      "right": 146
-                    },
-                    "SN vs U 3": {
-                      "fixed": 5,
-                      "left": 139,
-                      "lost": 10,
-                      "n": 160,
-                      "right": 144
-                    },
-                    "SN vs U 4": {
-                      "fixed": 1,
-                      "left": 129,
-                      "lost": 12,
-                      "n": 160,
-                      "right": 140
-                    },
-                    "SN vs U all": {
-                      "fixed": 25,
-                      "left": 581,
-                      "lost": 49,
-                      "n": 720,
-                      "right": 605
-                    },
-                    "ST vs M4 0": {
-                      "fixed": 11,
-                      "left": 78,
-                      "lost": 12,
-                      "n": 120,
-                      "right": 79
-                    },
-                    "ST vs M4 1": {
+                    "F vs SN all": {
                       "fixed": 7,
-                      "left": 81,
-                      "lost": 20,
-                      "n": 120,
-                      "right": 94
+                      "left": 74,
+                      "lost": 16,
+                      "n": 100,
+                      "right": 83
                     },
-                    "ST vs M4 2": {
-                      "fixed": 3,
-                      "left": 136,
-                      "lost": 15,
-                      "n": 160,
-                      "right": 148
-                    },
-                    "ST vs M4 3": {
-                      "fixed": 4,
-                      "left": 126,
-                      "lost": 23,
-                      "n": 160,
-                      "right": 145
-                    },
-                    "ST vs M4 4": {
-                      "fixed": 6,
-                      "left": 134,
-                      "lost": 12,
-                      "n": 160,
-                      "right": 140
-                    },
-                    "ST vs M4 all": {
-                      "fixed": 31,
-                      "left": 555,
-                      "lost": 82,
-                      "n": 720,
-                      "right": 606
-                    },
-                    "ST vs SN 0": {
-                      "fixed": 4,
-                      "left": 78,
+                    "F vs ST A": {
+                      "fixed": 1,
+                      "left": 37,
                       "lost": 7,
-                      "n": 120,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "F vs ST B": {
+                      "fixed": 5,
+                      "left": 37,
+                      "lost": 6,
+                      "n": 50,
+                      "right": 38
+                    },
+                    "F vs ST all": {
+                      "fixed": 6,
+                      "left": 74,
+                      "lost": 13,
+                      "n": 100,
                       "right": 81
                     },
-                    "ST vs SN 1": {
-                      "fixed": 5,
-                      "left": 81,
-                      "lost": 12,
-                      "n": 120,
-                      "right": 88
-                    },
-                    "ST vs SN 2": {
-                      "fixed": 0,
-                      "left": 136,
-                      "lost": 8,
-                      "n": 160,
-                      "right": 144
-                    },
-                    "ST vs SN 3": {
-                      "fixed": 0,
-                      "left": 126,
-                      "lost": 13,
-                      "n": 160,
-                      "right": 139
-                    },
-                    "ST vs SN 4": {
-                      "fixed": 10,
-                      "left": 134,
-                      "lost": 5,
-                      "n": 160,
-                      "right": 129
-                    },
-                    "ST vs SN all": {
-                      "fixed": 19,
-                      "left": 555,
-                      "lost": 45,
-                      "n": 720,
-                      "right": 581
-                    },
-                    "ST vs U 0": {
+                    "F vs U A": {
                       "fixed": 4,
-                      "left": 78,
-                      "lost": 10,
-                      "n": 120,
-                      "right": 84
+                      "left": 37,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 34
                     },
-                    "ST vs U 1": {
-                      "fixed": 6,
-                      "left": 81,
-                      "lost": 16,
-                      "n": 120,
-                      "right": 91
+                    "F vs U B": {
+                      "fixed": 4,
+                      "left": 37,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 34
                     },
-                    "ST vs U 2": {
-                      "fixed": 3,
-                      "left": 136,
-                      "lost": 13,
-                      "n": 160,
-                      "right": 146
-                    },
-                    "ST vs U 3": {
-                      "fixed": 1,
-                      "left": 126,
-                      "lost": 19,
-                      "n": 160,
-                      "right": 144
-                    },
-                    "ST vs U 4": {
-                      "fixed": 5,
-                      "left": 134,
-                      "lost": 11,
-                      "n": 160,
-                      "right": 140
-                    },
-                    "ST vs U all": {
-                      "fixed": 19,
-                      "left": 555,
-                      "lost": 69,
-                      "n": 720,
-                      "right": 605
-                    },
-                    "U vs M4 0": {
+                    "F vs U all": {
                       "fixed": 8,
-                      "left": 84,
-                      "lost": 3,
-                      "n": 120,
-                      "right": 79
-                    },
-                    "U vs M4 1": {
-                      "fixed": 7,
-                      "left": 91,
-                      "lost": 10,
-                      "n": 120,
-                      "right": 94
-                    },
-                    "U vs M4 2": {
-                      "fixed": 1,
-                      "left": 146,
-                      "lost": 3,
-                      "n": 160,
-                      "right": 148
-                    },
-                    "U vs M4 3": {
-                      "fixed": 6,
-                      "left": 144,
-                      "lost": 7,
-                      "n": 160,
-                      "right": 145
-                    },
-                    "U vs M4 4": {
-                      "fixed": 4,
-                      "left": 140,
-                      "lost": 4,
-                      "n": 160,
-                      "right": 140
-                    },
-                    "U vs M4 all": {
-                      "fixed": 26,
-                      "left": 605,
-                      "lost": 27,
-                      "n": 720,
-                      "right": 606
-                    }
-                  },
-                  "seed": 1,
-                  "stats": {
-                    "M4": {
-                      "ACC": 84.16666666666667,
-                      "AUC": 0.9204012345679012,
-                      "F1": 0.8411764705882353,
-                      "Kappa": 0.6833333333333333,
-                      "L": 0.7861111111111111,
-                      "R": 0.8972222222222223
-                    },
-                    "SN": {
-                      "ACC": 80.69444444444444,
-                      "AUC": 0.8871064814814815,
-                      "F1": 0.8065380399798188,
-                      "Kappa": 0.6138888888888889,
-                      "L": 0.7611111111111111,
-                      "R": 0.8527777777777777
-                    },
-                    "ST": {
-                      "ACC": 77.08333333333333,
-                      "AUC": 0.8533564814814815,
-                      "F1": 0.7707055051909726,
-                      "Kappa": 0.5416666666666667,
-                      "L": 0.7944444444444444,
-                      "R": 0.7472222222222222
-                    },
-                    "U": {
-                      "ACC": 84.02777777777777,
-                      "AUC": 0.9143132716049382,
-                      "F1": 0.8402256908598675,
-                      "Kappa": 0.6805555555555556,
-                      "L": 0.8583333333333333,
-                      "R": 0.8222222222222222
-                    }
-                  },
-                  "values": {
-                    "M4-SN": 3.4722222222222223,
-                    "M4-ST": 7.083333333333333,
-                    "M4-U": 0.1388888888888889,
-                    "M4_ACC": 84.16666666666667,
-                    "M4_AUC": 0.9204012345679012,
-                    "M4_F1": 0.8411764705882353,
-                    "M4_Kappa": 0.6833333333333333,
-                    "M4_L": 0.7861111111111111,
-                    "M4_R": 0.8972222222222223,
-                    "SN-M4": -3.4722222222222223,
-                    "SN-ST": 3.611111111111111,
-                    "SN-U": -3.3333333333333335,
-                    "SN_ACC": 80.69444444444444,
-                    "SN_AUC": 0.8871064814814815,
-                    "SN_F1": 0.8065380399798188,
-                    "SN_Kappa": 0.6138888888888889,
-                    "SN_L": 0.7611111111111111,
-                    "SN_R": 0.8527777777777777,
-                    "ST-M4": -7.083333333333333,
-                    "ST-SN": -3.611111111111111,
-                    "ST-U": -6.944444444444445,
-                    "ST_ACC": 77.08333333333333,
-                    "ST_AUC": 0.8533564814814815,
-                    "ST_F1": 0.7707055051909726,
-                    "ST_Kappa": 0.5416666666666667,
-                    "ST_L": 0.7944444444444444,
-                    "ST_R": 0.7472222222222222,
-                    "U-M4": -0.1388888888888889,
-                    "U-SN": 3.3333333333333335,
-                    "U-ST": 6.944444444444445,
-                    "U_ACC": 84.02777777777777,
-                    "U_AUC": 0.9143132716049382,
-                    "U_F1": 0.8402256908598675,
-                    "U_Kappa": 0.6805555555555556,
-                    "U_L": 0.8583333333333333,
-                    "U_R": 0.8222222222222222
-                  }
-                },
-                {
-                  "costs": {
-                    "SN": [
-                      345.053,
-                      1555,
-                      false,
-                      5
-                    ],
-                    "ST": [
-                      469.589,
-                      1555,
-                      false,
-                      3
-                    ],
-                    "U": [
-                      329.537,
-                      1553,
-                      false,
-                      9
-                    ]
-                  },
-                  "outer": 7,
-                  "pairs": {
-                    "SN vs M4 0": {
-                      "fixed": 5,
-                      "left": 88,
-                      "lost": 10,
-                      "n": 160,
-                      "right": 93
-                    },
-                    "SN vs M4 1": {
-                      "fixed": 3,
-                      "left": 67,
-                      "lost": 7,
-                      "n": 120,
-                      "right": 71
-                    },
-                    "SN vs M4 2": {
-                      "fixed": 3,
-                      "left": 126,
-                      "lost": 3,
-                      "n": 160,
-                      "right": 126
-                    },
-                    "SN vs M4 3": {
-                      "fixed": 5,
-                      "left": 121,
-                      "lost": 3,
-                      "n": 160,
-                      "right": 119
-                    },
-                    "SN vs M4 4": {
-                      "fixed": 2,
-                      "left": 149,
-                      "lost": 6,
-                      "n": 160,
-                      "right": 153
-                    },
-                    "SN vs M4 all": {
-                      "fixed": 18,
-                      "left": 551,
-                      "lost": 29,
-                      "n": 760,
-                      "right": 562
-                    },
-                    "SN vs U 0": {
-                      "fixed": 5,
-                      "left": 88,
-                      "lost": 10,
-                      "n": 160,
-                      "right": 93
-                    },
-                    "SN vs U 1": {
-                      "fixed": 3,
-                      "left": 67,
-                      "lost": 7,
-                      "n": 120,
-                      "right": 71
-                    },
-                    "SN vs U 2": {
-                      "fixed": 2,
-                      "left": 126,
-                      "lost": 3,
-                      "n": 160,
-                      "right": 127
-                    },
-                    "SN vs U 3": {
-                      "fixed": 5,
-                      "left": 121,
-                      "lost": 3,
-                      "n": 160,
-                      "right": 119
-                    },
-                    "SN vs U 4": {
-                      "fixed": 2,
-                      "left": 149,
-                      "lost": 7,
-                      "n": 160,
-                      "right": 154
-                    },
-                    "SN vs U all": {
-                      "fixed": 17,
-                      "left": 551,
-                      "lost": 30,
-                      "n": 760,
-                      "right": 564
-                    },
-                    "ST vs M4 0": {
-                      "fixed": 4,
-                      "left": 83,
-                      "lost": 14,
-                      "n": 160,
-                      "right": 93
-                    },
-                    "ST vs M4 1": {
-                      "fixed": 3,
-                      "left": 61,
-                      "lost": 13,
-                      "n": 120,
-                      "right": 71
-                    },
-                    "ST vs M4 2": {
-                      "fixed": 2,
-                      "left": 125,
-                      "lost": 3,
-                      "n": 160,
-                      "right": 126
-                    },
-                    "ST vs M4 3": {
-                      "fixed": 5,
-                      "left": 119,
-                      "lost": 5,
-                      "n": 160,
-                      "right": 119
-                    },
-                    "ST vs M4 4": {
-                      "fixed": 2,
-                      "left": 147,
-                      "lost": 8,
-                      "n": 160,
-                      "right": 153
-                    },
-                    "ST vs M4 all": {
-                      "fixed": 16,
-                      "left": 535,
-                      "lost": 43,
-                      "n": 760,
-                      "right": 562
-                    },
-                    "ST vs SN 0": {
-                      "fixed": 1,
-                      "left": 83,
-                      "lost": 6,
-                      "n": 160,
-                      "right": 88
-                    },
-                    "ST vs SN 1": {
-                      "fixed": 2,
-                      "left": 61,
-                      "lost": 8,
-                      "n": 120,
-                      "right": 67
-                    },
-                    "ST vs SN 2": {
-                      "fixed": 0,
-                      "left": 125,
-                      "lost": 1,
-                      "n": 160,
-                      "right": 126
-                    },
-                    "ST vs SN 3": {
-                      "fixed": 3,
-                      "left": 119,
-                      "lost": 5,
-                      "n": 160,
-                      "right": 121
-                    },
-                    "ST vs SN 4": {
-                      "fixed": 1,
-                      "left": 147,
-                      "lost": 3,
-                      "n": 160,
-                      "right": 149
-                    },
-                    "ST vs SN all": {
-                      "fixed": 7,
-                      "left": 535,
-                      "lost": 23,
-                      "n": 760,
-                      "right": 551
-                    },
-                    "ST vs U 0": {
-                      "fixed": 4,
-                      "left": 83,
-                      "lost": 14,
-                      "n": 160,
-                      "right": 93
-                    },
-                    "ST vs U 1": {
-                      "fixed": 3,
-                      "left": 61,
-                      "lost": 13,
-                      "n": 120,
-                      "right": 71
-                    },
-                    "ST vs U 2": {
-                      "fixed": 1,
-                      "left": 125,
-                      "lost": 3,
-                      "n": 160,
-                      "right": 127
-                    },
-                    "ST vs U 3": {
-                      "fixed": 5,
-                      "left": 119,
-                      "lost": 5,
-                      "n": 160,
-                      "right": 119
-                    },
-                    "ST vs U 4": {
-                      "fixed": 2,
-                      "left": 147,
-                      "lost": 9,
-                      "n": 160,
-                      "right": 154
-                    },
-                    "ST vs U all": {
-                      "fixed": 15,
-                      "left": 535,
-                      "lost": 44,
-                      "n": 760,
-                      "right": 564
-                    },
-                    "U vs M4 0": {
-                      "fixed": 1,
-                      "left": 93,
-                      "lost": 1,
-                      "n": 160,
-                      "right": 93
-                    },
-                    "U vs M4 1": {
-                      "fixed": 0,
-                      "left": 71,
-                      "lost": 0,
-                      "n": 120,
-                      "right": 71
-                    },
-                    "U vs M4 2": {
-                      "fixed": 2,
-                      "left": 127,
-                      "lost": 1,
-                      "n": 160,
-                      "right": 126
-                    },
-                    "U vs M4 3": {
-                      "fixed": 0,
-                      "left": 119,
-                      "lost": 0,
-                      "n": 160,
-                      "right": 119
-                    },
-                    "U vs M4 4": {
-                      "fixed": 1,
-                      "left": 154,
-                      "lost": 0,
-                      "n": 160,
-                      "right": 153
-                    },
-                    "U vs M4 all": {
-                      "fixed": 4,
-                      "left": 564,
+                      "left": 74,
                       "lost": 2,
-                      "n": 760,
-                      "right": 562
-                    }
-                  },
-                  "seed": 1,
-                  "stats": {
-                    "M4": {
-                      "ACC": 73.94736842105263,
-                      "AUC": 0.8271260387811634,
-                      "F1": 0.7283185648980653,
-                      "Kappa": 0.47894736842105257,
-                      "L": 0.5368421052631579,
-                      "R": 0.9421052631578948
+                      "n": 100,
+                      "right": 68
                     },
-                    "SN": {
-                      "ACC": 72.5,
-                      "AUC": 0.8162465373961219,
-                      "F1": 0.7160402234636871,
-                      "Kappa": 0.44999999999999996,
-                      "L": 0.5473684210526316,
-                      "R": 0.9026315789473685
-                    },
-                    "ST": {
-                      "ACC": 70.39473684210526,
-                      "AUC": 0.8021398891966759,
-                      "F1": 0.6951648872734015,
-                      "Kappa": 0.4078947368421053,
-                      "L": 0.5342105263157895,
-                      "R": 0.8736842105263158
-                    },
-                    "U": {
-                      "ACC": 74.21052631578948,
-                      "AUC": 0.8293351800554016,
-                      "F1": 0.7319397656272495,
-                      "Kappa": 0.4842105263157894,
-                      "L": 0.5473684210526316,
-                      "R": 0.9368421052631579
-                    }
-                  },
-                  "values": {
-                    "M4-SN": 1.4473684210526316,
-                    "M4-ST": 3.5526315789473686,
-                    "M4-U": -0.2631578947368421,
-                    "M4_ACC": 73.94736842105263,
-                    "M4_AUC": 0.8271260387811634,
-                    "M4_F1": 0.7283185648980653,
-                    "M4_Kappa": 0.47894736842105257,
-                    "M4_L": 0.5368421052631579,
-                    "M4_R": 0.9421052631578948,
-                    "SN-M4": -1.4473684210526316,
-                    "SN-ST": 2.1052631578947367,
-                    "SN-U": -1.7105263157894737,
-                    "SN_ACC": 72.5,
-                    "SN_AUC": 0.8162465373961219,
-                    "SN_F1": 0.7160402234636871,
-                    "SN_Kappa": 0.44999999999999996,
-                    "SN_L": 0.5473684210526316,
-                    "SN_R": 0.9026315789473685,
-                    "ST-M4": -3.5526315789473686,
-                    "ST-SN": -2.1052631578947367,
-                    "ST-U": -3.8157894736842106,
-                    "ST_ACC": 70.39473684210526,
-                    "ST_AUC": 0.8021398891966759,
-                    "ST_F1": 0.6951648872734015,
-                    "ST_Kappa": 0.4078947368421053,
-                    "ST_L": 0.5342105263157895,
-                    "ST_R": 0.8736842105263158,
-                    "U-M4": 0.2631578947368421,
-                    "U-SN": 1.7105263157894737,
-                    "U-ST": 3.8157894736842106,
-                    "U_ACC": 74.21052631578948,
-                    "U_AUC": 0.8293351800554016,
-                    "U_F1": 0.7319397656272495,
-                    "U_Kappa": 0.4842105263157894,
-                    "U_L": 0.5473684210526316,
-                    "U_R": 0.9368421052631579
-                  }
-                },
-                {
-                  "costs": {
-                    "SN": [
-                      393.696,
-                      1555,
-                      false,
-                      1
-                    ],
-                    "ST": [
-                      466.14,
-                      1555,
-                      false,
-                      3
-                    ],
-                    "U": [
-                      454.522,
-                      1553,
-                      false,
-                      8
-                    ]
-                  },
-                  "outer": 8,
-                  "pairs": {
-                    "SN vs M4 0": {
-                      "fixed": 9,
-                      "left": 76,
-                      "lost": 7,
-                      "n": 120,
-                      "right": 74
-                    },
-                    "SN vs M4 1": {
-                      "fixed": 13,
-                      "left": 69,
-                      "lost": 11,
-                      "n": 120,
-                      "right": 67
-                    },
-                    "SN vs M4 2": {
+                    "G vs C A": {
                       "fixed": 8,
-                      "left": 111,
-                      "lost": 14,
-                      "n": 160,
-                      "right": 117
+                      "left": 42,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 37
                     },
-                    "SN vs M4 3": {
+                    "G vs C B": {
                       "fixed": 6,
-                      "left": 111,
-                      "lost": 6,
-                      "n": 160,
-                      "right": 111
+                      "left": 40,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 37
                     },
-                    "SN vs M4 4": {
-                      "fixed": 10,
-                      "left": 104,
-                      "lost": 9,
-                      "n": 160,
-                      "right": 103
-                    },
-                    "SN vs M4 all": {
-                      "fixed": 46,
-                      "left": 471,
-                      "lost": 47,
-                      "n": 720,
-                      "right": 472
-                    },
-                    "SN vs U 0": {
-                      "fixed": 6,
-                      "left": 76,
-                      "lost": 5,
-                      "n": 120,
-                      "right": 75
-                    },
-                    "SN vs U 1": {
-                      "fixed": 12,
-                      "left": 69,
-                      "lost": 9,
-                      "n": 120,
-                      "right": 66
-                    },
-                    "SN vs U 2": {
-                      "fixed": 5,
-                      "left": 111,
-                      "lost": 12,
-                      "n": 160,
-                      "right": 118
-                    },
-                    "SN vs U 3": {
-                      "fixed": 7,
-                      "left": 111,
-                      "lost": 4,
-                      "n": 160,
-                      "right": 108
-                    },
-                    "SN vs U 4": {
-                      "fixed": 10,
-                      "left": 104,
-                      "lost": 6,
-                      "n": 160,
-                      "right": 100
-                    },
-                    "SN vs U all": {
-                      "fixed": 40,
-                      "left": 471,
-                      "lost": 36,
-                      "n": 720,
-                      "right": 467
-                    },
-                    "ST vs M4 0": {
-                      "fixed": 10,
-                      "left": 75,
-                      "lost": 9,
-                      "n": 120,
-                      "right": 74
-                    },
-                    "ST vs M4 1": {
-                      "fixed": 16,
-                      "left": 77,
-                      "lost": 6,
-                      "n": 120,
-                      "right": 67
-                    },
-                    "ST vs M4 2": {
+                    "G vs C all": {
                       "fixed": 14,
-                      "left": 118,
-                      "lost": 13,
-                      "n": 160,
-                      "right": 117
-                    },
-                    "ST vs M4 3": {
-                      "fixed": 12,
-                      "left": 113,
-                      "lost": 10,
-                      "n": 160,
-                      "right": 111
-                    },
-                    "ST vs M4 4": {
-                      "fixed": 15,
-                      "left": 106,
-                      "lost": 12,
-                      "n": 160,
-                      "right": 103
-                    },
-                    "ST vs M4 all": {
-                      "fixed": 67,
-                      "left": 489,
-                      "lost": 50,
-                      "n": 720,
-                      "right": 472
-                    },
-                    "ST vs SN 0": {
-                      "fixed": 10,
-                      "left": 75,
-                      "lost": 11,
-                      "n": 120,
-                      "right": 76
-                    },
-                    "ST vs SN 1": {
-                      "fixed": 16,
-                      "left": 77,
-                      "lost": 8,
-                      "n": 120,
-                      "right": 69
-                    },
-                    "ST vs SN 2": {
-                      "fixed": 12,
-                      "left": 118,
-                      "lost": 5,
-                      "n": 160,
-                      "right": 111
-                    },
-                    "ST vs SN 3": {
-                      "fixed": 10,
-                      "left": 113,
-                      "lost": 8,
-                      "n": 160,
-                      "right": 111
-                    },
-                    "ST vs SN 4": {
-                      "fixed": 12,
-                      "left": 106,
-                      "lost": 10,
-                      "n": 160,
-                      "right": 104
-                    },
-                    "ST vs SN all": {
-                      "fixed": 60,
-                      "left": 489,
-                      "lost": 42,
-                      "n": 720,
-                      "right": 471
-                    },
-                    "ST vs U 0": {
-                      "fixed": 9,
-                      "left": 75,
-                      "lost": 9,
-                      "n": 120,
-                      "right": 75
-                    },
-                    "ST vs U 1": {
-                      "fixed": 16,
-                      "left": 77,
-                      "lost": 5,
-                      "n": 120,
-                      "right": 66
-                    },
-                    "ST vs U 2": {
-                      "fixed": 12,
-                      "left": 118,
-                      "lost": 12,
-                      "n": 160,
-                      "right": 118
-                    },
-                    "ST vs U 3": {
-                      "fixed": 13,
-                      "left": 113,
-                      "lost": 8,
-                      "n": 160,
-                      "right": 108
-                    },
-                    "ST vs U 4": {
-                      "fixed": 16,
-                      "left": 106,
-                      "lost": 10,
-                      "n": 160,
-                      "right": 100
-                    },
-                    "ST vs U all": {
-                      "fixed": 66,
-                      "left": 489,
-                      "lost": 44,
-                      "n": 720,
-                      "right": 467
-                    },
-                    "U vs M4 0": {
-                      "fixed": 3,
-                      "left": 75,
-                      "lost": 2,
-                      "n": 120,
+                      "left": 82,
+                      "lost": 6,
+                      "n": 100,
                       "right": 74
                     },
-                    "U vs M4 1": {
-                      "fixed": 2,
-                      "left": 66,
-                      "lost": 3,
-                      "n": 120,
-                      "right": 67
-                    },
-                    "U vs M4 2": {
-                      "fixed": 6,
-                      "left": 118,
-                      "lost": 5,
-                      "n": 160,
-                      "right": 117
-                    },
-                    "U vs M4 3": {
-                      "fixed": 1,
-                      "left": 108,
-                      "lost": 4,
-                      "n": 160,
-                      "right": 111
-                    },
-                    "U vs M4 4": {
-                      "fixed": 3,
-                      "left": 100,
-                      "lost": 6,
-                      "n": 160,
-                      "right": 103
-                    },
-                    "U vs M4 all": {
-                      "fixed": 15,
-                      "left": 467,
-                      "lost": 20,
-                      "n": 720,
-                      "right": 472
-                    }
-                  },
-                  "seed": 1,
-                  "stats": {
-                    "M4": {
-                      "ACC": 65.55555555555556,
-                      "AUC": 0.6985108024691358,
-                      "F1": 0.654379485750122,
-                      "Kappa": 0.3111111111111111,
-                      "L": 0.5972222222222222,
-                      "R": 0.7138888888888889
-                    },
-                    "SN": {
-                      "ACC": 65.41666666666667,
-                      "AUC": 0.7033796296296296,
-                      "F1": 0.6537492153927864,
-                      "Kappa": 0.30833333333333335,
-                      "L": 0.6194444444444445,
-                      "R": 0.6888888888888889
-                    },
-                    "ST": {
-                      "ACC": 67.91666666666667,
-                      "AUC": 0.722253086419753,
-                      "F1": 0.6790620399011251,
-                      "Kappa": 0.3583333333333334,
-                      "L": 0.6611111111111111,
-                      "R": 0.6972222222222222
-                    },
-                    "U": {
-                      "ACC": 64.86111111111111,
-                      "AUC": 0.6923919753086419,
-                      "F1": 0.6478713965100298,
-                      "Kappa": 0.2972222222222223,
-                      "L": 0.6027777777777777,
-                      "R": 0.6944444444444444
-                    }
-                  },
-                  "values": {
-                    "M4-SN": 0.1388888888888889,
-                    "M4-ST": -2.361111111111111,
-                    "M4-U": 0.6944444444444444,
-                    "M4_ACC": 65.55555555555556,
-                    "M4_AUC": 0.6985108024691358,
-                    "M4_F1": 0.654379485750122,
-                    "M4_Kappa": 0.3111111111111111,
-                    "M4_L": 0.5972222222222222,
-                    "M4_R": 0.7138888888888889,
-                    "SN-M4": -0.1388888888888889,
-                    "SN-ST": -2.5,
-                    "SN-U": 0.5555555555555556,
-                    "SN_ACC": 65.41666666666667,
-                    "SN_AUC": 0.7033796296296296,
-                    "SN_F1": 0.6537492153927864,
-                    "SN_Kappa": 0.30833333333333335,
-                    "SN_L": 0.6194444444444445,
-                    "SN_R": 0.6888888888888889,
-                    "ST-M4": 2.361111111111111,
-                    "ST-SN": 2.5,
-                    "ST-U": 3.0555555555555554,
-                    "ST_ACC": 67.91666666666667,
-                    "ST_AUC": 0.722253086419753,
-                    "ST_F1": 0.6790620399011251,
-                    "ST_Kappa": 0.3583333333333334,
-                    "ST_L": 0.6611111111111111,
-                    "ST_R": 0.6972222222222222,
-                    "U-M4": -0.6944444444444444,
-                    "U-SN": -0.5555555555555556,
-                    "U-ST": -3.0555555555555554,
-                    "U_ACC": 64.86111111111111,
-                    "U_AUC": 0.6923919753086419,
-                    "U_F1": 0.6478713965100298,
-                    "U_Kappa": 0.2972222222222223,
-                    "U_L": 0.6027777777777777,
-                    "U_R": 0.6944444444444444
-                  }
-                },
-                {
-                  "costs": {
-                    "SN": [
-                      414.266,
-                      1555,
-                      false,
-                      7
-                    ],
-                    "ST": [
-                      527.495,
-                      1555,
-                      false,
-                      7
-                    ],
-                    "U": [
-                      419.392,
-                      1553,
-                      false,
-                      7
-                    ]
-                  },
-                  "outer": 0,
-                  "pairs": {
-                    "SN vs M4 0": {
-                      "fixed": 11,
-                      "left": 89,
-                      "lost": 4,
-                      "n": 120,
-                      "right": 82
-                    },
-                    "SN vs M4 1": {
-                      "fixed": 6,
-                      "left": 71,
-                      "lost": 8,
-                      "n": 120,
-                      "right": 73
-                    },
-                    "SN vs M4 2": {
-                      "fixed": 18,
-                      "left": 120,
-                      "lost": 5,
-                      "n": 160,
-                      "right": 107
-                    },
-                    "SN vs M4 3": {
-                      "fixed": 19,
-                      "left": 111,
-                      "lost": 9,
-                      "n": 160,
-                      "right": 101
-                    },
-                    "SN vs M4 4": {
-                      "fixed": 17,
-                      "left": 90,
-                      "lost": 11,
-                      "n": 160,
-                      "right": 84
-                    },
-                    "SN vs M4 all": {
-                      "fixed": 71,
-                      "left": 481,
-                      "lost": 37,
-                      "n": 720,
-                      "right": 447
-                    },
-                    "SN vs U 0": {
-                      "fixed": 11,
-                      "left": 89,
-                      "lost": 4,
-                      "n": 120,
-                      "right": 82
-                    },
-                    "SN vs U 1": {
-                      "fixed": 6,
-                      "left": 71,
-                      "lost": 8,
-                      "n": 120,
-                      "right": 73
-                    },
-                    "SN vs U 2": {
-                      "fixed": 18,
-                      "left": 120,
-                      "lost": 5,
-                      "n": 160,
-                      "right": 107
-                    },
-                    "SN vs U 3": {
-                      "fixed": 18,
-                      "left": 111,
-                      "lost": 9,
-                      "n": 160,
-                      "right": 102
-                    },
-                    "SN vs U 4": {
-                      "fixed": 18,
-                      "left": 90,
-                      "lost": 11,
-                      "n": 160,
-                      "right": 83
-                    },
-                    "SN vs U all": {
-                      "fixed": 71,
-                      "left": 481,
-                      "lost": 37,
-                      "n": 720,
-                      "right": 447
-                    },
-                    "ST vs M4 0": {
-                      "fixed": 13,
-                      "left": 88,
-                      "lost": 7,
-                      "n": 120,
-                      "right": 82
-                    },
-                    "ST vs M4 1": {
-                      "fixed": 10,
-                      "left": 71,
-                      "lost": 12,
-                      "n": 120,
-                      "right": 73
-                    },
-                    "ST vs M4 2": {
-                      "fixed": 23,
-                      "left": 125,
-                      "lost": 5,
-                      "n": 160,
-                      "right": 107
-                    },
-                    "ST vs M4 3": {
-                      "fixed": 22,
-                      "left": 116,
-                      "lost": 7,
-                      "n": 160,
-                      "right": 101
-                    },
-                    "ST vs M4 4": {
-                      "fixed": 19,
-                      "left": 91,
-                      "lost": 12,
-                      "n": 160,
-                      "right": 84
-                    },
-                    "ST vs M4 all": {
-                      "fixed": 87,
-                      "left": 491,
-                      "lost": 43,
-                      "n": 720,
-                      "right": 447
-                    },
-                    "ST vs SN 0": {
-                      "fixed": 6,
-                      "left": 88,
-                      "lost": 7,
-                      "n": 120,
-                      "right": 89
-                    },
-                    "ST vs SN 1": {
-                      "fixed": 5,
-                      "left": 71,
-                      "lost": 5,
-                      "n": 120,
-                      "right": 71
-                    },
-                    "ST vs SN 2": {
-                      "fixed": 9,
-                      "left": 125,
-                      "lost": 4,
-                      "n": 160,
-                      "right": 120
-                    },
-                    "ST vs SN 3": {
+                    "G vs F A": {
                       "fixed": 7,
-                      "left": 116,
+                      "left": 42,
                       "lost": 2,
-                      "n": 160,
-                      "right": 111
+                      "n": 50,
+                      "right": 37
                     },
-                    "ST vs SN 4": {
-                      "fixed": 7,
-                      "left": 91,
-                      "lost": 6,
-                      "n": 160,
-                      "right": 90
+                    "G vs F B": {
+                      "fixed": 6,
+                      "left": 40,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 37
                     },
-                    "ST vs SN all": {
-                      "fixed": 34,
-                      "left": 491,
-                      "lost": 24,
-                      "n": 720,
-                      "right": 481
-                    },
-                    "ST vs U 0": {
+                    "G vs F all": {
                       "fixed": 13,
-                      "left": 88,
-                      "lost": 7,
-                      "n": 120,
+                      "left": 82,
+                      "lost": 5,
+                      "n": 100,
+                      "right": 74
+                    },
+                    "G vs N A": {
+                      "fixed": 3,
+                      "left": 42,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 42
+                    },
+                    "G vs N B": {
+                      "fixed": 2,
+                      "left": 40,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 40
+                    },
+                    "G vs N all": {
+                      "fixed": 5,
+                      "left": 82,
+                      "lost": 5,
+                      "n": 100,
                       "right": 82
                     },
-                    "ST vs U 1": {
-                      "fixed": 10,
-                      "left": 71,
-                      "lost": 12,
-                      "n": 120,
-                      "right": 73
+                    "G vs SF A": {
+                      "fixed": 5,
+                      "left": 42,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 39
                     },
-                    "ST vs U 2": {
-                      "fixed": 23,
-                      "left": 125,
-                      "lost": 5,
-                      "n": 160,
-                      "right": 107
+                    "G vs SF B": {
+                      "fixed": 6,
+                      "left": 40,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 36
                     },
-                    "ST vs U 3": {
-                      "fixed": 21,
-                      "left": 116,
-                      "lost": 7,
-                      "n": 160,
-                      "right": 102
+                    "G vs SF all": {
+                      "fixed": 11,
+                      "left": 82,
+                      "lost": 4,
+                      "n": 100,
+                      "right": 75
                     },
-                    "ST vs U 4": {
-                      "fixed": 20,
-                      "left": 91,
-                      "lost": 12,
-                      "n": 160,
+                    "G vs SN A": {
+                      "fixed": 3,
+                      "left": 42,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "G vs SN B": {
+                      "fixed": 2,
+                      "left": 40,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 40
+                    },
+                    "G vs SN all": {
+                      "fixed": 5,
+                      "left": 82,
+                      "lost": 6,
+                      "n": 100,
                       "right": 83
                     },
-                    "ST vs U all": {
-                      "fixed": 87,
-                      "left": 491,
-                      "lost": 43,
-                      "n": 720,
-                      "right": 447
+                    "G vs ST A": {
+                      "fixed": 0,
+                      "left": 42,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 43
                     },
-                    "U vs M4 0": {
+                    "G vs ST B": {
+                      "fixed": 2,
+                      "left": 40,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 38
+                    },
+                    "G vs ST all": {
+                      "fixed": 2,
+                      "left": 82,
+                      "lost": 1,
+                      "n": 100,
+                      "right": 81
+                    },
+                    "G vs U A": {
+                      "fixed": 11,
+                      "left": 42,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 34
+                    },
+                    "G vs U B": {
+                      "fixed": 8,
+                      "left": 40,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 34
+                    },
+                    "G vs U all": {
+                      "fixed": 19,
+                      "left": 82,
+                      "lost": 5,
+                      "n": 100,
+                      "right": 68
+                    },
+                    "N vs C A": {
+                      "fixed": 8,
+                      "left": 42,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 37
+                    },
+                    "N vs C B": {
+                      "fixed": 7,
+                      "left": 40,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 37
+                    },
+                    "N vs C all": {
+                      "fixed": 15,
+                      "left": 82,
+                      "lost": 7,
+                      "n": 100,
+                      "right": 74
+                    },
+                    "N vs SF A": {
+                      "fixed": 5,
+                      "left": 42,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 39
+                    },
+                    "N vs SF B": {
+                      "fixed": 8,
+                      "left": 40,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 36
+                    },
+                    "N vs SF all": {
+                      "fixed": 13,
+                      "left": 82,
+                      "lost": 6,
+                      "n": 100,
+                      "right": 75
+                    },
+                    "N vs SN A": {
+                      "fixed": 0,
+                      "left": 42,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "N vs SN B": {
+                      "fixed": 0,
+                      "left": 40,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 40
+                    },
+                    "N vs SN all": {
                       "fixed": 0,
                       "left": 82,
+                      "lost": 1,
+                      "n": 100,
+                      "right": 83
+                    },
+                    "N vs ST A": {
+                      "fixed": 2,
+                      "left": 42,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "N vs ST B": {
+                      "fixed": 2,
+                      "left": 40,
                       "lost": 0,
-                      "n": 120,
+                      "n": 50,
+                      "right": 38
+                    },
+                    "N vs ST all": {
+                      "fixed": 4,
+                      "left": 82,
+                      "lost": 3,
+                      "n": 100,
+                      "right": 81
+                    },
+                    "N vs U A": {
+                      "fixed": 11,
+                      "left": 42,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 34
+                    },
+                    "N vs U B": {
+                      "fixed": 10,
+                      "left": 40,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 34
+                    },
+                    "N vs U all": {
+                      "fixed": 21,
+                      "left": 82,
+                      "lost": 7,
+                      "n": 100,
+                      "right": 68
+                    },
+                    "SF vs C A": {
+                      "fixed": 4,
+                      "left": 39,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 37
+                    },
+                    "SF vs C B": {
+                      "fixed": 2,
+                      "left": 36,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 37
+                    },
+                    "SF vs C all": {
+                      "fixed": 6,
+                      "left": 75,
+                      "lost": 5,
+                      "n": 100,
+                      "right": 74
+                    },
+                    "SF vs SN A": {
+                      "fixed": 2,
+                      "left": 39,
+                      "lost": 6,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "SF vs SN B": {
+                      "fixed": 4,
+                      "left": 36,
+                      "lost": 8,
+                      "n": 50,
+                      "right": 40
+                    },
+                    "SF vs SN all": {
+                      "fixed": 6,
+                      "left": 75,
+                      "lost": 14,
+                      "n": 100,
+                      "right": 83
+                    },
+                    "SF vs U A": {
+                      "fixed": 6,
+                      "left": 39,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 34
+                    },
+                    "SF vs U B": {
+                      "fixed": 4,
+                      "left": 36,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 34
+                    },
+                    "SF vs U all": {
+                      "fixed": 10,
+                      "left": 75,
+                      "lost": 3,
+                      "n": 100,
+                      "right": 68
+                    },
+                    "SN vs C A": {
+                      "fixed": 9,
+                      "left": 43,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 37
+                    },
+                    "SN vs C B": {
+                      "fixed": 7,
+                      "left": 40,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 37
+                    },
+                    "SN vs C all": {
+                      "fixed": 16,
+                      "left": 83,
+                      "lost": 7,
+                      "n": 100,
+                      "right": 74
+                    },
+                    "SN vs U A": {
+                      "fixed": 12,
+                      "left": 43,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 34
+                    },
+                    "SN vs U B": {
+                      "fixed": 10,
+                      "left": 40,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 34
+                    },
+                    "SN vs U all": {
+                      "fixed": 22,
+                      "left": 83,
+                      "lost": 7,
+                      "n": 100,
+                      "right": 68
+                    },
+                    "ST vs C A": {
+                      "fixed": 8,
+                      "left": 43,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 37
+                    },
+                    "ST vs C B": {
+                      "fixed": 6,
+                      "left": 38,
+                      "lost": 5,
+                      "n": 50,
+                      "right": 37
+                    },
+                    "ST vs C all": {
+                      "fixed": 14,
+                      "left": 81,
+                      "lost": 7,
+                      "n": 100,
+                      "right": 74
+                    },
+                    "ST vs SF A": {
+                      "fixed": 5,
+                      "left": 43,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 39
+                    },
+                    "ST vs SF B": {
+                      "fixed": 6,
+                      "left": 38,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 36
+                    },
+                    "ST vs SF all": {
+                      "fixed": 11,
+                      "left": 81,
+                      "lost": 5,
+                      "n": 100,
+                      "right": 75
+                    },
+                    "ST vs SN A": {
+                      "fixed": 3,
+                      "left": 43,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "ST vs SN B": {
+                      "fixed": 0,
+                      "left": 38,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 40
+                    },
+                    "ST vs SN all": {
+                      "fixed": 3,
+                      "left": 81,
+                      "lost": 5,
+                      "n": 100,
+                      "right": 83
+                    },
+                    "ST vs U A": {
+                      "fixed": 11,
+                      "left": 43,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 34
+                    },
+                    "ST vs U B": {
+                      "fixed": 8,
+                      "left": 38,
+                      "lost": 4,
+                      "n": 50,
+                      "right": 34
+                    },
+                    "ST vs U all": {
+                      "fixed": 19,
+                      "left": 81,
+                      "lost": 6,
+                      "n": 100,
+                      "right": 68
+                    },
+                    "T vs C A": {
+                      "fixed": 9,
+                      "left": 43,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 37
+                    },
+                    "T vs C B": {
+                      "fixed": 6,
+                      "left": 40,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 37
+                    },
+                    "T vs C all": {
+                      "fixed": 15,
+                      "left": 83,
+                      "lost": 6,
+                      "n": 100,
+                      "right": 74
+                    },
+                    "T vs F A": {
+                      "fixed": 8,
+                      "left": 43,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 37
+                    },
+                    "T vs F B": {
+                      "fixed": 6,
+                      "left": 40,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 37
+                    },
+                    "T vs F all": {
+                      "fixed": 14,
+                      "left": 83,
+                      "lost": 5,
+                      "n": 100,
+                      "right": 74
+                    },
+                    "T vs G A": {
+                      "fixed": 1,
+                      "left": 43,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 42
+                    },
+                    "T vs G B": {
+                      "fixed": 0,
+                      "left": 40,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 40
+                    },
+                    "T vs G all": {
+                      "fixed": 1,
+                      "left": 83,
+                      "lost": 0,
+                      "n": 100,
                       "right": 82
                     },
-                    "U vs M4 1": {
-                      "fixed": 0,
-                      "left": 73,
-                      "lost": 0,
-                      "n": 120,
-                      "right": 73
+                    "T vs N A": {
+                      "fixed": 3,
+                      "left": 43,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 42
                     },
-                    "U vs M4 2": {
-                      "fixed": 0,
-                      "left": 107,
-                      "lost": 0,
-                      "n": 160,
-                      "right": 107
+                    "T vs N B": {
+                      "fixed": 2,
+                      "left": 40,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 40
                     },
-                    "U vs M4 3": {
+                    "T vs N all": {
+                      "fixed": 5,
+                      "left": 83,
+                      "lost": 4,
+                      "n": 100,
+                      "right": 82
+                    },
+                    "T vs SF A": {
+                      "fixed": 6,
+                      "left": 43,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 39
+                    },
+                    "T vs SF B": {
+                      "fixed": 6,
+                      "left": 40,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 36
+                    },
+                    "T vs SF all": {
+                      "fixed": 12,
+                      "left": 83,
+                      "lost": 4,
+                      "n": 100,
+                      "right": 75
+                    },
+                    "T vs SN A": {
+                      "fixed": 3,
+                      "left": 43,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "T vs SN B": {
+                      "fixed": 2,
+                      "left": 40,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 40
+                    },
+                    "T vs SN all": {
+                      "fixed": 5,
+                      "left": 83,
+                      "lost": 5,
+                      "n": 100,
+                      "right": 83
+                    },
+                    "T vs ST A": {
                       "fixed": 1,
-                      "left": 102,
-                      "lost": 0,
-                      "n": 160,
-                      "right": 101
+                      "left": 43,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 43
                     },
-                    "U vs M4 4": {
-                      "fixed": 0,
+                    "T vs ST B": {
+                      "fixed": 2,
+                      "left": 40,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 38
+                    },
+                    "T vs ST all": {
+                      "fixed": 3,
                       "left": 83,
                       "lost": 1,
-                      "n": 160,
-                      "right": 84
+                      "n": 100,
+                      "right": 81
                     },
-                    "U vs M4 all": {
-                      "fixed": 1,
-                      "left": 447,
-                      "lost": 1,
-                      "n": 720,
-                      "right": 447
+                    "T vs U A": {
+                      "fixed": 12,
+                      "left": 43,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 34
+                    },
+                    "T vs U B": {
+                      "fixed": 8,
+                      "left": 40,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 34
+                    },
+                    "T vs U all": {
+                      "fixed": 20,
+                      "left": 83,
+                      "lost": 5,
+                      "n": 100,
+                      "right": 68
                     }
                   },
-                  "seed": 2,
+                  "seed": 0,
                   "stats": {
-                    "M4": {
-                      "ACC": 62.083333333333336,
-                      "AUC": 0.6754938271604938,
-                      "F1": 0.619069029203545,
-                      "Kappa": 0.2416666666666667,
-                      "L": 0.5527777777777778,
-                      "R": 0.6888888888888889
+                    "C": {
+                      "ACC": 74.0,
+                      "AUC": 0.7672,
+                      "F1": 0.7395833333333333,
+                      "Kappa": 0.48,
+                      "L": 0.7,
+                      "R": 0.78
+                    },
+                    "F": {
+                      "ACC": 74.0,
+                      "AUC": 0.7656,
+                      "F1": 0.7362012987012987,
+                      "Kappa": 0.48,
+                      "L": 0.62,
+                      "R": 0.86
+                    },
+                    "G": {
+                      "ACC": 82.0,
+                      "AUC": 0.8852,
+                      "F1": 0.8193496587715776,
+                      "Kappa": 0.6399999999999999,
+                      "L": 0.76,
+                      "R": 0.88
+                    },
+                    "N": {
+                      "ACC": 82.0,
+                      "AUC": 0.8832,
+                      "F1": 0.8197115384615384,
+                      "Kappa": 0.6399999999999999,
+                      "L": 0.86,
+                      "R": 0.78
+                    },
+                    "SF": {
+                      "ACC": 75.0,
+                      "AUC": 0.7984,
+                      "F1": 0.7469379491851402,
+                      "Kappa": 0.5,
+                      "L": 0.64,
+                      "R": 0.86
                     },
                     "SN": {
-                      "ACC": 66.80555555555556,
-                      "AUC": 0.7262268518518519,
-                      "F1": 0.6656556805309717,
-                      "Kappa": 0.336111111111111,
-                      "L": 0.5833333333333334,
-                      "R": 0.7527777777777778
+                      "ACC": 83.0,
+                      "AUC": 0.8964,
+                      "F1": 0.8295739348370927,
+                      "Kappa": 0.6599999999999999,
+                      "L": 0.88,
+                      "R": 0.78
                     },
                     "ST": {
-                      "ACC": 68.19444444444444,
-                      "AUC": 0.737878086419753,
-                      "F1": 0.6808059610764474,
-                      "Kappa": 0.36388888888888893,
-                      "L": 0.6222222222222222,
-                      "R": 0.7416666666666667
+                      "ACC": 81.0,
+                      "AUC": 0.8892,
+                      "F1": 0.8098288459613652,
+                      "Kappa": 0.6200000000000001,
+                      "L": 0.78,
+                      "R": 0.84
+                    },
+                    "T": {
+                      "ACC": 83.0,
+                      "AUC": 0.8908,
+                      "F1": 0.8295739348370927,
+                      "Kappa": 0.6599999999999999,
+                      "L": 0.78,
+                      "R": 0.88
                     },
                     "U": {
-                      "ACC": 62.083333333333336,
-                      "AUC": 0.6775,
-                      "F1": 0.6189213240041179,
-                      "Kappa": 0.2416666666666667,
-                      "L": 0.55,
-                      "R": 0.6916666666666667
+                      "ACC": 68.0,
+                      "AUC": 0.7328,
+                      "F1": 0.6767676767676768,
+                      "Kappa": 0.3600000000000001,
+                      "L": 0.58,
+                      "R": 0.78
                     }
                   },
                   "values": {
-                    "M4-SN": -4.722222222222222,
-                    "M4-ST": -6.111111111111111,
-                    "M4-U": 0.0,
-                    "M4_ACC": 62.083333333333336,
-                    "M4_AUC": 0.6754938271604938,
-                    "M4_F1": 0.619069029203545,
-                    "M4_Kappa": 0.2416666666666667,
-                    "M4_L": 0.5527777777777778,
-                    "M4_R": 0.6888888888888889,
-                    "SN-M4": 4.722222222222222,
-                    "SN-ST": -1.3888888888888888,
-                    "SN-U": 4.722222222222222,
-                    "SN_ACC": 66.80555555555556,
-                    "SN_AUC": 0.7262268518518519,
-                    "SN_F1": 0.6656556805309717,
-                    "SN_Kappa": 0.336111111111111,
-                    "SN_L": 0.5833333333333334,
-                    "SN_R": 0.7527777777777778,
-                    "ST-M4": 6.111111111111111,
-                    "ST-SN": 1.3888888888888888,
-                    "ST-U": 6.111111111111111,
-                    "ST_ACC": 68.19444444444444,
-                    "ST_AUC": 0.737878086419753,
-                    "ST_F1": 0.6808059610764474,
-                    "ST_Kappa": 0.36388888888888893,
-                    "ST_L": 0.6222222222222222,
-                    "ST_R": 0.7416666666666667,
-                    "U-M4": 0.0,
-                    "U-SN": -4.722222222222222,
-                    "U-ST": -6.111111111111111,
-                    "U_ACC": 62.083333333333336,
-                    "U_AUC": 0.6775,
-                    "U_F1": 0.6189213240041179,
-                    "U_Kappa": 0.2416666666666667,
-                    "U_L": 0.55,
-                    "U_R": 0.6916666666666667
+                    "C-F": 0.0,
+                    "C-G": -8.0,
+                    "C-N": -8.0,
+                    "C-SF": -1.0,
+                    "C-SN": -9.0,
+                    "C-ST": -7.0,
+                    "C-T": -9.0,
+                    "C-U": 6.0,
+                    "C_ACC": 74.0,
+                    "C_AUC": 0.7672,
+                    "C_F1": 0.7395833333333333,
+                    "C_Kappa": 0.48,
+                    "C_L": 0.7,
+                    "C_R": 0.78,
+                    "F-C": 0.0,
+                    "F-G": -8.0,
+                    "F-N": -8.0,
+                    "F-SF": -1.0,
+                    "F-SN": -9.0,
+                    "F-ST": -7.0,
+                    "F-T": -9.0,
+                    "F-U": 6.0,
+                    "F_ACC": 74.0,
+                    "F_AUC": 0.7656,
+                    "F_F1": 0.7362012987012987,
+                    "F_Kappa": 0.48,
+                    "F_L": 0.62,
+                    "F_R": 0.86,
+                    "G-C": 8.0,
+                    "G-F": 8.0,
+                    "G-N": 0.0,
+                    "G-SF": 7.0,
+                    "G-SN": -1.0,
+                    "G-ST": 1.0,
+                    "G-T": -1.0,
+                    "G-U": 14.0,
+                    "G_ACC": 82.0,
+                    "G_AUC": 0.8852,
+                    "G_F1": 0.8193496587715776,
+                    "G_Kappa": 0.6399999999999999,
+                    "G_L": 0.76,
+                    "G_R": 0.88,
+                    "N-C": 8.0,
+                    "N-F": 8.0,
+                    "N-G": 0.0,
+                    "N-SF": 7.0,
+                    "N-SN": -1.0,
+                    "N-ST": 1.0,
+                    "N-T": -1.0,
+                    "N-U": 14.0,
+                    "N_ACC": 82.0,
+                    "N_AUC": 0.8832,
+                    "N_F1": 0.8197115384615384,
+                    "N_Kappa": 0.6399999999999999,
+                    "N_L": 0.86,
+                    "N_R": 0.78,
+                    "SF-C": 1.0,
+                    "SF-F": 1.0,
+                    "SF-G": -7.0,
+                    "SF-N": -7.0,
+                    "SF-SN": -8.0,
+                    "SF-ST": -6.0,
+                    "SF-T": -8.0,
+                    "SF-U": 7.0,
+                    "SF_ACC": 75.0,
+                    "SF_AUC": 0.7984,
+                    "SF_F1": 0.7469379491851402,
+                    "SF_Kappa": 0.5,
+                    "SF_L": 0.64,
+                    "SF_R": 0.86,
+                    "SN-C": 9.0,
+                    "SN-F": 9.0,
+                    "SN-G": 1.0,
+                    "SN-N": 1.0,
+                    "SN-SF": 8.0,
+                    "SN-ST": 2.0,
+                    "SN-T": 0.0,
+                    "SN-U": 15.0,
+                    "SN_ACC": 83.0,
+                    "SN_AUC": 0.8964,
+                    "SN_F1": 0.8295739348370927,
+                    "SN_Kappa": 0.6599999999999999,
+                    "SN_L": 0.88,
+                    "SN_R": 0.78,
+                    "ST-C": 7.0,
+                    "ST-F": 7.0,
+                    "ST-G": -1.0,
+                    "ST-N": -1.0,
+                    "ST-SF": 6.0,
+                    "ST-SN": -2.0,
+                    "ST-T": -2.0,
+                    "ST-U": 13.0,
+                    "ST_ACC": 81.0,
+                    "ST_AUC": 0.8892,
+                    "ST_F1": 0.8098288459613652,
+                    "ST_Kappa": 0.6200000000000001,
+                    "ST_L": 0.78,
+                    "ST_R": 0.84,
+                    "T-C": 9.0,
+                    "T-F": 9.0,
+                    "T-G": 1.0,
+                    "T-N": 1.0,
+                    "T-SF": 8.0,
+                    "T-SN": 0.0,
+                    "T-ST": 2.0,
+                    "T-U": 15.0,
+                    "T_ACC": 83.0,
+                    "T_AUC": 0.8908,
+                    "T_F1": 0.8295739348370927,
+                    "T_Kappa": 0.6599999999999999,
+                    "T_L": 0.78,
+                    "T_R": 0.88,
+                    "U-C": -6.0,
+                    "U-F": -6.0,
+                    "U-G": -14.0,
+                    "U-N": -14.0,
+                    "U-SF": -7.0,
+                    "U-SN": -15.0,
+                    "U-ST": -13.0,
+                    "U-T": -15.0,
+                    "U_ACC": 68.0,
+                    "U_AUC": 0.7328,
+                    "U_F1": 0.6767676767676768,
+                    "U_Kappa": 0.3600000000000001,
+                    "U_L": 0.58,
+                    "U_R": 0.78,
+                    "bn_specificity": -4.0,
+                    "neg_shared": 10.5,
+                    "neg_split": 8.5,
+                    "shared_interaction": -9.0,
+                    "shift_shared": 2.5,
+                    "shift_split": 0.5,
+                    "split_interaction": 1.0,
+                    "three_way": 10.0
                   }
                 },
                 {
                   "costs": {
-                    "SN": [
-                      385.801,
-                      1555,
+                    "F": [
+                      55.906,
+                      1573,
+                      false,
+                      3
+                    ],
+                    "G": [
+                      55.739,
+                      1573,
+                      false,
+                      8
+                    ],
+                    "N": [
+                      40.12,
+                      1573,
+                      false,
+                      5
+                    ],
+                    "SF": [
+                      62.17,
+                      1573,
                       false,
                       1
                     ],
-                    "ST": [
-                      510.685,
-                      1555,
-                      false,
-                      8
-                    ],
-                    "U": [
-                      296.401,
-                      1553,
-                      false,
-                      6
-                    ]
-                  },
-                  "outer": 1,
-                  "pairs": {
-                    "SN vs M4 0": {
-                      "fixed": 10,
-                      "left": 90,
-                      "lost": 8,
-                      "n": 120,
-                      "right": 88
-                    },
-                    "SN vs M4 1": {
-                      "fixed": 8,
-                      "left": 81,
-                      "lost": 6,
-                      "n": 120,
-                      "right": 79
-                    },
-                    "SN vs M4 2": {
-                      "fixed": 17,
-                      "left": 99,
-                      "lost": 18,
-                      "n": 160,
-                      "right": 100
-                    },
-                    "SN vs M4 3": {
-                      "fixed": 9,
-                      "left": 69,
-                      "lost": 10,
-                      "n": 120,
-                      "right": 70
-                    },
-                    "SN vs M4 4": {
-                      "fixed": 17,
-                      "left": 107,
-                      "lost": 14,
-                      "n": 160,
-                      "right": 104
-                    },
-                    "SN vs M4 all": {
-                      "fixed": 61,
-                      "left": 446,
-                      "lost": 56,
-                      "n": 680,
-                      "right": 441
-                    },
-                    "SN vs U 0": {
-                      "fixed": 8,
-                      "left": 90,
-                      "lost": 8,
-                      "n": 120,
-                      "right": 90
-                    },
-                    "SN vs U 1": {
-                      "fixed": 6,
-                      "left": 81,
-                      "lost": 6,
-                      "n": 120,
-                      "right": 81
-                    },
-                    "SN vs U 2": {
-                      "fixed": 13,
-                      "left": 99,
-                      "lost": 18,
-                      "n": 160,
-                      "right": 104
-                    },
-                    "SN vs U 3": {
-                      "fixed": 5,
-                      "left": 69,
-                      "lost": 9,
-                      "n": 120,
-                      "right": 73
-                    },
-                    "SN vs U 4": {
-                      "fixed": 15,
-                      "left": 107,
-                      "lost": 11,
-                      "n": 160,
-                      "right": 103
-                    },
-                    "SN vs U all": {
-                      "fixed": 47,
-                      "left": 446,
-                      "lost": 52,
-                      "n": 680,
-                      "right": 451
-                    },
-                    "ST vs M4 0": {
-                      "fixed": 7,
-                      "left": 85,
-                      "lost": 10,
-                      "n": 120,
-                      "right": 88
-                    },
-                    "ST vs M4 1": {
-                      "fixed": 7,
-                      "left": 79,
-                      "lost": 7,
-                      "n": 120,
-                      "right": 79
-                    },
-                    "ST vs M4 2": {
-                      "fixed": 13,
-                      "left": 97,
-                      "lost": 16,
-                      "n": 160,
-                      "right": 100
-                    },
-                    "ST vs M4 3": {
-                      "fixed": 7,
-                      "left": 69,
-                      "lost": 8,
-                      "n": 120,
-                      "right": 70
-                    },
-                    "ST vs M4 4": {
-                      "fixed": 8,
-                      "left": 95,
-                      "lost": 17,
-                      "n": 160,
-                      "right": 104
-                    },
-                    "ST vs M4 all": {
-                      "fixed": 42,
-                      "left": 425,
-                      "lost": 58,
-                      "n": 680,
-                      "right": 441
-                    },
-                    "ST vs SN 0": {
-                      "fixed": 3,
-                      "left": 85,
-                      "lost": 8,
-                      "n": 120,
-                      "right": 90
-                    },
-                    "ST vs SN 1": {
-                      "fixed": 5,
-                      "left": 79,
-                      "lost": 7,
-                      "n": 120,
-                      "right": 81
-                    },
-                    "ST vs SN 2": {
-                      "fixed": 12,
-                      "left": 97,
-                      "lost": 14,
-                      "n": 160,
-                      "right": 99
-                    },
-                    "ST vs SN 3": {
-                      "fixed": 8,
-                      "left": 69,
-                      "lost": 8,
-                      "n": 120,
-                      "right": 69
-                    },
-                    "ST vs SN 4": {
-                      "fixed": 11,
-                      "left": 95,
-                      "lost": 23,
-                      "n": 160,
-                      "right": 107
-                    },
-                    "ST vs SN all": {
-                      "fixed": 39,
-                      "left": 425,
-                      "lost": 60,
-                      "n": 680,
-                      "right": 446
-                    },
-                    "ST vs U 0": {
-                      "fixed": 6,
-                      "left": 85,
-                      "lost": 11,
-                      "n": 120,
-                      "right": 90
-                    },
-                    "ST vs U 1": {
-                      "fixed": 7,
-                      "left": 79,
-                      "lost": 9,
-                      "n": 120,
-                      "right": 81
-                    },
-                    "ST vs U 2": {
-                      "fixed": 11,
-                      "left": 97,
-                      "lost": 18,
-                      "n": 160,
-                      "right": 104
-                    },
-                    "ST vs U 3": {
-                      "fixed": 5,
-                      "left": 69,
-                      "lost": 9,
-                      "n": 120,
-                      "right": 73
-                    },
-                    "ST vs U 4": {
-                      "fixed": 10,
-                      "left": 95,
-                      "lost": 18,
-                      "n": 160,
-                      "right": 103
-                    },
-                    "ST vs U all": {
-                      "fixed": 39,
-                      "left": 425,
-                      "lost": 65,
-                      "n": 680,
-                      "right": 451
-                    },
-                    "U vs M4 0": {
-                      "fixed": 3,
-                      "left": 90,
-                      "lost": 1,
-                      "n": 120,
-                      "right": 88
-                    },
-                    "U vs M4 1": {
-                      "fixed": 3,
-                      "left": 81,
-                      "lost": 1,
-                      "n": 120,
-                      "right": 79
-                    },
-                    "U vs M4 2": {
-                      "fixed": 7,
-                      "left": 104,
-                      "lost": 3,
-                      "n": 160,
-                      "right": 100
-                    },
-                    "U vs M4 3": {
-                      "fixed": 4,
-                      "left": 73,
-                      "lost": 1,
-                      "n": 120,
-                      "right": 70
-                    },
-                    "U vs M4 4": {
-                      "fixed": 4,
-                      "left": 103,
-                      "lost": 5,
-                      "n": 160,
-                      "right": 104
-                    },
-                    "U vs M4 all": {
-                      "fixed": 21,
-                      "left": 451,
-                      "lost": 11,
-                      "n": 680,
-                      "right": 441
-                    }
-                  },
-                  "seed": 2,
-                  "stats": {
-                    "M4": {
-                      "ACC": 64.8529411764706,
-                      "AUC": 0.7309861591695501,
-                      "F1": 0.6389078361798707,
-                      "Kappa": 0.2970588235294118,
-                      "L": 0.8117647058823529,
-                      "R": 0.4852941176470588
-                    },
-                    "SN": {
-                      "ACC": 65.58823529411765,
-                      "AUC": 0.7124567474048443,
-                      "F1": 0.6557364280707221,
-                      "Kappa": 0.31176470588235294,
-                      "L": 0.6764705882352942,
-                      "R": 0.6352941176470588
-                    },
-                    "ST": {
-                      "ACC": 62.5,
-                      "AUC": 0.705674740484429,
-                      "F1": 0.617210937965655,
-                      "Kappa": 0.25,
-                      "L": 0.7676470588235295,
-                      "R": 0.4823529411764706
-                    },
-                    "U": {
-                      "ACC": 66.32352941176471,
-                      "AUC": 0.7358391003460207,
-                      "F1": 0.6586278030248225,
-                      "Kappa": 0.32647058823529407,
-                      "L": 0.7794117647058824,
-                      "R": 0.5470588235294118
-                    }
-                  },
-                  "values": {
-                    "M4-SN": -0.7352941176470589,
-                    "M4-ST": 2.3529411764705883,
-                    "M4-U": -1.4705882352941178,
-                    "M4_ACC": 64.8529411764706,
-                    "M4_AUC": 0.7309861591695501,
-                    "M4_F1": 0.6389078361798707,
-                    "M4_Kappa": 0.2970588235294118,
-                    "M4_L": 0.8117647058823529,
-                    "M4_R": 0.4852941176470588,
-                    "SN-M4": 0.7352941176470589,
-                    "SN-ST": 3.088235294117647,
-                    "SN-U": -0.7352941176470589,
-                    "SN_ACC": 65.58823529411765,
-                    "SN_AUC": 0.7124567474048443,
-                    "SN_F1": 0.6557364280707221,
-                    "SN_Kappa": 0.31176470588235294,
-                    "SN_L": 0.6764705882352942,
-                    "SN_R": 0.6352941176470588,
-                    "ST-M4": -2.3529411764705883,
-                    "ST-SN": -3.088235294117647,
-                    "ST-U": -3.823529411764706,
-                    "ST_ACC": 62.5,
-                    "ST_AUC": 0.705674740484429,
-                    "ST_F1": 0.617210937965655,
-                    "ST_Kappa": 0.25,
-                    "ST_L": 0.7676470588235295,
-                    "ST_R": 0.4823529411764706,
-                    "U-M4": 1.4705882352941178,
-                    "U-SN": 0.7352941176470589,
-                    "U-ST": 3.823529411764706,
-                    "U_ACC": 66.32352941176471,
-                    "U_AUC": 0.7358391003460207,
-                    "U_F1": 0.6586278030248225,
-                    "U_Kappa": 0.32647058823529407,
-                    "U_L": 0.7794117647058824,
-                    "U_R": 0.5470588235294118
-                  }
-                },
-                {
-                  "costs": {
                     "SN": [
-                      430.438,
-                      1555,
+                      30.871,
+                      933,
                       false,
-                      8
+                      5
                     ],
                     "ST": [
-                      435.141,
-                      1555,
+                      59.067,
+                      1573,
                       false,
-                      6
-                    ],
-                    "U": [
-                      333.494,
-                      1553,
-                      false,
-                      0
+                      9
                     ]
                   },
                   "outer": 2,
                   "pairs": {
-                    "SN vs M4 0": {
-                      "fixed": 12,
-                      "left": 63,
-                      "lost": 10,
-                      "n": 120,
-                      "right": 61
+                    "C vs U A": {
+                      "fixed": 1,
+                      "left": 49,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 49
                     },
-                    "SN vs M4 1": {
-                      "fixed": 7,
-                      "left": 67,
-                      "lost": 5,
-                      "n": 120,
-                      "right": 65
+                    "C vs U B": {
+                      "fixed": 1,
+                      "left": 41,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 40
                     },
-                    "SN vs M4 2": {
-                      "fixed": 4,
-                      "left": 106,
-                      "lost": 16,
-                      "n": 160,
-                      "right": 118
+                    "C vs U all": {
+                      "fixed": 2,
+                      "left": 90,
+                      "lost": 1,
+                      "n": 100,
+                      "right": 89
                     },
-                    "SN vs M4 3": {
-                      "fixed": 24,
-                      "left": 114,
-                      "lost": 15,
-                      "n": 160,
-                      "right": 105
+                    "F vs C A": {
+                      "fixed": 1,
+                      "left": 49,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 49
                     },
-                    "SN vs M4 4": {
-                      "fixed": 25,
-                      "left": 93,
-                      "lost": 11,
-                      "n": 160,
-                      "right": 79
+                    "F vs C B": {
+                      "fixed": 2,
+                      "left": 42,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 41
                     },
-                    "SN vs M4 all": {
-                      "fixed": 72,
-                      "left": 443,
-                      "lost": 57,
-                      "n": 720,
-                      "right": 428
-                    },
-                    "SN vs U 0": {
-                      "fixed": 11,
-                      "left": 63,
-                      "lost": 11,
-                      "n": 120,
-                      "right": 63
-                    },
-                    "SN vs U 1": {
+                    "F vs C all": {
                       "fixed": 3,
-                      "left": 67,
-                      "lost": 7,
-                      "n": 120,
-                      "right": 71
+                      "left": 91,
+                      "lost": 2,
+                      "n": 100,
+                      "right": 90
                     },
-                    "SN vs U 2": {
-                      "fixed": 5,
-                      "left": 106,
-                      "lost": 15,
-                      "n": 160,
-                      "right": 116
+                    "F vs N A": {
+                      "fixed": 1,
+                      "left": 49,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 48
                     },
-                    "SN vs U 3": {
-                      "fixed": 21,
-                      "left": 114,
-                      "lost": 18,
-                      "n": 160,
-                      "right": 111
+                    "F vs N B": {
+                      "fixed": 0,
+                      "left": 42,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 43
                     },
-                    "SN vs U 4": {
-                      "fixed": 21,
-                      "left": 93,
-                      "lost": 11,
-                      "n": 160,
-                      "right": 83
+                    "F vs N all": {
+                      "fixed": 1,
+                      "left": 91,
+                      "lost": 1,
+                      "n": 100,
+                      "right": 91
+                    },
+                    "F vs SF A": {
+                      "fixed": 0,
+                      "left": 49,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "F vs SF B": {
+                      "fixed": 0,
+                      "left": 42,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 42
+                    },
+                    "F vs SF all": {
+                      "fixed": 0,
+                      "left": 91,
+                      "lost": 0,
+                      "n": 100,
+                      "right": 91
+                    },
+                    "F vs SN A": {
+                      "fixed": 0,
+                      "left": 49,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "F vs SN B": {
+                      "fixed": 0,
+                      "left": 42,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 42
+                    },
+                    "F vs SN all": {
+                      "fixed": 0,
+                      "left": 91,
+                      "lost": 0,
+                      "n": 100,
+                      "right": 91
+                    },
+                    "F vs ST A": {
+                      "fixed": 0,
+                      "left": 49,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "F vs ST B": {
+                      "fixed": 1,
+                      "left": 42,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 41
+                    },
+                    "F vs ST all": {
+                      "fixed": 1,
+                      "left": 91,
+                      "lost": 0,
+                      "n": 100,
+                      "right": 90
+                    },
+                    "F vs U A": {
+                      "fixed": 1,
+                      "left": 49,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "F vs U B": {
+                      "fixed": 3,
+                      "left": 42,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 40
+                    },
+                    "F vs U all": {
+                      "fixed": 4,
+                      "left": 91,
+                      "lost": 2,
+                      "n": 100,
+                      "right": 89
+                    },
+                    "G vs C A": {
+                      "fixed": 1,
+                      "left": 49,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "G vs C B": {
+                      "fixed": 1,
+                      "left": 40,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 41
+                    },
+                    "G vs C all": {
+                      "fixed": 2,
+                      "left": 89,
+                      "lost": 3,
+                      "n": 100,
+                      "right": 90
+                    },
+                    "G vs F A": {
+                      "fixed": 0,
+                      "left": 49,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "G vs F B": {
+                      "fixed": 0,
+                      "left": 40,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 42
+                    },
+                    "G vs F all": {
+                      "fixed": 0,
+                      "left": 89,
+                      "lost": 2,
+                      "n": 100,
+                      "right": 91
+                    },
+                    "G vs N A": {
+                      "fixed": 1,
+                      "left": 49,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 48
+                    },
+                    "G vs N B": {
+                      "fixed": 0,
+                      "left": 40,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "G vs N all": {
+                      "fixed": 1,
+                      "left": 89,
+                      "lost": 3,
+                      "n": 100,
+                      "right": 91
+                    },
+                    "G vs SF A": {
+                      "fixed": 0,
+                      "left": 49,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "G vs SF B": {
+                      "fixed": 0,
+                      "left": 40,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 42
+                    },
+                    "G vs SF all": {
+                      "fixed": 0,
+                      "left": 89,
+                      "lost": 2,
+                      "n": 100,
+                      "right": 91
+                    },
+                    "G vs SN A": {
+                      "fixed": 0,
+                      "left": 49,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "G vs SN B": {
+                      "fixed": 0,
+                      "left": 40,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 42
+                    },
+                    "G vs SN all": {
+                      "fixed": 0,
+                      "left": 89,
+                      "lost": 2,
+                      "n": 100,
+                      "right": 91
+                    },
+                    "G vs ST A": {
+                      "fixed": 0,
+                      "left": 49,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "G vs ST B": {
+                      "fixed": 0,
+                      "left": 40,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 41
+                    },
+                    "G vs ST all": {
+                      "fixed": 0,
+                      "left": 89,
+                      "lost": 1,
+                      "n": 100,
+                      "right": 90
+                    },
+                    "G vs U A": {
+                      "fixed": 1,
+                      "left": 49,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "G vs U B": {
+                      "fixed": 1,
+                      "left": 40,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 40
+                    },
+                    "G vs U all": {
+                      "fixed": 2,
+                      "left": 89,
+                      "lost": 2,
+                      "n": 100,
+                      "right": 89
+                    },
+                    "N vs C A": {
+                      "fixed": 1,
+                      "left": 48,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "N vs C B": {
+                      "fixed": 2,
+                      "left": 43,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 41
+                    },
+                    "N vs C all": {
+                      "fixed": 3,
+                      "left": 91,
+                      "lost": 2,
+                      "n": 100,
+                      "right": 90
+                    },
+                    "N vs SF A": {
+                      "fixed": 0,
+                      "left": 48,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "N vs SF B": {
+                      "fixed": 1,
+                      "left": 43,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 42
+                    },
+                    "N vs SF all": {
+                      "fixed": 1,
+                      "left": 91,
+                      "lost": 1,
+                      "n": 100,
+                      "right": 91
+                    },
+                    "N vs SN A": {
+                      "fixed": 0,
+                      "left": 48,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "N vs SN B": {
+                      "fixed": 1,
+                      "left": 43,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 42
+                    },
+                    "N vs SN all": {
+                      "fixed": 1,
+                      "left": 91,
+                      "lost": 1,
+                      "n": 100,
+                      "right": 91
+                    },
+                    "N vs ST A": {
+                      "fixed": 0,
+                      "left": 48,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "N vs ST B": {
+                      "fixed": 2,
+                      "left": 43,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 41
+                    },
+                    "N vs ST all": {
+                      "fixed": 2,
+                      "left": 91,
+                      "lost": 1,
+                      "n": 100,
+                      "right": 90
+                    },
+                    "N vs U A": {
+                      "fixed": 1,
+                      "left": 48,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "N vs U B": {
+                      "fixed": 3,
+                      "left": 43,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 40
+                    },
+                    "N vs U all": {
+                      "fixed": 4,
+                      "left": 91,
+                      "lost": 2,
+                      "n": 100,
+                      "right": 89
+                    },
+                    "SF vs C A": {
+                      "fixed": 1,
+                      "left": 49,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "SF vs C B": {
+                      "fixed": 2,
+                      "left": 42,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 41
+                    },
+                    "SF vs C all": {
+                      "fixed": 3,
+                      "left": 91,
+                      "lost": 2,
+                      "n": 100,
+                      "right": 90
+                    },
+                    "SF vs SN A": {
+                      "fixed": 0,
+                      "left": 49,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "SF vs SN B": {
+                      "fixed": 0,
+                      "left": 42,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 42
+                    },
+                    "SF vs SN all": {
+                      "fixed": 0,
+                      "left": 91,
+                      "lost": 0,
+                      "n": 100,
+                      "right": 91
+                    },
+                    "SF vs U A": {
+                      "fixed": 1,
+                      "left": 49,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "SF vs U B": {
+                      "fixed": 3,
+                      "left": 42,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 40
+                    },
+                    "SF vs U all": {
+                      "fixed": 4,
+                      "left": 91,
+                      "lost": 2,
+                      "n": 100,
+                      "right": 89
+                    },
+                    "SN vs C A": {
+                      "fixed": 1,
+                      "left": 49,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "SN vs C B": {
+                      "fixed": 2,
+                      "left": 42,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 41
+                    },
+                    "SN vs C all": {
+                      "fixed": 3,
+                      "left": 91,
+                      "lost": 2,
+                      "n": 100,
+                      "right": 90
+                    },
+                    "SN vs U A": {
+                      "fixed": 1,
+                      "left": 49,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "SN vs U B": {
+                      "fixed": 3,
+                      "left": 42,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 40
                     },
                     "SN vs U all": {
-                      "fixed": 61,
-                      "left": 443,
-                      "lost": 62,
-                      "n": 720,
-                      "right": 444
-                    },
-                    "ST vs M4 0": {
-                      "fixed": 20,
-                      "left": 68,
-                      "lost": 13,
-                      "n": 120,
-                      "right": 61
-                    },
-                    "ST vs M4 1": {
-                      "fixed": 9,
-                      "left": 64,
-                      "lost": 10,
-                      "n": 120,
-                      "right": 65
-                    },
-                    "ST vs M4 2": {
-                      "fixed": 9,
-                      "left": 104,
-                      "lost": 23,
-                      "n": 160,
-                      "right": 118
-                    },
-                    "ST vs M4 3": {
-                      "fixed": 21,
-                      "left": 103,
-                      "lost": 23,
-                      "n": 160,
-                      "right": 105
-                    },
-                    "ST vs M4 4": {
-                      "fixed": 20,
-                      "left": 84,
-                      "lost": 15,
-                      "n": 160,
-                      "right": 79
-                    },
-                    "ST vs M4 all": {
-                      "fixed": 79,
-                      "left": 423,
-                      "lost": 84,
-                      "n": 720,
-                      "right": 428
-                    },
-                    "ST vs SN 0": {
-                      "fixed": 12,
-                      "left": 68,
-                      "lost": 7,
-                      "n": 120,
-                      "right": 63
-                    },
-                    "ST vs SN 1": {
-                      "fixed": 6,
-                      "left": 64,
-                      "lost": 9,
-                      "n": 120,
-                      "right": 67
-                    },
-                    "ST vs SN 2": {
-                      "fixed": 7,
-                      "left": 104,
-                      "lost": 9,
-                      "n": 160,
-                      "right": 106
-                    },
-                    "ST vs SN 3": {
                       "fixed": 4,
-                      "left": 103,
-                      "lost": 15,
-                      "n": 160,
-                      "right": 114
+                      "left": 91,
+                      "lost": 2,
+                      "n": 100,
+                      "right": 89
                     },
-                    "ST vs SN 4": {
-                      "fixed": 6,
-                      "left": 84,
-                      "lost": 15,
-                      "n": 160,
-                      "right": 93
+                    "ST vs C A": {
+                      "fixed": 1,
+                      "left": 49,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "ST vs C B": {
+                      "fixed": 2,
+                      "left": 41,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 41
+                    },
+                    "ST vs C all": {
+                      "fixed": 3,
+                      "left": 90,
+                      "lost": 3,
+                      "n": 100,
+                      "right": 90
+                    },
+                    "ST vs SF A": {
+                      "fixed": 0,
+                      "left": 49,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "ST vs SF B": {
+                      "fixed": 0,
+                      "left": 41,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 42
+                    },
+                    "ST vs SF all": {
+                      "fixed": 0,
+                      "left": 90,
+                      "lost": 1,
+                      "n": 100,
+                      "right": 91
+                    },
+                    "ST vs SN A": {
+                      "fixed": 0,
+                      "left": 49,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "ST vs SN B": {
+                      "fixed": 0,
+                      "left": 41,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 42
                     },
                     "ST vs SN all": {
-                      "fixed": 35,
-                      "left": 423,
-                      "lost": 55,
-                      "n": 720,
-                      "right": 443
+                      "fixed": 0,
+                      "left": 90,
+                      "lost": 1,
+                      "n": 100,
+                      "right": 91
                     },
-                    "ST vs U 0": {
-                      "fixed": 18,
-                      "left": 68,
-                      "lost": 13,
-                      "n": 120,
-                      "right": 63
+                    "ST vs U A": {
+                      "fixed": 1,
+                      "left": 49,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 49
                     },
-                    "ST vs U 1": {
-                      "fixed": 6,
-                      "left": 64,
-                      "lost": 13,
-                      "n": 120,
-                      "right": 71
-                    },
-                    "ST vs U 2": {
-                      "fixed": 10,
-                      "left": 104,
-                      "lost": 22,
-                      "n": 160,
-                      "right": 116
-                    },
-                    "ST vs U 3": {
-                      "fixed": 18,
-                      "left": 103,
-                      "lost": 26,
-                      "n": 160,
-                      "right": 111
-                    },
-                    "ST vs U 4": {
-                      "fixed": 17,
-                      "left": 84,
-                      "lost": 16,
-                      "n": 160,
-                      "right": 83
+                    "ST vs U B": {
+                      "fixed": 2,
+                      "left": 41,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 40
                     },
                     "ST vs U all": {
-                      "fixed": 69,
-                      "left": 423,
-                      "lost": 90,
-                      "n": 720,
-                      "right": 444
-                    },
-                    "U vs M4 0": {
-                      "fixed": 4,
-                      "left": 63,
+                      "fixed": 3,
+                      "left": 90,
                       "lost": 2,
-                      "n": 120,
-                      "right": 61
+                      "n": 100,
+                      "right": 89
                     },
-                    "U vs M4 1": {
-                      "fixed": 7,
-                      "left": 71,
+                    "T vs C A": {
+                      "fixed": 1,
+                      "left": 49,
                       "lost": 1,
-                      "n": 120,
-                      "right": 65
+                      "n": 50,
+                      "right": 49
                     },
-                    "U vs M4 2": {
+                    "T vs C B": {
+                      "fixed": 1,
+                      "left": 40,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 41
+                    },
+                    "T vs C all": {
                       "fixed": 2,
-                      "left": 116,
-                      "lost": 4,
-                      "n": 160,
-                      "right": 118
+                      "left": 89,
+                      "lost": 3,
+                      "n": 100,
+                      "right": 90
                     },
-                    "U vs M4 3": {
-                      "fixed": 8,
-                      "left": 111,
+                    "T vs F A": {
+                      "fixed": 0,
+                      "left": 49,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "T vs F B": {
+                      "fixed": 0,
+                      "left": 40,
                       "lost": 2,
-                      "n": 160,
-                      "right": 105
+                      "n": 50,
+                      "right": 42
                     },
-                    "U vs M4 4": {
-                      "fixed": 5,
-                      "left": 83,
+                    "T vs F all": {
+                      "fixed": 0,
+                      "left": 89,
+                      "lost": 2,
+                      "n": 100,
+                      "right": 91
+                    },
+                    "T vs G A": {
+                      "fixed": 0,
+                      "left": 49,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "T vs G B": {
+                      "fixed": 0,
+                      "left": 40,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 40
+                    },
+                    "T vs G all": {
+                      "fixed": 0,
+                      "left": 89,
+                      "lost": 0,
+                      "n": 100,
+                      "right": 89
+                    },
+                    "T vs N A": {
+                      "fixed": 1,
+                      "left": 49,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 48
+                    },
+                    "T vs N B": {
+                      "fixed": 0,
+                      "left": 40,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 43
+                    },
+                    "T vs N all": {
+                      "fixed": 1,
+                      "left": 89,
+                      "lost": 3,
+                      "n": 100,
+                      "right": 91
+                    },
+                    "T vs SF A": {
+                      "fixed": 0,
+                      "left": 49,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "T vs SF B": {
+                      "fixed": 0,
+                      "left": 40,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 42
+                    },
+                    "T vs SF all": {
+                      "fixed": 0,
+                      "left": 89,
+                      "lost": 2,
+                      "n": 100,
+                      "right": 91
+                    },
+                    "T vs SN A": {
+                      "fixed": 0,
+                      "left": 49,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "T vs SN B": {
+                      "fixed": 0,
+                      "left": 40,
+                      "lost": 2,
+                      "n": 50,
+                      "right": 42
+                    },
+                    "T vs SN all": {
+                      "fixed": 0,
+                      "left": 89,
+                      "lost": 2,
+                      "n": 100,
+                      "right": 91
+                    },
+                    "T vs ST A": {
+                      "fixed": 0,
+                      "left": 49,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "T vs ST B": {
+                      "fixed": 0,
+                      "left": 40,
                       "lost": 1,
-                      "n": 160,
-                      "right": 79
+                      "n": 50,
+                      "right": 41
                     },
-                    "U vs M4 all": {
-                      "fixed": 26,
-                      "left": 444,
-                      "lost": 10,
-                      "n": 720,
-                      "right": 428
+                    "T vs ST all": {
+                      "fixed": 0,
+                      "left": 89,
+                      "lost": 1,
+                      "n": 100,
+                      "right": 90
+                    },
+                    "T vs U A": {
+                      "fixed": 1,
+                      "left": 49,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 49
+                    },
+                    "T vs U B": {
+                      "fixed": 1,
+                      "left": 40,
+                      "lost": 1,
+                      "n": 50,
+                      "right": 40
+                    },
+                    "T vs U all": {
+                      "fixed": 2,
+                      "left": 89,
+                      "lost": 2,
+                      "n": 100,
+                      "right": 89
                     }
                   },
-                  "seed": 2,
+                  "seed": 0,
                   "stats": {
-                    "M4": {
-                      "ACC": 59.44444444444444,
-                      "AUC": 0.6401234567901235,
-                      "F1": 0.5944319269113245,
-                      "Kappa": 0.18888888888888888,
-                      "L": 0.5888888888888889,
-                      "R": 0.6
+                    "C": {
+                      "ACC": 90.0,
+                      "AUC": 0.9692,
+                      "F1": 0.8996386993175431,
+                      "Kappa": 0.8,
+                      "L": 0.84,
+                      "R": 0.96
+                    },
+                    "F": {
+                      "ACC": 91.0,
+                      "AUC": 0.9624,
+                      "F1": 0.9097744360902256,
+                      "Kappa": 0.8200000000000001,
+                      "L": 0.86,
+                      "R": 0.96
+                    },
+                    "G": {
+                      "ACC": 89.0,
+                      "AUC": 0.9656,
+                      "F1": 0.8894583458948849,
+                      "Kappa": 0.78,
+                      "L": 0.82,
+                      "R": 0.96
+                    },
+                    "N": {
+                      "ACC": 91.0,
+                      "AUC": 0.982,
+                      "F1": 0.9099189270343309,
+                      "Kappa": 0.8200000000000001,
+                      "L": 0.88,
+                      "R": 0.94
+                    },
+                    "SF": {
+                      "ACC": 91.0,
+                      "AUC": 0.9596,
+                      "F1": 0.9097744360902256,
+                      "Kappa": 0.8200000000000001,
+                      "L": 0.86,
+                      "R": 0.96
                     },
                     "SN": {
-                      "ACC": 61.52777777777778,
-                      "AUC": 0.6525462962962963,
-                      "F1": 0.6146526289756338,
-                      "Kappa": 0.23055555555555562,
-                      "L": 0.6555555555555556,
-                      "R": 0.575
+                      "ACC": 91.0,
+                      "AUC": 0.9828,
+                      "F1": 0.9097744360902256,
+                      "Kappa": 0.8200000000000001,
+                      "L": 0.86,
+                      "R": 0.96
                     },
                     "ST": {
-                      "ACC": 58.75,
-                      "AUC": 0.6054166666666667,
-                      "F1": 0.5864077782570097,
-                      "Kappa": 0.17500000000000004,
-                      "L": 0.5361111111111111,
-                      "R": 0.6388888888888888
+                      "ACC": 90.0,
+                      "AUC": 0.9712,
+                      "F1": 0.8996386993175431,
+                      "Kappa": 0.8,
+                      "L": 0.84,
+                      "R": 0.96
+                    },
+                    "T": {
+                      "ACC": 89.0,
+                      "AUC": 0.966,
+                      "F1": 0.8894583458948849,
+                      "Kappa": 0.78,
+                      "L": 0.82,
+                      "R": 0.96
                     },
                     "U": {
-                      "ACC": 61.666666666666664,
-                      "AUC": 0.660841049382716,
-                      "F1": 0.6166548350257723,
-                      "Kappa": 0.2333333333333334,
-                      "L": 0.6111111111111112,
-                      "R": 0.6222222222222222
-                    }
-                  },
-                  "values": {
-                    "M4-SN": -2.0833333333333335,
-                    "M4-ST": 0.6944444444444444,
-                    "M4-U": -2.2222222222222223,
-                    "M4_ACC": 59.44444444444444,
-                    "M4_AUC": 0.6401234567901235,
-                    "M4_F1": 0.5944319269113245,
-                    "M4_Kappa": 0.18888888888888888,
-                    "M4_L": 0.5888888888888889,
-                    "M4_R": 0.6,
-                    "SN-M4": 2.0833333333333335,
-                    "SN-ST": 2.7777777777777777,
-                    "SN-U": -0.1388888888888889,
-                    "SN_ACC": 61.52777777777778,
-                    "SN_AUC": 0.6525462962962963,
-                    "SN_F1": 0.6146526289756338,
-                    "SN_Kappa": 0.23055555555555562,
-                    "SN_L": 0.6555555555555556,
-                    "SN_R": 0.575,
-                    "ST-M4": -0.6944444444444444,
-                    "ST-SN": -2.7777777777777777,
-                    "ST-U": -2.9166666666666665,
-                    "ST_ACC": 58.75,
-                    "ST_AUC": 0.6054166666666667,
-                    "ST_F1": 0.5864077782570097,
-                    "ST_Kappa": 0.17500000000000004,
-                    "ST_L": 0.5361111111111111,
-                    "ST_R": 0.6388888888888888,
-                    "U-M4": 2.2222222222222223,
-                    "U-SN": 0.1388888888888889,
-                    "U-ST": 2.9166666666666665,
-                    "U_ACC": 61.666666666666664,
-                    "U_AUC": 0.660841049382716,
-                    "U_F1": 0.6166548350257723,
-                    "U_Kappa": 0.2333333333333334,
-                    "U_L": 0.6111111111111112,
-                    "U_R": 0.6222222222222222
-                  }
-                },
-                {
-                  "costs": {
-                    "SN": [
-                      358.131,
-                      1555,
-                      false,
-                      2
-                    ],
-                    "ST": [
-                      468.301,
-                      1555,
-                      false,
-                      0
-                    ],
-                    "U": [
-                      389.442,
-                      1555,
-                      false,
-                      9
-                    ]
-                  },
-                  "outer": 3,
-                  "pairs": {
-                    "SN vs M4 0": {
-                      "fixed": 10,
-                      "left": 79,
-                      "lost": 3,
-                      "n": 120,
-                      "right": 72
-                    },
-                    "SN vs M4 1": {
-                      "fixed": 3,
-                      "left": 98,
-                      "lost": 4,
-                      "n": 140,
-                      "right": 99
-                    },
-                    "SN vs M4 2": {
-                      "fixed": 10,
-                      "left": 130,
-                      "lost": 4,
-                      "n": 160,
-                      "right": 124
-                    },
-                    "SN vs M4 3": {
-                      "fixed": 10,
-                      "left": 137,
-                      "lost": 5,
-                      "n": 160,
-                      "right": 132
-                    },
-                    "SN vs M4 4": {
-                      "fixed": 7,
-                      "left": 116,
-                      "lost": 9,
-                      "n": 160,
-                      "right": 118
-                    },
-                    "SN vs M4 all": {
-                      "fixed": 40,
-                      "left": 560,
-                      "lost": 25,
-                      "n": 740,
-                      "right": 545
-                    },
-                    "SN vs U 0": {
-                      "fixed": 8,
-                      "left": 79,
-                      "lost": 3,
-                      "n": 120,
-                      "right": 74
-                    },
-                    "SN vs U 1": {
-                      "fixed": 7,
-                      "left": 98,
-                      "lost": 4,
-                      "n": 140,
-                      "right": 95
-                    },
-                    "SN vs U 2": {
-                      "fixed": 13,
-                      "left": 130,
-                      "lost": 4,
-                      "n": 160,
-                      "right": 121
-                    },
-                    "SN vs U 3": {
-                      "fixed": 14,
-                      "left": 137,
-                      "lost": 7,
-                      "n": 160,
-                      "right": 130
-                    },
-                    "SN vs U 4": {
-                      "fixed": 10,
-                      "left": 116,
-                      "lost": 11,
-                      "n": 160,
-                      "right": 117
-                    },
-                    "SN vs U all": {
-                      "fixed": 52,
-                      "left": 560,
-                      "lost": 29,
-                      "n": 740,
-                      "right": 537
-                    },
-                    "ST vs M4 0": {
-                      "fixed": 7,
-                      "left": 75,
-                      "lost": 4,
-                      "n": 120,
-                      "right": 72
-                    },
-                    "ST vs M4 1": {
-                      "fixed": 11,
-                      "left": 91,
-                      "lost": 19,
-                      "n": 140,
-                      "right": 99
-                    },
-                    "ST vs M4 2": {
-                      "fixed": 16,
-                      "left": 135,
-                      "lost": 5,
-                      "n": 160,
-                      "right": 124
-                    },
-                    "ST vs M4 3": {
-                      "fixed": 17,
-                      "left": 142,
-                      "lost": 7,
-                      "n": 160,
-                      "right": 132
-                    },
-                    "ST vs M4 4": {
-                      "fixed": 15,
-                      "left": 121,
-                      "lost": 12,
-                      "n": 160,
-                      "right": 118
-                    },
-                    "ST vs M4 all": {
-                      "fixed": 66,
-                      "left": 564,
-                      "lost": 47,
-                      "n": 740,
-                      "right": 545
-                    },
-                    "ST vs SN 0": {
-                      "fixed": 1,
-                      "left": 75,
-                      "lost": 5,
-                      "n": 120,
-                      "right": 79
-                    },
-                    "ST vs SN 1": {
-                      "fixed": 8,
-                      "left": 91,
-                      "lost": 15,
-                      "n": 140,
-                      "right": 98
-                    },
-                    "ST vs SN 2": {
-                      "fixed": 10,
-                      "left": 135,
-                      "lost": 5,
-                      "n": 160,
-                      "right": 130
-                    },
-                    "ST vs SN 3": {
-                      "fixed": 10,
-                      "left": 142,
-                      "lost": 5,
-                      "n": 160,
-                      "right": 137
-                    },
-                    "ST vs SN 4": {
-                      "fixed": 9,
-                      "left": 121,
-                      "lost": 4,
-                      "n": 160,
-                      "right": 116
-                    },
-                    "ST vs SN all": {
-                      "fixed": 38,
-                      "left": 564,
-                      "lost": 34,
-                      "n": 740,
-                      "right": 560
-                    },
-                    "ST vs U 0": {
-                      "fixed": 7,
-                      "left": 75,
-                      "lost": 6,
-                      "n": 120,
-                      "right": 74
-                    },
-                    "ST vs U 1": {
-                      "fixed": 14,
-                      "left": 91,
-                      "lost": 18,
-                      "n": 140,
-                      "right": 95
-                    },
-                    "ST vs U 2": {
-                      "fixed": 18,
-                      "left": 135,
-                      "lost": 4,
-                      "n": 160,
-                      "right": 121
-                    },
-                    "ST vs U 3": {
-                      "fixed": 18,
-                      "left": 142,
-                      "lost": 6,
-                      "n": 160,
-                      "right": 130
-                    },
-                    "ST vs U 4": {
-                      "fixed": 17,
-                      "left": 121,
-                      "lost": 13,
-                      "n": 160,
-                      "right": 117
-                    },
-                    "ST vs U all": {
-                      "fixed": 74,
-                      "left": 564,
-                      "lost": 47,
-                      "n": 740,
-                      "right": 537
-                    },
-                    "U vs M4 0": {
-                      "fixed": 2,
-                      "left": 74,
-                      "lost": 0,
-                      "n": 120,
-                      "right": 72
-                    },
-                    "U vs M4 1": {
-                      "fixed": 2,
-                      "left": 95,
-                      "lost": 6,
-                      "n": 140,
-                      "right": 99
-                    },
-                    "U vs M4 2": {
-                      "fixed": 3,
-                      "left": 121,
-                      "lost": 6,
-                      "n": 160,
-                      "right": 124
-                    },
-                    "U vs M4 3": {
-                      "fixed": 3,
-                      "left": 130,
-                      "lost": 5,
-                      "n": 160,
-                      "right": 132
-                    },
-                    "U vs M4 4": {
-                      "fixed": 5,
-                      "left": 117,
-                      "lost": 6,
-                      "n": 160,
-                      "right": 118
-                    },
-                    "U vs M4 all": {
-                      "fixed": 15,
-                      "left": 537,
-                      "lost": 23,
-                      "n": 740,
-                      "right": 545
-                    }
-                  },
-                  "seed": 2,
-                  "stats": {
-                    "M4": {
-                      "ACC": 73.64864864864865,
-                      "AUC": 0.8160993425858291,
-                      "F1": 0.7331291577201129,
-                      "Kappa": 0.472972972972973,
-                      "L": 0.8486486486486486,
-                      "R": 0.6243243243243243
-                    },
-                    "SN": {
-                      "ACC": 75.67567567567568,
-                      "AUC": 0.841081081081081,
-                      "F1": 0.7549236068179811,
-                      "Kappa": 0.5135135135135136,
-                      "L": 0.8432432432432433,
-                      "R": 0.6702702702702703
-                    },
-                    "ST": {
-                      "ACC": 76.21621621621621,
-                      "AUC": 0.8456026296566838,
-                      "F1": 0.7563804236406761,
-                      "Kappa": 0.5243243243243243,
-                      "L": 0.9162162162162162,
-                      "R": 0.6081081081081081
-                    },
-                    "U": {
-                      "ACC": 72.56756756756756,
-                      "AUC": 0.8157195032870709,
-                      "F1": 0.7204684042955047,
-                      "Kappa": 0.4513513513513514,
-                      "L": 0.8621621621621621,
-                      "R": 0.5891891891891892
-                    }
-                  },
-                  "values": {
-                    "M4-SN": -2.027027027027027,
-                    "M4-ST": -2.5675675675675675,
-                    "M4-U": 1.0810810810810811,
-                    "M4_ACC": 73.64864864864865,
-                    "M4_AUC": 0.8160993425858291,
-                    "M4_F1": 0.7331291577201129,
-                    "M4_Kappa": 0.472972972972973,
-                    "M4_L": 0.8486486486486486,
-                    "M4_R": 0.6243243243243243,
-                    "SN-M4": 2.027027027027027,
-                    "SN-ST": -0.5405405405405406,
-                    "SN-U": 3.108108108108108,
-                    "SN_ACC": 75.67567567567568,
-                    "SN_AUC": 0.841081081081081,
-                    "SN_F1": 0.7549236068179811,
-                    "SN_Kappa": 0.5135135135135136,
-                    "SN_L": 0.8432432432432433,
-                    "SN_R": 0.6702702702702703,
-                    "ST-M4": 2.5675675675675675,
-                    "ST-SN": 0.5405405405405406,
-                    "ST-U": 3.6486486486486487,
-                    "ST_ACC": 76.21621621621621,
-                    "ST_AUC": 0.8456026296566838,
-                    "ST_F1": 0.7563804236406761,
-                    "ST_Kappa": 0.5243243243243243,
-                    "ST_L": 0.9162162162162162,
-                    "ST_R": 0.6081081081081081,
-                    "U-M4": -1.0810810810810811,
-                    "U-SN": -3.108108108108108,
-                    "U-ST": -3.6486486486486487,
-                    "U_ACC": 72.56756756756756,
-                    "U_AUC": 0.8157195032870709,
-                    "U_F1": 0.7204684042955047,
-                    "U_Kappa": 0.4513513513513514,
-                    "U_L": 0.8621621621621621,
-                    "U_R": 0.5891891891891892
-                  }
-                },
-                {
-                  "costs": {
-                    "SN": [
-                      377.872,
-                      1555,
-                      false,
-                      9
-                    ],
-                    "ST": [
-                      458.794,
-                      1555,
-                      false,
-                      9
-                    ],
-                    "U": [
-                      335.569,
-                      1555,
-                      false,
-                      0
-                    ]
-                  },
-                  "outer": 4,
-                  "pairs": {
-                    "SN vs M4 0": {
-                      "fixed": 11,
-                      "left": 85,
-                      "lost": 5,
-                      "n": 120,
-                      "right": 79
-                    },
-                    "SN vs M4 1": {
-                      "fixed": 10,
-                      "left": 107,
-                      "lost": 4,
-                      "n": 140,
-                      "right": 101
-                    },
-                    "SN vs M4 2": {
-                      "fixed": 8,
-                      "left": 123,
-                      "lost": 4,
-                      "n": 160,
-                      "right": 119
-                    },
-                    "SN vs M4 3": {
-                      "fixed": 1,
-                      "left": 158,
-                      "lost": 2,
-                      "n": 160,
-                      "right": 159
-                    },
-                    "SN vs M4 4": {
-                      "fixed": 2,
-                      "left": 157,
-                      "lost": 1,
-                      "n": 160,
-                      "right": 156
-                    },
-                    "SN vs M4 all": {
-                      "fixed": 32,
-                      "left": 630,
-                      "lost": 16,
-                      "n": 740,
-                      "right": 614
-                    },
-                    "SN vs U 0": {
-                      "fixed": 11,
-                      "left": 85,
-                      "lost": 5,
-                      "n": 120,
-                      "right": 79
-                    },
-                    "SN vs U 1": {
-                      "fixed": 16,
-                      "left": 107,
-                      "lost": 4,
-                      "n": 140,
-                      "right": 95
-                    },
-                    "SN vs U 2": {
-                      "fixed": 9,
-                      "left": 123,
-                      "lost": 7,
-                      "n": 160,
-                      "right": 121
-                    },
-                    "SN vs U 3": {
-                      "fixed": 1,
-                      "left": 158,
-                      "lost": 2,
-                      "n": 160,
-                      "right": 159
-                    },
-                    "SN vs U 4": {
-                      "fixed": 0,
-                      "left": 157,
-                      "lost": 2,
-                      "n": 160,
-                      "right": 159
-                    },
-                    "SN vs U all": {
-                      "fixed": 37,
-                      "left": 630,
-                      "lost": 20,
-                      "n": 740,
-                      "right": 613
-                    },
-                    "ST vs M4 0": {
-                      "fixed": 11,
-                      "left": 75,
-                      "lost": 15,
-                      "n": 120,
-                      "right": 79
-                    },
-                    "ST vs M4 1": {
-                      "fixed": 14,
-                      "left": 105,
-                      "lost": 10,
-                      "n": 140,
-                      "right": 101
-                    },
-                    "ST vs M4 2": {
-                      "fixed": 10,
-                      "left": 118,
-                      "lost": 11,
-                      "n": 160,
-                      "right": 119
-                    },
-                    "ST vs M4 3": {
-                      "fixed": 1,
-                      "left": 156,
-                      "lost": 4,
-                      "n": 160,
-                      "right": 159
-                    },
-                    "ST vs M4 4": {
-                      "fixed": 2,
-                      "left": 153,
-                      "lost": 5,
-                      "n": 160,
-                      "right": 156
-                    },
-                    "ST vs M4 all": {
-                      "fixed": 38,
-                      "left": 607,
-                      "lost": 45,
-                      "n": 740,
-                      "right": 614
-                    },
-                    "ST vs SN 0": {
-                      "fixed": 2,
-                      "left": 75,
-                      "lost": 12,
-                      "n": 120,
-                      "right": 85
-                    },
-                    "ST vs SN 1": {
-                      "fixed": 6,
-                      "left": 105,
-                      "lost": 8,
-                      "n": 140,
-                      "right": 107
-                    },
-                    "ST vs SN 2": {
-                      "fixed": 2,
-                      "left": 118,
-                      "lost": 7,
-                      "n": 160,
-                      "right": 123
-                    },
-                    "ST vs SN 3": {
-                      "fixed": 0,
-                      "left": 156,
-                      "lost": 2,
-                      "n": 160,
-                      "right": 158
-                    },
-                    "ST vs SN 4": {
-                      "fixed": 1,
-                      "left": 153,
-                      "lost": 5,
-                      "n": 160,
-                      "right": 157
-                    },
-                    "ST vs SN all": {
-                      "fixed": 11,
-                      "left": 607,
-                      "lost": 34,
-                      "n": 740,
-                      "right": 630
-                    },
-                    "ST vs U 0": {
-                      "fixed": 10,
-                      "left": 75,
-                      "lost": 14,
-                      "n": 120,
-                      "right": 79
-                    },
-                    "ST vs U 1": {
-                      "fixed": 18,
-                      "left": 105,
-                      "lost": 8,
-                      "n": 140,
-                      "right": 95
-                    },
-                    "ST vs U 2": {
-                      "fixed": 11,
-                      "left": 118,
-                      "lost": 14,
-                      "n": 160,
-                      "right": 121
-                    },
-                    "ST vs U 3": {
-                      "fixed": 0,
-                      "left": 156,
-                      "lost": 3,
-                      "n": 160,
-                      "right": 159
-                    },
-                    "ST vs U 4": {
-                      "fixed": 1,
-                      "left": 153,
-                      "lost": 7,
-                      "n": 160,
-                      "right": 159
-                    },
-                    "ST vs U all": {
-                      "fixed": 40,
-                      "left": 607,
-                      "lost": 46,
-                      "n": 740,
-                      "right": 613
-                    },
-                    "U vs M4 0": {
-                      "fixed": 4,
-                      "left": 79,
-                      "lost": 4,
-                      "n": 120,
-                      "right": 79
-                    },
-                    "U vs M4 1": {
-                      "fixed": 1,
-                      "left": 95,
-                      "lost": 7,
-                      "n": 140,
-                      "right": 101
-                    },
-                    "U vs M4 2": {
-                      "fixed": 4,
-                      "left": 121,
-                      "lost": 2,
-                      "n": 160,
-                      "right": 119
-                    },
-                    "U vs M4 3": {
-                      "fixed": 1,
-                      "left": 159,
-                      "lost": 1,
-                      "n": 160,
-                      "right": 159
-                    },
-                    "U vs M4 4": {
-                      "fixed": 3,
-                      "left": 159,
-                      "lost": 0,
-                      "n": 160,
-                      "right": 156
-                    },
-                    "U vs M4 all": {
-                      "fixed": 13,
-                      "left": 613,
-                      "lost": 14,
-                      "n": 740,
-                      "right": 614
-                    }
-                  },
-                  "seed": 2,
-                  "stats": {
-                    "M4": {
-                      "ACC": 82.97297297297297,
-                      "AUC": 0.9031701972242513,
-                      "F1": 0.82957910205514,
-                      "Kappa": 0.6594594594594594,
+                      "ACC": 89.0,
+                      "AUC": 0.968,
+                      "F1": 0.8891017239641092,
+                      "Kappa": 0.78,
                       "L": 0.8,
-                      "R": 0.8594594594594595
-                    },
-                    "SN": {
-                      "ACC": 85.13513513513513,
-                      "AUC": 0.9129948867786706,
-                      "F1": 0.8513470079476391,
-                      "Kappa": 0.7027027027027026,
-                      "L": 0.845945945945946,
-                      "R": 0.8567567567567568
-                    },
-                    "ST": {
-                      "ACC": 82.02702702702703,
-                      "AUC": 0.9063550036523009,
-                      "F1": 0.8202147850596697,
-                      "Kappa": 0.6405405405405404,
-                      "L": 0.8027027027027027,
-                      "R": 0.8378378378378378
-                    },
-                    "U": {
-                      "ACC": 82.83783783783784,
-                      "AUC": 0.9021913805697589,
-                      "F1": 0.8276832584329408,
-                      "Kappa": 0.6567567567567567,
-                      "L": 0.7648648648648648,
-                      "R": 0.8918918918918919
+                      "R": 0.98
                     }
                   },
                   "values": {
-                    "M4-SN": -2.1621621621621623,
-                    "M4-ST": 0.9459459459459459,
-                    "M4-U": 0.13513513513513514,
-                    "M4_ACC": 82.97297297297297,
-                    "M4_AUC": 0.9031701972242513,
-                    "M4_F1": 0.82957910205514,
-                    "M4_Kappa": 0.6594594594594594,
-                    "M4_L": 0.8,
-                    "M4_R": 0.8594594594594595,
-                    "SN-M4": 2.1621621621621623,
-                    "SN-ST": 3.108108108108108,
-                    "SN-U": 2.2972972972972974,
-                    "SN_ACC": 85.13513513513513,
-                    "SN_AUC": 0.9129948867786706,
-                    "SN_F1": 0.8513470079476391,
-                    "SN_Kappa": 0.7027027027027026,
-                    "SN_L": 0.845945945945946,
-                    "SN_R": 0.8567567567567568,
-                    "ST-M4": -0.9459459459459459,
-                    "ST-SN": -3.108108108108108,
-                    "ST-U": -0.8108108108108109,
-                    "ST_ACC": 82.02702702702703,
-                    "ST_AUC": 0.9063550036523009,
-                    "ST_F1": 0.8202147850596697,
-                    "ST_Kappa": 0.6405405405405404,
-                    "ST_L": 0.8027027027027027,
-                    "ST_R": 0.8378378378378378,
-                    "U-M4": -0.13513513513513514,
-                    "U-SN": -2.2972972972972974,
-                    "U-ST": 0.8108108108108109,
-                    "U_ACC": 82.83783783783784,
-                    "U_AUC": 0.9021913805697589,
-                    "U_F1": 0.8276832584329408,
-                    "U_Kappa": 0.6567567567567567,
-                    "U_L": 0.7648648648648648,
-                    "U_R": 0.8918918918918919
+                    "C-F": -1.0,
+                    "C-G": 1.0,
+                    "C-N": -1.0,
+                    "C-SF": -1.0,
+                    "C-SN": -1.0,
+                    "C-ST": 0.0,
+                    "C-T": 1.0,
+                    "C-U": 1.0,
+                    "C_ACC": 90.0,
+                    "C_AUC": 0.9692,
+                    "C_F1": 0.8996386993175431,
+                    "C_Kappa": 0.8,
+                    "C_L": 0.84,
+                    "C_R": 0.96,
+                    "F-C": 1.0,
+                    "F-G": 2.0,
+                    "F-N": 0.0,
+                    "F-SF": 0.0,
+                    "F-SN": 0.0,
+                    "F-ST": 1.0,
+                    "F-T": 2.0,
+                    "F-U": 2.0,
+                    "F_ACC": 91.0,
+                    "F_AUC": 0.9624,
+                    "F_F1": 0.9097744360902256,
+                    "F_Kappa": 0.8200000000000001,
+                    "F_L": 0.86,
+                    "F_R": 0.96,
+                    "G-C": -1.0,
+                    "G-F": -2.0,
+                    "G-N": -2.0,
+                    "G-SF": -2.0,
+                    "G-SN": -2.0,
+                    "G-ST": -1.0,
+                    "G-T": 0.0,
+                    "G-U": 0.0,
+                    "G_ACC": 89.0,
+                    "G_AUC": 0.9656,
+                    "G_F1": 0.8894583458948849,
+                    "G_Kappa": 0.78,
+                    "G_L": 0.82,
+                    "G_R": 0.96,
+                    "N-C": 1.0,
+                    "N-F": 0.0,
+                    "N-G": 2.0,
+                    "N-SF": 0.0,
+                    "N-SN": 0.0,
+                    "N-ST": 1.0,
+                    "N-T": 2.0,
+                    "N-U": 2.0,
+                    "N_ACC": 91.0,
+                    "N_AUC": 0.982,
+                    "N_F1": 0.9099189270343309,
+                    "N_Kappa": 0.8200000000000001,
+                    "N_L": 0.88,
+                    "N_R": 0.94,
+                    "SF-C": 1.0,
+                    "SF-F": 0.0,
+                    "SF-G": 2.0,
+                    "SF-N": 0.0,
+                    "SF-SN": 0.0,
+                    "SF-ST": 1.0,
+                    "SF-T": 2.0,
+                    "SF-U": 2.0,
+                    "SF_ACC": 91.0,
+                    "SF_AUC": 0.9596,
+                    "SF_F1": 0.9097744360902256,
+                    "SF_Kappa": 0.8200000000000001,
+                    "SF_L": 0.86,
+                    "SF_R": 0.96,
+                    "SN-C": 1.0,
+                    "SN-F": 0.0,
+                    "SN-G": 2.0,
+                    "SN-N": 0.0,
+                    "SN-SF": 0.0,
+                    "SN-ST": 1.0,
+                    "SN-T": 2.0,
+                    "SN-U": 2.0,
+                    "SN_ACC": 91.0,
+                    "SN_AUC": 0.9828,
+                    "SN_F1": 0.9097744360902256,
+                    "SN_Kappa": 0.8200000000000001,
+                    "SN_L": 0.86,
+                    "SN_R": 0.96,
+                    "ST-C": 0.0,
+                    "ST-F": -1.0,
+                    "ST-G": 1.0,
+                    "ST-N": -1.0,
+                    "ST-SF": -1.0,
+                    "ST-SN": -1.0,
+                    "ST-T": 1.0,
+                    "ST-U": 1.0,
+                    "ST_ACC": 90.0,
+                    "ST_AUC": 0.9712,
+                    "ST_F1": 0.8996386993175431,
+                    "ST_Kappa": 0.8,
+                    "ST_L": 0.84,
+                    "ST_R": 0.96,
+                    "T-C": -1.0,
+                    "T-F": -2.0,
+                    "T-G": 0.0,
+                    "T-N": -2.0,
+                    "T-SF": -2.0,
+                    "T-SN": -2.0,
+                    "T-ST": -1.0,
+                    "T-U": 0.0,
+                    "T_ACC": 89.0,
+                    "T_AUC": 0.966,
+                    "T_F1": 0.8894583458948849,
+                    "T_Kappa": 0.78,
+                    "T_L": 0.82,
+                    "T_R": 0.96,
+                    "U-C": -1.0,
+                    "U-F": -2.0,
+                    "U-G": 0.0,
+                    "U-N": -2.0,
+                    "U-SF": -2.0,
+                    "U-SN": -2.0,
+                    "U-ST": -1.0,
+                    "U-T": 0.0,
+                    "U_ACC": 89.0,
+                    "U_AUC": 0.968,
+                    "U_F1": 0.8891017239641092,
+                    "U_Kappa": 0.78,
+                    "U_L": 0.8,
+                    "U_R": 0.98,
+                    "bn_specificity": -2.0,
+                    "neg_shared": 0.5,
+                    "neg_split": -0.5,
+                    "shared_interaction": -3.0,
+                    "shift_shared": 0.5,
+                    "shift_split": -0.5,
+                    "split_interaction": -3.0,
+                    "three_way": 0.0
                   }
                 },
                 {
                   "costs": {
-                    "SN": [
-                      420.674,
-                      1555,
+                    "F": [
+                      50.697,
+                      1573,
                       false,
-                      8
+                      4
                     ],
-                    "ST": [
-                      459.151,
-                      1555,
-                      false,
-                      3
-                    ],
-                    "U": [
-                      372.733,
-                      1553,
+                    "G": [
+                      53.943,
+                      1573,
                       false,
                       5
-                    ]
-                  },
-                  "outer": 5,
-                  "pairs": {
-                    "SN vs M4 0": {
-                      "fixed": 6,
-                      "left": 87,
-                      "lost": 5,
-                      "n": 120,
-                      "right": 86
-                    },
-                    "SN vs M4 1": {
-                      "fixed": 5,
-                      "left": 82,
-                      "lost": 10,
-                      "n": 120,
-                      "right": 87
-                    },
-                    "SN vs M4 2": {
-                      "fixed": 11,
-                      "left": 115,
-                      "lost": 8,
-                      "n": 160,
-                      "right": 112
-                    },
-                    "SN vs M4 3": {
-                      "fixed": 12,
-                      "left": 111,
-                      "lost": 12,
-                      "n": 160,
-                      "right": 111
-                    },
-                    "SN vs M4 4": {
-                      "fixed": 8,
-                      "left": 103,
-                      "lost": 12,
-                      "n": 160,
-                      "right": 107
-                    },
-                    "SN vs M4 all": {
-                      "fixed": 42,
-                      "left": 498,
-                      "lost": 47,
-                      "n": 720,
-                      "right": 503
-                    },
-                    "SN vs U 0": {
-                      "fixed": 7,
-                      "left": 87,
-                      "lost": 6,
-                      "n": 120,
-                      "right": 86
-                    },
-                    "SN vs U 1": {
-                      "fixed": 4,
-                      "left": 82,
-                      "lost": 8,
-                      "n": 120,
-                      "right": 86
-                    },
-                    "SN vs U 2": {
-                      "fixed": 13,
-                      "left": 115,
-                      "lost": 10,
-                      "n": 160,
-                      "right": 112
-                    },
-                    "SN vs U 3": {
-                      "fixed": 9,
-                      "left": 111,
-                      "lost": 12,
-                      "n": 160,
-                      "right": 114
-                    },
-                    "SN vs U 4": {
-                      "fixed": 8,
-                      "left": 103,
-                      "lost": 12,
-                      "n": 160,
-                      "right": 107
-                    },
-                    "SN vs U all": {
-                      "fixed": 41,
-                      "left": 498,
-                      "lost": 48,
-                      "n": 720,
-                      "right": 505
-                    },
-                    "ST vs M4 0": {
-                      "fixed": 9,
-                      "left": 79,
-                      "lost": 16,
-                      "n": 120,
-                      "right": 86
-                    },
-                    "ST vs M4 1": {
-                      "fixed": 10,
-                      "left": 86,
-                      "lost": 11,
-                      "n": 120,
-                      "right": 87
-                    },
-                    "ST vs M4 2": {
-                      "fixed": 18,
-                      "left": 122,
-                      "lost": 8,
-                      "n": 160,
-                      "right": 112
-                    },
-                    "ST vs M4 3": {
-                      "fixed": 22,
-                      "left": 121,
-                      "lost": 12,
-                      "n": 160,
-                      "right": 111
-                    },
-                    "ST vs M4 4": {
-                      "fixed": 14,
-                      "left": 107,
-                      "lost": 14,
-                      "n": 160,
-                      "right": 107
-                    },
-                    "ST vs M4 all": {
-                      "fixed": 73,
-                      "left": 515,
-                      "lost": 61,
-                      "n": 720,
-                      "right": 503
-                    },
-                    "ST vs SN 0": {
-                      "fixed": 5,
-                      "left": 79,
-                      "lost": 13,
-                      "n": 120,
-                      "right": 87
-                    },
-                    "ST vs SN 1": {
-                      "fixed": 12,
-                      "left": 86,
-                      "lost": 8,
-                      "n": 120,
-                      "right": 82
-                    },
-                    "ST vs SN 2": {
-                      "fixed": 14,
-                      "left": 122,
-                      "lost": 7,
-                      "n": 160,
-                      "right": 115
-                    },
-                    "ST vs SN 3": {
-                      "fixed": 17,
-                      "left": 121,
-                      "lost": 7,
-                      "n": 160,
-                      "right": 111
-                    },
-                    "ST vs SN 4": {
-                      "fixed": 9,
-                      "left": 107,
-                      "lost": 5,
-                      "n": 160,
-                      "right": 103
-                    },
-                    "ST vs SN all": {
-                      "fixed": 57,
-                      "left": 515,
-                      "lost": 40,
-                      "n": 720,
-                      "right": 498
-                    },
-                    "ST vs U 0": {
-                      "fixed": 10,
-                      "left": 79,
-                      "lost": 17,
-                      "n": 120,
-                      "right": 86
-                    },
-                    "ST vs U 1": {
-                      "fixed": 11,
-                      "left": 86,
-                      "lost": 11,
-                      "n": 120,
-                      "right": 86
-                    },
-                    "ST vs U 2": {
-                      "fixed": 19,
-                      "left": 122,
-                      "lost": 9,
-                      "n": 160,
-                      "right": 112
-                    },
-                    "ST vs U 3": {
-                      "fixed": 19,
-                      "left": 121,
-                      "lost": 12,
-                      "n": 160,
-                      "right": 114
-                    },
-                    "ST vs U 4": {
-                      "fixed": 14,
-                      "left": 107,
-                      "lost": 14,
-                      "n": 160,
-                      "right": 107
-                    },
-                    "ST vs U all": {
-                      "fixed": 73,
-                      "left": 515,
-                      "lost": 63,
-                      "n": 720,
-                      "right": 505
-                    },
-                    "U vs M4 0": {
-                      "fixed": 1,
-                      "left": 86,
-                      "lost": 1,
-                      "n": 120,
-                      "right": 86
-                    },
-                    "U vs M4 1": {
-                      "fixed": 1,
-                      "left": 86,
-                      "lost": 2,
-                      "n": 120,
-                      "right": 87
-                    },
-                    "U vs M4 2": {
-                      "fixed": 2,
-                      "left": 112,
-                      "lost": 2,
-                      "n": 160,
-                      "right": 112
-                    },
-                    "U vs M4 3": {
-                      "fixed": 3,
-                      "left": 114,
-                      "lost": 0,
-                      "n": 160,
-                      "right": 111
-                    },
-                    "U vs M4 4": {
-                      "fixed": 0,
-                      "left": 107,
-                      "lost": 0,
-                      "n": 160,
-                      "right": 107
-                    },
-                    "U vs M4 all": {
-                      "fixed": 7,
-                      "left": 505,
-                      "lost": 5,
-                      "n": 720,
-                      "right": 503
-                    }
-                  },
-                  "seed": 2,
-                  "stats": {
-                    "M4": {
-                      "ACC": 69.86111111111111,
-                      "AUC": 0.7956712962962963,
-                      "F1": 0.6895509576351508,
-                      "Kappa": 0.39722222222222214,
-                      "L": 0.8694444444444445,
-                      "R": 0.5277777777777778
-                    },
-                    "SN": {
-                      "ACC": 69.16666666666667,
-                      "AUC": 0.7625077160493827,
-                      "F1": 0.6825522922806823,
-                      "Kappa": 0.3833333333333333,
-                      "L": 0.8611111111111112,
-                      "R": 0.5222222222222223
-                    },
-                    "ST": {
-                      "ACC": 71.52777777777777,
-                      "AUC": 0.7891898148148148,
-                      "F1": 0.7108598003052036,
-                      "Kappa": 0.4305555555555556,
-                      "L": 0.8388888888888889,
-                      "R": 0.5916666666666667
-                    },
-                    "U": {
-                      "ACC": 70.13888888888889,
-                      "AUC": 0.7929938271604938,
-                      "F1": 0.6927102046812067,
-                      "Kappa": 0.4027777777777777,
-                      "L": 0.8694444444444445,
-                      "R": 0.5333333333333333
-                    }
-                  },
-                  "values": {
-                    "M4-SN": 0.6944444444444444,
-                    "M4-ST": -1.6666666666666667,
-                    "M4-U": -0.2777777777777778,
-                    "M4_ACC": 69.86111111111111,
-                    "M4_AUC": 0.7956712962962963,
-                    "M4_F1": 0.6895509576351508,
-                    "M4_Kappa": 0.39722222222222214,
-                    "M4_L": 0.8694444444444445,
-                    "M4_R": 0.5277777777777778,
-                    "SN-M4": -0.6944444444444444,
-                    "SN-ST": -2.361111111111111,
-                    "SN-U": -0.9722222222222222,
-                    "SN_ACC": 69.16666666666667,
-                    "SN_AUC": 0.7625077160493827,
-                    "SN_F1": 0.6825522922806823,
-                    "SN_Kappa": 0.3833333333333333,
-                    "SN_L": 0.8611111111111112,
-                    "SN_R": 0.5222222222222223,
-                    "ST-M4": 1.6666666666666667,
-                    "ST-SN": 2.361111111111111,
-                    "ST-U": 1.3888888888888888,
-                    "ST_ACC": 71.52777777777777,
-                    "ST_AUC": 0.7891898148148148,
-                    "ST_F1": 0.7108598003052036,
-                    "ST_Kappa": 0.4305555555555556,
-                    "ST_L": 0.8388888888888889,
-                    "ST_R": 0.5916666666666667,
-                    "U-M4": 0.2777777777777778,
-                    "U-SN": 0.9722222222222222,
-                    "U-ST": -1.3888888888888888,
-                    "U_ACC": 70.13888888888889,
-                    "U_AUC": 0.7929938271604938,
-                    "U_F1": 0.6927102046812067,
-                    "U_Kappa": 0.4027777777777777,
-                    "U_L": 0.8694444444444445,
-                    "U_R": 0.5333333333333333
-                  }
-                },
-                {
-                  "costs": {
-                    "SN": [
-                      431.746,
-                      1555,
-                      false,
-                      7
                     ],
-                    "ST": [
-                      450.548,
-                      1555,
+                    "N": [
+                      30.439,
+                      1261,
                       false,
-                      4
+                      2
                     ],
-                    "U": [
-                      304.235,
-                      1553,
-                      false,
-                      4
-                    ]
-                  },
-                  "outer": 6,
-                  "pairs": {
-                    "SN vs M4 0": {
-                      "fixed": 6,
-                      "left": 82,
-                      "lost": 9,
-                      "n": 120,
-                      "right": 85
-                    },
-                    "SN vs M4 1": {
-                      "fixed": 7,
-                      "left": 90,
-                      "lost": 8,
-                      "n": 120,
-                      "right": 91
-                    },
-                    "SN vs M4 2": {
-                      "fixed": 4,
-                      "left": 142,
-                      "lost": 10,
-                      "n": 160,
-                      "right": 148
-                    },
-                    "SN vs M4 3": {
-                      "fixed": 6,
-                      "left": 143,
-                      "lost": 7,
-                      "n": 160,
-                      "right": 144
-                    },
-                    "SN vs M4 4": {
-                      "fixed": 2,
-                      "left": 137,
-                      "lost": 7,
-                      "n": 160,
-                      "right": 142
-                    },
-                    "SN vs M4 all": {
-                      "fixed": 25,
-                      "left": 594,
-                      "lost": 41,
-                      "n": 720,
-                      "right": 610
-                    },
-                    "SN vs U 0": {
-                      "fixed": 3,
-                      "left": 82,
-                      "lost": 6,
-                      "n": 120,
-                      "right": 85
-                    },
-                    "SN vs U 1": {
-                      "fixed": 10,
-                      "left": 90,
-                      "lost": 9,
-                      "n": 120,
-                      "right": 89
-                    },
-                    "SN vs U 2": {
-                      "fixed": 4,
-                      "left": 142,
-                      "lost": 10,
-                      "n": 160,
-                      "right": 148
-                    },
-                    "SN vs U 3": {
-                      "fixed": 3,
-                      "left": 143,
-                      "lost": 5,
-                      "n": 160,
-                      "right": 145
-                    },
-                    "SN vs U 4": {
-                      "fixed": 1,
-                      "left": 137,
-                      "lost": 4,
-                      "n": 160,
-                      "right": 140
-                    },
-                    "SN vs U all": {
-                      "fixed": 21,
-                      "left": 594,
-                      "lost": 34,
-                      "n": 720,
-                      "right": 607
-                    },
-                    "ST vs M4 0": {
-                      "fixed": 8,
-                      "left": 80,
-                      "lost": 13,
-                      "n": 120,
-                      "right": 85
-                    },
-                    "ST vs M4 1": {
-                      "fixed": 7,
-                      "left": 85,
-                      "lost": 13,
-                      "n": 120,
-                      "right": 91
-                    },
-                    "ST vs M4 2": {
-                      "fixed": 3,
-                      "left": 143,
-                      "lost": 8,
-                      "n": 160,
-                      "right": 148
-                    },
-                    "ST vs M4 3": {
-                      "fixed": 6,
-                      "left": 132,
-                      "lost": 18,
-                      "n": 160,
-                      "right": 144
-                    },
-                    "ST vs M4 4": {
-                      "fixed": 5,
-                      "left": 132,
-                      "lost": 15,
-                      "n": 160,
-                      "right": 142
-                    },
-                    "ST vs M4 all": {
-                      "fixed": 29,
-                      "left": 572,
-                      "lost": 67,
-                      "n": 720,
-                      "right": 610
-                    },
-                    "ST vs SN 0": {
-                      "fixed": 6,
-                      "left": 80,
-                      "lost": 8,
-                      "n": 120,
-                      "right": 82
-                    },
-                    "ST vs SN 1": {
-                      "fixed": 9,
-                      "left": 85,
-                      "lost": 14,
-                      "n": 120,
-                      "right": 90
-                    },
-                    "ST vs SN 2": {
-                      "fixed": 5,
-                      "left": 143,
-                      "lost": 4,
-                      "n": 160,
-                      "right": 142
-                    },
-                    "ST vs SN 3": {
-                      "fixed": 1,
-                      "left": 132,
-                      "lost": 12,
-                      "n": 160,
-                      "right": 143
-                    },
-                    "ST vs SN 4": {
-                      "fixed": 4,
-                      "left": 132,
-                      "lost": 9,
-                      "n": 160,
-                      "right": 137
-                    },
-                    "ST vs SN all": {
-                      "fixed": 25,
-                      "left": 572,
-                      "lost": 47,
-                      "n": 720,
-                      "right": 594
-                    },
-                    "ST vs U 0": {
-                      "fixed": 7,
-                      "left": 80,
-                      "lost": 12,
-                      "n": 120,
-                      "right": 85
-                    },
-                    "ST vs U 1": {
-                      "fixed": 8,
-                      "left": 85,
-                      "lost": 12,
-                      "n": 120,
-                      "right": 89
-                    },
-                    "ST vs U 2": {
-                      "fixed": 3,
-                      "left": 143,
-                      "lost": 8,
-                      "n": 160,
-                      "right": 148
-                    },
-                    "ST vs U 3": {
-                      "fixed": 3,
-                      "left": 132,
-                      "lost": 16,
-                      "n": 160,
-                      "right": 145
-                    },
-                    "ST vs U 4": {
-                      "fixed": 4,
-                      "left": 132,
-                      "lost": 12,
-                      "n": 160,
-                      "right": 140
-                    },
-                    "ST vs U all": {
-                      "fixed": 25,
-                      "left": 572,
-                      "lost": 60,
-                      "n": 720,
-                      "right": 607
-                    },
-                    "U vs M4 0": {
-                      "fixed": 4,
-                      "left": 85,
-                      "lost": 4,
-                      "n": 120,
-                      "right": 85
-                    },
-                    "U vs M4 1": {
-                      "fixed": 1,
-                      "left": 89,
-                      "lost": 3,
-                      "n": 120,
-                      "right": 91
-                    },
-                    "U vs M4 2": {
-                      "fixed": 0,
-                      "left": 148,
-                      "lost": 0,
-                      "n": 160,
-                      "right": 148
-                    },
-                    "U vs M4 3": {
-                      "fixed": 3,
-                      "left": 145,
-                      "lost": 2,
-                      "n": 160,
-                      "right": 144
-                    },
-                    "U vs M4 4": {
-                      "fixed": 2,
-                      "left": 140,
-                      "lost": 4,
-                      "n": 160,
-                      "right": 142
-                    },
-                    "U vs M4 all": {
-                      "fixed": 10,
-                      "left": 607,
-                      "lost": 13,
-                      "n": 720,
-                      "right": 610
-                    }
-                  },
-                  "seed": 2,
-                  "stats": {
-                    "M4": {
-                      "ACC": 84.72222222222223,
-                      "AUC": 0.9169212962962963,
-                      "F1": 0.8472116119174943,
-                      "Kappa": 0.6944444444444444,
-                      "L": 0.8388888888888889,
-                      "R": 0.8555555555555555
-                    },
-                    "SN": {
-                      "ACC": 82.5,
-                      "AUC": 0.8969521604938272,
-                      "F1": 0.8248648648648649,
-                      "Kappa": 0.6499999999999999,
-                      "L": 0.7972222222222223,
-                      "R": 0.8527777777777777
-                    },
-                    "ST": {
-                      "ACC": 79.44444444444444,
-                      "AUC": 0.8735879629629629,
-                      "F1": 0.7943158918768676,
-                      "Kappa": 0.5888888888888888,
-                      "L": 0.8194444444444444,
-                      "R": 0.7694444444444445
-                    },
-                    "U": {
-                      "ACC": 84.30555555555556,
-                      "AUC": 0.9199305555555556,
-                      "F1": 0.8430310291538609,
-                      "Kappa": 0.6861111111111111,
-                      "L": 0.8555555555555555,
-                      "R": 0.8305555555555556
-                    }
-                  },
-                  "values": {
-                    "M4-SN": 2.2222222222222223,
-                    "M4-ST": 5.277777777777778,
-                    "M4-U": 0.4166666666666667,
-                    "M4_ACC": 84.72222222222223,
-                    "M4_AUC": 0.9169212962962963,
-                    "M4_F1": 0.8472116119174943,
-                    "M4_Kappa": 0.6944444444444444,
-                    "M4_L": 0.8388888888888889,
-                    "M4_R": 0.8555555555555555,
-                    "SN-M4": -2.2222222222222223,
-                    "SN-ST": 3.0555555555555554,
-                    "SN-U": -1.8055555555555556,
-                    "SN_ACC": 82.5,
-                    "SN_AUC": 0.8969521604938272,
-                    "SN_F1": 0.8248648648648649,
-                    "SN_Kappa": 0.6499999999999999,
-                    "SN_L": 0.7972222222222223,
-                    "SN_R": 0.8527777777777777,
-                    "ST-M4": -5.277777777777778,
-                    "ST-SN": -3.0555555555555554,
-                    "ST-U": -4.861111111111111,
-                    "ST_ACC": 79.44444444444444,
-                    "ST_AUC": 0.8735879629629629,
-                    "ST_F1": 0.7943158918768676,
-                    "ST_Kappa": 0.5888888888888888,
-                    "ST_L": 0.8194444444444444,
-                    "ST_R": 0.7694444444444445,
-                    "U-M4": -0.4166666666666667,
-                    "U-SN": 1.8055555555555556,
-                    "U-ST": 4.861111111111111,
-                    "U_ACC": 84.30555555555556,
-                    "U_AUC": 0.9199305555555556,
-                    "U_F1": 0.8430310291538609,
-                    "U_Kappa": 0.6861111111111111,
-                    "U_L": 0.8555555555555555,
-                    "U_R": 0.8305555555555556
-                  }
-                },
-                {
-                  "costs": {
-                    "SN": [
-                      351.033,
-                      1555,
+                    "SF": [
+                      47.175,
+                      1259,
                       false,
                       3
                     ],
-                    "ST": [
-                      453.727,
-                      1555,
+                    "SN": [
+                      45.122,
+                      1573,
                       false,
-                      6
+                      9
                     ],
-                    "U": [
-                      432.571,
-                      1553,
+                    "ST": [
+                      56.859,
+                      1573,
                       false,
-                      8
+                      2
                     ]
                   },
-                  "outer": 7,
+                  "outer": 3,
                   "pairs": {
-                    "SN vs M4 0": {
-                      "fixed": 2,
-                      "left": 90,
-                      "lost": 14,
-                      "n": 160,
-                      "right": 102
+                    "C vs U A": {
+                      "fixed": 4,
+                      "left": 28,
+                      "lost": 2,
+                      "n": 40,
+                      "right": 26
                     },
-                    "SN vs M4 1": {
-                      "
+                    "C vs U B": {
+                      "fixed": 0,
+                      "left": 45,
+                      "lost": 3,
+                      "n": 50,
+                      "right": 48
+                    },
+                    "C vs U all": {
+                      "fixed": 4,
+                      "left": 73,
+                      "lost": 5,
+                      "n": 90,
+                      "right": 74
+                    },
+                    "F vs C A": {
+                      "fixed": 3,
+                      "left": 27,
+                      "lost": 4,
+                      "n": 40,
+                      "right": 28
+                    },
+                    "F vs C B": {
+                      "fixed": 2,
+                      "left": 47,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 45
+                    },
+                    "F vs C all": {
+                      "fixed": 5,
+                      "left": 74,
+                      "lost": 4,
+                      "n": 90,
+                      "right": 73
+                    },
+                    "F vs N A": {
+                  
 ```
