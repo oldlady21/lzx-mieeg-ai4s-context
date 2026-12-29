@@ -2,103 +2,12 @@
 
 完整脱敏文件：`ai4s/programs/mvcnet/research/STATE.yaml`（[原文件](../STATE.yaml)）。
 
-完整公开文件 SHA-256：`183c062a8c9c5a6b4a6bc7554c4adc8e66066216f7a682d968aceb93a354d70a`。UTF-8 字节范围：[15500000, 16000000) / 32496320。
+完整公开文件 SHA-256：`093ed5a398310d9e5becd942186041c51e388fb87d426b0459019f9b9c783d1f`。UTF-8 字节范围：[15500000, 16000000) / 32954666。
 
 这是连续文本片段，可能从 JSON 字段中间开始；按分段顺序拼接代码块可恢复完整脱敏正文。不是单独有效的 State，也不授予执行权限。
 
 ```yaml
- 34
-                    ],
-                    [
-                      11,
-                      1
-                    ],
-                    [
-                      -112,
-                      78
-                    ],
-                    [
-                      3,
-                      -1
-                    ],
-                    [
-                      -26,
-                      10
-                    ],
-                    [
-                      -55,
-                      72
-                    ],
-                    [
-                      4,
-                      -24
-                    ],
-                    [
-                      -9,
-                      26
-                    ]
-                  ],
-                  "by_person_net": [
-                    9,
-                    -10,
-                    13,
-                    67,
-                    7,
-                    19,
-                    -16,
-                    44,
-                    -19
-                  ],
-                  "by_person_pp": [
-                    0.3125,
-                    -0.3472222222222222,
-                    0.4513888888888889,
-                    2.326388888888889,
-                    0.24305555555555555,
-                    0.6597222222222222,
-                    -0.5555555555555556,
-                    1.5277777777777777,
-                    -0.6597222222222222
-                  ],
-                  "by_seed_directions": [
-                    [
-                      66,
-                      -56
-                    ],
-                    [
-                      -141,
-                      138
-                    ],
-                    [
-                      16,
-                      -8
-                    ],
-                    [
-                      -120,
-                      98
-                    ],
-                    [
-                      2,
-                      8
-                    ]
-                  ],
-                  "by_seed_net": [
-                    47,
-                    -21,
-                    8,
-                    42,
-                    38
-                  ],
-                  "by_seed_pp": [
-                    0.9066358024691358,
-                    -0.4050925925925926,
-                    0.15432098765432098,
-                    0.8101851851851852,
-                    0.7330246913580247
-                  ],
-                  "ci95_person_pp": [
-                    -0.1234567901234568,
-                    1.084104938271605
+               1.084104938271605
                   ],
                   "cross_delta": 3,
                   "days_T_E": [
@@ -12604,1470 +12513,2569 @@
       },
       "closing_status": "COMPLETE_MAX_ROUNDS",
       "closure_reason": "User granted 15h from 2026-12-28 12:22:02 +08, expires 2026-12-29 03:22:02 +08 including waits, no cumulative round limit. One new hypothesis per registration after R141, at most 10h within total. Within-person 001 and 004, original CO, PM conditional on S0 P M4 PP MM, measured training simplification. V5 exposed development only. Lab10 dedicated account directory. agy paused. See ai4s/programs/mvcnet/research/co_simplify_20261228/co2/AUTHORITY.md"
-    }
-  ],
-  "campaign": {
-    "allowed_transitions": [
-      "SCREEN_NEW"
-    ],
-    "authorization_reason": "User granted 15h from 2026-12-28 12:22:02 +08, expires 2026-12-29 03:22:02 +08 including waits, no cumulative round limit. One new hypothesis per registration after R141, at most 10h within total. Within-person 001 and 004, original CO, PM conditional on S0 P M4 PP MM, measured training simplification. V5 exposed development only. Lab10 dedicated account directory. agy paused. See ai4s/programs/mvcnet/research/co_simplify_20261228/co2/AUTHORITY.md",
-    "campaign_id": "mvcnet-cobanks-v5-20261228",
-    "continuation_policy_version": "evidence_to_design_v1",
-    "decision_policy": "bounded_continuation_after_research_transition",
-    "execution_authorization": {
-      "allowed_operations": [
-        "upload",
-        "launch",
-        "probe",
-        "fetch",
-        "intake"
-      ],
-      "allowed_transitions": [
-        "SCREEN_NEW"
-      ],
-      "authorization_ref": "ai4s/programs/mvcnet/research/co_simplify_20261228/co2/AUTHORITY.md",
+    },
+    {
       "campaign_id": "mvcnet-cobanks-v5-20261228",
-      "executor_id": "lab10",
-      "recorded_at": "2026-12-28T07:30:20.847246+00:00",
-      "research_scope": {
-        "allow_new_module": false,
-        "allowed_module_ids": [
-          "mvcnet.v5.co.banks"
-        ],
-        "allowed_stages": [
-          "full"
-        ],
-        "data_scope_id": "mvcnet-uep-co-exposed-001-004-v5",
-        "question_id": "mvcnet-co-filter-allocation"
-      },
-      "source_sha256": "ba9e2d304fe17e6c6fc70d9c8667664ea7f8ec2dbf09aebdcab5f31bda77ef55"
-    },
-    "governance_chain_id": "mvcnet-transaction-v5.0",
-    "invalid_behavior": "fail_closed_without_advancing",
-    "positive_signal_behavior": "require_research_transition_before_next_round",
-    "purpose": "user-authorized bounded AI4S campaign",
-    "queue_accounting": {
-      "2026-12-28_mvcnet_cobanks_lab10-full-w1": {
-        "contract_sha256": "43df5e1f2bceaf386d8ea5df1144be07561d8b98e319309e08c39152023ab88f",
-        "queue_seconds": 10250.856806278229,
-        "run_id": "2026-12-28_mvcnet_cobanks_lab10-full-w1",
-        "transaction_id": "2026-12-28_mvcnet_cobanks_lab10-tx"
-      }
-    },
-    "round_decisions": [],
-    "started_at": "2026-12-28T07:29:29.404318+00:00"
-  },
-  "capacity_rollover_history": [
-    {
-      "budget_settlement_sha256": "37e031bed599a289971c210a481e1df6cbe70fdcf31d4df91619b3f61c218a73",
-      "check_dispatch_count": 270,
-      "kind": "verified_gpu10_operational_rollover",
-      "parent_proof_path": "_work\\s8_loso_extension_20261118\\gpu10\\parent_drain.json",
-      "parent_proof_sha256": "d17ed03163af590acfba53d81042b8078ec6c291ac9ed86ce754ea4875e4475a",
-      "parent_round_id": "mvcnet-acm-s8-loso-extension",
-      "parent_run": {
-        "bundle_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-bundle",
-        "dispatch_status": "PENDING_UPLOAD",
-        "estimated_training_hours": 38.0,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 540,
-        "recorded_at": "2026-11-18T01:40:06.100887+00:00",
-        "round_id": "mvcnet-acm-s8-loso-extension",
-        "run_prefix": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10",
-        "transaction_operations": [
-          {
-            "operation": "upload",
-            "recorded_at": "2026-11-18T01:40:22.754995+00:00",
-            "result": {
-              "action": "UPLOADED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-full-w1"
-            }
-          },
-          {
-            "operation": "launch",
-            "recorded_at": "2026-11-18T01:40:25.399837+00:00",
-            "result": {
-              "action": "SUBMISSION_SENT_NOT_VERIFIED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-full-w1"
-            }
-          }
-        ]
-      },
-      "parent_run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-full-w1",
-      "recorded_at": "2026-11-18T02:34:31.123085+00:00",
-      "reused_fit_count": 22,
-      "terminal_ledger_sha256": "a6eec4b365437c7364e1382d67c551379c722368b40e2a8e757eddc91a83e1ec",
-      "unstarted_fit_count": 248
-    },
-    {
-      "budget_settlement_sha256": "04cfa06dc08ee24d32507e85f6f2999a4be38a6932d1199c44f548d82bd1ba80",
-      "check_dispatch_count": 270,
-      "kind": "verified_gpu10_operational_rollover",
-      "parent_proof_path": "_work\\s8_loso_extension_20261118\\gpu10\\parent_drain.json",
-      "parent_proof_sha256": "d17ed03163af590acfba53d81042b8078ec6c291ac9ed86ce754ea4875e4475a",
-      "parent_round_id": "mvcnet-acm-s8-loso-extension-gpu10",
-      "parent_run": {
-        "bundle_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-bundle",
-        "capacity_rollover_of": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-full-w1",
-        "dispatch_status": "PENDING_UPLOAD",
-        "dispatch_units": 518,
-        "estimated_training_hours": 37.582,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 540,
-        "recorded_at": "2026-11-18T02:34:31.123085+00:00",
-        "round_id": "mvcnet-acm-s8-loso-extension-gpu10",
-        "run_prefix": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10",
-        "transaction_operations": [
-          {
-            "operation": "upload",
-            "recorded_at": "2026-11-18T02:34:41.114743+00:00",
-            "result": {
-              "action": "UPLOADED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-full-w1"
-            }
-          },
-          {
-            "operation": "launch",
-            "recorded_at": "2026-11-18T02:34:44.473669+00:00",
-            "result": {
-              "action": "SUBMISSION_SENT_NOT_VERIFIED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-full-w1"
-            }
-          }
-        ]
-      },
-      "parent_run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-full-w1",
-      "recorded_at": "2026-11-18T02:40:48.348463+00:00",
-      "reused_fit_count": 22,
-      "terminal_ledger_sha256": "a6eec4b365437c7364e1382d67c551379c722368b40e2a8e757eddc91a83e1ec",
-      "unstarted_fit_count": 248
-    },
-    {
-      "check_dispatch_count": 270,
-      "kind": "verified_s8_gpu10_pack_rollover",
-      "max_active_tasks": 10,
-      "parent_run": {
-        "bundle_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-importfix1-bundle",
-        "capacity_rollover_of": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-full-w1",
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "dispatch_units": 518,
-        "estimated_training_hours": 37.582,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 540,
-        "recorded_at": "2026-11-18T02:40:48.348463+00:00",
-        "round_id": "mvcnet-acm-s8-loso-extension-gpu10-importfix1",
-        "run_prefix": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-importfix1",
-        "transaction_operations": [
-          {
-            "operation": "upload",
-            "recorded_at": "2026-11-18T02:40:53.174657+00:00",
-            "result": {
-              "action": "UPLOADED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-importfix1-full-w1"
-            }
-          },
-          {
-            "operation": "launch",
-            "recorded_at": "2026-11-18T02:40:55.871849+00:00",
-            "result": {
-              "action": "SUBMISSION_SENT_NOT_VERIFIED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-importfix1-full-w1"
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-11-18T02:42:03.293670+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "science",
-              "run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-importfix1-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "95c0195f1c6acf7ff000e9ca5384ea610b9ad5931a6e5da3a7733655b935f424",
-                "execution_seconds": 64.52348971366882,
-                "queue_seconds": 1.4207758903503418,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-importfix1-full-w1",
-                "transaction_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-importfix1-tx",
-                "waiting_for_resources": false,
-                "wall_seconds": 65.94426560401917
-              }
-            }
-          }
-        ]
-      },
-      "parent_run_ids": [
-        "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-full-w1",
-        "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-importfix1-full-w1"
-      ],
-      "recorded_at": "2026-11-18T05:08:39.702448+00:00",
-      "reused_fit_count": 89,
-      "settlement_path": "ai4s/_work/s8_loso_extension_20261118/gpu10/pack1/budget_settlement.json",
-      "settlement_sha256": "d82bcd707f2e8d0d2f7dfc337114338f63402b881f6eb32ddd922eff15cda84b",
-      "sources": [
-        {
-          "contract_path": "ai4s/programs/mvcnet/research/mvcnet-acm-s8-loso-extension.yaml",
-          "ledger_path": "ai4s/_work/s8_loso_extension_20261118/gpu10/transaction_status.json",
-          "ledger_sha256": "a6eec4b365437c7364e1382d67c551379c722368b40e2a8e757eddc91a83e1ec",
-          "proof_path": "ai4s/_work/s8_loso_extension_20261118/gpu10/parent_drain.json",
-          "proof_sha256": "d17ed03163af590acfba53d81042b8078ec6c291ac9ed86ce754ea4875e4475a",
-          "queue_clock_path": "ai4s/_work/s8_loso_extension_20261118/gpu10/science.queue_clock.json",
-          "queue_clock_sha256": "963ab9bfd7bb776ea1d7d5106490691f94afec1ea651d50f78c5e3a938039358",
-          "scheduler_path": "ai4s/_work/s8_loso_extension_20261118/gpu10/parent_drain_scheduler.json",
-          "scheduler_sha256": "50e6fec754d46cb1ccb37281cd91dfa98ca1e220609278849ed9096d24f02611"
-        },
-        {
-          "contract_path": "ai4s/programs/mvcnet/research/mvcnet-acm-s8-loso-extension-gpu10-importfix1.yaml",
-          "ledger_path": "ai4s/_work/s8_loso_extension_20261118/gpu10/pack1/transaction_status.json",
-          "ledger_sha256": "21a778e1a7a56cf7e9befd830b53775ab6361f5dc08c381f25b25cdc95af8349",
-          "proof_path": "ai4s/_work/s8_loso_extension_20261118/gpu10/pack1/parent_drain.json",
-          "proof_sha256": "1bd5df1edce2e446492493d1405b555a092c86ad453d2c7c159fda50da4b10cb",
-          "queue_clock_path": "ai4s/_work/s8_loso_extension_20261118/gpu10/pack1/science.queue_clock.json",
-          "queue_clock_sha256": "7d1dc01817313b23e75774e4bccea87c1234099247a2efea1f5dc28d3a23bb1b",
-          "scheduler_path": "ai4s/_work/s8_loso_extension_20261118/gpu10/pack1/parent_drain_scheduler.json",
-          "scheduler_sha256": "e931d842f8124561559606a73096f5607ee1bb54990905151bd1d84dc663a852"
-        }
-      ],
-      "unstarted_fit_count": 181
-    },
-    {
-      "check_dispatch_count": 270,
-      "checkfinish": {
-        "check_dispatch_count": 270,
-        "fit_dispatch_count": 0,
-        "fit_scheduler_metrics_path": "ai4s/_work/s8_loso_extension_20261118/gpu10/pack1/checkfix1/scheduler_metrics.json",
-        "fit_scheduler_metrics_sha256": "c817c4c36ae83019bf0579f31ed2b55963673a3ead89b28bea7db4d2c458eb22",
-        "fit_seal_path": "ai4s/_work/s8_loso_extension_20261118/gpu10/pack1/checkfix1/fit_seal.json",
-        "fit_seal_sha256": "0ef765a2fa3c9ee523c8dfcfe8085338f2d7a32138736152877188cee5f2b77e",
-        "parent_bundle_root": "[REDACTED_MACHINE]",
-        "parent_check_dispatch_count": 0,
-        "parent_contract_path": "ai4s/programs/mvcnet/research/mvcnet-acm-s8-loso-extension-gpu10-pack1.yaml",
-        "parent_contract_sha256": "a42a2d04baa175076ff3a36209d198136c7e1076a7b7ee0469ffb461dc249cbe",
-        "parent_failure_log_path": "ai4s/_work/s8_loso_extension_20261118/gpu10/pack1/checkfix1/science.log",
-        "parent_failure_log_sha256": "75135e2ddb36643dc4e18580c5a0169c3677b290976fe49694af94a7543d606e",
-        "parent_ledger_path": "ai4s/_work/s8_loso_extension_20261118/gpu10/pack1/checkfix1/transaction_status.json",
-        "parent_ledger_sha256": "340a6a176336e375c379ec78cfe726410acbd626c18c4b5617577f417424bd77",
-        "parent_run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-pack1-full-w1",
-        "settlement_path": "ai4s/_work/s8_loso_extension_20261118/gpu10/pack1/checkfix1/budget_settlement.json",
-        "settlement_sha256": "32d19127d61c8529c2938b3bcea876d0383091808caaa8f38edb93ccc33be392"
-      },
-      "fit_dispatch_count": 0,
-      "kind": "verified_s8_checks_only_repair",
-      "parent_run": {
-        "bundle_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-pack1-bundle",
-        "capacity_rollover_of": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-importfix1-full-w1",
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "dispatch_units": 451,
-        "estimated_training_hours": 35.178,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 540,
-        "recorded_at": "2026-11-18T05:08:39.702448+00:00",
-        "round_id": "mvcnet-acm-s8-loso-extension-gpu10-pack1",
-        "run_prefix": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-pack1",
-        "transaction_operations": [
-          {
-            "operation": "upload",
-            "recorded_at": "2026-11-18T05:08:54.246392+00:00",
-            "result": {
-              "action": "UPLOADED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-pack1-full-w1"
-            }
-          },
-          {
-            "operation": "launch",
-            "recorded_at": "2026-11-18T05:09:36.276303+00:00",
-            "result": {
-              "action": "SUBMISSION_SENT_NOT_VERIFIED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-pack1-full-w1"
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-11-18T05:11:56.146394+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "science",
-              "run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-pack1-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "a42a2d04baa175076ff3a36209d198136c7e1076a7b7ee0469ffb461dc249cbe",
-                "execution_seconds": 138.22561049461365,
-                "queue_seconds": 0.0,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-pack1-full-w1",
-                "transaction_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-pack1-tx",
-                "waiting_for_resources": false,
-                "wall_seconds": 138.22561049461365
-              }
-            }
-          }
-        ]
-      },
-      "parent_run_id": "2026-11-18_mvcnet_acm_s8_loso_extension_lab10-gpu10-pack1-full-w1",
-      "recorded_at": "2026-11-18T08:39:07.605625+00:00",
-      "reused_fit_count": 270
-    }
-  ],
-  "completed_rounds": [
-    {
-      "decision": {
-        "decision": "SCREEN_POSITIVE",
-        "reason": "complete frozen screen passed all stability gates",
-        "round_id": "mvcnet-r01-vcn-p1-new-seed-stability-v0.1"
-      },
-      "decision_record": "ai4s/archive/programs/mvcnet/research/mvcnet-r01-vcn-p1-new-seed-stability-v0.1_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-r01-vcn-p1-new-seed-stability-v0.1",
-      "round_id": "mvcnet-r01-vcn-p1-new-seed-stability-v0.1",
-      "run": {
-        "bundle_id": "2026-08-30_ai4s_mvcnet_r01_seed56_b0p1_bundle_r1b",
-        "estimated_training_hours": 7.407,
-        "planned_units": 36,
-        "recorded_at": "2026-08-30T05:40:20.694905+00:00",
-        "retry_of": "2026-08-30_ai4s_mvcnet_r01_seed56_b0p1-check",
-        "round_id": "mvcnet-r01-vcn-p1-new-seed-stability-v0.1",
-        "run_prefix": "2026-08-30_ai4s_mvcnet_r01_seed56_b0p1b"
-      }
-    },
-    {
-      "decision": {
-        "decision": "SCREEN_POSITIVE",
-        "reason": "complete frozen screen passed all stability gates",
-        "round_id": "mvcnet-lab10-l1-seed78-fixed1024-v1.0"
-      },
-      "decision_record": "ai4s/archive/programs/mvcnet/research/mvcnet-lab10-l1-seed78-fixed1024-v1.0_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-lab10-l1-seed78-fixed1024-v1.0",
-      "round_id": "mvcnet-lab10-l1-seed78-fixed1024-v1.0",
-      "run": {
-        "bundle_id": "2026-08-31_ai4s_mvcnet_lab10_l1_seed78_bundle_fixed1024_r1b",
-        "estimated_training_hours": 7.407,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 36,
-        "recorded_at": "2026-08-31T17:18:35.803010+00:00",
-        "retry_of": "2026-08-31_ai4s_mvcnet_lab10_l1_seed78_fixed1024-full-w1",
-        "round_id": "mvcnet-lab10-l1-seed78-fixed1024-v1.0",
-        "run_prefix": "2026-08-31_ai4s_mvcnet_lab10_l1_seed78_fixed1024_r1b"
-      }
-    },
-    {
-      "decision": {
-        "decision": "SCREEN_POSITIVE",
-        "reason": "complete frozen screen passed all stability gates",
-        "round_id": "mvcnet-lab10-l2-seed910-fixed1024-v1.0"
-      },
-      "decision_record": "ai4s/archive/programs/mvcnet/research/mvcnet-lab10-l2-seed910-fixed1024-v1.0_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-lab10-l2-seed910-fixed1024-v1.0",
-      "round_id": "mvcnet-lab10-l2-seed910-fixed1024-v1.0",
-      "run": {
-        "bundle_id": "2026-09-01_ai4s_mvcnet_lab10_l2_seed910_bundle_fixed1024_r1",
-        "dispatch_receipt": {
-          "observed_at": "2026-09-01T04:25:58.876917+00:00",
-          "path": "ai4s/archive/programs/mvcnet/research/dispatch_receipts/2026-09-01_ai4s_mvcnet_lab10_l2_seed910_fixed1024_r1-full-w1/run_status.json",
-          "remote_status": "running"
-        },
-        "dispatch_reconciled_at": "2026-09-01T04:17:58.835128+00:00",
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 7.407,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 36,
-        "recorded_at": "2026-09-01T03:28:33.011537+00:00",
-        "round_id": "mvcnet-lab10-l2-seed910-fixed1024-v1.0",
-        "run_prefix": "2026-09-01_ai4s_mvcnet_lab10_l2_seed910_fixed1024_r1"
-      }
-    },
-    {
-      "decision": {
-        "decision": "SCREEN_POSITIVE",
-        "reason": "complete frozen screen passed all stability gates",
-        "round_id": "mvcnet-lab10-l3-seed1112-fixed1024-v1.0"
-      },
-      "decision_record": "ai4s/archive/programs/mvcnet/research/mvcnet-lab10-l3-seed1112-fixed1024-v1.0_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-lab10-l3-seed1112-fixed1024-v1.0",
-      "round_id": "mvcnet-lab10-l3-seed1112-fixed1024-v1.0",
-      "run": {
-        "bundle_id": "2026-09-01_ai4s_mvcnet_lab10_l3_seed1112_bundle_fixed1024_r1",
-        "dispatch_receipt": {
-          "observed_at": "2026-09-01T12:14:35.300277+00:00",
-          "path": "ai4s/archive/programs/mvcnet/research/dispatch_receipts/2026-09-01_ai4s_mvcnet_lab10_l3_seed1112_fixed1024_r1-full-w1/run_status.json",
-          "remote_status": "running"
-        },
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 7.407,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 36,
-        "recorded_at": "2026-09-01T12:13:26.525251+00:00",
-        "round_id": "mvcnet-lab10-l3-seed1112-fixed1024-v1.0",
-        "run_prefix": "2026-09-01_ai4s_mvcnet_lab10_l3_seed1112_fixed1024_r1"
-      }
-    },
-    {
-      "decision": {
-        "decision": "SCREEN_POSITIVE",
-        "reason": "complete frozen screen passed all stability gates",
-        "round_id": "mvcnet-lab10-l4-seed1314-fixed1024-v1.0"
-      },
-      "decision_record": "ai4s/archive/programs/mvcnet/research/mvcnet-lab10-l4-seed1314-fixed1024-v1.0_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-lab10-l4-seed1314-fixed1024-v1.0",
-      "round_id": "mvcnet-lab10-l4-seed1314-fixed1024-v1.0",
-      "run": {
-        "bundle_id": "2026-09-01_ai4s_mvcnet_lab10_l4_seed1314_bundle_fixed1024_r1",
-        "dispatch_receipt": {
-          "observed_at": "2026-09-01T16:10:06.848920+00:00",
-          "path": "ai4s/archive/programs/mvcnet/research/dispatch_receipts/2026-09-01_ai4s_mvcnet_lab10_l4_seed1314_fixed1024_r1-full-w1/run_status.json",
-          "remote_status": "running"
-        },
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 7.407,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 36,
-        "recorded_at": "2026-09-01T16:09:04.732950+00:00",
-        "round_id": "mvcnet-lab10-l4-seed1314-fixed1024-v1.0",
-        "run_prefix": "2026-09-01_ai4s_mvcnet_lab10_l4_seed1314_fixed1024_r1"
-      }
-    },
-    {
-      "decision": {
-        "decision": "SCREEN_POSITIVE",
-        "reason": "complete frozen screen passed all stability gates",
-        "round_id": "mvcnet-lab10-l5-seed1516-fixed1024-v1.0"
-      },
-      "decision_record": "ai4s/archive/programs/mvcnet/research/mvcnet-lab10-l5-seed1516-fixed1024-v1.0_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-lab10-l5-seed1516-fixed1024-v1.0",
-      "round_id": "mvcnet-lab10-l5-seed1516-fixed1024-v1.0",
-      "run": {
-        "bundle_id": "2026-09-01_ai4s_mvcnet_lab10_l5_seed1516_bundle_fixed1024_r1",
-        "dispatch_receipt": {
-          "observed_at": "2026-09-02T00:14:07.139536+00:00",
-          "path": "ai4s/archive/programs/mvcnet/research/dispatch_receipts/2026-09-01_ai4s_mvcnet_lab10_l5_seed1516_fixed1024_r1-full-w1/run_status.json",
-          "remote_status": "running"
-        },
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 7.407,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 36,
-        "recorded_at": "2026-09-01T22:11:00.611170+00:00",
-        "round_id": "mvcnet-lab10-l5-seed1516-fixed1024-v1.0",
-        "run_prefix": "2026-09-01_ai4s_mvcnet_lab10_l5_seed1516_fixed1024_r1"
-      }
-    },
-    {
-      "decision": {
-        "decision": "SCREEN_POSITIVE",
-        "reason": "complete frozen screen passed all stability gates",
-        "round_id": "mvcnet-lab10-l6-seed1718-fixed1024-v1.0"
-      },
-      "decision_record": "ai4s/archive/programs/mvcnet/research/mvcnet-lab10-l6-seed1718-fixed1024-v1.0_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-lab10-l6-seed1718-fixed1024-v1.0",
-      "round_id": "mvcnet-lab10-l6-seed1718-fixed1024-v1.0",
-      "run": {
-        "bundle_id": "2026-09-02_ai4s_mvcnet_lab10_l6_seed1718_bundle_fixed1024_r1",
-        "dispatch_receipt": {
-          "observed_at": "2026-09-02T04:17:09.881936+00:00",
-          "path": "ai4s/archive/programs/mvcnet/research/dispatch_receipts/2026-09-02_ai4s_mvcnet_lab10_l6_seed1718_fixed1024_r1-full-w1/run_status.json",
-          "remote_status": "running"
-        },
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 7.407,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 36,
-        "recorded_at": "2026-09-02T04:16:01.581269+00:00",
-        "round_id": "mvcnet-lab10-l6-seed1718-fixed1024-v1.0",
-        "run_prefix": "2026-09-02_ai4s_mvcnet_lab10_l6_seed1718_fixed1024_r1"
-      }
-    },
-    {
-      "decision": {
-        "decision": "SCREEN_POSITIVE",
-        "reason": "complete frozen screen passed all stability gates",
-        "round_id": "mvcnet-lab10-l7-seed1920-fixed1024-v1.0"
-      },
-      "decision_record": "ai4s/archive/programs/mvcnet/research/mvcnet-lab10-l7-seed1920-fixed1024-v1.0_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-lab10-l7-seed1920-fixed1024-v1.0",
-      "round_id": "mvcnet-lab10-l7-seed1920-fixed1024-v1.0",
-      "run": {
-        "bundle_id": "2026-09-02_ai4s_mvcnet_lab10_l7_seed1920_bundle_fixed1024_r1",
-        "dispatch_receipt": {
-          "observed_at": "2026-09-02T08:16:55.428470+00:00",
-          "path": "ai4s/archive/programs/mvcnet/research/dispatch_receipts/2026-09-02_ai4s_mvcnet_lab10_l7_seed1920_fixed1024_r1-full-w1/run_status.json",
-          "remote_status": "running"
-        },
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 7.407,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 36,
-        "recorded_at": "2026-09-02T08:15:38.984875+00:00",
-        "round_id": "mvcnet-lab10-l7-seed1920-fixed1024-v1.0",
-        "run_prefix": "2026-09-02_ai4s_mvcnet_lab10_l7_seed1920_fixed1024_r1"
-      }
-    },
-    {
-      "decision": {
-        "decision": "INVALID",
-        "reason": "matrix is incomplete",
-        "round_id": "mvcnet-scva-cvc-s0p0-screen-lab10-v0.1"
-      },
-      "decision_record": "ai4s/archive/programs/mvcnet/research/mvcnet-scva-cvc-s0p0-screen-lab10-v0.1_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-scva-cvc-s0p0-screen-lab10-v0.1",
-      "round_id": "mvcnet-scva-cvc-s0p0-screen-lab10-v0.1",
-      "run": {
-        "bundle_id": "2026-09-03_ai4s_mvcnet_scva_s0p0_bundle_lab10_r1",
-        "dispatch_receipt": {
-          "observed_at": "2026-09-02T20:16:38.898524+00:00",
-          "path": "ai4s/archive/programs/mvcnet/research/dispatch_receipts/2026-09-03_ai4s_mvcnet_scva_s0p0_lab10_r1-full-w1/run_status.json",
-          "remote_status": "running"
-        },
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 7.407,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 36,
-        "recorded_at": "2026-09-02T20:10:46.694057+00:00",
-        "round_id": "mvcnet-scva-cvc-s0p0-screen-lab10-v0.1",
-        "run_prefix": "2026-09-03_ai4s_mvcnet_scva_s0p0_lab10_r1"
-      }
-    },
-    {
-      "decision": {
+      "closed_at": "2026-12-29T12:28:54.260698+00:00",
+      "closing_decision": {
+        "claim_status": "no_paper_claim",
         "decision": "NO_SIGNAL",
-        "reason": "overall paired delta is below the frozen minimum meaningful effect",
-        "round_id": "mvcnet-scva-cvc-s0p0-screen-lab10-v0.2"
-      },
-      "decision_record": "ai4s/archive/programs/mvcnet/research/mvcnet-scva-cvc-s0p0-screen-lab10-v0.2_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-scva-cvc-s0p0-screen-lab10-v0.2",
-      "round_id": "mvcnet-scva-cvc-s0p0-screen-lab10-v0.2",
-      "run": {
-        "bundle_id": "2026-09-03_ai4s_mvcnet_scva_s0p0_bundle_lab10_r2",
-        "dispatch_receipt": {
-          "observed_at": "2026-09-03T01:13:15.239712+00:00",
-          "path": "ai4s/archive/programs/mvcnet/research/dispatch_receipts/2026-09-03_ai4s_mvcnet_scva_s0p0_lab10_r2-full-w1/run_status.json",
-          "remote_status": "running"
-        },
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 7.407,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 36,
-        "recorded_at": "2026-09-03T01:08:21.537253+00:00",
-        "round_id": "mvcnet-scva-cvc-s0p0-screen-lab10-v0.2",
-        "run_prefix": "2026-09-03_ai4s_mvcnet_scva_s0p0_lab10_r2"
-      }
-    },
-    {
-      "decision": {
-        "decision": "PROMISING_INCOMPLETE",
-        "reason": "positive average exists but complete formal stability/control gates do not all pass",
-        "round_id": "mvcnet-tapr-v0.1-screen-lab10-r1"
-      },
-      "decision_record": "ai4s/programs/mvcnet/research/mvcnet-tapr-v0.1-screen-lab10-r1_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-tapr-v0.1-screen-lab10-r1",
-      "round_id": "mvcnet-tapr-v0.1-screen-lab10-r1",
-      "run": {
-        "bundle_id": "2026-09-07_mvcnet_tapr_lab10_bundle_r5",
-        "dispatch_receipt": {
-          "observed_at": "2026-09-07T03:04:07.182786+00:00",
-          "path": "ai4s\\_work\\tapr_20260906\\remote_r5_launch\\transaction_status.json",
-          "sha256": "77fe797e8493d9d1940b2899860e1b7fb2138e082993b4b573b692171f61444e",
-          "type": "transaction_ledger"
-        },
-        "dispatch_status": "REMOTE_COMPLETE_FETCHED_VERIFIED",
-        "estimated_training_hours": 4.0,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 9,
-        "queue_time_policy": "exclude_resource_wait",
-        "recorded_at": "2026-09-06T10:27:20.342317+00:00",
-        "recovery_analysis": {
-          "analysis_sha256": "ffd39280c1487f61cfa33a77bf352045039abc7dc9e2a33817ede1885a6c11ee",
-          "device_association_review": "UNRESOLVED",
-          "formal_decision_registered": false,
-          "frozen_rule_result": "NO_SIGNAL",
-          "independent_review": "BACKEND_UNAVAILABLE",
-          "path": "ai4s/programs/mvcnet/research/tapr_r4_r5_analysis/REPORT.md",
-          "r5_manifest_verified": true,
-          "retained_r4_task_hashes_verified": true,
-          "task_count": 45
-        },
-        "repair_record": "ai4s/programs/mvcnet/research/TAPR_COMPAT_REPAIR_20260906.md",
-        "retained_task_units": 37,
-        "retry_of": "2026-09-07_mvcnet_tapr_lab10_r4-full-w1",
-        "round_id": "mvcnet-tapr-v0.1-screen-lab10-r1",
-        "run_prefix": "2026-09-07_mvcnet_tapr_lab10_r5",
-        "ssh_alias": "[REDACTED_MACHINE]",
-        "transaction_timeout_seconds": 14400,
-        "transport_authorization": "用户：直接从本机通过新增的ssh [REDACTED_MACHINE]-via-ccmu链路推送实验"
-      }
-    },
-    {
-      "decision": {
-        "decision": "NO_SIGNAL",
-        "reason": "overall paired delta is below the frozen minimum meaningful effect",
-        "round_id": "mvcnet-tcrd-v0.1-screen-lab10-r1"
-      },
-      "decision_record": "ai4s/programs/mvcnet/research/mvcnet-tcrd-v0.1-screen-lab10-r1_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-tcrd-v0.1-screen-lab10-r1",
-      "round_id": "mvcnet-tcrd-v0.1-screen-lab10-r1",
-      "run": {
-        "bundle_id": "2026-09-07_mvcnet_tcrd_lab10_bundle_r1",
-        "dispatch_receipt": {
-          "observed_at": "2026-09-07T06:12:49.975982+00:00",
-          "path": "ai4s/_work/tcrd_20260907/remote_launch/transaction_status.json",
-          "sha256": "f5c9b4d9ad3f275cfef5cd975cf89fc6b4a0d415744db05b8c2a4ad75a120ec2",
-          "type": "transaction_ledger"
-        },
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 9.877,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 48,
-        "recorded_at": "2026-09-07T06:10:55.172653+00:00",
-        "round_id": "mvcnet-tcrd-v0.1-screen-lab10-r1",
-        "run_prefix": "2026-09-07_mvcnet_tcrd_lab10_r1",
-        "ssh_alias": "[REDACTED_MACHINE]"
-      }
-    },
-    {
-      "decision": {
-        "decision": "INSUFFICIENT_DIAGNOSTIC_SUPPORT",
-        "reason": "source-only diagnostic observation; no performance screen or paper claim",
-        "round_id": "mvcnet-vogr-d0-diagnostic-lab10-r1"
-      },
-      "decision_record": "ai4s/programs/mvcnet/research/mvcnet-vogr-d0-diagnostic-lab10-r1_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-vogr-d0-diagnostic-lab10-r1",
-      "round_id": "mvcnet-vogr-d0-diagnostic-lab10-r1",
-      "run": {
-        "bundle_id": "2026-09-07_mvcnet_vogr_lab10_bundle_r3",
-        "dispatch_receipt": {
-          "observed_at": "2026-09-07T14:00:29.987326+00:00",
-          "path": "ai4s\\_work\\vogr_20260907\\remote_r3_launch\\transaction_status.json",
-          "sha256": "e86120d72e756178a16cb94ac92515895d12a405d6329ab42cae14db49d422c4",
-          "type": "transaction_ledger"
-        },
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 4.0,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 8,
-        "recorded_at": "2026-09-07T11:13:47.375902+00:00",
-        "retained_task_units": 11,
-        "retry_of": "2026-09-07_mvcnet_vogr_lab10_r2-full-w1",
-        "round_id": "mvcnet-vogr-d0-diagnostic-lab10-r1",
-        "run_prefix": "2026-09-07_mvcnet_vogr_lab10_r3",
-        "ssh_alias": "[REDACTED_MACHINE]",
-        "transaction_timeout_seconds": 14400,
-        "transport_authorization": "VOGR_AUTHORIZATION.md: user confirmed one-stage 10h GPU0-9 execution"
-      }
-    },
-    {
-      "decision": {
-        "decision": "NO_SIGNAL",
-        "reason": "overall paired delta is below the frozen minimum meaningful effect",
-        "round_id": "mvcnet-ocst-v0.1-screen-lab10-r1-repair2"
-      },
-      "decision_record": "ai4s/programs/mvcnet/research/mvcnet-ocst-v0.1-screen-lab10-r1-repair2_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-ocst-v0.1-screen-lab10-r1-repair2",
-      "round_id": "mvcnet-ocst-v0.1-screen-lab10-r1-repair2",
-      "run": {
-        "bundle_id": "2026-09-08_mvcnet_ocst_lab10_bundle_r3",
-        "dispatch_receipt": {
-          "observed_at": "2026-09-08T04:50:22.231840+00:00",
-          "path": "ai4s/_work/ocst_20260908/r3_launch/transaction_status.json",
-          "sha256": "2f137b78b8310f2e45fd3b3807170f468dc4cf959eeb9321b8e2ac18b6168872"
-        },
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 12.5,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "new_fit_units": 61,
-        "planned_units": 95,
-        "recorded_at": "2026-09-08T04:46:53.855070+00:00",
-        "retry_of": "2026-09-08_mvcnet_ocst_lab10_r2-full-w1",
-        "reused_scientific_units": 34,
-        "round_id": "mvcnet-ocst-v0.1-screen-lab10-r1-repair2",
-        "run_prefix": "2026-09-08_mvcnet_ocst_lab10_r3",
-        "ssh_alias": "[REDACTED_MACHINE]",
-        "transaction_operations": [
-          {
-            "operation": "upload",
-            "recorded_at": "2026-09-08T04:50:22.231840+00:00",
-            "result": {
-              "action": "UPLOADED_VERIFIED",
-              "receipt": "ai4s/programs/mvcnet/research/OCST_R3_UPLOAD_RECEIPT_20260908.json"
-            }
-          },
-          {
-            "operation": "launch",
-            "recorded_at": "2026-09-08T04:50:22.231840+00:00",
-            "result": {
-              "action": "REMOTE_ACCEPTED",
-              "pid": "[REDACTED_MACHINE]"
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-08T04:51:20.344270+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "screen",
-              "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "bee4cac0704cd8c4ea7bd1873f482b70b8ce32db3fa94d7750853dadb84ee342",
-                "execution_seconds": 105.12116718292236,
-                "queue_seconds": 0.0,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-                "transaction_id": "mvcnet-ocst-tx-20260908-r3",
-                "waiting_for_resources": false,
-                "wall_seconds": 105.12116718292236
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-08T13:37:16.569957+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "screen",
-              "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "bee4cac0704cd8c4ea7bd1873f482b70b8ce32db3fa94d7750853dadb84ee342",
-                "execution_seconds": 21410.546359539032,
-                "queue_seconds": 10248.405418634415,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-                "transaction_id": "mvcnet-ocst-tx-20260908-r3",
-                "waiting_for_resources": false,
-                "wall_seconds": 31658.951778173447
-              }
-            },
-            "transport_host": "[REDACTED_MACHINE]"
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-08T14:19:59.685481+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "screen",
-              "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "bee4cac0704cd8c4ea7bd1873f482b70b8ce32db3fa94d7750853dadb84ee342",
-                "execution_seconds": 23974.25834965706,
-                "queue_seconds": 10248.405418634415,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-                "transaction_id": "mvcnet-ocst-tx-20260908-r3",
-                "waiting_for_resources": false,
-                "wall_seconds": 34222.66376829147
-              }
-            },
-            "transport_host": "[REDACTED_MACHINE]"
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-08T16:02:43.425536+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "screen",
-              "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "bee4cac0704cd8c4ea7bd1873f482b70b8ce32db3fa94d7750853dadb84ee342",
-                "execution_seconds": 30138.163298606873,
-                "queue_seconds": 10248.405418634415,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-                "transaction_id": "mvcnet-ocst-tx-20260908-r3",
-                "waiting_for_resources": false,
-                "wall_seconds": 40386.56871724129
-              }
-            },
-            "transport_host": "[REDACTED_MACHINE]"
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-08T16:45:24.809343+00:00",
-            "result": {
-              "action": "WAIT_FOR_RESOURCES",
-              "node_id": "screen",
-              "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "bee4cac0704cd8c4ea7bd1873f482b70b8ce32db3fa94d7750853dadb84ee342",
-                "execution_seconds": 32586.01293683052,
-                "queue_seconds": 10361.357925653458,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-                "transaction_id": "mvcnet-ocst-tx-20260908-r3",
-                "waiting_for_resources": true,
-                "wall_seconds": 42947.37086248398
-              }
-            },
-            "transport_host": "[REDACTED_MACHINE]"
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-08T17:00:00.891825+00:00",
-            "result": {
-              "action": "WAIT_FOR_RESOURCES",
-              "node_id": "screen",
-              "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "bee4cac0704cd8c4ea7bd1873f482b70b8ce32db3fa94d7750853dadb84ee342",
-                "execution_seconds": 32586.013247966766,
-                "queue_seconds": 11238.1125934124,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-                "transaction_id": "mvcnet-ocst-tx-20260908-r3",
-                "waiting_for_resources": true,
-                "wall_seconds": 43824.125841379166
-              }
-            },
-            "transport_host": "[REDACTED_MACHINE]"
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-08T17:10:21.413919+00:00",
-            "result": {
-              "action": "WAIT_FOR_RESOURCES",
-              "node_id": "screen",
-              "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "bee4cac0704cd8c4ea7bd1873f482b70b8ce32db3fa94d7750853dadb84ee342",
-                "execution_seconds": 32586.01286959648,
-                "queue_seconds": 11858.016333341599,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-                "transaction_id": "mvcnet-ocst-tx-20260908-r3",
-                "waiting_for_resources": true,
-                "wall_seconds": 44444.02920293808
-              }
-            },
-            "transport_host": "[REDACTED_MACHINE]"
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-08T17:19:34.123862+00:00",
-            "result": {
-              "action": "WAIT_FOR_RESOURCES",
-              "node_id": "screen",
-              "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "bee4cac0704cd8c4ea7bd1873f482b70b8ce32db3fa94d7750853dadb84ee342",
-                "execution_seconds": 32586.0128633976,
-                "queue_seconds": 12410.658194303513,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-                "transaction_id": "mvcnet-ocst-tx-20260908-r3",
-                "waiting_for_resources": true,
-                "wall_seconds": 44996.67105770111
-              }
-            },
-            "transport_host": "[REDACTED_MACHINE]"
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-08T18:40:23.153590+00:00",
-            "result": {
-              "action": "WAIT_FOR_RESOURCES",
-              "node_id": "screen",
-              "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "bee4cac0704cd8c4ea7bd1873f482b70b8ce32db3fa94d7750853dadb84ee342",
-                "execution_seconds": 32595.588133573532,
-                "queue_seconds": 17250.404087543488,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-                "transaction_id": "mvcnet-ocst-tx-20260908-r3",
-                "waiting_for_resources": true,
-                "wall_seconds": 49845.99222111702
-              }
-            },
-            "transport_host": "[REDACTED_MACHINE]"
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-08T19:31:12.068529+00:00",
-            "result": {
-              "action": "WAIT_FOR_RESOURCES",
-              "node_id": "screen",
-              "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "bee4cac0704cd8c4ea7bd1873f482b70b8ce32db3fa94d7750853dadb84ee342",
-                "execution_seconds": 32597.57228255272,
-                "queue_seconds": 20297.505122184753,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-                "transaction_id": "mvcnet-ocst-tx-20260908-r3",
-                "waiting_for_resources": true,
-                "wall_seconds": 52895.07740473747
-              }
-            },
-            "transport_host": "[REDACTED_MACHINE]"
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-08T20:27:45.907260+00:00",
-            "result": {
-              "action": "WAIT_FOR_RESOURCES",
-              "node_id": "screen",
-              "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "bee4cac0704cd8c4ea7bd1873f482b70b8ce32db3fa94d7750853dadb84ee342",
-                "execution_seconds": 32795.941015958786,
-                "queue_seconds": 23493.72462296486,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-                "transaction_id": "mvcnet-ocst-tx-20260908-r3",
-                "waiting_for_resources": true,
-                "wall_seconds": 56289.665638923645
-              }
-            },
-            "transport_host": "[REDACTED_MACHINE]"
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-09T02:21:44.363570+00:00",
-            "result": {
-              "action": "FETCH_VERIFY_INTAKE",
-              "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-              "scientific_stop_boundary": "NEXT_SCIENTIFIC_DECISION",
-              "timing": {
-                "contract_sha256": "bee4cac0704cd8c4ea7bd1873f482b70b8ce32db3fa94d7750853dadb84ee342",
-                "execution_seconds": 34795.36248779297,
-                "queue_seconds": 40996.55089712143,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-08_mvcnet_ocst_lab10_r3-full-w1",
-                "transaction_id": "mvcnet-ocst-tx-20260908-r3",
-                "waiting_for_resources": false,
-                "wall_seconds": 75791.9133849144
-              }
-            },
-            "transport_host": "[REDACTED_MACHINE]"
-          }
-        ]
-      }
-    },
-    {
-      "decision": {
-        "decision": "INSUFFICIENT_DIAGNOSTIC_SUPPORT",
-        "reason": "source-only readout diagnosis; no performance screen or paper claim",
-        "round_id": "mvcnet-wcr-d0-diagnostic-lab10-r1"
-      },
-      "decision_record": "ai4s/programs/mvcnet/research/mvcnet-wcr-d0-diagnostic-lab10-r1_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-wcr-d0-diagnostic-lab10-r1",
-      "round_id": "mvcnet-wcr-d0-diagnostic-lab10-r1",
-      "run": {
-        "bundle_id": "2026-09-09_mvcnet_wcr_d0_lab10_bundle_r1",
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 1.583,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 19,
-        "recorded_at": "2026-09-09T06:46:02.361025+00:00",
-        "round_id": "mvcnet-wcr-d0-diagnostic-lab10-r1",
-        "run_prefix": "2026-09-09_mvcnet_wcr_d0_lab10_r1",
-        "transaction_operations": [
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-09T06:58:14.138556+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "screen",
-              "run_id": "2026-09-09_mvcnet_wcr_d0_lab10_r1-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "ca069ca67ab77643722a7b2af2d9bb8305b56cd48fb285a7b6afe093d8d20ca6",
-                "execution_seconds": 153.77106404304504,
-                "queue_seconds": 0.0,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-09_mvcnet_wcr_d0_lab10_r1-full-w1",
-                "transaction_id": "mvcnet-wcr-d0-tx-20260909-r1",
-                "waiting_for_resources": false,
-                "wall_seconds": 153.77106404304504
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-09T09:33:06.035236+00:00",
-            "result": {
-              "action": "FETCH_VERIFY_INTAKE",
-              "run_id": "2026-09-09_mvcnet_wcr_d0_lab10_r1-full-w1",
-              "scientific_stop_boundary": "NEXT_SCIENTIFIC_DECISION",
-              "timing": {
-                "contract_sha256": "ca069ca67ab77643722a7b2af2d9bb8305b56cd48fb285a7b6afe093d8d20ca6",
-                "execution_seconds": 8467.830948114395,
-                "queue_seconds": 0.0,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-09_mvcnet_wcr_d0_lab10_r1-full-w1",
-                "transaction_id": "mvcnet-wcr-d0-tx-20260909-r1",
-                "waiting_for_resources": false,
-                "wall_seconds": 8467.830948114395
-              }
-            }
-          },
-          {
-            "operation": "fetch",
-            "recorded_at": "2026-09-09T09:35:13.485775+00:00",
-            "result": {
-              "artifact_manifest_sha256": "0250b3d6566a2c42b85447a6ac7e2aca76fa0737aa48ad18a46aed9ba922ea9a",
-              "contract_sha256": "ca069ca67ab77643722a7b2af2d9bb8305b56cd48fb285a7b6afe093d8d20ca6",
-              "run_id": "2026-09-09_mvcnet_wcr_d0_lab10_r1-full-w1",
-              "transaction_id": "mvcnet-wcr-d0-tx-20260909-r1",
-              "verified": true
-            }
-          }
-        ]
-      }
-    },
-    {
-      "decision": {
-        "decision": "DIAGNOSTIC_SUPPORT",
-        "reason": "source-only readout transfer diagnosis; no outer-target evaluation or paper claim",
-        "round_id": "mvcnet-srtd-d0-diagnostic-lab10-r1"
-      },
-      "decision_record": "ai4s/programs/mvcnet/research/mvcnet-srtd-d0-diagnostic-lab10-r1_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-srtd-d0-diagnostic-lab10-r1",
-      "round_id": "mvcnet-srtd-d0-diagnostic-lab10-r1",
-      "run": {
-        "bundle_id": "2026-09-09_mvcnet_srtd_d0_lab10_bundle_r1",
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 1.583,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 19,
-        "recorded_at": "2026-09-09T10:24:06.754991+00:00",
-        "round_id": "mvcnet-srtd-d0-diagnostic-lab10-r1",
-        "run_prefix": "2026-09-09_mvcnet_srtd_d0_lab10_r1",
-        "transaction_operations": [
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-09T10:29:09.739314+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "screen",
-              "run_id": "2026-09-09_mvcnet_srtd_d0_lab10_r1-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "fda94a78401b1bfb2b9c2c0738569ce51d2762ddd987728d1cf2589482c63014",
-                "execution_seconds": 42.35027050971985,
-                "queue_seconds": 0.0,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-09_mvcnet_srtd_d0_lab10_r1-full-w1",
-                "transaction_id": "mvcnet-srtd-d0-tx-20260909-r1",
-                "waiting_for_resources": false,
-                "wall_seconds": 42.35027050971985
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-09T12:56:55.507240+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "screen",
-              "run_id": "2026-09-09_mvcnet_srtd_d0_lab10_r1-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "fda94a78401b1bfb2b9c2c0738569ce51d2762ddd987728d1cf2589482c63014",
-                "execution_seconds": 8907.362440347672,
-                "queue_seconds": 0.0,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-09_mvcnet_srtd_d0_lab10_r1-full-w1",
-                "transaction_id": "mvcnet-srtd-d0-tx-20260909-r1",
-                "waiting_for_resources": false,
-                "wall_seconds": 8907.362440347672
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-09T15:19:52.958539+00:00",
-            "result": {
-              "action": "FETCH_VERIFY_INTAKE",
-              "run_id": "2026-09-09_mvcnet_srtd_d0_lab10_r1-full-w1",
-              "scientific_stop_boundary": "NEXT_SCIENTIFIC_DECISION",
-              "timing": {
-                "contract_sha256": "fda94a78401b1bfb2b9c2c0738569ce51d2762ddd987728d1cf2589482c63014",
-                "execution_seconds": 14847.843437671661,
-                "queue_seconds": 0.0,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-09_mvcnet_srtd_d0_lab10_r1-full-w1",
-                "transaction_id": "mvcnet-srtd-d0-tx-20260909-r1",
-                "waiting_for_resources": false,
-                "wall_seconds": 14847.843437671661
-              }
-            }
-          },
-          {
-            "operation": "fetch",
-            "recorded_at": "2026-09-09T15:20:03.969838+00:00",
-            "result": {
-              "artifact_manifest_sha256": "dd60d9ebd8ec772ce292f914e051cb5105424470dd05cc7e8fe6185e10daec97",
-              "contract_sha256": "fda94a78401b1bfb2b9c2c0738569ce51d2762ddd987728d1cf2589482c63014",
-              "run_id": "2026-09-09_mvcnet_srtd_d0_lab10_r1-full-w1",
-              "transaction_id": "mvcnet-srtd-d0-tx-20260909-r1",
-              "verified": true
-            }
-          }
-        ]
-      }
-    },
-    {
-      "decision": {
-        "decision": "INSUFFICIENT_DIAGNOSTIC_SUPPORT",
-        "reason": "frozen calibration transfer diagnosis; target evaluation only, no backbone training or paper claim",
-        "round_id": "mvcnet-srtd-t1-diagnostic-lab10-r2"
-      },
-      "decision_record": "ai4s/programs/mvcnet/research/mvcnet-srtd-t1-diagnostic-lab10-r2_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-srtd-t1-diagnostic-lab10-r2",
-      "round_id": "mvcnet-srtd-t1-diagnostic-lab10-r2",
-      "run": {
-        "bundle_id": "2026-09-10_mvcnet_srtd_t1_lab10_bundle_r2",
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 1.583,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 19,
-        "recorded_at": "2026-09-09T16:31:15.320402+00:00",
-        "round_id": "mvcnet-srtd-t1-diagnostic-lab10-r2",
-        "run_prefix": "2026-09-10_mvcnet_srtd_t1_lab10_r2",
-        "transaction_operations": [
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-09T16:32:47.080602+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "smoke",
-              "run_id": "2026-09-10_mvcnet_srtd_t1_lab10_r2-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "83df4a6ee95a9e2089e93a22b4e80f9e1d24fa88db5823d2dd7dfc20e3594915",
-                "execution_seconds": 44.15142750740051,
-                "queue_seconds": 0.0,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-10_mvcnet_srtd_t1_lab10_r2-full-w1",
-                "transaction_id": "mvcnet-srtd-t1-tx-20260910-r2",
-                "waiting_for_resources": false,
-                "wall_seconds": 44.15142750740051
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-09T16:33:33.244523+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "screen",
-              "run_id": "2026-09-10_mvcnet_srtd_t1_lab10_r2-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "83df4a6ee95a9e2089e93a22b4e80f9e1d24fa88db5823d2dd7dfc20e3594915",
-                "execution_seconds": 90.32332062721252,
-                "queue_seconds": 0.0,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-10_mvcnet_srtd_t1_lab10_r2-full-w1",
-                "transaction_id": "mvcnet-srtd-t1-tx-20260910-r2",
-                "waiting_for_resources": false,
-                "wall_seconds": 90.32332062721252
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-09T17:10:28.891610+00:00",
-            "result": {
-              "action": "FETCH_VERIFY_INTAKE",
-              "run_id": "2026-09-10_mvcnet_srtd_t1_lab10_r2-full-w1",
-              "scientific_stop_boundary": "NEXT_SCIENTIFIC_DECISION",
-              "timing": {
-                "contract_sha256": "83df4a6ee95a9e2089e93a22b4e80f9e1d24fa88db5823d2dd7dfc20e3594915",
-                "execution_seconds": 1377.7600412368774,
-                "queue_seconds": 0.0,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-10_mvcnet_srtd_t1_lab10_r2-full-w1",
-                "transaction_id": "mvcnet-srtd-t1-tx-20260910-r2",
-                "waiting_for_resources": false,
-                "wall_seconds": 1377.7600412368774
-              }
-            }
-          },
-          {
-            "operation": "fetch",
-            "recorded_at": "2026-09-09T17:10:57.138986+00:00",
-            "result": {
-              "artifact_manifest_sha256": "965850cd247cd4fcbc773e23c1e7c8af2b93fd4eb82ea7c21b7bac48939be516",
-              "contract_sha256": "83df4a6ee95a9e2089e93a22b4e80f9e1d24fa88db5823d2dd7dfc20e3594915",
-              "run_id": "2026-09-10_mvcnet_srtd_t1_lab10_r2-full-w1",
-              "transaction_id": "mvcnet-srtd-t1-tx-20260910-r2",
-              "verified": true
-            }
-          }
-        ]
-      }
-    },
-    {
-      "decision": {
-        "decision": "INSUFFICIENT_DIAGNOSTIC_SUPPORT",
-        "reason": "source-only conditional readout diagnosis; no backbone training or paper claim",
-        "round_id": "mvcnet-srtd-c1-diagnostic-lab10-r1"
-      },
-      "decision_record": "ai4s/programs/mvcnet/research/mvcnet-srtd-c1-diagnostic-lab10-r1_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-srtd-c1-diagnostic-lab10-r1",
-      "round_id": "mvcnet-srtd-c1-diagnostic-lab10-r1",
-      "run": {
-        "bundle_id": "2026-09-10_mvcnet_srtd_c1_lab10_bundle_r1",
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 1.583,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 19,
-        "recorded_at": "2026-09-09T18:46:30.767717+00:00",
-        "round_id": "mvcnet-srtd-c1-diagnostic-lab10-r1",
-        "run_prefix": "2026-09-10_mvcnet_srtd_c1_lab10_r1",
-        "transaction_operations": [
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-09T18:47:24.960853+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "smoke",
-              "run_id": "2026-09-10_mvcnet_srtd_c1_lab10_r1-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "ae511d3a9a1a64a73aa5f26ae758bc45821dc292b42621e692cf1cfb9d0cf865",
-                "execution_seconds": 9.782309532165527,
-                "queue_seconds": 0.0,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-10_mvcnet_srtd_c1_lab10_r1-full-w1",
-                "transaction_id": "mvcnet-srtd-c1-tx-20260910-r1",
-                "waiting_for_resources": false,
-                "wall_seconds": 9.782309532165527
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-09T18:48:32.775335+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "screen",
-              "run_id": "2026-09-10_mvcnet_srtd_c1_lab10_r1-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "ae511d3a9a1a64a73aa5f26ae758bc45821dc292b42621e692cf1cfb9d0cf865",
-                "execution_seconds": 77.58704662322998,
-                "queue_seconds": 0.0,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-10_mvcnet_srtd_c1_lab10_r1-full-w1",
-                "transaction_id": "mvcnet-srtd-c1-tx-20260910-r1",
-                "waiting_for_resources": false,
-                "wall_seconds": 77.58704662322998
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-10T04:12:32.849376+00:00",
-            "result": {
-              "action": "FETCH_VERIFY_INTAKE",
-              "run_id": "2026-09-10_mvcnet_srtd_c1_lab10_r1-full-w1",
-              "scientific_stop_boundary": "NEXT_SCIENTIFIC_DECISION",
-              "timing": {
-                "contract_sha256": "ae511d3a9a1a64a73aa5f26ae758bc45821dc292b42621e692cf1cfb9d0cf865",
-                "execution_seconds": 376.78810119628906,
-                "queue_seconds": 0.0,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-10_mvcnet_srtd_c1_lab10_r1-full-w1",
-                "transaction_id": "mvcnet-srtd-c1-tx-20260910-r1",
-                "waiting_for_resources": false,
-                "wall_seconds": 376.78810119628906
-              }
-            }
-          },
-          {
-            "operation": "fetch",
-            "recorded_at": "2026-09-10T04:12:51.193665+00:00",
-            "result": {
-              "artifact_manifest_sha256": "ca8c4d1f6b9fc62d0a19d15673d9e69b8806fd256427389d76f7d9034abfae4b",
-              "contract_sha256": "ae511d3a9a1a64a73aa5f26ae758bc45821dc292b42621e692cf1cfb9d0cf865",
-              "run_id": "2026-09-10_mvcnet_srtd_c1_lab10_r1-full-w1",
-              "transaction_id": "mvcnet-srtd-c1-tx-20260910-r1",
-              "verified": true
-            }
-          }
-        ]
-      }
-    },
-    {
-      "decision": {
-        "decision": "NO_SIGNAL",
-        "reason": "frozen S0/P0/N0 screen did not pass all paired gates; no_paper_claim",
-        "round_id": "mvcnet-source-factorized-head-screen-lab10-r2"
-      },
-      "decision_record": "ai4s/programs/mvcnet/research/mvcnet-source-factorized-head-screen-lab10-r2_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-source-factorized-head-screen-lab10-r2",
-      "round_id": "mvcnet-source-factorized-head-screen-lab10-r2",
-      "run": {
-        "bundle_id": "2026-09-10_mvcnet_sfh_lab10_bundle_r2",
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "estimated_training_hours": 4.75,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 57,
-        "recorded_at": "2026-09-10T07:34:27.292111+00:00",
-        "recovery_of": "2026-09-10_mvcnet_sfh_lab10_r1-full-w1",
-        "round_id": "mvcnet-source-factorized-head-screen-lab10-r2",
-        "run_prefix": "2026-09-10_mvcnet_sfh_lab10_r2",
-        "transaction_operations": [
-          {
-            "operation": "launch",
-            "recorded_at": "2026-09-10T07:45:41.281413+00:00",
-            "result": {
-              "action": "SUBMISSION_SENT_NOT_VERIFIED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-09-10_mvcnet_sfh_lab10_r2-full-w1"
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-10T07:46:33.115174+00:00",
-            "result": {
-              "action": "WAIT_FOR_RESOURCES",
-              "node_id": "smoke",
-              "run_id": "2026-09-10_mvcnet_sfh_lab10_r2-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "706d2021dd66ebb9477b144b39aa09ccddf4788f878bf6921110da72428ee556",
-                "execution_seconds": 11.236568212509155,
-                "queue_seconds": 38.85790419578552,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-10_mvcnet_sfh_lab10_r2-full-w1",
-                "transaction_id": "mvcnet-sfh-tx-20260910-r2",
-                "waiting_for_resources": true,
-                "wall_seconds": 50.09447240829468
-              }
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-10T13:06:50.148921+00:00",
-            "result": {
-              "action": "FETCH_VERIFY_INTAKE",
-              "run_id": "2026-09-10_mvcnet_sfh_lab10_r2-full-w1",
-              "scientific_stop_boundary": "NEXT_SCIENTIFIC_DECISION",
-              "timing": {
-                "contract_sha256": "706d2021dd66ebb9477b144b39aa09ccddf4788f878bf6921110da72428ee556",
-                "execution_seconds": 8992.07553267479,
-                "queue_seconds": 75.22376537322998,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-10_mvcnet_sfh_lab10_r2-full-w1",
-                "transaction_id": "mvcnet-sfh-tx-20260910-r2",
-                "waiting_for_resources": false,
-                "wall_seconds": 9067.29929804802
-              }
-            }
-          },
-          {
-            "operation": "fetch",
-            "recorded_at": "2026-09-10T13:07:42.194223+00:00",
-            "result": {
-              "artifact_manifest_sha256": "70c09f03f9ac9fce4900727b176e5dbe61016fbed2900d7107ba7bb64e507973",
-              "contract_sha256": "706d2021dd66ebb9477b144b39aa09ccddf4788f878bf6921110da72428ee556",
-              "run_id": "2026-09-10_mvcnet_sfh_lab10_r2-full-w1",
-              "transaction_id": "mvcnet-sfh-tx-20260910-r2",
-              "verified": true
-            }
-          }
-        ]
-      }
-    },
-    {
-      "decision": {
-        "decision": "NO_SIGNAL",
-        "reason": "frozen S0/C0/P0 screen did not pass all main gates; C0-S0 cannot promote; no_paper_claim",
-        "round_id": "mvcnet-energy-complementarity-screen-lab10-r3"
-      },
-      "decision_record": "ai4s/programs/mvcnet/research/mvcnet-energy-complementarity-screen-lab10-r3_decision.yaml",
-      "evidence_id": "AI4S-MVCNET-mvcnet-energy-complementarity-screen-lab10-r3",
-      "round_id": "mvcnet-energy-complementarity-screen-lab10-r3",
-      "run": {
-        "bundle_id": "2026-09-11_mvcnet_energy_lab10_bundle_r3",
-        "dispatch_status": "REMOTE_ACCEPTED",
-        "dispatch_units": 10,
-        "estimated_training_hours": 0.833,
-        "execution_mode": "user_managed",
-        "executor_id": "lab10",
-        "planned_units": 57,
-        "recorded_at": "2026-09-11T09:10:36.901187+00:00",
-        "recovery_of": "2026-09-11_mvcnet_energy_lab10_r2-full-w1",
-        "round_id": "mvcnet-energy-complementarity-screen-lab10-r3",
-        "run_prefix": "2026-09-11_mvcnet_energy_lab10_r3",
-        "transaction_operations": [
-          {
-            "operation": "upload",
-            "recorded_at": "2026-09-11T09:12:23.211665+00:00",
-            "result": {
-              "action": "UPLOADED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-09-11_mvcnet_energy_lab10_r3-full-w1"
-            }
-          },
-          {
-            "operation": "launch",
-            "recorded_at": "2026-09-11T09:13:35.753891+00:00",
-            "result": {
-              "action": "SUBMISSION_SENT_NOT_VERIFIED",
-              "monitor_powershell": "[REDACTED_MACHINE]",
-              "run_id": "2026-09-11_mvcnet_energy_lab10_r3-full-w1"
-            }
-          },
-          {
-            "operation": "probe",
-            "recorded_at": "2026-09-11T09:14:01.471254+00:00",
-            "result": {
-              "action": "RECONCILE_SAME_NODE",
-              "node_id": "smoke",
-              "run_id": "2026-09-11_mvcnet_energy_lab10_r3-full-w1",
-              "status": "RUNNING",
-              "timing": {
-                "contract_sha256": "8e682f3e2cb6e6beea2a4436cb3e04fe425ce05984c8cc28908d09334f2b7d57",
-                "execution_seconds": 22.393019914627075,
-                "queue_seconds": 0.0,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-09-11_mvcnet_energy_lab10_r3-full-w1",
-                "transaction_id": "mvcnet-energy-tx-20260911-r3",
-                "waiting_for_resources": false,
-                "wall_seconds": 22.393019914627075
-              }
-            }
-          },
-          {
-            "operati
+        "mvcnet_multidataset_v5_analysis": {
+          "check_count": 216,
+          "contract_sha256": "43df5e1f2bceaf386d8ea5df1144be07561d8b98e319309e08c39152023ab88f",
+          "datasets": {
+            "BNCI2014001": {
+              "arms": {
+                "M4": {
+                  "accuracy_pp": 64.69907407407408,
+                  "kappa": 0.529320987654321,
+                  "macro_f1": 0.6451437512745951,
+                  "nll": 0.9036411883963608,
+                  "parameters": 7748,
+                  "recall": [
+                    0.6674382716049383,
+                    0.6165123456790123,
+                    0.6473765432098766,
+                    0.6566358024691358
+                  ]
+                },
+                "MM": {
+                  "accuracy_pp": 66.30015432098766,
+                  "kappa": 0.5506687242798355,
+                  "macro_f1": 0.6624722294069372,
+                  "nll": 0.85802597013792,
+                  "parameters": 7748,
+                  "recall": [
+                    0.6728395061728396,
+                    0.6450617283950617,
+                    0.6466049382716049,
+                    0.6875
+                  ]
+                },
+                "P": {
+                  "accuracy_pp": 66.66666666666669,
+                  "kappa": 0.5555555555555554,
+                  "macro_f1": 0.6644188302080404,
+                  "nll": 0.8585209793111549,
+                  "parameters": 8516,
+                  "recall": [
+                    0.7291666666666665,
+                    0.6689814814814814,
+                    0.6172839506172838,
+                    0.6512345679012346
+                  ]
+                },
+                "PM": {
+                  "accuracy_pp": 69.54089506172839,
+                  "kappa": 0.5938786008230453,
+                  "macro_f1": 0.6922153320015968,
+                  "nll": 0.793794751182151,
+                  "parameters": 8132,
+                  "recall": [
+                    0.7145061728395061,
+                    0.6990740740740741,
+                    0.6774691358024691,
+                    0.6905864197530863
+                  ]
+                },
+                "PP": {
+                  "accuracy_pp": 67.82407407407408,
+                  "kappa": 0.5709876543209876,
+                  "macro_f1": 0.6739006897458188,
+                  "nll": 0.844060989420018,
+                  "parameters": 8516,
+                  "recall": [
+                    0.7299382716049384,
+                    0.6759259259259258,
+                    0.6350308641975309,
+                    0.6720679012345678
+                  ]
+                },
+                "S0": {
+                  "accuracy_pp": 67.20679012345678,
+                  "kappa": 0.5627572016460907,
+                  "macro_f1": 0.668512222372184,
+                  "nll": 0.8462203393340562,
+                  "parameters": 54130748,
+                  "recall": [
+                    0.7098765432098765,
+                    0.6844135802469136,
+                    0.6249999999999999,
+                    0.6689814814814814
+                  ]
+                }
+              },
+              "bootstrap": {
+                "descriptive": true,
+                "repeats": 20000,
+                "seed": 20261228,
+                "unit": "person"
+              },
+              "contrasts": {
+                "M4-MM": {
+                  "by_person_pp": [
+                    -3.8194444444444446,
+                    0.6944444444444444,
+                    -1.2152777777777777,
+                    -1.5625,
+                    1.2152777777777777,
+                    -0.1736111111111111,
+                    -3.6458333333333335,
+                    -5.555555555555555,
+                    -0.3472222222222222
+                  ],
+                  "by_seed_pp": [
+                    -2.507716049382716,
+                    -0.6944444444444444
+                  ],
+                  "cells_outer_seed_fixed_lost_n": [
+                    [
+                      0,
+                      0,
+                      5,
+                      26,
+                      288
+                    ],
+                    [
+                      0,
+                      1,
+                      10,
+                      11,
+                      288
+                    ],
+                    [
+                      1,
+                      0,
+                      12,
+                      14,
+                      288
+                    ],
+                    [
+                      1,
+                      1,
+                      20,
+                      14,
+                      288
+                    ],
+                    [
+                      2,
+                      0,
+                      7,
+                      12,
+                      288
+                    ],
+                    [
+                      2,
+                      1,
+                      2,
+                      4,
+                      288
+                    ],
+                    [
+                      3,
+                      0,
+                      10,
+                      14,
+                      288
+                    ],
+                    [
+                      3,
+                      1,
+                      18,
+                      23,
+                      288
+                    ],
+                    [
+                      4,
+                      0,
+                      13,
+                      9,
+                      288
+                    ],
+                    [
+                      4,
+                      1,
+                      11,
+                      8,
+                      288
+                    ],
+                    [
+                      5,
+                      0,
+                      16,
+                      17,
+                      288
+                    ],
+                    [
+                      5,
+                      1,
+                      12,
+                      12,
+                      288
+                    ],
+                    [
+                      6,
+                      0,
+                      5,
+                      19,
+                      288
+                    ],
+                    [
+                      6,
+                      1,
+                      10,
+                      17,
+                      288
+                    ],
+                    [
+                      7,
+                      0,
+                      9,
+                      30,
+                      288
+                    ],
+                    [
+                      7,
+                      1,
+                      9,
+                      20,
+                      288
+                    ],
+                    [
+                      8,
+                      0,
+                      6,
+                      7,
+                      288
+                    ],
+                    [
+                      8,
+                      1,
+                      11,
+                      12,
+                      288
+                    ]
+                  ],
+                  "ci95_subject_pp": [
+                    -3.04783950617284,
+                    -0.2507716049382716
+                  ],
+                  "fixed": 186,
+                  "harmed_10": 0,
+                  "harmed_5": 1,
+                  "incremental_pass": false,
+                  "left": "M4",
+                  "lost": 269,
+                  "mean_pp": -1.6010802469135803,
+                  "min_leave_one_pp": -1.953125,
+                  "positive_people": 2,
+                  "rational_pp": [
+                    -2075,
+                    1296
+                  ],
+                  "retention_pass": false,
+                  "right": "MM",
+                  "risk_pass": true,
+                  "stable_positive": false
+                },
+                "M4-PP": {
+                  "by_person_pp": [
+                    -6.076388888888889,
+                    9.20138888888889,
+                    -7.465277777777778,
+                    2.951388888888889,
+                    6.597222222222222,
+                    -9.027777777777779,
+                    -6.423611111111111,
+                    -14.23611111111111,
+                    -3.6458333333333335
+                  ],
+                  "by_seed_pp": [
+                    -3.0864197530864197,
+                    -3.1635802469135803
+                  ],
+                  "cells_outer_seed_fixed_lost_n": [
+                    [
+                      0,
+                      0,
+                      41,
+                      63,
+                      288
+                    ],
+                    [
+                      0,
+                      1,
+                      44,
+                      57,
+                      288
+                    ],
+                    [
+                      1,
+                      0,
+                      70,
+                      33,
+                      288
+                    ],
+                    [
+                      1,
+                      1,
+                      63,
+                      47,
+                      288
+                    ],
+                    [
+                      2,
+                      0,
+                      18,
+                      39,
+                      288
+                    ],
+                    [
+                      2,
+                      1,
+                      12,
+                      34,
+                      288
+                    ],
+                    [
+                      3,
+                      0,
+                      58,
+                      58,
+                      288
+                    ],
+                    [
+                      3,
+                      1,
+                      66,
+                      49,
+                      288
+                    ],
+                    [
+                      4,
+                      0,
+                      60,
+                      37,
+                      288
+                    ],
+                    [
+                      4,
+                      1,
+                      47,
+                      32,
+                      288
+                    ],
+                    [
+                      5,
+                      0,
+                      43,
+                      65,
+                      288
+                    ],
+                    [
+                      5,
+                      1,
+                      30,
+                      60,
+                      288
+                    ],
+                    [
+                      6,
+                      0,
+                      44,
+                      53,
+                      288
+                    ],
+                    [
+                      6,
+                      1,
+                      25,
+                      53,
+                      288
+                    ],
+                    [
+                      7,
+                      0,
+                      13,
+                      62,
+                      288
+                    ],
+                    [
+                      7,
+                      1,
+                      22,
+                      55,
+                      288
+                    ],
+                    [
+                      8,
+                      0,
+                      29,
+                      46,
+                      288
+                    ],
+                    [
+                      8,
+                      1,
+                      26,
+                      30,
+                      288
+                    ]
+                  ],
+                  "ci95_subject_pp": [
+                    -7.65817901234568,
+                    1.851851851851852
+                  ],
+                  "fixed": 711,
+                  "harmed_10": 1,
+                  "harmed_5": 5,
+                  "incremental_pass": false,
+                  "left": "M4",
+                  "lost": 873,
+                  "mean_pp": -3.125,
+                  "min_leave_one_pp": -4.665798611111111,
+                  "positive_people": 3,
+                  "rational_pp": [
+                    -25,
+                    8
+                  ],
+                  "retention_pass": false,
+                  "right": "PP",
+                  "risk_pass": false,
+                  "stable_positive": false
+                },
+                "M4-S0": {
+                  "by_person_pp": [
+                    -5.555555555555555,
+                    9.027777777777779,
+                    -8.854166666666666,
+                    5.729166666666667,
+                    6.770833333333333,
+                    -8.506944444444445,
+                    -6.944444444444445,
+                    -12.32638888888889,
+                    -1.9097222222222223
+                  ],
+                  "by_seed_pp": [
+                    -3.433641975308642,
+                    -1.5817901234567902
+                  ],
+                  "cells_outer_seed_fixed_lost_n": [
+                    [
+                      0,
+                      0,
+                      42,
+                      58,
+                      288
+                    ],
+                    [
+                      0,
+                      1,
+                      38,
+                      54,
+                      288
+                    ],
+                    [
+                      1,
+                      0,
+                      71,
+                      37,
+                      288
+                    ],
+                    [
+                      1,
+                      1,
+                      63,
+                      45,
+                      288
+                    ],
+                    [
+                      2,
+                      0,
+                      12,
+                      40,
+                      288
+                    ],
+                    [
+                      2,
+                      1,
+                      10,
+                      33,
+                      288
+                    ],
+                    [
+                      3,
+                      0,
+                      64,
+                      55,
+                      288
+                    ],
+                    [
+                      3,
+                      1,
+                      63,
+                      39,
+                      288
+                    ],
+                    [
+                      4,
+                      0,
+                      59,
+                      31,
+                      288
+                    ],
+                    [
+                      4,
+                      1,
+                      40,
+                      29,
+                      288
+                    ],
+                    [
+                      5,
+                      0,
+                      32,
+                      62,
+                      288
+                    ],
+                    [
+                      5,
+                      1,
+                      40,
+                      59,
+                      288
+                    ],
+                    [
+                      6,
+                      0,
+                      25,
+                      59,
+                      288
+                    ],
+                    [
+                      6,
+                      1,
+                      34,
+                      40,
+                      288
+                    ],
+                    [
+                      7,
+                      0,
+                      15,
+                      54,
+                      288
+                    ],
+                    [
+                      7,
+                      1,
+                      18,
+                      50,
+                      288
+                    ],
+                    [
+                      8,
+                      0,
+                      26,
+                      39,
+                      288
+                    ],
+                    [
+                      8,
+                      1,
+                      32,
+                      30,
+                      288
+                    ]
+                  ],
+                  "ci95_subject_pp": [
+                    -7.118055555555555,
+                    2.5270061728395063
+                  ],
+                  "fixed": 684,
+                  "harmed_10": 1,
+                  "harmed_5": 5,
+                  "incremental_pass": false,
+                  "left": "M4",
+                  "lost": 814,
+                  "mean_pp": -2.507716049382716,
+                  "min_leave_one_pp": -3.9496527777777777,
+                  "positive_people": 3,
+                  "rational_pp": [
+                    -1625,
+                    648
+                  ],
+                  "retention_pass": false,
+                  "right": "S0",
+                  "risk_pass": false,
+                  "stable_positive": false
+                },
+                "MM-S0": {
+                  "by_person_pp": [
+                    -1.7361111111111112,
+                    8.333333333333334,
+                    -7.638888888888889,
+                    7.291666666666667,
+                    5.555555555555555,
+                    -8.333333333333334,
+                    -3.298611111111111,
+                    -6.770833333333333,
+                    -1.5625
+                  ],
+                  "by_seed_pp": [
+                    -0.9259259259259259,
+                    -0.8873456790123457
+                  ],
+                  "cells_outer_seed_fixed_lost_n": [
+                    [
+                      0,
+                      0,
+                      47,
+                      42,
+                      288
+                    ],
+                    [
+                      0,
+                      1,
+                      34,
+                      49,
+                      288
+                    ],
+                    [
+                      1,
+                      0,
+                      72,
+                      36,
+                      288
+                    ],
+                    [
+                      1,
+                      1,
+                      58,
+                      46,
+                      288
+                    ],
+                    [
+                      2,
+                      0,
+                      14,
+                      37,
+                      288
+                    ],
+                    [
+                      2,
+                      1,
+                      10,
+                      31,
+                      288
+                    ],
+                    [
+                      3,
+                      0,
+                      64,
+                      51,
+                      288
+                    ],
+                    [
+                      3,
+                      1,
+                      64,
+                      35,
+                      288
+                    ],
+                    [
+                      4,
+                      0,
+                      58,
+                      34,
+                      288
+                    ],
+                    [
+                      4,
+                      1,
+                      39,
+                      31,
+                      288
+                    ],
+                    [
+                      5,
+                      0,
+                      38,
+                      67,
+                      288
+                    ],
+                    [
+                      5,
+                      1,
+                      40,
+                      59,
+                      288
+                    ],
+                    [
+                      6,
+                      0,
+                      26,
+                      46,
+                      288
+                    ],
+                    [
+                      6,
+                      1,
+                      33,
+                      32,
+                      288
+                    ],
+                    [
+                      7,
+                      0,
+                      18,
+                      36,
+                      288
+                    ],
+                    [
+                      7,
+                      1,
+                      18,
+                      39,
+                      288
+                    ],
+                    [
+                      8,
+                      0,
+                      27,
+                      39,
+                      288
+                    ],
+                    [
+                      8,
+                      1,
+                      33,
+                      30,
+                      288
+                    ]
+                  ],
+                  "ci95_subject_pp": [
+                    -4.764660493827161,
+                    3.221450617283951
+                  ],
+                  "fixed": 693,
+                  "harmed_10": 0,
+                  "harmed_5": 3,
+                  "incremental_pass": false,
+                  "left": "MM",
+                  "lost": 740,
+                  "mean_pp": -0.9066358024691358,
+                  "min_leave_one_pp": -2.0616319444444446,
+                  "positive_people": 3,
+                  "rational_pp": [
+                    -1175,
+                    1296
+                  ],
+                  "retention_pass": false,
+                  "right": "S0",
+                  "risk_pass": false,
+                  "stable_positive": false
+                },
+                "P-M4": {
+                  "by_person_pp": [
+                    5.902777777777778,
+                    -11.458333333333334,
+                    9.027777777777779,
+                    -5.555555555555555,
+                    -6.076388888888889,
+                    7.986111111111111,
+                    1.7361111111111112,
+                    13.541666666666666,
+                    2.6041666666666665
+                  ],
+                  "by_seed_pp": [
+                    2.199074074074074,
+                    1.7361111111111112
+                  ],
+                  "cells_outer_seed_fixed_lost_n": [
+                    [
+                      0,
+                      0,
+                      63,
+                      37,
+                      288
+                    ],
+                    [
+                      0,
+                      1,
+                      53,
+                      45,
+                      288
+                    ],
+                    [
+                      1,
+                      0,
+                      37,
+                      83,
+                      288
+                    ],
+                    [
+                      1,
+                      1,
+                      50,
+                      70,
+                      288
+                    ],
+                    [
+                      2,
+                      0,
+                      41,
+                      10,
+                      288
+                    ],
+                    [
+                      2,
+                      1,
+                      31,
+                      10,
+                      288
+                    ],
+                    [
+                      3,
+                      0,
+                      58,
+                      65,
+                      288
+                    ],
+                    [
+                      3,
+                      1,
+                      41,
+                      66,
+                      288
+                    ],
+                    [
+                      4,
+                      0,
+                      31,
+                      55,
+                      288
+                    ],
+                    [
+                      4,
+                      1,
+                      31,
+                      42,
+                      288
+                    ],
+                    [
+                      5,
+                      0,
+                      65,
+                      36,
+                      288
+                    ],
+                    [
+                      5,
+                      1,
+                      57,
+                      40,
+                      288
+                    ],
+                    [
+                      6,
+                      0,
+                      43,
+                      46,
+                      288
+                    ],
+                    [
+                      6,
+                      1,
+                      47,
+                      34,
+                      288
+                    ],
+                    [
+                      7,
+                      0,
+                      53,
+                      17,
+                      288
+                    ],
+                    [
+                      7,
+                      1,
+                      58,
+                      16,
+                      288
+                    ],
+                    [
+                      8,
+                      0,
+                      39,
+                      24,
+                      288
+                    ],
+                    [
+                      8,
+                      1,
+                      29,
+                      29,
+                      288
+                    ]
+                  ],
+                  "ci95_subject_pp": [
+                    -3.2412229938271606,
+                    6.809413580246914
+                  ],
+                  "fixed": 827,
+                  "harmed_10": 1,
+                  "harmed_5": 3,
+                  "incremental_pass": false,
+                  "left": "P",
+                  "lost": 725,
+                  "mean_pp": 1.9675925925925926,
+                  "min_leave_one_pp": 0.5208333333333334,
+                  "positive_people": 6,
+                  "rational_pp": [
+                    425,
+                    216
+                  ],
+                  "retention_pass": false,
+                  "right": "M4",
+                  "risk_pass": false,
+                  "stable_positive": true
+                },
+                "P-MM": {
+                  "by_person_pp": [
+                    2.0833333333333335,
+                    -10.76388888888889,
+                    7.8125,
+                    -7.118055555555555,
+                    -4.861111111111111,
+                    7.8125,
+                    -1.9097222222222223,
+                    7.986111111111111,
+                    2.2569444444444446
+                  ],
+                  "by_seed_pp": [
+                    -0.30864197530864196,
+                    1.0416666666666667
+                  ],
+                  "cells_outer_seed_fixed_lost_n": [
+                    [
+                      0,
+                      0,
+                      45,
+                      40,
+                      288
+                    ],
+                    [
+                      0,
+                      1,
+                      49,
+                      42,
+                      288
+                    ],
+                    [
+                      1,
+                      0,
+                      34,
+                      82,
+                      288
+                    ],
+                    [
+                      1,
+                      1,
+                      50,
+                      64,
+                      288
+                    ],
+                    [
+                      2,
+                      0,
+                      38,
+                      12,
+                      288
+                    ],
+                    [
+                      2,
+                      1,
+                      29,
+                      10,
+                      288
+                    ],
+                    [
+                      3,
+                      0,
+                      52,
+                      63,
+                      288
+                    ],
+                    [
+                      3,
+                      1,
+                      38,
+                      68,
+                      288
+                    ],
+                    [
+                      4,
+                      0,
+                      39,
+                      59,
+                      288
+                    ],
+                    [
+                      4,
+                      1,
+                      33,
+                      41,
+                      288
+                    ],
+                    [
+                      5,
+                      0,
+                      69,
+                      41,
+                      288
+                    ],
+                    [
+                      5,
+                      1,
+                      55,
+                      38,
+                      288
+                    ],
+                    [
+                      6,
+                      0,
+                      29,
+                      46,
+                      288
+                    ],
+                    [
+                      6,
+                      1,
+                      40,
+                      34,
+                      288
+                    ],
+                    [
+                      7,
+                      0,
+                      34,
+                      19,
+                      288
+                    ],
+                    [
+                      7,
+                      1,
+                      48,
+                      17,
+                      288
+                    ],
+                    [
+                      8,
+                      0,
+                      38,
+                      24,
+                      288
+                    ],
+                    [
+                      8,
+                      1,
+                      26,
+                      27,
+                      288
+                    ]
+                  ],
+                  "ci95_subject_pp": [
+                    -4.108796296296296,
+                    4.494598765432098
+                  ],
+                  "fixed": 746,
+                  "harmed_10": 1,
+                  "harmed_5": 2,
+                  "incremental_pass": false,
+                  "left": "P",
+                  "lost": 727,
+                  "mean_pp": 0.36651234567901236,
+                  "min_leave_one_pp": -0.5859375,
+                  "positive_people": 5,
+                  "rational_pp": [
+                    475,
+                    1296
+                  ],
+                  "retention_pass": false,
+                  "right": "MM",
+                  "risk_pass": false,
+                  "stable_positive": false
+                },
+                "P-PP": {
+                  "by_person_pp": [
+                    -0.1736111111111111,
+                    -2.2569444444444446,
+                    1.5625,
+                    -2.6041666666666665,
+                    0.5208333333333334,
+                    -1.0416666666666667,
+                    -4.6875,
+                    -0.6944444444444444,
+                    -1.0416666666666667
+                  ],
+                  "by_seed_pp": [
+                    -0.8873456790123457,
+                    -1.4274691358024691
+                  ],
+                  "cells_outer_seed_fixed_lost_n": [
+                    [
+                      0,
+                      0,
+                      19,
+                      15,
+                      288
+                    ],
+                    [
+                      0,
+                      1,
+                      7,
+                      12,
+                      288
+                    ],
+                    [
+                      1,
+                      0,
+                      18,
+                      27,
+                      288
+                    ],
+                    [
+                      1,
+                      1,
+                      18,
+                      22,
+                      288
+                    ],
+                    [
+                      2,
+                      0,
+                      10,
+                      0,
+                      288
+                    ],
+                    [
+                      2,
+                      1,
+                      2,
+                      3,
+                      288
+                    ],
+                    [
+                      3,
+                      0,
+                      16,
+                      23,
+                      288
+                    ],
+                    [
+                      3,
+                      1,
+                      10,
+                      18,
+                      288
+                    ],
+                    [
+                      4,
+                      0,
+                      24,
+                      25,
+                      288
+                    ],
+                    [
+                      4,
+                      1,
+                      21,
+                      17,
+                      288
+                    ],
+                    [
+                      5,
+                      0,
+                      26,
+                      19,
+                      288
+                    ],
+                    [
+                      5,
+                      1,
+                      12,
+                      25,
+                      288
+                    ],
+                    [
+                      6,
+                      0,
+                      13,
+                      25,
+                      288
+                    ],
+                    [
+                      6,
+                      1,
+                      9,
+                      24,
+                      288
+                    ],
+                    [
+                      7,
+                      0,
+                      4,
+                      17,
+                      288
+                    ],
+                    [
+                      7,
+                      1,
+                      14,
+                      5,
+                      288
+                    ],
+                    [
+                      8,
+                      0,
+                      8,
+                      10,
+                      288
+                    ],
+                    [
+                      8,
+                      1,
+                      3,
+                      7,
+                      288
+                    ]
+                  ],
+                  "ci95_subject_pp": [
+                    -2.353395061728395,
+                    -0.07716049382716049
+                  ],
+                  "fixed": 234,
+                  "harmed_10": 0,
+                  "harmed_5": 0,
+                  "incremental_pass": false,
+                  "left": "P",
+                  "lost": 294,
+                  "mean_pp": -1.1574074074074074,
+                  "min_leave_one_pp": -1.4973958333333333,
+                  "positive_people": 2,
+                  "rational_pp": [
+                    -125,
+                    108
+                  ],
+                  "retention_pass": false,
+                  "right": "PP",
+                  "risk_pass": true,
+                  "stable_positive": false
+                },
+                "P-S0": {
+                  "by_person_pp": [
+                    0.3472222222222222,
+                    -2.4305555555555554,
+                    0.1736111111111111,
+                    0.1736111111111111,
+                    0.6944444444444444,
+                    -0.5208333333333334,
+                    -5.208333333333333,
+                    1.2152777777777777,
+                    0.6944444444444444
+                  ],
+                  "by_seed_pp": [
+                    -1.2345679012345678,
+                    0.15432098765432098
+                  ],
+                  "cells_outer_seed_fixed_lost_n": [
+                    [
+                      0,
+                      0,
+                      24,
+                      14,
+                      288
+                    ],
+                    [
+                      0,
+                      1,
+                      13,
+                      21,
+                      288
+                    ],
+                    [
+                      1,
+                      0,
+                      13,
+                      25,
+                      288
+                    ],
+                    [
+                      1,
+                      1,
+                      26,
+                      28,
+                      288
+                    ],
+                    [
+                      2,
+                      0,
+                      6,
+                      3,
+                      288
+                    ],
+                    [
+                      2,
+                      1,
+                      3,
+                      5,
+                      288
+                    ],
+                    [
+                      3,
+                      0,
+                      22,
+                      20,
+                      288
+                    ],
+                    [
+                      3,
+                      1,
+                      12,
+                      13,
+                      288
+                    ],
+                    [
+                      4,
+                      0,
+                      23,
+                      19,
+                      288
+                    ],
+                    [
+                      4,
+                      1,
+                      19,
+                      19,
+                      288
+                    ],
+                    [
+                      5,
+                      0,
+                      17,
+                      18,
+                      288
+                    ],
+                    [
+                      5,
+                      1,
+                      14,
+                      16,
+                      288
+                    ],
+                    [
+                      6,
+                      0,
+                      5,
+                      42,
+                      288
+                    ],
+                    [
+                      6,
+                      1,
+                      18,
+                      11,
+                      288
+                    ],
+                    [
+                      7,
+                      0,
+                      8,
+                      11,
+                      288
+                    ],
+                    [
+                      7,
+                      1,
+                      14,
+                      4,
+                      288
+                    ],
+                    [
+                      8,
+                      0,
+                      8,
+                      6,
+                      288
+                    ],
+                    [
+                      8,
+                      1,
+                      9,
+                      7,
+                      288
+                    ]
+                  ],
+                  "ci95_subject_pp": [
+                    -1.9675925925925926,
+                    0.5208333333333334
+                  ],
+                  "fixed": 254,
+                  "harmed_10": 0,
+                  "harmed_5": 1,
+                  "incremental_pass": false,
+                  "left": "P",
+                  "lost": 282,
+                  "mean_pp": -0.5401234567901234,
+                  "min_leave_one_pp": -0.7595486111111112,
+                  "positive_people": 6,
+                  "rational_pp": [
+                    -175,
+                    324
+                  ],
+                  "retention_pass": false,
+                  "right": "S0",
+                  "risk_pass": true,
+                  "stable_positive": false
+                },
+                "PM-M4": {
+                  "by_person_pp": [
+                    7.8125,
+                    1.5625,
+                    6.597222222222222,
+                    1.0416666666666667,
+                    1.7361111111111112,
+                    1.7361111111111112,
+                    1.7361111111111112,
+                    15.625,
+                    5.729166666666667
+                  ],
+                  "by_seed_pp": [
+                    5.671296296296297,
+                    4.012345679012346
+                  ],
+                  "cells_outer_seed_fixed_lost_n": [
+                    [
+                      0,
+                      0,
+                      43,
+                      11,
+                      288
+                    ],
+                    [
+                      0,
+                      1,
+                      24,
+                      11,
+                      288
+                    ],
+                    [
+                      1,
+                      0,
+                      19,
+                      19,
+                      288
+                    ],
+                    [
+                      1,
+                      1,
+                      31,
+                      22,
+                      288
+                    ],
+                    [
+                      2,
+                      0,
+                      29,
+                      8,
+                      288
+                    ],
+                    [
+                      2,
+                      1,
+                      23,
+                      6,
+                      288
+                    ],
+                    [
+                      3,
+                      0,
+                      34,
+                      21,
+                      288
+                    ],
+                    [
+                      3,
+                      1,
+                      26,
+                      33,
+                      288
+                    ],
+                    [
+                      4,
+                      0,
+                      19,
+                      13,
+                      288
+                    ],
+                    [
+                      4,
+                      1,
+                      20,
+                      16,
+                      288
+                    ],
+                    [
+                      5,
+                      0,
+                      24,
+                      30,
+                      288
+                    ],
+                    [
+                      5,
+                      1,
+                      32,
+                      16,
+                      288
+                    ],
+                    [
+                      6,
+                      0,
+                      30,
+                      18,
+                      288
+                    ],
+                    [
+                      6,
+                      1,
+                      18,
+                      20,
+                      288
+                    ],
+                    [
+                      7,
+                      0,
+                      54,
+                      6,
+                      288
+                    ],
+                    [
+                      7,
+                      1,
+                      50,
+                      8,
+                      288
+                    ],
+                    [
+                      8,
+                      0,
+                      32,
+                      11,
+                      288
+                    ],
+                    [
+                      8,
+                      1,
+                      21,
+                      9,
+                      288
+                    ]
+                  ],
+                  "ci95_subject_pp": [
+                    2.1797839506172836,
+                    8.024691358024691
+                  ],
+                  "fixed": 529,
+                  "harmed_10": 0,
+                  "harmed_5": 0,
+                  "incremental_pass": true,
+                  "left": "PM",
+                  "lost": 278,
+                  "mean_pp": 4.841820987654321,
+                  "min_leave_one_pp": 3.493923611111111,
+                  "positive_people": 9,
+                  "rational_pp": [
+                    6275,
+                    1296
+                  ],
+                  "retention_pass": true,
+                  "right": "M4",
+                  "risk_pass": true,
+                  "stable_positive": true
+                },
+                "PM-MM": {
+                  "by_person_pp": [
+                    3.9930555555555554,
+                    2.2569444444444446,
+                    5.381944444444445,
+                    -0.5208333333333334,
+                    2.951388888888889,
+                    1.5625,
+                    -1.9097222222222223,
+                    10.069444444444445,
+                    5.381944444444445
+                  ],
+                  "by_seed_pp": [
+                    3.1635802469135803,
+                    3.317901234567901
+                  ],
+                  "cells_outer_seed_fixed_lost_n": [
+                    [
+                      0,
+                      0,
+                      26,
+                      15,
+                      288
+                    ],
+                    [
+                      0,
+                      1,
+                      22,
+                      10,
+                      288
+                    ],
+                    [
+                      1,
+                      0,
+                      22,
+                      24,
+                      288
+                    ],
+                    [
+                      1,
+                      1,
+                      36,
+                      21,
+                      288
+                    ],
+                    [
+                      2,
+                      0,
+                      25,
+                      9,
+                      288
+                    ],
+                    [
+                      2,
+                      1,
+                      21,
+                      6,
+                      288
+                    ],
+                    [
+                      3,
+                      0,
+                      27,
+                      18,
+                      288
+                    ],
+                    [
+                      3,
+                      1,
+                      21,
+                      33,
+                      288
+                    ],
+                    [
+                      4,
+                      0,
+                      25,
+                      15,
+                      288
+                    ],
+                    [
+                      4,
+                      1,
+                      20,
+                      13,
+                      288
+                    ],
+                    [
+                      5,
+                      0,
+                      24,
+                      31,
+                      288
+                    ],
+                    [
+                      5,
+                      1,
+                      33,
+                      17,
+                      288
+                    ],
+                    [
+                      6,
+                      0,
+                      17,
+                      19,
+                      288
+                    ],
+                    [
+                      6,
+                      1,
+                      16,
+                      25,
+                      288
+                    ],
+                    [
+                      7,
+                      0,
+                      33,
+                      6,
+                      288
+                    ],
+                    [
+                      7,
+                      1,
+                      35,
+                      4,
+                      288
+                    ],
+                    [
+                      8,
+                      0,
+                      29,
+                      9,
+                      288
+                    ],
+                    [
+                      8,
+                      1,
+                      19,
+                      8,
+                      288
+                    ]
+                  ],
+                  "ci95_subject_pp": [
+                    1.0995370370370372,
+                    5.459104938271604
+                  ],
+                  "fixed": 451,
+                  "harmed_10": 0,
+                  "harmed_5": 0,
+                  "incremental_pass": true,
+                  "left": "PM",
+                  "lost": 283,
+                  "mean_pp": 3.240740740740741,
+                  "min_leave_one_pp": 2.3871527777777777,
+                  "positive_people": 7,
+                  "rational_pp": [
+                    175,
+                    54
+                  ],
+                  "retention_pass": true,
+                  "right": "MM",
+                  "risk_pass": true,
+                  "stable_positive": true
+                },
+                "PM-P": {
+                  "by_person_pp": [
+                    1.9097222222222223,
+                    13.020833333333334,
+                    -2.4305555555555554,
+                    6.597222222222222,
+                    7.8125,
+                    -6.25,
+                    0.0,
+                    2.0833333333333335,
+                    3.125
+                  ],
+                  "by_seed_pp": [
+                    3.4722222222222223,
+                    2.2762345679012346
+                  ],
+                  "cells_outer_seed_fixed_lost_n": [
+                    [
+                      0,
+                      0,
+                      32,
+                      26,
+                      288
+                    ],
+                    [
+                      0,
+                      1,
+                      38,
+                      33,
+                      288
+                    ],
+                    [
+                      1,
+                      0,
+                      76,
+                      30,
+                      288
+                    ],
+                    [
+                      1,
+                      1,
+                      62,
+                      33,
+                      288
+                    ],
+                    [
+                      2,
+                      0,
+                      6,
+                      16,
+                      288
+                    ],
+                    [
+                      2,
+                      1,
+                      6,
+                      10,
+                      288
+                    ],
+                    [
+                      3,
+                      0,
+                      56,
+                      36,
+                      288
+                    ],
+                    [
+                      3,
+                      1,
+                      48,
+                      30,
+                      288
+                    ],
+                    [
+                      4,
+                      0,
+                      49,
+                      19,
+                      288
+                    ],
+                    [
+                      4,
+                      1,
+                      37,
+                      22,
+                      288
+                    ],
+                    [
+                      5,
+                      0,
+                      28,
+                      63,
+                      288
+                    ],
+                    [
+                      5,
+                      1,
+                      34,
+                      35,
+                      288
+                    ],
+                    [
+                      6,
+                      0,
+                      39,
+                      24,
+                      288
+                    ],
+                    [
+                      6,
+                      1,
+                      24,
+                      39,
+                      288
+                    ],
+                    [
+                      7,
+                      0,
+                      20,
+                      8,
+                      288
+                    ],
+                    [
+                      7,
+                      1,
+                      14,
+                      14,
+                      288
+                    ],
+                    [
+                      8,
+                      0,
+                      22,
+                      16,
+                      288
+                    ],
+                    [
+                      8,
+                      1,
+                      21,
+                      9,
+                      288
+                    ]
+                  ],
+                  "ci95_subject_pp": [
+                    -0.5787037037037036,
+                    6.539351851851852
+                  ],
+                  "fixed": 612,
+                  "harmed_10": 0,
+                  "harmed_5": 1,
+                  "incremental_pass": true,
+                  "left": "PM",
+                  "lost": 463,
+                  "mean_pp": 2.8742283950617282,
+                  "min_leave_one_pp": 1.6059027777777777,
+                  "positive_people": 6,
+                  "rational_pp": [
+                    3725,
+                    1296
+                  ],
+                  "retention_pass": true,
+                  "right": "P",
+                  "risk_pass": true,
+                  "stable_positive": true
+                },
+                "PM-PP": {
+                  "by_person_pp": [
+                    1.7361111111111112,
+                    10.76388888888889,
+                    -0.8680555555555556,
+                    3.9930555555555554,
+                    8.333333333333334,
+                    -7.291666666666667,
+                    -4.6875,
+                    1.3888888888888888,
+                    2.0833333333333335
+                  ],
+                  "by_seed_pp": [
+                    2.5848765432098766,
+                    0.8487654320987654
+                  ],
+                  "cells_outer_seed_fixed_lost_n": [
+                    [
+                      0,
+                      0,
+                      34,
+                      24,
+                      288
+                    ],
+                    [
+                      0,
+                      1,
+                      36,
+                      36,
+                      288
+                    ],
+                    [
+                      1,
+                      0,
+                      65,
+                      28,
+                      288
+                    ],
+                    [
+                      1,
+                      1,
+                      52,
+                      27,
+                      288
+                    ],
+                    [
+                      2,
+                      0,
+                      12,
+                      12,
+                      288
+                    ],
+                    [
+                      2,
+                      1,
+                      7,
+                      12,
+                      288
+                    ],
+                    [
+                      3,
+                      0,
+                      50,
+                      37,
+                      288
+                    ],
+                    [
+                      3,
+                      1,
+                      47,
+                      37,
+                      288
+                    ],
+                    [
+                      4,
+                      0,
+                      49,
+                      20,
+                      288
+                    ],
+                    [
+                      4,
+                      1,
+                      37,
+                      18,
+                      288
+                    ],
+                    [
+                      5,
+                      0,
+                      28,
+                      56,
+                      288
+                    ],
+                    [
+                      5,
+                      1,
+                      20,
+                      34,
+                      288
+                    ],
+                    [
+                      6,
+                      0,
+                      34,
+                      31,
+                      288
+                    ],
+                    [
+                      6,
+                      1,
+                      17,
+                      47,
+                      288
+                    ],
+                    [
+                      7,
+                      0,
+                      12,
+                      13,
+                      288
+                    ],
+                    [
+                      7,
+                      1,
+                      18,
+                      9,
+                      288
+                    ],
+                    [
+                      8,
+                      0,
+                      21,
+                      17,
+                      288
+                    ],
+                    [
+                      8,
+                      1,
+                      19,
+                      11,
+                      288
+                    ]
+                  ],
+                  "ci95_subject_pp": [
+                    -1.755401234567901,
+                    5.266203703703704
+                  ],
+                  "fixed": 558,
+                  "harmed_10": 0,
+                  "harmed_5": 1,
+                  "incremental_pass": true,
+                  "left": "PM",
+                  "lost": 469,
+                  "mean_pp": 1.716820987654321,
+                  "min_leave_one_pp": 0.5859375,
+                  "positive_people": 6,
+                  "rational_pp": [
+                    2225,
+                    1296
+                  ],
+                  "retention_pass": true,
+                  "right": "PP",
+                  "risk_pass": true,
+                  "stable_positive": true
+                },
+                "PM-S0": {
+                  "by_person_pp": [
+                    2.2569444444444446,
+                    10.590277777777779,
+                    -2.2569444444444446,
+                    6.770833333333333,
+                    8.506944444444445,
+                    -6.770833333333333,
+                    -5.208333333333333,
+                    3.298611111111111,
+                    3.8194444444444446
+                  ],
+                  "by_seed_pp": [
+                    2.2376543209876543,
+                    2.4305555555555554
+                  ],
+                  "cells_outer_seed_fixed_lost_n": [
+                    [
+                      0,
+                      0,
+                      37,
+                      21,
+                      288
+                    ],
+                    [
+                      0,
+                      1,
+                      31,
+                      34,
+                      288
+                    ],
+                    [
+                      1,
+                      0,
+                      63,
+                      29,
+                      288
+                    ],
+                    [
+                      1,
+                      1,
+                      54,
+                      27,
+                      288
+                    ],
+                    [
+                      2,
+                      0,
+                      7,
+                      14,
+                      288
+                    ],
+                    [
+                      2,
+                      1,
+                      8,
+                      14,
+                      288
+                    ],
+                    [
+                      3,
+                      0,
+                      58,
+                      36,
+                      288
+                    ],
+                    [
+                      3,
+                      1,
+                      49,
+                      32,
+                      288
+                    ],
+                    [
+                      4,
+                      0,
+                      53,
+                      19,
+                      288
+                    ],
+                    [
+                      4,
+                      1,
+                      33,
+                      18,
+                      288
+                    ],
+                    [
+                      5,
+                      0,
+                      26,
+                      62,
+                      288
+                    ],
+                    [
+                      5,
+                      1,
+                      32,
+                      35,
+                      288
+                    ],
+                    [
+                      6,
+                      0,
+                      21,
+                      43,
+                      288
+                    ],
+                    [
+                      6,
+                      1,
+                      24,
+                      32,
+                      288
+                    ],
+                    [
+                      7,
+                      0,
+                      17,
+                      8,
+                      288
+                    ],
+                    [
+                      7,
+                      1,
+                      19,
+                      9,
+                      288
+                    ],
+                    [
+                      8,
+                      0,
+                      25,
+                      17,
+                      288
+                    ],
+                    [
+                      8,
+                      1,
+                      27,
+                      13,
+                      288
+                    ]
+                  ],
+                  "ci95_subject_pp": [
+                    -1.4467592592592589,
+                    6.018518518518519
+                  ],
+                  "fixed": 584,
+                  "harmed_10": 0,
+                  "harmed_5": 2,
+                  "incremental_pass": false,
+                  "left": "PM",
+                  "lost": 463,
+                  "mean_pp": 2.334104938271605,
+                  "min_leave_one_pp": 1.3020833333333333,
+                  "positive_people": 6,
+                  "rational_pp": [
+                    3025,
+                    1296
+                  ],
+                  "retention_pass": false,
+                  "right": "S0",
+                  "risk_pass": false,
+                  "stable_positive": true
+                },
+                "PP-MM": {
+                  "by_person_pp": [
+                    2.2569444444444446,
+                    -8.506944444444445,
+                    6.25,
+                    -4.513888888888889,
+                    -5.381944444444445,
+                    8.854166666666666,
+                    2.7777777777777777,
+                    8.680555555555555,
+                    3.298611111111111
+                  ],
+                  "by_seed_pp": [
+                    0.5787037037037037,
+                    2.4691358024691357
+                  ],
+                  "cells_outer_seed_fixed_lost_n": [
+                    [
+                      0,
+                      0,
+                      45,
+                      44,
+                      288
+                    ],
+                    [
+                      0,
+                      1,
+                      53,
+                      41,
+                      288
+                    ],
+                    [
+                      1,
+                      0,
+                      34,
+                      73,
+                      288
+                    ],
+                    [
+                      1,
+                      1,
+                      44,
+                      54,
+                      288
+                    ],
+                    [
+                      2,
+                      0,
+                      37,
+                      21,
+                      288
+                    ],
+                    [
+                      2,
+                      1,
+                      32,
+                      12,
+                      288
+                    ],
+                    [
+                      3,
+                      0,
+                      53,
+                      57,
+                      288
+                    ],
+                    [
+                      3,
+                      1,
+                      43,
+                      65,
+                      288
+                    ],
+                    [
+                      4,
+                      0,
+                      39,
+                      58,
+                      288
+                    ],
+                    [
+                      4,
+                      1,
+                      34,
+                      46,
+                      288
+                    ],
+                    [
+                      5,
+                      0,
+                      68,
+                      47,
+                      288
+                    ],
+                    [
+                      5,
+                      1,
+                      61,
+                      31,
+                      288
+                    ],
+                    [
+                      6,
+                      0,
+                      39,
+                      44,
+                      288
+                    ],
+                    [
+                      6,
+                      1,
+                      48,
+                      27,
+                      288
+                    ],
+                    [
+                      7,
+                      0,
+                      44,
+                      16,
+                      288
+                    ],
+                    [
+                      7,
+                      1,
+                      41,
+                      19,
+                      288
+                    ],
+                    [
+                      8,
+                      0,
+                      43,
+                      27,
+                      288
+                    ],
+                    [
+                      8,
+                      1,
+                      26,
+                      23,
+                      288
+                    ]
+                  ],
+                  "ci95_subject_pp": [
+                    -2.507716049382716,
+                    5.246913580246913
+                  ],
+                  "fixed": 784,
+                  "harmed_10": 0,
+                  "harmed_5": 2,
+                  "incremental_pass": false,
+                  "left": "PP",
+                  "lost": 705,
+                  "mean_pp": 1.5239197530864197,
+                  "min_leave_one_pp": 0.6076388888888888,
+                  "positive_people": 6,
+                  "rational_pp": [
+                    1975,
+                    1296
+                  ],
+                  "retention_pass": false,
+                  "right": "MM",
+                  "risk_pass": false,
+                  "stable_positive": true
+                },
+                "PP-S0": {
+                  "by_person_pp": [
+                    0.5208333333333334,
+                    -0.1736111111111111,
+                    -1.3888888888888888,
+                    2.7777777777777777,
+                    0.1736111111111111,
+                    0.5208333333333334,
+                    -0.5208333333333334,
+                    1.9097222222222223,
+                    1.7361111111111112
+                  ],
+                  "by_seed_pp": [
+                    -0.3472222222222222,
+                    1.5817901234567902
+                  ],
+                  "cells_outer_seed_fixed_lost_n": [
+                    [
+                      0,
+                      0,
+                      18,
+                      12,
+                      288
+                    ],
+                    [
+                      0,
+                      1,
+                      17,
+                      20,
+                      288
+                    ],
+                    [
+                      1,
+                      0,
+                      19,
+                      22,
+                      288
+                    ],
+                    [
+                      1,
+                      1,
+                      24,
+                      22,
+                      288
+                    ],
+                    [
+                      2,
+                      0,
+                      3,
+                      10,
+                      288
+                    ],
+                    [
+                      2,
+                      1,
+                      4,
+                      5,
+                      288
+                    ],
+                    [
+                      3,
+                      0,
+                      31,
+                      22,
+                      288
+                    ],
+                    [
+                      3,
+                      1,
+                      25,
+                      18,
+                      288
+                    ],
+                    [
+                      4,
+                      0,
+                      29,
+                      24,
+                      288
+                    ],
+                    [
+                      4,
+                      1,
+                      14,
+                      18,
+                      288
+                    ],
+                    [
+                      5,
+                      0,
+                      16,
+                      24,
+                      288
+                    ],
+                    [
+                      5,
+                      1,
+                      20,
+                      9,
+                      288
+                    ],
+                    [
+                      6,
+                      0,
+                      7,
+                      32,
+                      288
+                    ],
+                    [
+                      6,
+                      1,
+                      30,
+                      8,
+                      288
+                    ],
+                    [
+                      7,
+                      0,
+                      14,
+                      4,
+                      288
+                    ],
+                    [
+                      7,
+                      1,
+                      12,
+                      11,
+                      288
+                    ],
+                    [
+                      8,
+                      0,
+                      14,
+                      10,
+                      288
+                    ],
+                    [
+                      8,
+                      1,
+                      13,
+                      7,
+              
 ```

@@ -2,7 +2,7 @@
 
 完整脱敏文件：`ai4s/programs/mvcnet/research/STATE.yaml`（[原文件](../STATE.yaml)）。
 
-完整公开文件 SHA-256：`183c062a8c9c5a6b4a6bc7554c4adc8e66066216f7a682d968aceb93a354d70a`。UTF-8 字节范围：[0, 500000) / 32496320。
+完整公开文件 SHA-256：`093ed5a398310d9e5becd942186041c51e388fb87d426b0459019f9b9c783d1f`。UTF-8 字节范围：[0, 500000) / 32954666。
 
 这是连续文本片段，可能从 JSON 字段中间开始；按分段顺序拼接代码块可恢复完整脱敏正文。不是单独有效的 State，也不授予执行权限。
 
@@ -39,113 +39,53 @@
     "status": "CLOSED_NO_SIGNAL_EXACT_CONFIGURATION",
     "total_budget_hours": 42
   },
-  "active_round": "mvcnet-co-banks-v1",
+  "active_round": "mvcnet-co-duty-v1",
   "active_run": {
-    "bundle_id": "2026-12-28_mvcnet_cobanks_lab10-bundle",
+    "bundle_id": "2026-12-29_mvcnet_coduty_lab10-bundle",
     "dispatch_status": "REMOTE_ACCEPTED",
-    "estimated_training_hours": 7.0,
+    "estimated_training_hours": 16.0,
     "execution_mode": "user_managed",
     "executor_id": "lab10",
-    "planned_units": 444,
-    "recorded_at": "2026-12-28T07:41:53.572080+00:00",
-    "round_id": "mvcnet-co-banks-v1",
-    "run_prefix": "2026-12-28_mvcnet_cobanks_lab10",
+    "planned_units": 296,
+    "recorded_at": "2026-12-29T12:46:53.307398+00:00",
+    "round_id": "mvcnet-co-duty-v1",
+    "run_prefix": "2026-12-29_mvcnet_coduty_lab10",
     "transaction_operations": [
       {
         "operation": "upload",
-        "recorded_at": "2026-12-28T07:44:27.471415+00:00",
+        "recorded_at": "2026-12-29T12:50:52.459671+00:00",
         "result": {
           "action": "UPLOADED",
           "monitor_powershell": "[REDACTED_MACHINE]",
-          "run_id": "2026-12-28_mvcnet_cobanks_lab10-full-w1"
+          "run_id": "2026-12-29_mvcnet_coduty_lab10-full-w1"
         }
       },
       {
         "operation": "launch",
-        "recorded_at": "2026-12-28T07:45:39.195047+00:00",
+        "recorded_at": "2026-12-29T12:51:44.875456+00:00",
         "result": {
           "action": "SUBMISSION_SENT_NOT_VERIFIED",
           "monitor_powershell": "[REDACTED_MACHINE]",
-          "run_id": "2026-12-28_mvcnet_cobanks_lab10-full-w1"
+          "run_id": "2026-12-29_mvcnet_coduty_lab10-full-w1"
         }
       },
       {
         "operation": "probe",
-        "recorded_at": "2026-12-28T07:46:54.073049+00:00",
-        "result": {
-          "action": "WAIT_FOR_RESOURCES",
-          "node_id": "qualification",
-          "run_id": "2026-12-28_mvcnet_cobanks_lab10-full-w1",
-          "status": "RUNNING",
-          "timing": {
-            "contract_sha256": "43df5e1f2bceaf386d8ea5df1144be07561d8b98e319309e08c39152023ab88f",
-            "execution_seconds": 6.799931526184082,
-            "queue_seconds": 65.9420280456543,
-            "queue_time_policy": "exclude_resource_wait",
-            "run_id": "2026-12-28_mvcnet_cobanks_lab10-full-w1",
-            "transaction_id": "2026-12-28_mvcnet_cobanks_lab10-tx",
-            "waiting_for_resources": true,
-            "wall_seconds": 72.74195957183838
-          }
-        }
-      },
-      {
-        "operation": "probe",
-        "recorded_at": "2026-12-28T07:56:22.474770+00:00",
+        "recorded_at": "2026-12-29T12:53:05.874477+00:00",
         "result": {
           "action": "RECONCILE_SAME_NODE",
-          "node_id": "science",
-          "run_id": "2026-12-28_mvcnet_cobanks_lab10-full-w1",
+          "node_id": "qualification",
+          "run_id": "2026-12-29_mvcnet_coduty_lab10-full-w1",
           "status": "RUNNING",
           "timing": {
-            "contract_sha256": "43df5e1f2bceaf386d8ea5df1144be07561d8b98e319309e08c39152023ab88f",
-            "execution_seconds": 223.73796796798706,
-            "queue_seconds": 417.4158568382263,
+            "contract_sha256": "42d581e1a6d374690f375a9f5049d42f7842d35e59d3da0b0dbf2bf62f9ebea2",
+            "execution_seconds": 74.99232912063599,
+            "queue_seconds": 1.6638743877410889,
             "queue_time_policy": "exclude_resource_wait",
-            "run_id": "2026-12-28_mvcnet_cobanks_lab10-full-w1",
-            "transaction_id": "2026-12-28_mvcnet_cobanks_lab10-tx",
+            "run_id": "2026-12-29_mvcnet_coduty_lab10-full-w1",
+            "transaction_id": "2026-12-29_mvcnet_coduty_lab10-tx",
             "waiting_for_resources": false,
-            "wall_seconds": 641.1538248062134
-          }
-        }
-      },
-      {
-        "operation": "probe",
-        "recorded_at": "2026-12-28T08:59:33.278922+00:00",
-        "result": {
-          "action": "WAIT_FOR_RESOURCES",
-          "node_id": "science",
-          "run_id": "2026-12-28_mvcnet_cobanks_lab10-full-w1",
-          "status": "RUNNING",
-          "timing": {
-            "contract_sha256": "43df5e1f2bceaf386d8ea5df1144be07561d8b98e319309e08c39152023ab88f",
-            "execution_seconds": 1968.2588033676147,
-            "queue_seconds": 2461.2492785453796,
-            "queue_time_policy": "exclude_resource_wait",
-            "run_id": "2026-12-28_mvcnet_cobanks_lab10-full-w1",
-            "transaction_id": "2026-12-28_mvcnet_cobanks_lab10-tx",
-            "waiting_for_resources": true,
-            "wall_seconds": 4429.508081912994
-          }
-        }
-      },
-      {
-        "operation": "probe",
-        "recorded_at": "2026-12-28T11:14:04.507052+00:00",
-        "result": {
-          "action": "WAIT_FOR_RESOURCES",
-          "node_id": "science",
-          "run_id": "2026-12-28_mvcnet_cobanks_lab10-full-w1",
-          "status": "RUNNING",
-          "timing": {
-            "contract_sha256": "43df5e1f2bceaf386d8ea5df1144be07561d8b98e319309e08c39152023ab88f",
-            "execution_seconds": 2250.4519579410553,
-            "queue_seconds": 10250.856806278229,
-            "queue_time_policy": "exclude_resource_wait",
-            "run_id": "2026-12-28_mvcnet_cobanks_lab10-full-w1",
-            "transaction_id": "2026-12-28_mvcnet_cobanks_lab10-tx",
-            "waiting_for_resources": true,
-            "wall_seconds": 12501.308764219284
+            "wall_seconds": 76.65620350837708
           }
         }
       }
@@ -14115,5 +14055,56 @@
                           {
                             "accuracy_change": -0.001388888888888884,
                             "ce_improvement": -2.2770337777533456e-06,
-           
+                            "pseudo_subject": 6,
+                            "relative_to_pre_ce": -3.2877623477406143e-06,
+                            "seed": 4,
+                            "snapshot": 32
+                          }
+                        ]
+                      },
+                      "7": {
+                        "all_four_ce_directions_negative": false,
+                        "all_four_ce_directions_positive": false,
+                        "mean_accuracy_change": 0.00032894736842105365,
+                        "mean_ce_improvement": 4.5488765698653566e-08,
+                        "mean_relative_to_pre_ce": 6.543186330997584e-08,
+                        "per_seed_snapshot": [
+                          {
+                            "accuracy_change": 0.0,
+                            "ce_improvement": 2.424496564623624e-07,
+                            "pseudo_subject": 7,
+                            "relative_to_pre_ce": 3.497390592364524e-07,
+                            "seed": 0,
+                            "snapshot": 8
+                          },
+                          {
+                            "accuracy_change": 0.0,
+                            "ce_improvement": -6.2777288761806105e-06,
+                            "pseudo_subject": 7,
+                            "relative_to_pre_ce": -9.057677046878686e-06,
+                            "seed": 0,
+                            "snapshot": 32
+                          },
+                          {
+                            "accuracy_change": 0.0,
+                            "ce_improvement": 2.0272610345983821e-07,
+                            "pseudo_subject": 7,
+                            "relative_to_pre_ce": 2.924467536912821e-07,
+                            "seed": 4,
+                            "snapshot": 8
+                          },
+                          {
+                            "accuracy_change": 0.0013157894736842146,
+                            "ce_improvement": 6.014508179053024e-06,
+                            "pseudo_subject": 7,
+                            "relative_to_pre_ce": 8.677218687190855e-06,
+                            "seed": 4,
+                            "snapshot": 32
+                          }
+                        ]
+                      },
+                      "8": {
+                        "all_four_ce_directions_negative": false,
+                        "all_four_ce_directions_positive": false,
+     
 ```

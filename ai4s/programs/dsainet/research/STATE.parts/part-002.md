@@ -2,18 +2,12 @@
 
 完整脱敏文件：`ai4s/programs/dsainet/research/STATE.yaml`（[原文件](../STATE.yaml)）。
 
-完整公开文件 SHA-256：`15741b6eaf0eeabee856b88d6540a45fa77b8f28eaea5e2498180068c490c64b`。UTF-8 字节范围：[500000, 1000000) / 1911423。
+完整公开文件 SHA-256：`97024970dae6caad6288784abdceeb34ed19e8d5bcca121a058f8e465f430a95`。UTF-8 字节范围：[500000, 1000000) / 1917037。
 
 这是连续文本片段，可能从 JSON 字段中间开始；按分段顺序拼接代码块可恢复完整脱敏正文。不是单独有效的 State，也不授予执行权限。
 
 ```yaml
-g": {
-                "contract_sha256": "29024b327b5066e6d2e431132b85dec1de1592095bed0a3cf87222aa1e81d2c7",
-                "execution_seconds": 19.387455463409424,
-                "queue_seconds": 0.0,
-                "queue_time_policy": "exclude_resource_wait",
-                "run_id": "2026-10-18_dsainet_lcb_v0_1_LC1r2-full-w1",
-                "transaction_id": "2026-10-18_dsainet_lcb_v0_1_LC1r2-tx",
+_1_LC1r2-tx",
                 "waiting_for_resources": false,
                 "wall_seconds": 19.387455463409424
               }
@@ -10979,5 +10973,16 @@ g": {
                 "queue_seconds": 2672.615127801895,
                 "queue_time_policy": "exclude_resource_wait",
                 "run_id": "2026-12-21_dsainet_spatial_diagonal_r1-full-w1",
-                "stopped_gap_charged_seconds": 195.6524856090
+                "stopped_gap_charged_seconds": 195.65248560905457,
+                "transaction_id": "2026-12-21_dsainet_spatial_diagonal_r1-tx",
+                "waiting_for_resources": false,
+                "wall_seconds": 13406.742139577866
+              }
+            }
+          },
+          {
+            "operation": "fetch",
+            "recorded_at": "2026-12-22T05:26:54.587689+00:00",
+            "result": {
+              "analysis_receipt_sha25
 ```

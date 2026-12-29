@@ -2,11 +2,4051 @@
 
 完整脱敏文件：`ai4s/programs/mvcnet/research/STATE.yaml`（[原文件](../STATE.yaml)）。
 
-完整公开文件 SHA-256：`183c062a8c9c5a6b4a6bc7554c4adc8e66066216f7a682d968aceb93a354d70a`。UTF-8 字节范围：[23500000, 24000000) / 32496320。
+完整公开文件 SHA-256：`093ed5a398310d9e5becd942186041c51e388fb87d426b0459019f9b9c783d1f`。UTF-8 字节范围：[23500000, 24000000) / 32954666。
 
 这是连续文本片段，可能从 JSON 字段中间开始；按分段顺序拼接代码块可恢复完整脱敏正文。不是单独有效的 State，也不授予执行权限。
 
 ```yaml
+      "train_acc": 0.7953804347826087,
+                      "train_loss": 2.161676922748829,
+                      "val_acc": 0.7866379310344828,
+                      "val_ce_original": 0.6151765386263529,
+                      "val_ce_sample_weighted": 0.6337293725589226
+                    },
+                    "selected_epoch": 90,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-F-BNCI2014001-seed13-outer4": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 31.489011573791505,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5614673913043478,
+                        "train_loss": 4.129464495182037,
+                        "val_acc": 0.5744612068965517,
+                        "val_ce_original": 1.011365751226743,
+                        "val_ce_sample_weighted": 1.0239887024821905
+                      },
+                      "11-20": {
+                        "gradient_l2": 27.745178604125975,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6893206521739131,
+                        "train_loss": 3.131141844700123,
+                        "val_acc": 0.6926724137931034,
+                        "val_ce_original": 0.7813394822676977,
+                        "val_ce_sample_weighted": 0.797046795487404
+                      },
+                      "21-30": {
+                        "gradient_l2": 33.440843963623045,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7243206521739131,
+                        "train_loss": 2.8348374138618335,
+                        "val_acc": 0.7154094827586207,
+                        "val_ce_original": 0.7272778695821762,
+                        "val_ce_sample_weighted": 0.740868211203608
+                      },
+                      "81-90": {
+                        "gradient_l2": 28.179505348205566,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7971739130434783,
+                        "train_loss": 2.1433799741597013,
+                        "val_acc": 0.7604525862068965,
+                        "val_ce_original": 0.6484553567071757,
+                        "val_ce_sample_weighted": 0.6642319162087194
+                      },
+                      "91-100": {
+                        "gradient_l2": 25.653073883056642,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.8022282608695652,
+                        "train_loss": 2.0942455630877927,
+                        "val_acc": 0.7665948275862069,
+                        "val_ce_original": 0.6399080135424933,
+                        "val_ce_sample_weighted": 0.6556687788716677
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 23.249902725219727,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.8081521739130435,
+                      "train_loss": 2.105547191767857,
+                      "val_acc": 0.7780172413793104,
+                      "val_ce_original": 0.6350182145833969,
+                      "val_ce_sample_weighted": 0.6520246179967091
+                    },
+                    "selected_epoch": 99,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-F-BNCI2014001-seed13-outer5": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 34.912226867675784,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5696195652173913,
+                        "train_loss": 4.061235682306618,
+                        "val_acc": 0.5813577586206897,
+                        "val_ce_original": 0.9905526661872864,
+                        "val_ce_sample_weighted": 1.0030195883635817
+                      },
+                      "11-20": {
+                        "gradient_l2": 30.941881370544433,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6961141304347825,
+                        "train_loss": 3.078564067544608,
+                        "val_acc": 0.6875,
+                        "val_ce_original": 0.7672189730405807,
+                        "val_ce_sample_weighted": 0.7847499651127847
+                      },
+                      "21-30": {
+                        "gradient_l2": 31.055510139465333,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7334510869565218,
+                        "train_loss": 2.7230056255028168,
+                        "val_acc": 0.723706896551724,
+                        "val_ce_original": 0.6971664952238401,
+                        "val_ce_sample_weighted": 0.7149308536073258
+                      },
+                      "81-90": {
+                        "gradient_l2": 30.08298454284668,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.8073097826086958,
+                        "train_loss": 2.030319163306006,
+                        "val_acc": 0.7698275862068965,
+                        "val_ce_original": 0.6041403909524282,
+                        "val_ce_sample_weighted": 0.6217283552062922
+                      },
+                      "91-100": {
+                        "gradient_l2": 27.00760898590088,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.8085054347826087,
+                        "train_loss": 2.008926433324814,
+                        "val_acc": 0.7733836206896552,
+                        "val_ce_original": 0.6099164071430763,
+                        "val_ce_sample_weighted": 0.6277968879789114
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 28.58713150024414,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7986413043478261,
+                      "train_loss": 2.0611753381531814,
+                      "val_acc": 0.7834051724137931,
+                      "val_ce_original": 0.5875200654069582,
+                      "val_ce_sample_weighted": 0.604169130582234
+                    },
+                    "selected_epoch": 86,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-F-BNCI2014001-seed13-outer6": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 32.22809352874756,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.568179347826087,
+                        "train_loss": 4.117242872714996,
+                        "val_acc": 0.5849137931034483,
+                        "val_ce_original": 1.006353722214699,
+                        "val_ce_sample_weighted": 1.021567073053327
+                      },
+                      "11-20": {
+                        "gradient_l2": 33.99542350769043,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6810326086956522,
+                        "train_loss": 3.228682698463571,
+                        "val_acc": 0.6911637931034483,
+                        "val_ce_original": 0.7951817137002946,
+                        "val_ce_sample_weighted": 0.8143055707216262
+                      },
+                      "21-30": {
+                        "gradient_l2": 33.00242042541504,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7152173913043478,
+                        "train_loss": 2.9292990059688173,
+                        "val_acc": 0.7151939655172413,
+                        "val_ce_original": 0.7382284578680992,
+                        "val_ce_sample_weighted": 0.7572070666942103
+                      },
+                      "81-90": {
+                        "gradient_l2": 26.78903694152832,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7824456521739129,
+                        "train_loss": 2.29010985432,
+                        "val_acc": 0.7515086206896552,
+                        "val_ce_original": 0.6689515378077824,
+                        "val_ce_sample_weighted": 0.6863426778850885
+                      },
+                      "91-100": {
+                        "gradient_l2": 26.76106128692627,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7848913043478262,
+                        "train_loss": 2.2526898106624342,
+                        "val_acc": 0.7480603448275862,
+                        "val_ce_original": 0.6728536527852218,
+                        "val_ce_sample_weighted": 0.6904617256902414
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 24.648679733276367,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7790760869565218,
+                      "train_loss": 2.2860542617995163,
+                      "val_acc": 0.7629310344827587,
+                      "val_ce_original": 0.6711012224356333,
+                      "val_ce_sample_weighted": 0.687876610920347
+                    },
+                    "selected_epoch": 84,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-F-BNCI2014001-seed13-outer7": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 31.2043025970459,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5545923913043478,
+                        "train_loss": 4.197663952153305,
+                        "val_acc": 0.5852370689655173,
+                        "val_ce_original": 1.0071494573354722,
+                        "val_ce_sample_weighted": 1.0175330551533863
+                      },
+                      "11-20": {
+                        "gradient_l2": 29.84391918182373,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6729619565217391,
+                        "train_loss": 3.291805702242358,
+                        "val_acc": 0.6871767241379311,
+                        "val_ce_original": 0.7999572773774465,
+                        "val_ce_sample_weighted": 0.8147203818477433
+                      },
+                      "21-30": {
+                        "gradient_l2": 33.35122013092041,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7145108695652173,
+                        "train_loss": 2.9372897472874873,
+                        "val_acc": 0.7227370689655171,
+                        "val_ce_original": 0.7380205035209656,
+                        "val_ce_sample_weighted": 0.7516793466847519
+                      },
+                      "81-90": {
+                        "gradient_l2": 28.43118209838867,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7752717391304348,
+                        "train_loss": 2.317388747478353,
+                        "val_acc": 0.7603448275862068,
+                        "val_ce_original": 0.6665278622508048,
+                        "val_ce_sample_weighted": 0.6806567083658843
+                      },
+                      "91-100": {
+                        "gradient_l2": 26.706449890136717,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7813315217391303,
+                        "train_loss": 2.2852354978692944,
+                        "val_acc": 0.757866379310345,
+                        "val_ce_original": 0.6688999371727307,
+                        "val_ce_sample_weighted": 0.6827368874488207
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 28.05401039123535,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7785326086956522,
+                      "train_loss": 2.3085169237235497,
+                      "val_acc": 0.7747844827586207,
+                      "val_ce_original": 0.6702357172966004,
+                      "val_ce_sample_weighted": 0.6838969927409599
+                    },
+                    "selected_epoch": 85,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-F-BNCI2014001-seed13-outer8": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 31.752086448669434,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5691032608695653,
+                        "train_loss": 4.1205383720069095,
+                        "val_acc": 0.5838362068965517,
+                        "val_ce_original": 1.0185410487651825,
+                        "val_ce_sample_weighted": 1.0202181415311222
+                      },
+                      "11-20": {
+                        "gradient_l2": 32.92472972869873,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6839130434782609,
+                        "train_loss": 3.1905844528099587,
+                        "val_acc": 0.6823275862068965,
+                        "val_ce_original": 0.8216146608193716,
+                        "val_ce_sample_weighted": 0.8239963381454863
+                      },
+                      "21-30": {
+                        "gradient_l2": 35.26166706085205,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7234239130434782,
+                        "train_loss": 2.8565180313998257,
+                        "val_acc": 0.7096982758620689,
+                        "val_ce_original": 0.7651204937696457,
+                        "val_ce_sample_weighted": 0.7691487258878247
+                      },
+                      "81-90": {
+                        "gradient_l2": 29.00592975616455,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7854619565217391,
+                        "train_loss": 2.224125891923904,
+                        "val_acc": 0.749676724137931,
+                        "val_ce_original": 0.6968978172540665,
+                        "val_ce_sample_weighted": 0.701101064065407
+                      },
+                      "91-100": {
+                        "gradient_l2": 26.297513580322267,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7920108695652175,
+                        "train_loss": 2.1836592170698887,
+                        "val_acc": 0.7447198275862069,
+                        "val_ce_original": 0.703599560658137,
+                        "val_ce_sample_weighted": 0.7082604050636292
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 36.462303161621094,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7864130434782609,
+                      "train_loss": 2.2591711385496733,
+                      "val_acc": 0.7661637931034483,
+                      "val_ce_original": 0.7077938735485076,
+                      "val_ce_sample_weighted": 0.7121773732119593
+                    },
+                    "selected_epoch": 72,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-M4-BNCI2014001-seed12-outer0": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 20.371839714050292,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5275271739130434,
+                        "train_loss": 4.434744292292102,
+                        "val_acc": 0.5751077586206896,
+                        "val_ce_original": 1.0483422799905142,
+                        "val_ce_sample_weighted": 1.0573463955829883
+                      },
+                      "11-20": {
+                        "gradient_l2": 16.959960556030275,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6323641304347827,
+                        "train_loss": 3.688680242258927,
+                        "val_acc": 0.658405172413793,
+                        "val_ce_original": 0.8665912383794785,
+                        "val_ce_sample_weighted": 0.8800137973037259
+                      },
+                      "21-30": {
+                        "gradient_l2": 20.54292392730713,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6702445652173912,
+                        "train_loss": 3.408305611692626,
+                        "val_acc": 0.6982758620689655,
+                        "val_ce_original": 0.7917643153667451,
+                        "val_ce_sample_weighted": 0.8070057074571478
+                      },
+                      "81-90": {
+                        "gradient_l2": 21.37823705673218,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7267119565217393,
+                        "train_loss": 2.8906152347038527,
+                        "val_acc": 0.7282327586206897,
+                        "val_ce_original": 0.7056394053498904,
+                        "val_ce_sample_weighted": 0.7233035892761986
+                      },
+                      "91-100": {
+                        "gradient_l2": 18.907080936431885,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7289130434782608,
+                        "train_loss": 2.8534356719460985,
+                        "val_acc": 0.7326508620689656,
+                        "val_ce_original": 0.6914573388298353,
+                        "val_ce_sample_weighted": 0.7095594093203543
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 18.27877426147461,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7269021739130435,
+                      "train_loss": 2.9178066376982064,
+                      "val_acc": 0.75,
+                      "val_ce_original": 0.6985890825589498,
+                      "val_ce_sample_weighted": 0.715628967202943
+                    },
+                    "selected_epoch": 80,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-M4-BNCI2014001-seed12-outer1": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 17.485491275787354,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5482336956521738,
+                        "train_loss": 4.295437031778795,
+                        "val_acc": 0.5891163793103449,
+                        "val_ce_original": 1.0159734169642132,
+                        "val_ce_sample_weighted": 1.0241066628489
+                      },
+                      "11-20": {
+                        "gradient_l2": 17.997479248046876,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6643478260869564,
+                        "train_loss": 3.4717386866437976,
+                        "val_acc": 0.6878232758620689,
+                        "val_ce_original": 0.8144471289714177,
+                        "val_ce_sample_weighted": 0.8266589080465252
+                      },
+                      "21-30": {
+                        "gradient_l2": 21.40443649291992,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6947554347826086,
+                        "train_loss": 3.2174359177720957,
+                        "val_acc": 0.7224137931034483,
+                        "val_ce_original": 0.7406414675712586,
+                        "val_ce_sample_weighted": 0.7540990717452148
+                      },
+                      "81-90": {
+                        "gradient_l2": 20.759645462036133,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7537228260869565,
+                        "train_loss": 2.6635879623478855,
+                        "val_acc": 0.7698275862068966,
+                        "val_ce_original": 0.630820528169473,
+                        "val_ce_sample_weighted": 0.6468109331768135
+                      },
+                      "91-100": {
+                        "gradient_l2": 19.45721845626831,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7559239130434782,
+                        "train_loss": 2.6211206296394614,
+                        "val_acc": 0.7695043103448276,
+                        "val_ce_original": 0.627867254714171,
+                        "val_ce_sample_weighted": 0.6440487705941857
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 20.233753204345703,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7565217391304347,
+                      "train_loss": 2.631690306910153,
+                      "val_acc": 0.7790948275862069,
+                      "val_ce_original": 0.6116942971944809,
+                      "val_ce_sample_weighted": 0.6278545234737725
+                    },
+                    "selected_epoch": 98,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-M4-BNCI2014001-seed12-outer2": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 16.433180046081542,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5130163043478261,
+                        "train_loss": 4.501288015266944,
+                        "val_acc": 0.5521551724137931,
+                        "val_ce_original": 1.077340632677078,
+                        "val_ce_sample_weighted": 1.0860287890352052
+                      },
+                      "11-20": {
+                        "gradient_l2": 16.785692977905274,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6207336956521738,
+                        "train_loss": 3.7793973507552314,
+                        "val_acc": 0.6375,
+                        "val_ce_original": 0.9083598303794862,
+                        "val_ce_sample_weighted": 0.9216663977195477
+                      },
+                      "21-30": {
+                        "gradient_l2": 21.32981357574463,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6528260869565218,
+                        "train_loss": 3.529154542396809,
+                        "val_acc": 0.6752155172413794,
+                        "val_ce_original": 0.8361165557305019,
+                        "val_ce_sample_weighted": 0.8516620248556137
+                      },
+                      "81-90": {
+                        "gradient_l2": 18.19245080947876,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7139130434782609,
+                        "train_loss": 2.994522441666702,
+                        "val_acc": 0.710021551724138,
+                        "val_ce_original": 0.7454991468787193,
+                        "val_ce_sample_weighted": 0.7628234587352852
+                      },
+                      "91-100": {
+                        "gradient_l2": 18.69856243133545,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7164402173913044,
+                        "train_loss": 2.945863635375582,
+                        "val_acc": 0.7113146551724139,
+                        "val_ce_original": 0.7394496633609136,
+                        "val_ce_sample_weighted": 0.7571314277320073
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 17.01652717590332,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7233695652173913,
+                      "train_loss": 2.9486508163912544,
+                      "val_acc": 0.7306034482758621,
+                      "val_ce_original": 0.7308042744795481,
+                      "val_ce_sample_weighted": 0.7503972875660864
+                    },
+                    "selected_epoch": 93,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-M4-BNCI2014001-seed12-outer3": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 17.30129623413086,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5470652173913044,
+                        "train_loss": 4.316487597597056,
+                        "val_acc": 0.5885775862068965,
+                        "val_ce_original": 1.0244087918599445,
+                        "val_ce_sample_weighted": 1.0322326806084863
+                      },
+                      "11-20": {
+                        "gradient_l2": 18.026999378204344,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6563315217391303,
+                        "train_loss": 3.516708509675387,
+                        "val_acc": 0.684375,
+                        "val_ce_original": 0.8266538908084234,
+                        "val_ce_sample_weighted": 0.8383205963619824
+                      },
+                      "21-30": {
+                        "gradient_l2": 22.16747589111328,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6884782608695652,
+                        "train_loss": 3.262825659225727,
+                        "val_acc": 0.7176724137931034,
+                        "val_ce_original": 0.7601631931463878,
+                        "val_ce_sample_weighted": 0.7741937103970298
+                      },
+                      "81-90": {
+                        "gradient_l2": 19.007979774475096,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7405434782608695,
+                        "train_loss": 2.781548839396444,
+                        "val_acc": 0.7489224137931034,
+                        "val_ce_original": 0.675930689672629,
+                        "val_ce_sample_weighted": 0.6936904442207567
+                      },
+                      "91-100": {
+                        "gradient_l2": 17.433578395843504,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7448369565217391,
+                        "train_loss": 2.7375257763369327,
+                        "val_acc": 0.7419181034482759,
+                        "val_ce_original": 0.6784731166561445,
+                        "val_ce_sample_weighted": 0.6960875251683696
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 15.42564582824707,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7350543478260869,
+                      "train_loss": 2.7900016102297553,
+                      "val_acc": 0.7629310344827587,
+                      "val_ce_original": 0.6728625913461049,
+                      "val_ce_sample_weighted": 0.690203685185005
+                    },
+                    "selected_epoch": 86,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-M4-BNCI2014001-seed12-outer4": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 16.65737066268921,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5415489130434783,
+                        "train_loss": 4.325509158907265,
+                        "val_acc": 0.5860991379310344,
+                        "val_ce_original": 1.0214767197767893,
+                        "val_ce_sample_weighted": 1.0314200226602883
+                      },
+                      "11-20": {
+                        "gradient_l2": 17.525254726409912,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6521467391304349,
+                        "train_loss": 3.5632149326390232,
+                        "val_acc": 0.6744612068965518,
+                        "val_ce_original": 0.8427754096190135,
+                        "val_ce_sample_weighted": 0.8568937296497412
+                      },
+                      "21-30": {
+                        "gradient_l2": 22.332758712768555,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6828804347826086,
+                        "train_loss": 3.3097492246792237,
+                        "val_acc": 0.7122844827586207,
+                        "val_ce_original": 0.770870201388995,
+                        "val_ce_sample_weighted": 0.7870789636825694
+                      },
+                      "81-90": {
+                        "gradient_l2": 20.2175950050354,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7412228260869566,
+                        "train_loss": 2.7694540537636856,
+                        "val_acc": 0.7488146551724137,
+                        "val_ce_original": 0.6770304341117541,
+                        "val_ce_sample_weighted": 0.6941733742068554
+                      },
+                      "91-100": {
+                        "gradient_l2": 18.321710300445556,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7484239130434782,
+                        "train_loss": 2.704012046394677,
+                        "val_acc": 0.7524784482758621,
+                        "val_ce_original": 0.6674410043656827,
+                        "val_ce_sample_weighted": 0.6849875553157823
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 15.205145835876465,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.75625,
+                      "train_loss": 2.719064543987143,
+                      "val_acc": 0.7586206896551724,
+                      "val_ce_original": 0.6618082513411839,
+                      "val_ce_sample_weighted": 0.678734903191698
+                    },
+                    "selected_epoch": 96,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-M4-BNCI2014001-seed12-outer5": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 17.082851505279542,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5429891304347827,
+                        "train_loss": 4.3034531334350845,
+                        "val_acc": 0.5910560344827587,
+                        "val_ce_original": 1.0299413939317068,
+                        "val_ce_sample_weighted": 1.0381418867357848
+                      },
+                      "11-20": {
+                        "gradient_l2": 19.223078346252443,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6551086956521739,
+                        "train_loss": 3.487501552187163,
+                        "val_acc": 0.678771551724138,
+                        "val_ce_original": 0.8325893914699554,
+                        "val_ce_sample_weighted": 0.8453230230972684
+                      },
+                      "21-30": {
+                        "gradient_l2": 23.021994209289552,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6914673913043479,
+                        "train_loss": 3.206374729090723,
+                        "val_acc": 0.716594827586207,
+                        "val_ce_original": 0.7556790600220362,
+                        "val_ce_sample_weighted": 0.7701947958304964
+                      },
+                      "81-90": {
+                        "gradient_l2": 19.12645721435547,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7523641304347826,
+                        "train_loss": 2.631303695358079,
+                        "val_acc": 0.7579741379310344,
+                        "val_ce_original": 0.6451693176229796,
+                        "val_ce_sample_weighted": 0.6612026186338787
+                      },
+                      "91-100": {
+                        "gradient_l2": 18.054906177520753,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7579619565217391,
+                        "train_loss": 2.5872941789955926,
+                        "val_acc": 0.75625,
+                        "val_ce_original": 0.6470712754130362,
+                        "val_ce_sample_weighted": 0.6630248957153023
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 19.484333038330078,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7576086956521739,
+                      "train_loss": 2.6176902343486916,
+                      "val_acc": 0.7747844827586207,
+                      "val_ce_original": 0.6317479153474171,
+                      "val_ce_sample_weighted": 0.6474056829666269
+                    },
+                    "selected_epoch": 87,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-M4-BNCI2014001-seed12-outer6": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 17.255517864227294,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5353260869565217,
+                        "train_loss": 4.38325969474069,
+                        "val_acc": 0.5723060344827586,
+                        "val_ce_original": 1.0443265422185262,
+                        "val_ce_sample_weighted": 1.0534745880242053
+                      },
+                      "11-20": {
+                        "gradient_l2": 17.016952133178712,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6391304347826087,
+                        "train_loss": 3.64451957036709,
+                        "val_acc": 0.6603448275862067,
+                        "val_ce_original": 0.8673719970385234,
+                        "val_ce_sample_weighted": 0.8804630501516935
+                      },
+                      "21-30": {
+                        "gradient_l2": 23.1071720123291,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6688858695652175,
+                        "train_loss": 3.4030643533016076,
+                        "val_acc": 0.6886853448275863,
+                        "val_ce_original": 0.8083714032173157,
+                        "val_ce_sample_weighted": 0.8226776471425747
+                      },
+                      "81-90": {
+                        "gradient_l2": 18.533834552764894,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7232608695652173,
+                        "train_loss": 2.897849546629807,
+                        "val_acc": 0.7248922413793104,
+                        "val_ce_original": 0.7115569803118706,
+                        "val_ce_sample_weighted": 0.7290155056735564
+                      },
+                      "91-100": {
+                        "gradient_l2": 18.8764440536499,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.732554347826087,
+                        "train_loss": 2.8438888874547232,
+                        "val_acc": 0.7216594827586207,
+                        "val_ce_original": 0.7100692119201024,
+                        "val_ce_sample_weighted": 0.7280852202711433
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 19.09085464477539,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7252717391304347,
+                      "train_loss": 2.876388401820742,
+                      "val_acc": 0.7392241379310345,
+                      "val_ce_original": 0.7043467909097672,
+                      "val_ce_sample_weighted": 0.7211512620079106
+                    },
+                    "selected_epoch": 88,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-M4-BNCI2014001-seed12-outer7": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 16.5601900100708,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.519320652173913,
+                        "train_loss": 4.482301884273002,
+                        "val_acc": 0.5580818965517241,
+                        "val_ce_original": 1.0723920706907908,
+                        "val_ce_sample_weighted": 1.0805619091823184
+                      },
+                      "11-20": {
+                        "gradient_l2": 17.560868072509766,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6254891304347825,
+                        "train_loss": 3.751546952231177,
+                        "val_acc": 0.6512931034482758,
+                        "val_ce_original": 0.8966108477115631,
+                        "val_ce_sample_weighted": 0.9082612146591318
+                      },
+                      "21-30": {
+                        "gradient_l2": 21.390011405944826,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6541032608695653,
+                        "train_loss": 3.525435415218616,
+                        "val_acc": 0.6793103448275862,
+                        "val_ce_original": 0.8443464553356173,
+                        "val_ce_sample_weighted": 0.8578914625891324
+                      },
+                      "81-90": {
+                        "gradient_l2": 19.113281440734863,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7234782608695652,
+                        "train_loss": 2.959144024602298,
+                        "val_acc": 0.7326508620689655,
+                        "val_ce_original": 0.7236493007342021,
+                        "val_ce_sample_weighted": 0.7402362105147593
+                      },
+                      "91-100": {
+                        "gradient_l2": 17.961306667327882,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7278532608695651,
+                        "train_loss": 2.886153042933037,
+                        "val_acc": 0.7297413793103449,
+                        "val_ce_original": 0.7187683028976122,
+                        "val_ce_sample_weighted": 0.7360148823980628
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 18.11211585998535,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7350543478260869,
+                      "train_loss": 2.8325761803265275,
+                      "val_acc": 0.7435344827586207,
+                      "val_ce_original": 0.7049922674894333,
+                      "val_ce_sample_weighted": 0.7221931234515947
+                    },
+                    "selected_epoch": 95,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-M4-BNCI2014001-seed12-outer8": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 18.889857864379884,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5271195652173913,
+                        "train_loss": 4.418689534993007,
+                        "val_acc": 0.5760775862068965,
+                        "val_ce_original": 1.0586964662869771,
+                        "val_ce_sample_weighted": 1.065433209928973
+                      },
+                      "11-20": {
+                        "gradient_l2": 18.66086616516113,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6412228260869565,
+                        "train_loss": 3.6311605317839266,
+                        "val_acc": 0.6617456896551724,
+                        "val_ce_original": 0.8769714546203613,
+                        "val_ce_sample_weighted": 0.8855759291813292
+                      },
+                      "21-30": {
+                        "gradient_l2": 22.182751846313476,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6661141304347826,
+                        "train_loss": 3.426479158319276,
+                        "val_acc": 0.6735991379310347,
+                        "val_ce_original": 0.8355924733479817,
+                        "val_ce_sample_weighted": 0.8415463712708704
+                      },
+                      "81-90": {
+                        "gradient_l2": 19.862552452087403,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7269021739130435,
+                        "train_loss": 2.8981551147740463,
+                        "val_acc": 0.7120689655172414,
+                        "val_ce_original": 0.7681184868017833,
+                        "val_ce_sample_weighted": 0.7712720515399144
+                      },
+                      "91-100": {
+                        "gradient_l2": 20.997367477416994,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7333695652173913,
+                        "train_loss": 2.838822941327917,
+                        "val_acc": 0.7135775862068965,
+                        "val_ce_original": 0.7611345517635345,
+                        "val_ce_sample_weighted": 0.7654098512797519
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 27.099716186523438,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7195652173913043,
+                      "train_loss": 2.8651741763641096,
+                      "val_acc": 0.7295258620689655,
+                      "val_ce_original": 0.7524280667304992,
+                      "val_ce_sample_weighted": 0.7581370144054808
+                    },
+                    "selected_epoch": 90,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-M4-BNCI2014001-seed13-outer0": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 19.90284481048584,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5294021739130435,
+                        "train_loss": 4.429763531273809,
+                        "val_acc": 0.5761853448275863,
+                        "val_ce_original": 1.035541561047236,
+                        "val_ce_sample_weighted": 1.0454710483551026
+                      },
+                      "11-20": {
+                        "gradient_l2": 19.167406463623045,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6397826086956522,
+                        "train_loss": 3.663196718281713,
+                        "val_acc": 0.6780172413793103,
+                        "val_ce_original": 0.8316173485914866,
+                        "val_ce_sample_weighted": 0.84565491419414
+                      },
+                      "21-30": {
+                        "gradient_l2": 21.43980188369751,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6671195652173914,
+                        "train_loss": 3.4311735412170146,
+                        "val_acc": 0.7004310344827587,
+                        "val_ce_original": 0.785938136180242,
+                        "val_ce_sample_weighted": 0.8003402820948896
+                      },
+                      "81-90": {
+                        "gradient_l2": 19.856263065338133,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7216847826086956,
+                        "train_loss": 2.9125382830356736,
+                        "val_acc": 0.7456896551724138,
+                        "val_ce_original": 0.6921622933944067,
+                        "val_ce_sample_weighted": 0.7089299598644521
+                      },
+                      "91-100": {
+                        "gradient_l2": 19.35099401473999,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7296467391304347,
+                        "train_loss": 2.8792811451287106,
+                        "val_acc": 0.7550646551724138,
+                        "val_ce_original": 0.6848102323214214,
+                        "val_ce_sample_weighted": 0.7019542212116308
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 19.814897537231445,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7355978260869566,
+                      "train_loss": 2.9227363857729682,
+                      "val_acc": 0.7661637931034483,
+                      "val_ce_original": 0.6836523373921712,
+                      "val_ce_sample_weighted": 0.7014065703441357
+                    },
+                    "selected_epoch": 94,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-M4-BNCI2014001-seed13-outer1": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 19.27118139266968,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5425543478260869,
+                        "train_loss": 4.351448664583009,
+                        "val_acc": 0.5891163793103449,
+                        "val_ce_original": 1.015865590572357,
+                        "val_ce_sample_weighted": 1.0250184799062796
+                      },
+                      "11-20": {
+                        "gradient_l2": 18.363435173034667,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6568750000000001,
+                        "train_loss": 3.5177428997796163,
+                        "val_acc": 0.6964439655172414,
+                        "val_ce_original": 0.7927003206809362,
+                        "val_ce_sample_weighted": 0.8060029448106372
+                      },
+                      "21-30": {
+                        "gradient_l2": 19.930343532562254,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6919021739130435,
+                        "train_loss": 3.2565084177872228,
+                        "val_acc": 0.7086206896551723,
+                        "val_ce_original": 0.7376163876056671,
+                        "val_ce_sample_weighted": 0.7511729924843229
+                      },
+                      "81-90": {
+                        "gradient_l2": 19.75477514266968,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.748804347826087,
+                        "train_loss": 2.7069982372481247,
+                        "val_acc": 0.7739224137931033,
+                        "val_ce_original": 0.6407884189486504,
+                        "val_ce_sample_weighted": 0.654784843993598
+                      },
+                      "91-100": {
+                        "gradient_l2": 18.692702865600587,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7544293478260868,
+                        "train_loss": 2.6625488885517776,
+                        "val_acc": 0.7727370689655173,
+                        "val_ce_original": 0.6351331642270088,
+                        "val_ce_sample_weighted": 0.6487781962957876
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 21.388507843017578,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.753804347826087,
+                      "train_loss": 2.6972701138463515,
+                      "val_acc": 0.7844827586206896,
+                      "val_ce_original": 0.6244997094074886,
+                      "val_ce_sample_weighted": 0.6389449901621918
+                    },
+                    "selected_epoch": 90,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-M4-BNCI2014001-seed13-outer2": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 17.13827590942383,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5130706521739131,
+                        "train_loss": 4.526975469342593,
+                        "val_acc": 0.5512931034482758,
+                        "val_ce_original": 1.069435158173243,
+                        "val_ce_sample_weighted": 1.0793844042153196
+                      },
+                      "11-20": {
+                        "gradient_l2": 19.239544773101805,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6210054347826087,
+                        "train_loss": 3.7830259183357504,
+                        "val_acc": 0.6678879310344827,
+                        "val_ce_original": 0.862494909564654,
+                        "val_ce_sample_weighted": 0.877523618319939
+                      },
+                      "21-30": {
+                        "gradient_l2": 18.937531852722167,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6565760869565217,
+                        "train_loss": 3.5343103318378843,
+                        "val_acc": 0.675646551724138,
+                        "val_ce_original": 0.8138249206542969,
+                        "val_ce_sample_weighted": 0.8296735139756366
+                      },
+                      "81-90": {
+                        "gradient_l2": 19.912397956848146,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7143478260869566,
+                        "train_loss": 2.9824060620932746,
+                        "val_acc": 0.730926724137931,
+                        "val_ce_original": 0.7165515665213267,
+                        "val_ce_sample_weighted": 0.7357970716624426
+                      },
+                      "91-100": {
+                        "gradient_l2": 18.682733917236327,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7216847826086956,
+                        "train_loss": 2.9425735039957637,
+                        "val_acc": 0.7311422413793103,
+                        "val_ce_original": 0.7108000536759695,
+                        "val_ce_sample_weighted": 0.729840625154561
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 17.71411895751953,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7171195652173913,
+                      "train_loss": 2.9606531159631135,
+                      "val_acc": 0.7413793103448276,
+                      "val_ce_original": 0.7141516864299774,
+                      "val_ce_sample_weighted": 0.7338168405253311
+                    },
+                    "selected_epoch": 92,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-M4-BNCI2014001-seed13-outer3": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 17.093599605560303,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5321739130434783,
+                        "train_loss": 4.404133064993497,
+                        "val_acc": 0.5761853448275863,
+                        "val_ce_original": 1.0367683136463164,
+                        "val_ce_sample_weighted": 1.0466807716879352
+                      },
+                      "11-20": {
+                        "gradient_l2": 17.68496780395508,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6509239130434783,
+                        "train_loss": 3.586575838615154,
+                        "val_acc": 0.6883620689655171,
+                        "val_ce_original": 0.8231083033482234,
+                        "val_ce_sample_weighted": 0.8367203309618194
+                      },
+                      "21-30": {
+                        "gradient_l2": 20.651136112213134,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6804891304347825,
+                        "train_loss": 3.3307314095825986,
+                        "val_acc": 0.706573275862069,
+                        "val_ce_original": 0.7667382568120957,
+                        "val_ce_sample_weighted": 0.7808468065385161
+                      },
+                      "81-90": {
+                        "gradient_l2": 20.328249740600587,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7390489130434783,
+                        "train_loss": 2.7876483896683,
+                        "val_acc": 0.7517241379310345,
+                        "val_ce_original": 0.6623512441913286,
+                        "val_ce_sample_weighted": 0.678125811291152
+                      },
+                      "91-100": {
+                        "gradient_l2": 21.862701892852783,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7439130434782608,
+                        "train_loss": 2.7422983418250904,
+                        "val_acc": 0.753771551724138,
+                        "val_ce_original": 0.6602784701188404,
+                        "val_ce_sample_weighted": 0.6761015654637896
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 24.281251907348633,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7494565217391305,
+                      "train_loss": 2.7589847466041304,
+                      "val_acc": 0.7650862068965517,
+                      "val_ce_original": 0.6582739949226379,
+                      "val_ce_sample_weighted": 0.6734332236750372
+                    },
+                    "selected_epoch": 90,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-M4-BNCI2014001-seed13-outer4": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 16.55210361480713,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5286684782608695,
+                        "train_loss": 4.41952113940798,
+                        "val_acc": 0.5683189655172415,
+                        "val_ce_original": 1.0385248613357543,
+                        "val_ce_sample_weighted": 1.0482382139255262
+                      },
+                      "11-20": {
+                        "gradient_l2": 17.187553691864014,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6445923913043478,
+                        "train_loss": 3.6198807934234885,
+                        "val_acc": 0.6921336206896551,
+                        "val_ce_original": 0.8202560194333394,
+                        "val_ce_sample_weighted": 0.8342557375801022
+                      },
+                      "21-30": {
+                        "gradient_l2": 20.121260738372804,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6775271739130435,
+                        "train_loss": 3.3549384384319696,
+                        "val_acc": 0.7054956896551724,
+                        "val_ce_original": 0.7629509784777959,
+                        "val_ce_sample_weighted": 0.7776479841306292
+                      },
+                      "81-90": {
+                        "gradient_l2": 19.818023204803467,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7396739130434782,
+                        "train_loss": 2.767883499942977,
+                        "val_acc": 0.7510775862068966,
+                        "val_ce_original": 0.6658112446467082,
+                        "val_ce_sample_weighted": 0.6826090371814266
+                      },
+                      "91-100": {
+                        "gradient_l2": 19.114337348937987,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7491576086956522,
+                        "train_loss": 2.7121342658996586,
+                        "val_acc": 0.7560344827586206,
+                        "val_ce_original": 0.6587839955091477,
+                        "val_ce_sample_weighted": 0.6752803507550009
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 12.877692222595215,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7426630434782608,
+                      "train_loss": 2.7320353779299507,
+                      "val_acc": 0.7693965517241379,
+                      "val_ce_original": 0.6424745400746663,
+                      "val_ce_sample_weighted": 0.6594074913140001
+                    },
+                    "selected_epoch": 94,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-M4-BNCI2014001-seed13-outer5": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 20.221557712554933,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5439402173913044,
+                        "train_loss": 4.32303045371483,
+                        "val_acc": 0.5838362068965517,
+                        "val_ce_original": 1.008072491288185,
+                        "val_ce_sample_weighted": 1.0182845283171227
+                      },
+                      "11-20": {
+                        "gradient_l2": 18.952779960632324,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6571739130434783,
+                        "train_loss": 3.5059057823542887,
+                        "val_acc": 0.6885775862068966,
+                        "val_ce_original": 0.796943643093109,
+                        "val_ce_sample_weighted": 0.8114918437497369
+                      },
+                      "21-30": {
+                        "gradient_l2": 20.7644401550293,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6904347826086956,
+                        "train_loss": 3.215869216261239,
+                        "val_acc": 0.7120689655172414,
+                        "val_ce_original": 0.7241908842325211,
+                        "val_ce_sample_weighted": 0.7392912332353921
+                      },
+                      "81-90": {
+                        "gradient_l2": 20.390517807006837,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7534782608695652,
+                        "train_loss": 2.610209903840361,
+                        "val_acc": 0.7641163793103448,
+                        "val_ce_original": 0.6087901669740677,
+                        "val_ce_sample_weighted": 0.6234785569125207
+                      },
+                      "91-100": {
+                        "gradient_l2": 22.686324214935304,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7589673913043479,
+                        "train_loss": 2.5652029249174837,
+                        "val_acc": 0.763146551724138,
+                        "val_ce_original": 0.6085475754737855,
+                        "val_ce_sample_weighted": 0.6231707815466256
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 25.664966583251953,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7625,
+                      "train_loss": 2.572965909694803,
+                      "val_acc": 0.7769396551724138,
+                      "val_ce_original": 0.5892381678024928,
+                      "val_ce_sample_weighted": 0.6032957193152658
+                    },
+                    "selected_epoch": 93,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-M4-BNCI2014001-seed13-outer6": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 17.79145755767822,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5233423913043478,
+                        "train_loss": 4.449938763421157,
+                        "val_acc": 0.5592672413793103,
+                        "val_ce_original": 1.0483124657471976,
+                        "val_ce_sample_weighted": 1.0578594442071585
+                      },
+                      "11-20": {
+                        "gradient_l2": 21.04542293548584,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6313858695652174,
+                        "train_loss": 3.7148209362194455,
+                        "val_acc": 0.6669181034482758,
+                        "val_ce_original": 0.8564045995473863,
+                        "val_ce_sample_weighted": 0.871170933390486
+                      },
+                      "21-30": {
+                        "gradient_l2": 18.92378463745117,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6616576086956522,
+                        "train_loss": 3.460787191884271,
+                        "val_acc": 0.6876077586206896,
+                        "val_ce_original": 0.8043687917788823,
+                        "val_ce_sample_weighted": 0.8195729293699922
+                      },
+                      "81-90": {
+                        "gradient_l2": 18.10031929016113,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7264945652173913,
+                        "train_loss": 2.888681538557184,
+                        "val_acc": 0.7346982758620689,
+                        "val_ce_original": 0.7117140087485314,
+                        "val_ce_sample_weighted": 0.7299191874162905
+                      },
+                      "91-100": {
+                        "gradient_l2": 19.14510660171509,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7315217391304348,
+                        "train_loss": 2.836134650583925,
+                        "val_acc": 0.7348060344827585,
+                        "val_ce_original": 0.7115445837378502,
+                        "val_ce_sample_weighted": 0.7300779513757802
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 18.16842269897461,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7277173913043479,
+                      "train_loss": 2.806877485637007,
+                      "val_acc": 0.75,
+                      "val_ce_original": 0.7030272265275319,
+                      "val_ce_sample_weighted": 0.7217042569456429
+                    },
+                    "selected_epoch": 100,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-M4-BNCI2014001-seed13-outer7": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 17.021078491210936,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5115217391304347,
+                        "train_loss": 4.547682663078966,
+                        "val_acc": 0.5524784482758621,
+                        "val_ce_original": 1.0721498390038806,
+                        "val_ce_sample_weighted": 1.0814288589461094
+                      },
+                      "11-20": {
+                        "gradient_l2": 18.934753227233887,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6233423913043479,
+                        "train_loss": 3.7956608653068544,
+                        "val_acc": 0.6630387931034482,
+                        "val_ce_original": 0.8775714049736658,
+                        "val_ce_sample_weighted": 0.8912350916656955
+                      },
+                      "21-30": {
+                        "gradient_l2": 19.82801685333252,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6552989130434782,
+                        "train_loss": 3.5563364493435827,
+                        "val_acc": 0.6876077586206897,
+                        "val_ce_original": 0.822486388484637,
+                        "val_ce_sample_weighted": 0.8366314820174514
+                      },
+                      "81-90": {
+                        "gradient_l2": 19.400502395629882,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7188586956521739,
+                        "train_loss": 2.994950887252544,
+                        "val_acc": 0.7348060344827586,
+                        "val_ce_original": 0.7223918221394221,
+                        "val_ce_sample_weighted": 0.7381315805788697
+                      },
+                      "91-100": {
+                        "gradient_l2": 19.8684401512146,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7227445652173913,
+                        "train_loss": 2.9321875021375456,
+                        "val_acc": 0.7398706896551724,
+                        "val_ce_original": 0.7082774786154429,
+                        "val_ce_sample_weighted": 0.7245214929868434
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 19.586410522460938,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7195652173913043,
+                      "train_loss": 2.9398882717921815,
+                      "val_acc": 0.7543103448275862,
+                      "val_ce_original": 0.7021595557530721,
+                      "val_ce_sample_weighted": 0.717659187727961
+                    },
+                    "selected_epoch": 92,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-M4-BNCI2014001-seed13-outer8": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 18.211963844299316,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5267663043478261,
+                        "train_loss": 4.450746037631199,
+                        "val_acc": 0.5730603448275862,
+                        "val_ce_original": 1.0534948821862538,
+                        "val_ce_sample_weighted": 1.060898309740527
+                      },
+                      "11-20": {
+                        "gradient_l2": 18.827198028564453,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6287228260869566,
+                        "train_loss": 3.7254951234521534,
+                        "val_acc": 0.6661637931034482,
+                        "val_ce_original": 0.8660015114148459,
+                        "val_ce_sample_weighted": 0.8757410392679018
+                      },
+                      "21-30": {
+                        "gradient_l2": 20.358994579315187,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6608967391304348,
+                        "train_loss": 3.4804627167767492,
+                        "val_acc": 0.6953663793103448,
+                        "val_ce_original": 0.8035898244380952,
+                        "val_ce_sample_weighted": 0.8134518900821949
+                      },
+                      "81-90": {
+                        "gradient_l2": 21.391643142700197,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.721929347826087,
+                        "train_loss": 2.918312134413884,
+                        "val_acc": 0.7228448275862068,
+                        "val_ce_original": 0.726702674428622,
+                        "val_ce_sample_weighted": 0.7370138169362628
+                      },
+                      "91-100": {
+                        "gradient_l2": 20.492293930053712,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7302989130434783,
+                        "train_loss": 2.850939046514445,
+                        "val_acc": 0.7254310344827586,
+                        "val_ce_original": 0.7194263329108556,
+                        "val_ce_sample_weighted": 0.7299939449491172
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 14.920683860778809,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7277173913043479,
+                      "train_loss": 2.8766597550490807,
+                      "val_acc": 0.7456896551724138,
+                      "val_ce_original": 0.6990467349688212,
+                      "val_ce_sample_weighted": 0.7096816383559128
+                    },
+                    "selected_epoch": 95,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-S-BNCI2014001-seed12-outer0": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 29.204991722106932,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5667119565217391,
+                        "train_loss": 4.115562602569318,
+                        "val_acc": 0.591271551724138,
+                        "val_ce_original": 0.989788119395574,
+                        "val_ce_sample_weighted": 0.9990616810732874
+                      },
+                      "11-20": {
+                        "gradient_l2": 28.83239154815674,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6779347826086956,
+                        "train_loss": 3.2568410207485328,
+                        "val_acc": 0.6840517241379309,
+                        "val_ce_original": 0.8030811721086503,
+                        "val_ce_sample_weighted": 0.814525525837109
+                      },
+                      "21-30": {
+                        "gradient_l2": 29.90925064086914,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7132608695652174,
+                        "train_loss": 2.954451420389373,
+                        "val_acc": 0.7105603448275862,
+                        "val_ce_original": 0.73828786333402,
+                        "val_ce_sample_weighted": 0.7498920651345419
+                      },
+                      "81-90": {
+                        "gradient_l2": 24.220826721191408,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7753532608695652,
+                        "train_loss": 2.342384929287023,
+                        "val_acc": 0.7556034482758621,
+                        "val_ce_original": 0.6430367388327916,
+                        "val_ce_sample_weighted": 0.6517050492352453
+                      },
+                      "91-100": {
+                        "gradient_l2": 26.607919692993164,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7828804347826088,
+                        "train_loss": 2.293633382895897,
+                        "val_acc": 0.7538793103448276,
+                        "val_ce_original": 0.6351553064584732,
+                        "val_ce_sample_weighted": 0.6424101291031674
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 31.252012252807617,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7809782608695652,
+                      "train_loss": 2.3515779293816665,
+                      "val_acc": 0.7704741379310345,
+                      "val_ce_original": 0.6200941105683645,
+                      "val_ce_sample_weighted": 0.6278634040520109
+                    },
+                    "selected_epoch": 96,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-S-BNCI2014001-seed12-outer1": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 28.52463436126709,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5757065217391305,
+                        "train_loss": 4.041366648674011,
+                        "val_acc": 0.6078663793103448,
+                        "val_ce_original": 0.9659598167737323,
+                        "val_ce_sample_weighted": 0.9754304205549171
+                      },
+                      "11-20": {
+                        "gradient_l2": 29.276326370239257,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6978804347826087,
+                        "train_loss": 3.091338895518204,
+                        "val_acc": 0.7094827586206895,
+                        "val_ce_original": 0.7640489780902863,
+                        "val_ce_sample_weighted": 0.7728479981422425
+                      },
+                      "21-30": {
+                        "gradient_l2": 29.607504463195802,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.737554347826087,
+                        "train_loss": 2.757438544980411,
+                        "val_acc": 0.7332974137931034,
+                        "val_ce_original": 0.707032252351443,
+                        "val_ce_sample_weighted": 0.7153737511100439
+                      },
+                      "81-90": {
+                        "gradient_l2": 26.367813491821288,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.796304347826087,
+                        "train_loss": 2.1912218258298677,
+                        "val_acc": 0.7691810344827585,
+                        "val_ce_original": 0.6223993460337321,
+                        "val_ce_sample_weighted": 0.6292130465137548
+                      },
+                      "91-100": {
+                        "gradient_l2": 27.77561855316162,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.800788043478261,
+                        "train_loss": 2.1424050750403567,
+                        "val_acc": 0.7698275862068965,
+                        "val_ce_original": 0.6107615325848261,
+                        "val_ce_sample_weighted": 0.617423872392753
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 35.126834869384766,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.8,
+                      "train_loss": 2.1908170128690787,
+                      "val_acc": 0.7823275862068966,
+                      "val_ce_original": 0.6006239334742228,
+                      "val_ce_sample_weighted": 0.6066693345020557
+                    },
+                    "selected_epoch": 96,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-S-BNCI2014001-seed12-outer2": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 26.987053871154785,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5514673913043479,
+                        "train_loss": 4.2195311579211,
+                        "val_acc": 0.5793103448275861,
+                        "val_ce_original": 1.016985417207082,
+                        "val_ce_sample_weighted": 1.0264732718467713
+                      },
+                      "11-20": {
+                        "gradient_l2": 30.82520751953125,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6701358695652175,
+                        "train_loss": 3.30556384736094,
+                        "val_acc": 0.6622844827586207,
+                        "val_ce_original": 0.8415418249368667,
+                        "val_ce_sample_weighted": 0.8524503967885313
+                      },
+                      "21-30": {
+                        "gradient_l2": 32.13353366851807,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7075543478260871,
+                        "train_loss": 3.012834725708797,
+                        "val_acc": 0.6855603448275862,
+                        "val_ce_original": 0.780546319882075,
+                        "val_ce_sample_weighted": 0.7902955549544302
+                      },
+                      "81-90": {
+                        "gradient_l2": 26.402424240112303,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7657608695652175,
+                        "train_loss": 2.434421425646749,
+                        "val_acc": 0.7234913793103448,
+                        "val_ce_original": 0.6928804802894593,
+                        "val_ce_sample_weighted": 0.7024890004560865
+                      },
+                      "91-100": {
+                        "gradient_l2": 27.055767822265626,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7734510869565219,
+                        "train_loss": 2.3572118526902694,
+                        "val_acc": 0.7251077586206897,
+                        "val_ce_original": 0.6827740875879924,
+                        "val_ce_sample_weighted": 0.6916526175778487
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 24.285051345825195,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.779891304347826,
+                      "train_loss": 2.3576581437012245,
+                      "val_acc": 0.7381465517241379,
+                      "val_ce_original": 0.665960156917572,
+                      "val_ce_sample_weighted": 0.6740773710711249
+                    },
+                    "selected_epoch": 96,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-S-BNCI2014001-seed12-outer3": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 26.818788528442383,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5739130434782609,
+                        "train_loss": 4.082477827318783,
+                        "val_acc": 0.6040948275862069,
+                        "val_ce_original": 0.9706850938002267,
+                        "val_ce_sample_weighted": 0.9807310229745404
+                      },
+                      "11-20": {
+                        "gradient_l2": 29.3519344329834,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6977989130434783,
+                        "train_loss": 3.106314930422553,
+                        "val_acc": 0.7044181034482758,
+                        "val_ce_original": 0.7625740230083465,
+                        "val_ce_sample_weighted": 0.7731487991480991
+                      },
+                      "21-30": {
+                        "gradient_l2": 31.16185054779053,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7292391304347826,
+                        "train_loss": 2.7979436099529265,
+                        "val_acc": 0.7229525862068965,
+                        "val_ce_original": 0.7053274969259898,
+                        "val_ce_sample_weighted": 0.7158027658174777
+                      },
+                      "81-90": {
+                        "gradient_l2": 27.194234466552736,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7860597826086957,
+                        "train_loss": 2.2664260342203333,
+                        "val_acc": 0.7507543103448275,
+                        "val_ce_original": 0.6322473587592443,
+                        "val_ce_sample_weighted": 0.6426839358847716
+                      },
+                      "91-100": {
+                        "gradient_l2": 25.44718818664551,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7882608695652176,
+                        "train_loss": 2.2113768867377575,
+                        "val_acc": 0.7482758620689656,
+                        "val_ce_original": 0.6331404091914494,
+                        "val_ce_sample_weighted": 0.6430737229256794
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 28.874542236328125,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7918478260869565,
+                      "train_loss": 2.233422034773333,
+                      "val_acc": 0.7618534482758621,
+                      "val_ce_original": 0.6110349615414937,
+                      "val_ce_sample_weighted": 0.6199124167705404
+                    },
+                    "selected_epoch": 96,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-S-BNCI2014001-seed12-outer4": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 28.99638423919678,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5626358695652174,
+                        "train_loss": 4.1182373330510895,
+                        "val_acc": 0.5971982758620691,
+                        "val_ce_original": 0.9765067722400028,
+                        "val_ce_sample_weighted": 0.9880533737355265
+                      },
+                      "11-20": {
+                        "gradient_l2": 28.761981201171874,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6902445652173913,
+                        "train_loss": 3.1548379861075304,
+                        "val_acc": 0.6934267241379309,
+                        "val_ce_original": 0.7758074865738551,
+                        "val_ce_sample_weighted": 0.7871941604490937
+                      },
+                      "21-30": {
+                        "gradient_l2": 32.4207426071167,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7223369565217391,
+                        "train_loss": 2.865836346971578,
+                        "val_acc": 0.7244612068965517,
+                        "val_ce_original": 0.7065508331855138,
+                        "val_ce_sample_weighted": 0.7172149667452121
+                      },
+                      "81-90": {
+                        "gradient_l2": 27.096240615844728,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7885597826086956,
+                        "train_loss": 2.232204217540807,
+                        "val_acc": 0.7550646551724138,
+                        "val_ce_original": 0.6213505162795384,
+                        "val_ce_sample_weighted": 0.6298697094465124
+                      },
+                      "91-100": {
+                        "gradient_l2": 26.218944931030272,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7931521739130435,
+                        "train_loss": 2.189280180478918,
+                        "val_acc": 0.7560344827586206,
+                        "val_ce_original": 0.6168260107437769,
+                        "val_ce_sample_weighted": 0.6243283482461139
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 25.275455474853516,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.778804347826087,
+                      "train_loss": 2.2334234139014937,
+                      "val_acc": 0.7726293103448276,
+                      "val_ce_original": 0.6208969394365946,
+                      "val_ce_sample_weighted": 0.6311618850148958
+                    },
+                    "selected_epoch": 87,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-S-BNCI2014001-seed12-outer5": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 29.161196136474608,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5721195652173913,
+                        "train_loss": 4.061050297885106,
+                        "val_acc": 0.6039870689655172,
+                        "val_ce_original": 0.9757243510087331,
+                        "val_ce_sample_weighted": 0.9841608491437188
+                      },
+                      "11-20": {
+                        "gradient_l2": 30.444190979003906,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.694320652173913,
+                        "train_loss": 3.0866879364539836,
+                        "val_acc": 0.7,
+                        "val_ce_original": 0.7765212998787562,
+                        "val_ce_sample_weighted": 0.7855620813780819
+                      },
+                      "21-30": {
+                        "gradient_l2": 33.32320785522461,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.73125,
+                        "train_loss": 2.7696768339337976,
+                        "val_acc": 0.7339439655172414,
+                        "val_ce_original": 0.7047725264231364,
+                        "val_ce_sample_weighted": 0.7121830997795895
+                      },
+                      "81-90": {
+                        "gradient_l2": 27.46420555114746,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7953804347826087,
+                        "train_loss": 2.149639983834891,
+                        "val_acc": 0.7691810344827587,
+                        "val_ce_original": 0.6300886489947637,
+                        "val_ce_sample_weighted": 0.6318463280283171
+                      },
+                      "91-100": {
+                        "gradient_l2": 26.193166160583495,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.8003532608695654,
+                        "train_loss": 2.1128428748969372,
+                        "val_acc": 0.7643318965517241,
+                        "val_ce_original": 0.6296280189355214,
+                        "val_ce_sample_weighted": 0.6312054897176809
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 31.2705078125,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7970108695652174,
+                      "train_loss": 2.152595302154278,
+                      "val_acc": 0.7823275862068966,
+                      "val_ce_original": 0.6126130441824595,
+                      "val_ce_sample_weighted": 0.6145545059236986
+                    },
+                    "selected_epoch": 88,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-S-BNCI2014001-seed12-outer6": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 29.05969696044922,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5634782608695652,
+                        "train_loss": 4.163894996560853,
+                        "val_acc": 0.5856681034482758,
+                        "val_ce_original": 1.0088569585482277,
+                        "val_ce_sample_weighted": 1.0188982817633399
+                      },
+                      "11-20": {
+                        "gradient_l2": 30.146043968200683,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6768478260869564,
+                        "train_loss": 3.251928567475286,
+                        "val_acc": 0.671875,
+                        "val_ce_original": 0.8245534102121989,
+                        "val_ce_sample_weighted": 0.834648735975397
+                      },
+                      "21-30": {
+                        "gradient_l2": 29.651799583435057,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7101902173913043,
+                        "train_loss": 2.977618267412843,
+                        "val_acc": 0.7014008620689655,
+                        "val_ce_original": 0.7603772435585657,
+                        "val_ce_sample_weighted": 0.7702075009715967
+                      },
+                      "81-90": {
+                        "gradient_l2": 27.946570014953615,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7684510869565216,
+                        "train_loss": 2.4034645039459757,
+                        "val_acc": 0.733728448275862,
+                        "val_ce_original": 0.6813221444686254,
+                        "val_ce_sample_weighted": 0.6886531675684042
+                      },
+                      "91-100": {
+                        "gradient_l2": 27.0931734085083,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7739673913043478,
+                        "train_loss": 2.344675255849444,
+                        "val_acc": 0.7358836206896552,
+                        "val_ce_original": 0.6811440342664719,
+                        "val_ce_sample_weighted": 0.6878927752889435
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 33.81849670410156,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.772554347826087,
+                      "train_loss": 2.380415439605713,
+                      "val_acc": 0.7510775862068966,
+                      "val_ce_original": 0.6609461943308512,
+                      "val_ce_sample_weighted": 0.6685493547340919
+                    },
+                    "selected_epoch": 91,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-S-BNCI2014001-seed12-outer7": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 29.660829734802245,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5605434782608696,
+                        "train_loss": 4.187940016286126,
+                        "val_acc": 0.5893318965517241,
+                        "val_ce_original": 1.001709076166153,
+                        "val_ce_sample_weighted": 1.0118956052023786
+                      },
+                      "11-20": {
+                        "gradient_l2": 31.289320182800292,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6764945652173913,
+                        "train_loss": 3.278977173361285,
+                        "val_acc": 0.6795258620689655,
+                        "val_ce_original": 0.8217053411404291,
+                        "val_ce_sample_weighted": 0.8307224118504031
+                      },
+                      "21-30": {
+                        "gradient_l2": 30.60158805847168,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7088315217391304,
+                        "train_loss": 2.9878190406437577,
+                        "val_acc": 0.704741379310345,
+                        "val_ce_original": 0.7694261155525843,
+                        "val_ce_sample_weighted": 0.7780931813963529
+                      },
+                      "81-90": {
+                        "gradient_l2": 26.26322536468506,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7694565217391305,
+                        "train_loss": 2.3885565184313675,
+                        "val_acc": 0.7354525862068966,
+                        "val_ce_original": 0.6910549012819927,
+                        "val_ce_sample_weighted": 0.6976352695761054
+                      },
+                      "91-100": {
+                        "gradient_l2": 26.058995246887207,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7776358695652174,
+                        "train_loss": 2.3362749126450764,
+                        "val_acc": 0.7392241379310345,
+                        "val_ce_original": 0.6788280934095383,
+                        "val_ce_sample_weighted": 0.6851177425220095
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 31.98672103881836,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7646739130434783,
+                      "train_loss": 2.3839831927727007,
+                      "val_acc": 0.7510775862068966,
+                      "val_ce_original": 0.6922859231630961,
+                      "val_ce_sample_weighted": 0.6962268003102007
+                    },
+                    "selected_epoch": 82,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-S-BNCI2014001-seed12-outer8": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 34.111756324768066,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.566304347826087,
+                        "train_loss": 4.130058426692568,
+                        "val_acc": 0.5857758620689656,
+                        "val_ce_original": 1.0162111858526865,
+                        "val_ce_sample_weighted": 1.0124458035518384
+                      },
+                      "11-20": {
+                        "gradient_l2": 36.02763137817383,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6845380434782607,
+                        "train_loss": 3.1921535820796576,
+                        "val_acc": 0.6795258620689655,
+                        "val_ce_original": 0.8174744816621144,
+                        "val_ce_sample_weighted": 0.8156124616491383
+                      },
+                      "21-30": {
+                        "gradient_l2": 35.30939159393311,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7178804347826087,
+                        "train_loss": 2.883434990562242,
+                        "val_acc": 0.7046336206896553,
+                        "val_ce_original": 0.7522870143254597,
+                        "val_ce_sample_weighted": 0.7541837780640043
+                      },
+                      "81-90": {
+                        "gradient_l2": 29.122541999816896,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7816847826086957,
+                        "train_loss": 2.2858671280844463,
+                        "val_acc": 0.722844827586207,
+                        "val_ce_original": 0.6951702803373336,
+                        "val_ce_sample_weighted": 0.6972225930156378
+                      },
+                      "91-100": {
+                        "gradient_l2": 27.49228515625,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.783695652173913,
+                        "train_loss": 2.240963670919682,
+                        "val_acc": 0.7331896551724137,
+                        "val_ce_original": 0.6866972380876541,
+                        "val_ce_sample_weighted": 0.6898240143882817
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 35.573631286621094,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7815217391304348,
+                      "train_loss": 2.2512005731977265,
+                      "val_acc": 0.7424568965517241,
+                      "val_ce_original": 0.6751635471979777,
+                      "val_ce_sample_weighted": 0.6784304503736824
+                    },
+                    "selected_epoch": 98,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-S-BNCI2014001-seed13-outer0": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 32.4155029296875,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5648641304347826,
+                        "train_loss": 4.112334482834257,
+                        "val_acc": 0.5966594827586207,
+                        "val_ce_original": 0.9879101763168971,
+                        "val_ce_sample_weighted": 1.0003806984630126
+                      },
+                      "11-20": {
+                        "gradient_l2": 32.31590175628662,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6812228260869565,
+                        "train_loss": 3.2384383094721825,
+                        "val_acc": 0.7057112068965516,
+                        "val_ce_original": 0.7759638659159342,
+                        "val_ce_sample_weighted": 0.7934895613070191
+                      },
+                      "21-30": {
+                        "gradient_l2": 28.806395721435546,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7099456521739131,
+                        "train_loss": 2.9605281258451526,
+                        "val_acc": 0.725646551724138,
+                        "val_ce_original": 0.7237998332579931,
+                        "val_ce_sample_weighted": 0.7415875510922793
+                      },
+                      "81-90": {
+                        "gradient_l2": 26.657444763183594,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7747554347826087,
+                        "train_loss": 2.3677228941999635,
+                        "val_acc": 0.778125,
+                        "val_ce_original": 0.6327185079455375,
+                        "val_ce_sample_weighted": 0.6505312270645438
+                      },
+                      "91-100": {
+                        "gradient_l2": 27.656220626831054,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7786413043478261,
+                        "train_loss": 2.320547957461456,
+                        "val_acc": 0.7762931034482758,
+                        "val_ce_original": 0.6289154941836993,
+                        "val_ce_sample_weighted": 0.6471328193257595
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 29.65060043334961,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7722826086956521,
+                      "train_loss": 2.3914415055307847,
+                      "val_acc": 0.7963362068965517,
+                      "val_ce_original": 0.616493535041809,
+                      "val_ce_sample_weighted": 0.6331269453311789
+                    },
+                    "selected_epoch": 87,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-S-BNCI2014001-seed13-outer1": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 29.42818374633789,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5751902173913044,
+                        "train_loss": 4.068625676631927,
+                        "val_acc": 0.60625,
+                        "val_ce_original": 0.9739401451746621,
+                        "val_ce_sample_weighted": 0.9862519588963738
+                      },
+                      "11-20": {
+                        "gradient_l2": 29.40296287536621,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6989130434782609,
+                        "train_loss": 3.0903393957121623,
+                        "val_acc": 0.7158405172413792,
+                        "val_ce_original": 0.7426562435428301,
+                        "val_ce_sample_weighted": 0.7581416527258938
+                      },
+                      "21-30": {
+                        "gradient_l2": 31.79530200958252,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7340760869565217,
+                        "train_loss": 2.7712767689392486,
+                        "val_acc": 0.7517241379310344,
+                        "val_ce_original": 0.6722124837835629,
+                        "val_ce_sample_weighted": 0.68836870496643
+                      },
+                      "81-90": {
+                        "gradient_l2": 25.194335746765137,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7969021739130435,
+                        "train_loss": 2.1660611432174157,
+                        "val_acc": 0.7896551724137931,
+                        "val_ce_original": 0.5856125052769978,
+                        "val_ce_sample_weighted": 0.6015863307591142
+                      },
+                      "91-100": {
+                        "gradient_l2": 24.386730575561522,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.8019565217391303,
+                        "train_loss": 2.1334457117935703,
+                        "val_acc": 0.7873922413793103,
+                        "val_ce_original": 0.5809261006613573,
+                        "val_ce_sample_weighted": 0.5965952760443605
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 19.619346618652344,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7932065217391304,
+                      "train_loss": 2.1813473927563636,
+                      "val_acc": 0.8060344827586207,
+                      "val_ce_original": 0.5745737016201019,
+                      "val_ce_sample_weighted": 0.5898657841929074
+                    },
+                    "selected_epoch": 84,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-S-BNCI2014001-seed13-outer2": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 31.7635139465332,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5563586956521739,
+                        "train_loss": 4.1844843441042405,
+                        "val_acc": 0.5707974137931033,
+                        "val_ce_original": 1.0237425128618878,
+                        "val_ce_sample_weighted": 1.0358912800920421
+                      },
+                      "11-20": {
+                        "gradient_l2": 31.89621925354004,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6707065217391304,
+                        "train_loss": 3.336388044521726,
+                        "val_acc": 0.678771551724138,
+                        "val_ce_original": 0.7990382877985637,
+                        "val_ce_sample_weighted": 0.8161856555733188
+                      },
+                      "21-30": {
+                        "gradient_l2": 31.4073543548584,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7024184782608696,
+                        "train_loss": 3.0465586345771265,
+                        "val_acc": 0.7101293103448276,
+                        "val_ce_original": 0.7416965271035829,
+                        "val_ce_sample_weighted": 0.7594088565172821
+                      },
+                      "81-90": {
+                        "gradient_l2": 25.786512184143067,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7633967391304348,
+                        "train_loss": 2.469510712500276,
+                        "val_acc": 0.7551724137931035,
+                        "val_ce_original": 0.6516478817164899,
+                        "val_ce_sample_weighted": 0.6710378161021348
+                      },
+                      "91-100": {
+                        "gradient_l2": 27.87992992401123,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.767445652173913,
+                        "train_loss": 2.418076898722813,
+                        "val_acc": 0.754418103448276,
+                        "val_ce_original": 0.6449356293181578,
+                        "val_ce_sample_weighted": 0.6636303502680927
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 39.32777404785156,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7679347826086956,
+                      "train_loss": 2.4501928461009057,
+                      "val_acc": 0.7672413793103449,
+                      "val_ce_original": 0.6290705849726995,
+                      "val_ce_sample_weighted": 0.6477303993085335
+                    },
+                    "selected_epoch": 93,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-S-BNCI2014001-seed13-outer3": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 34.30255661010742,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5687771739130435,
+                        "train_loss": 4.1013327039521315,
+                        "val_acc": 0.5942887931034482,
+                        "val_ce_original": 0.997390770316124,
+                        "val_ce_sample_weighted": 1.0094480838241249
+                      },
+                      "11-20": {
+                        "gradient_l2": 30.38523178100586,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6958967391304348,
+                        "train_loss": 3.13696523123774,
+                        "val_acc": 0.7098060344827586,
+                        "val_ce_original": 0.7653718660275142,
+                        "val_ce_sample_weighted": 0.7831474557005127
+                      },
+                      "21-30": {
+                        "gradient_l2": 31.983646392822266,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7202173913043478,
+                        "train_loss": 2.8640856416061005,
+                        "val_acc": 0.7344827586206897,
+                        "val_ce_original": 0.6985989626248676,
+                        "val_ce_sample_weighted": 0.7167952974294793
+                      },
+                      "81-90": {
+                        "gradient_l2": 25.026390266418456,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7844021739130435,
+                        "train_loss": 2.279275090530001,
+                        "val_acc": 0.7787715517241379,
+                        "val_ce_original": 0.605918553074201,
+                        "val_ce_sample_weighted": 0.6237481601279358
+                      },
+                      "91-100": {
+                        "gradient_l2": 26.878995895385742,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7860326086956522,
+                        "train_loss": 2.2589964284979063,
+                        "val_acc": 0.7773706896551724,
+                        "val_ce_original": 0.6029494968056679,
+                        "val_ce_sample_weighted": 0.6203458556327327
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 28.16189956665039,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7720108695652174,
+                      "train_loss": 2.359657172499032,
+                      "val_acc": 0.7887931034482759,
+                      "val_ce_original": 0.5989029079675674,
+                      "val_ce_sample_weighted": 0.6162232001279963
+                    },
+                    "selected_epoch": 76,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-S-BNCI2014001-seed13-outer4": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 29.636080741882324,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5605434782608696,
+                        "train_loss": 4.150037738372539,
+                        "val_acc": 0.5790948275862069,
+                        "val_ce_original": 1.007295315861702,
+                        "val_ce_sample_weighted": 1.0195030400465275
+                      },
+                      "11-20": {
+                        "gradient_l2": 27.541296768188477,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6842391304347826,
+                        "train_loss": 3.2019425252388265,
+                        "val_acc": 0.693103448275862,
+                        "val_ce_original": 0.7686357949177425,
+                        "val_ce_sample_weighted": 0.7856614795224421
+                      },
+                      "21-30": {
+                        "gradient_l2": 30.544956588745116,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.716875,
+                        "train_loss": 2.9046466763677268,
+                        "val_acc": 0.7195043103448275,
+                        "val_ce_original": 0.7074593511223793,
+                        "val_ce_sample_weighted": 0.7238971185581438
+                      },
+                      "81-90": {
+                        "gradient_l2": 24.672991466522216,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.784320652173913,
+                        "train_loss": 2.2670738251044833,
+                        "val_acc": 0.7737068965517241,
+                        "val_ce_original": 0.5925819817682109,
+                        "val_ce_sample_weighted": 0.6089619425607139
+                      },
+                      "91-100": {
+                        "gradient_l2": 25.4456205368042,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7879891304347827,
+                        "train_loss": 2.2211530072935695,
+                        "val_acc": 0.7782327586206896,
+                        "val_ce_original": 0.5808541663487752,
+                        "val_ce_sample_weighted": 0.5971767110043558
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 19.705867767333984,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7820652173913043,
+                      "train_loss": 2.2455075198206407,
+                      "val_acc": 0.7941810344827587,
+                      "val_ce_original": 0.5652413840095202,
+                      "val_ce_sample_weighted": 0.5813638072075515
+                    },
+                    "selected_epoch": 94,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-S-BNCI2014001-seed13-outer5": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 30.508435249328613,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5714402173913042,
+                        "train_loss": 4.059681814703447,
+                        "val_acc": 0.6001077586206897,
+                        "val_ce_original": 0.9746881335973739,
+                        "val_ce_sample_weighted": 0.9860226967211428
+                      },
+                      "11-20": {
+                        "gradient_l2": 30.01580238342285,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6902717391304348,
+                        "train_loss": 3.1268666888105456,
+                        "val_acc": 0.7105603448275863,
+                        "val_ce_original": 0.7526250764727592,
+                        "val_ce_sample_weighted": 0.7694624079198673
+                      },
+                      "21-30": {
+                        "gradient_l2": 30.814463424682618,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7295380434782608,
+                        "train_loss": 2.801537192278895,
+                        "val_acc": 0.7325431034482759,
+                        "val_ce_original": 0.6835594066977502,
+                        "val_ce_sample_weighted": 0.700729810729109
+                      },
+                      "81-90": {
+                        "gradient_l2": 28.35372371673584,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7930163043478261,
+                        "train_loss": 2.1810892063995886,
+                        "val_acc": 0.7885775862068966,
+                        "val_ce_original": 0.572916960765918,
+                        "val_ce_sample_weighted": 0.5876900327873641
+                      },
+                      "91-100": {
+                        "gradient_l2": 25.409612083435057,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7973097826086957,
+                        "train_loss": 2.150277147416411,
+                        "val_acc": 0.7865301724137932,
+                        "val_ce_original": 0.5722576802472273,
+                        "val_ce_sample_weighted": 0.5867892560003132
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 24.521137237548828,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7918478260869565,
+                      "train_loss": 2.1761837827748267,
+                      "val_acc": 0.8103448275862069,
+                      "val_ce_original": 0.5516075680653254,
+                      "val_ce_sample_weighted": 0.5659583956003189
+                    },
+                    "selected_epoch": 84,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-S-BNCI2014001-seed13-outer6": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 30.29569263458252,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5543750000000001,
+                        "train_loss": 4.185010101877411,
+                        "val_acc": 0.5912715517241379,
+                        "val_ce_original": 1.0031305565436681,
+                        "val_ce_sample_weighted": 1.0155025232454826
+                      },
+                      "11-20": {
+                        "gradient_l2": 27.709769439697265,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6723641304347827,
+                        "train_loss": 3.305956313527864,
+                        "val_acc": 0.6918103448275861,
+                        "val_ce_original": 0.7901355211933454,
+                        "val_ce_sample_weighted": 0.8076078718592381
+                      },
+                      "21-30": {
+                        "gradient_l2": 30.286181831359862,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7072282608695651,
+                        "train_loss": 3.0110759782380074,
+                        "val_acc": 0.7206896551724137,
+                        "val_ce_original": 0.7232704271872837,
+                        "val_ce_sample_weighted": 0.7418812440387133
+                      },
+                      "81-90": {
+                        "gradient_l2": 26.337542152404787,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7685054347826087,
+                        "train_loss": 2.4308836007940355,
+                        "val_acc": 0.7592672413793103,
+                        "val_ce_original": 0.6437120278179647,
+                        "val_ce_sample_weighted": 0.6620357382657199
+                      },
+                      "91-100": {
+                        "gradient_l2": 24.064243698120116,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7725000000000001,
+                        "train_loss": 2.394106370827248,
+                        "val_acc": 0.7629310344827587,
+                        "val_ce_original": 0.6431207185983657,
+                        "val_ce_sample_weighted": 0.6618450222344234
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 21.081972122192383,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7736413043478261,
+                      "train_loss": 2.4084698290660462,
+                      "val_acc": 0.7790948275862069,
+                      "val_ce_original": 0.643744573990504,
+                      "val_ce_sample_weighted": 0.6636016533292574
+                    },
+                    "selected_epoch": 94,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-S-BNCI2014001-seed13-outer7": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 30.672823333740233,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5591032608695652,
+                        "train_loss": 4.184246655168204,
+                        "val_acc": 0.593103448275862,
+                        "val_ce_original": 0.9998265957832337,
+                        "val_ce_sample_weighted": 1.011928515598692
+                      },
+                      "11-20": {
+                        "gradient_l2": 30.982712936401366,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.66875,
+                        "train_loss": 3.3402386299495035,
+                        "val_acc": 0.684698275862069,
+                        "val_ce_original": 0.8023277759552002,
+                        "val_ce_sample_weighted": 0.8187007809507435
+                      },
+                      "21-30": {
+                        "gradient_l2": 32.083852005004886,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7017391304347826,
+                        "train_loss": 3.046740101123678,
+                        "val_acc": 0.7112068965517242,
+                        "val_ce_original": 0.7485477693875631,
+                        "val_ce_sample_weighted": 0.7643638652974162
+                      },
+                      "81-90": {
+                        "gradient_l2": 27.531824111938477,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.768125,
+                        "train_loss": 2.453151512968129,
+                        "val_acc": 0.7487068965517242,
+                        "val_ce_original": 0.6455950214465459,
+                        "val_ce_sample_weighted": 0.6600470682670329
+                      },
+                      "91-100": {
+                        "gradient_l2": 25.546765899658205,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7683423913043479,
+                        "train_loss": 2.4228730812154966,
+                        "val_acc": 0.7487068965517242,
+                        "val_ce_original": 0.642905603547891,
+                        "val_ce_sample_weighted": 0.6581675191891605
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 22.980318069458008,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7619565217391304,
+                      "train_loss": 2.449206477609174,
+                      "val_acc": 0.7564655172413793,
+                      "val_ce_original": 0.6290259132782619,
+                      "val_ce_sample_weighted": 0.6439440245258397
+                    },
+                    "selected_epoch": 98,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  },
+                  "fit-S-BNCI2014001-seed13-outer8": {
+                    "by_window": {
+                      "1-10": {
+                        "gradient_l2": 31.59778881072998,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.5611684782608697,
+                        "train_loss": 4.17131858611929,
+                        "val_acc": 0.580926724137931,
+                        "val_ce_original": 1.0247240281105041,
+                        "val_ce_sample_weighted": 1.0280192356685112
+                      },
+                      "11-20": {
+                        "gradient_l2": 33.457009887695314,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6765217391304347,
+                        "train_loss": 3.26424762873814,
+                        "val_acc": 0.6855603448275862,
+                        "val_ce_original": 0.8081630257765452,
+                        "val_ce_sample_weighted": 0.8140138650762623
+                      },
+                      "21-30": {
+                        "gradient_l2": 30.089541625976562,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7129619565217391,
+                        "train_loss": 2.93532420848978,
+                        "val_acc": 0.7170258620689655,
+                        "val_ce_original": 0.738009432554245,
+                        "val_ce_sample_weighted": 0.7445384142727687
+                      },
+                      "81-90": {
+                        "gradient_l2": 29.53038921356201,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.773695652173913,
+                        "train_loss": 2.3602212192683383,
+                        "val_acc": 0.7524784482758621,
+                        "val_ce_original": 0.6645792299509048,
+                        "val_ce_sample_weighted": 0.671223722552431
+                      },
+                      "91-100": {
+                        "gradient_l2": 25.593803024291994,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7757065217391304,
+                        "train_loss": 2.2932214554013877,
+                        "val_acc": 0.7529094827586207,
+                        "val_ce_original": 0.669189012447993,
+                        "val_ce_sample_weighted": 0.6761506481417294
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 24.420673370361328,
+                      "learning_rate": 0.001,
+                      "train_acc": 0.7633152173913044,
+                      "train_loss": 2.5111135984289237,
+                      "val_acc": 0.7640086206896551,
+                      "val_ce_original": 0.6625571091969807,
+                      "val_ce_sample_weighted": 0.6690126647209299
+                    },
+                    "selected_epoch": 57,
+                    "spikes": {
+                      "train_loss": [],
+                      "val_ce_original": []
+                    }
+                  }
+                }
+              },
+              "disposition": "STOP_CROSS_GROUP_COST",
+              "fold_metrics": {
+                "seed12-outer0": {
+                  "F": {
+                    "brier": 0.4653508387084763,
+                    "confusion": [
+                      [
+                        73,
+                        26,
+                        26,
+                        19
+                      ],
+                      [
+                        20,
+                        105,
+                        8,
+                        11
+                      ],
+                      [
+                        5,
+                        12,
+                        101,
+                        26
+                      ],
+                      [
+                        4,
+                        7,
+                        30,
+                        103
+                      ]
+                    ],
+                    "correct": 382,
+                    "counts": [
+                      102,
+                      150,
+                      165,
+                      159
+                    ],
+                    "denominator": 576,
+                    "group": {
+                      "abs_hand_bias_pp": 6.25,
+                      "cross_errors_saved": -92,
+                      "feet_tongue_direct": 77.08333333333333,
+                      "foot_tongue_auc": 84.36535493827161,
+                      "group_accuracy": 84.02777777777777,
+                      "group_errors": 92,
+                      "hand_auc": 85.42631172839506,
+                      "hand_pred_pct": 43.75,
+                      "hand_to_other": 64,
+                      "left_hits": 73,
+                      "nll_group": 0.3340838520701202,
+                      "nll_within": 0.5496029333635776,
+                      "other_to_hand": 28,
+                      "right_hits": 105,
+                      "true_hand_direct": 77.43055555555556,
+                      "within_auc": 84.89583333333333,
+                      "within_blocked": 63,
+                      "within_correct": 445,
+                      "within_errors_saved": -102
+                    },
+                    "macro_f1_pct": 66.03428297229101,
+                    "minimum_count_errors": 42,
+                    "nll": 0.8836867854336978,
+                    "pairwise_auc": {
+                      "0-1": 0.8542631172839507,
+                      "0-2": 0.9390432098765432,
+                      "0-3": 0.9584780092592593,
+                      "1-2": 0.9424672067901234,
+                      "1-3": 0.9515817901234568,
+                      "2-3": 0.8436535493827161
+                    },
+                    "recall_pct": {
+                      "0": 50.69444444444444,
+                      "1": 72.91666666666667,
+                      "2": 70.13888888888889,
+                      "3": 71.52777777777777
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  },
+                  "M4": {
+                    "brier": 0.48381318822975516,
+                    "confusion": [
+                      [
+                        96,
+                        18,
+                        22,
+                        8
+                      ],
+                      [
+                        38,
+                        87,
+                        12,
+                        7
+                      ],
+                      [
+                        7,
+                        10,
+                        104,
+                        23
+                      ],
+                      [
+                        6,
+                        4,
+                        45,
+                        89
+                      ]
+                    ],
+                    "correct": 376,
+                    "counts": [
+                      147,
+                      119,
+                      183,
+                      127
+                    ],
+                    "denominator": 576,
+                    "group": {
+                      "abs_hand_bias_pp": 3.8194444444444446,
+                      "cross_errors_saved": -76,
+                      "feet_tongue_direct": 73.95833333333333,
+                      "foot_tongue_auc": 80.06847993827161,
+                      "group_accuracy": 86.80555555555556,
+                      "group_errors": 76,
+                      "hand_auc": 83.84934413580247,
+                      "hand_pred_pct": 46.18055555555556,
+                      "hand_to_other": 49,
+                      "left_hits": 96,
+                      "nll_group": 0.3237376744845831,
+                      "nll_within": 0.5461690523400476,
+                      "other_to_hand": 27,
+                      "right_hits": 87,
+                      "true_hand_direct": 73.95833333333333,
+                      "within_auc": 81.95891203703704,
+                      "within_blocked": 50,
+                      "within_correct": 426,
+                      "within_errors_saved": -124
+                    },
+                    "macro_f1_pct": 65.3575741946223,
+                    "minimum_count_errors": 42,
+                    "nll": 0.8699067268246308,
+                    "pairwise_auc": {
+                      "0-1": 0.8384934413580247,
+                      "0-2": 0.9637345679012346,
+                      "0-3": 0.9430459104938271,
+                      "1-2": 0.956983024691358,
+                      "1-3": 0.9664351851851852,
+                      "2-3": 0.8006847993827161
+                    },
+                    "recall_pct": {
+                      "0": 66.66666666666667,
+                      "1": 60.416666666666664,
+                      "2": 72.22222222222223,
+                      "3": 61.80555555555556
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  },
+                  "S": {
+                    "brier": 0.49492860653924037,
+                    "confusion": [
+                      [
+                        81,
+                        19,
+                        31,
+                        13
+                      ],
+                      [
+                        31,
+                        91,
+                        14,
+                        8
+                      ],
+                      [
+                        5,
+                        7,
+                        112,
+                        20
+                      ],
+                      [
+                        10,
+                        2,
+                        42,
+                        90
+                      ]
+                    ],
+                    "correct": 374,
+                    "counts": [
+                      127,
+                      119,
+                      199,
+                      131
+                    ],
+                    "denominator": 576,
+                    "group": {
+                      "abs_hand_bias_pp": 7.291666666666667,
+                      "cross_errors_saved": -90,
+                      "feet_tongue_direct": 75.69444444444444,
+                      "foot_tongue_auc": 83.03433641975309,
+                      "group_accuracy": 84.375,
+                      "group_errors": 90,
+                      "hand_auc": 85.08873456790124,
+                      "hand_pred_pct": 42.708333333333336,
+                      "hand_to_other": 66,
+                      "left_hits": 81,
+                      "nll_group": 0.338126344042905,
+                      "nll_within": 0.597689851370962,
+                      "other_to_hand": 24,
+                      "right_hits": 91,
+                      "true_hand_direct": 76.73611111111111,
+                      "within_auc": 84.06153549382717,
+                      "within_blocked": 65,
+                      "within_correct": 439,
+                      "within_errors_saved": -112
+                    },
+                    "macro_f1_pct": 64.93519665051262,
+                    "minimum_count_errors": 55,
+                    "nll": 0.9358161954138668,
+                    "pairwise_auc": {
+                      "0-1": 0.8508873456790124,
+                      "0-2": 0.9404899691358025,
+                      "0-3": 0.9340277777777778,
+                      "1-2": 0.9452160493827161,
+                      "1-3": 0.9528356481481481,
+                      "2-3": 0.8303433641975309
+                    },
+                    "recall_pct": {
+                      "0": 56.25,
+                      "1": 63.19444444444444,
+                      "2": 77.77777777777777,
+                      "3": 62.5
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  }
+                },
+                "seed12-outer1": {
+                  "F": {
+                    "brier": 0.685541609384308,
+                    "confusion": [
+                      [
+                        32,
+                        22,
+                        72,
+                        18
+                      ],
+                      [
+                        1,
+                        58,
+                        64,
+                        21
+                      ],
+                      [
+                        7,
+                        9,
+                        111,
+                        17
+                      ],
+                      [
+                        6,
+                        41,
+                        44,
+                        53
+                      ]
+                    ],
+                    "correct": 254,
+                    "counts": [
+                      46,
+                      130,
+                      291,
+                      109
+                    ],
+                    "denominator": 576,
+                    "group": {
+                      "abs_hand_bias_pp": 19.444444444444443,
+                      "cross_errors_saved": -238,
+                      "feet_tongue_direct": 71.52777777777777,
+                      "foot_tongue_auc": 83.69984567901234,
+                      "group_accuracy": 58.68055555555556,
+                      "group_errors": 238,
+                      "hand_auc": 84.68846450617283,
+                      "hand_pred_pct": 30.555555555555557,
+                      "hand_to_other": 175,
+                      "left_hits": 32,
+                      "nll_group": 0.7146417176053654,
+                      "nll_within": 0.5491991925411008,
+                      "other_to_hand": 63,
+                      "right_hits": 58,
+                      "true_hand_direct": 75.34722222222223,
+                      "within_auc": 84.1941550925926,
+                      "within_blocked": 169,
+                      "within_correct": 423,
+                      "within_errors_saved": -84
+                    },
+                    "macro_f1_pct": 42.23792322746879,
+                    "minimum_count_errors": 147,
+                    "nll": 1.2638409101464663,
+                    "pairwise_auc": {
+                      "0-1": 0.8468846450617284,
+                      "0-2": 0.7928722993827161,
+                      "0-3": 0.8294270833333334,
+                      "1-2": 0.8153452932098766,
+                      "1-3": 0.7516878858024691,
+                      "2-3": 0.8369984567901234
+                    },
+                    "recall_pct": {
+                      "0": 22.22222222222222,
+                      "1": 40.27777777777778,
+                      "2": 77.08333333333333,
+                      "3": 36.80555555555556
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  },
+                  "M4": {
+                    "brier": 0.6596043601476269,
+                    "confusion": [
+                      [
+                        31,
+                        19,
+                        62,
+                        32
+                      ],
+                      [
+                        11,
+                        48,
+                        54,
+                        31
+                      ],
+                      [
+                        8,
+                        13,
+                        102,
+                        21
+                      ],
+                      [
+                        8,
+                        26,
+                        30,
+                        80
+                      ]
+                    ],
+                    "correct": 261,
+                    "counts": [
+                      58,
+                      106,
+                      248,
+                      164
+                    ],
+                    "denominator": 576,
+                    "group": {
+                      "abs_hand_bias_pp": 21.52777777777778,
+                      "cross_errors_saved": -234,
+                      "feet_tongue_direct": 73.61111111111111,
+                      "foot_tongue_auc": 85.27199074074075,
+                      "group_accuracy": 59.375,
+                      "group_errors": 234,
+                      "hand_auc": 74.19945987654322,
+                      "hand_pred_pct": 28.47222222222222,
+                      "hand_to_other": 179,
+                      "left_hits": 31,
+                      "nll_group": 0.6872590431386669,
+                      "nll_within": 0.5519542591537575,
+                      "other_to_hand": 55,
+                      "right_hits": 48,
+                      "true_hand_direct": 67.01388888888889,
+                      "within_auc": 79.73572530864197,
+                      "within_blocked": 144,
+                      "within_correct": 405,
+                      "within_errors_saved": -81
+                    },
+                    "macro_f1_pct": 43.27048439537831,
+                    "minimum_count_errors": 124,
+                    "nll": 1.2392133022924243,
+                    "pairwise_auc": {
+                      "0-1": 0.7419945987654321,
+                      "0-2": 0.7590181327160493,
+                      "0-3": 0.7849633487654321,
+                      "1-2": 0.7803819444444444,
+                      "1-3": 0.7733410493827161,
+                      "2-3": 0.8527199074074074
+                    },
+                    "recall_pct": {
+                      "0": 21.52777777777778,
+                      "1": 33.333333333333336,
+                      "2": 70.83333333333333,
+                      "3": 55.55555555555556
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  },
+                  "S": {
+                    "brier": 0.6349404142521181,
+                    "confusion": [
+                      [
+                        28,
+                        19,
+                        68,
+                        29
+                      ],
+                      [
+                        3,
+                        77,
+                        45,
+                        19
+                      ],
+                      [
+                        7,
+                        9,
+                        100,
+                        28
+                      ],
+                      [
+                        7,
+                        32,
+                        28,
+                        77
+                      ]
+                    ],
+                    "correct": 282,
+                    "counts": [
+                      45,
+                      137,
+                      241,
+                      153
+                    ],
+                    "denominator": 576,
+                    "group": {
+                      "abs_hand_bias_pp": 18.40277777777778,
+                      "cross_errors_saved": -216,
+                      "feet_tongue_direct": 74.65277777777777,
+                      "foot_tongue_auc": 85.50829475308642,
+                      "group_accuracy": 62.5,
+                      "group_errors": 216,
+                      "hand_auc": 86.34741512345678,
+                      "hand_pred_pct": 31.59722222222222,
+                      "hand_to_other": 161,
+                      "left_hits": 28,
+                      "nll_group": 0.691837426603998,
+                      "nll_within": 0.5008353147570122,
+                      "other_to_hand": 55,
+                      "right_hits": 77,
+                      "true_hand_direct": 75.34722222222223,
+                      "within_auc": 85.92785493827161,
+                      "within_blocked": 150,
+                      "within_correct": 432,
+                      "within_errors_saved": -78
+                    },
+                    "macro_f1_pct": 47.05845097304172,
+                    "minimum_count_errors": 106,
+                    "nll": 1.19267274136101,
+                    "pairwise_auc": {
+                      "0-1": 0.8634741512345679,
+                      "0-2": 0.7583912037037037,
+                      "0-3": 0.8239293981481481,
+                      "1-2": 0.8440393518518519,
+                      "1-3": 0.8093653549382716,
+                      "2-3": 0.8550829475308642
+                    },
+                    "recall_pct": {
+                      "0": 19.444444444444443,
+                      "1": 53.47222222222222,
+                      "2": 69.44444444444444,
+                      "3": 53.47222222222222
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  }
+                },
+                "seed12-outer2": {
+                  "F": {
+                    "brier": 0.34687508651254184,
+                    "confusion": [
+                      [
+                        112,
+                        2,
+                        24,
+                        6
+                      ],
+                      [
+                        20,
+                        69,
+                        45,
+                        10
+                      ],
+                      [
+                        10,
+                        5,
+                        124,
+                        5
+                      ],
+                      [
+                        9,
+                        3,
+                        10,
+                        122
+                      ]
+                    ],
+                    "correct": 427,
+                    "counts": [
+                      151,
+                      79,
+                      203,
+                      143
+                    ],
+                    "denominator": 576,
+                    "group": {
+                      "abs_hand_bias_pp": 10.069444444444445,
+                      "cross_errors_saved": -112,
+                      "feet_tongue_direct": 94.09722222222223,
+                      "foot_tongue_auc": 98.03722993827161,
+                      "group_accuracy": 80.55555555555556,
+                      "group_errors": 112,
+                      "hand_auc": 93.98148148148148,
+                      "hand_pred_pct": 39.93055555555556,
+                      "hand_to_other": 85,
+                      "left_hits": 112,
+                      "nll_group": 0.3767040007894773,
+                      "nll_within": 0.2885269790749849,
+                      "other_to_hand": 27,
+                      "right_hits": 69,
+                      "true_hand_direct": 83.33333333333333,
+                      "within_auc": 96.00935570987654,
+                      "within_blocked": 84,
+                      "within_correct": 511,
+                      "within_errors_saved": -37
+                    },
+                    "macro_f1_pct": 73.57569342459315,
+                    "minimum_count_errors": 66,
+                    "nll": 0.6652309798644622,
+                    "pairwise_auc": {
+                      "0-1": 0.9398148148148148,
+                      "0-2": 0.9622395833333334,
+                      "0-3": 0.9789255401234568,
+                      "1-2": 0.9449266975308642,
+                      "1-3": 0.9727527006172839,
+                      "2-3": 0.9803722993827161
+                    },
+                    "recall_pct": {
+                      "0": 77.77777777777777,
+                      "1": 47.916666666666664,
+                      "2": 86.11111111111111,
+                      "3": 84.72222222222223
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  },
+                  "M4": {
+                    "brier": 0.31809210157890067,
+                    "confusion": [
+                      [
+                        122,
+                        5,
+                        12,
+                        5
+                      ],
+                      [
+                        37,
+                        83,
+                        17,
+                        7
+                      ],
+                      [
+                        15,
+                        2,
+                        123,
+                        4
+                      ],
+                      [
+                        10,
+                        5,
+                        10,
+                        119
+                      ]
+                    ],
+                    "correct": 447,
+                    "counts": [
+                      184,
+                      95,
+                      162,
+                      135
+                    ],
+                    "denominator": 576,
+                    "group": {
+                      "abs_hand_bias_pp": 1.5625,
+                      "cross_errors_saved": -73,
+                      "feet_tongue_direct": 92.70833333333333,
+                      "foot_tongue_auc": 97.82986111111111,
+                      "group_accuracy": 87.32638888888889,
+                      "group_errors": 73,
+                      "hand_auc": 94.05864197530865,
+                      "hand_pred_pct": 48.4375,
+                      "hand_to_other": 41,
+                      "left_hits": 122,
+                      "nll_group": 0.3043580398944899,
+                      "nll_within": 0.29286565372877554,
+                      "other_to_hand": 32,
+                      "right_hits": 83,
+                      "true_hand_direct": 82.98611111111111,
+                      "within_auc": 95.94425154320987,
+                      "within_blocked": 59,
+                      "within_correct": 506,
+                      "within_errors_saved": -56
+                    },
+                    "macro_f1_pct": 77.38578180224967,
+                    "minimum_count_errors": 58,
+                    "nll": 0.5972236936232656,
+                    "pairwise_auc": {
+                      "0-1": 0.9405864197530864,
+                      "0-2": 0.9762249228395061,
+                      "0-3": 0.9795524691358025,
+                      "1-2": 0.9810956790123457,
+                      "1-3": 0.9814332561728395,
+                      "2-3": 0.9782986111111112
+                    },
+                    "recall_pct": {
+                      "0": 84.72222222222223,
+                      "1": 57.638888888888886,
+                      "2": 85.41666666666667,
+                      "3": 82.63888888888889
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  },
+                  "S": {
+                    "brier": 0.32813831541599525,
+                    "confusion": [
+                      [
+                        109,
+                        7,
+                        24,
+                        4
+                      ],
+                      [
+                        12,
+                        84,
+                        41,
+                        7
+                      ],
+                      [
+                        2,
+                        3,
+                        137,
+                        2
+                      ],
+                      [
+                        6,
+                        11,
+                        11,
+                        116
+                      ]
+                    ],
+                    "correct": 446,
+                    "counts": [
+                      129,
+                      105,
+                      213,
+                      129
+                    ],
+                    "denominator": 576,
+                    "group": {
+                      "abs_hand_bias_pp": 9.375,
+                      "cross_errors_saved": -98,
+                      "feet_tongue_direct": 93.75,
+                      "foot_tongue_auc": 98.72685185185185,
+                      "group_accuracy": 82.98611111111111,
+                      "group_errors": 98,
+                      "hand_auc": 93.59085648148148,
+                      "hand_pred_pct": 40.625,
+                      "hand_to_other": 76,
+                      "left_hits": 109,
+                      "nll_group": 0.378936789201144,
+                      "nll_within": 0.24892443498362557,
+                      "other_to_hand": 22,
+                      "right_hits": 84,
+                      "true_hand_direct": 86.11111111111111,
+                      "within_auc": 96.15885416666667,
+                      "within_blocked": 72,
+                      "within_correct": 518,
+                      "within_errors_saved": -32
+                    },
+                    "macro_f1_pct": 77.2639361583373,
+                    "minimum_count_errors": 69,
+                    "nll": 0.6278612241847694,
+                    "pairwise_auc": {
+                      "0-1": 0.9359085648148148,
+                      "0-2": 0.9765625,
+                      "0-3": 0.9768036265432098,
+                      "1-2": 0.9470968364197531,
+                      "1-3": 0.970679012345679,
+                      "2-3": 0.9872685185185185
+                    },
+                    "recall_pct": {
+                      "0": 75.69444444444444,
+                      "1": 58.333333333333336,
+                      "2": 95.13888888888889,
+                      "3": 80.55555555555556
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  }
+                },
+                "seed12-outer3": {
+                  "F": {
+                    "brier": 0.6069305391903526,
+                    "confusion": [
+                      [
+                        81,
+                        20,
+                        43,
+                        0
+                      ],
+                      [
+                        17,
+                        90,
+                        35,
+                        2
+                      ],
+                      [
+                        15,
+                        28,
+                        97,
+                        4
+                      ],
+                      [
+                        17,
+                        47,
+                        38,
+                        42
+                      ]
+                    ],
+                    "correct": 310,
+                    "counts": [
+                      130,
+                      185,
+                      213,
+                      48
+                    ],
+                    "denominator": 576,
+                    "group": {
+                      "abs_hand_bias_pp": 4.6875,
+                      "cross_errors_saved": -187,
+                      "feet_tongue_direct": 73.95833333333333,
+                      "foot_tongue_auc": 88.89853395061728,
+                      "group_accuracy": 67.53472222222223,
+                      "group_errors": 187,
+                      "hand_auc": 87.0949074074074,
+                      "hand_pred_pct": 54.6875,
+                      "hand_to_other": 80,
+                      "left_hits": 81,
+                      "nll_group": 0.6054158705519634,
+                      "nll_within": 0.5364552715349791,
+                      "other_to_hand": 107,
+                      "right_hits": 90,
+                      "true_hand_direct": 80.20833333333333,
+                      "within_auc": 87.99672067901234,
+                      "within_blocked": 134,
+                      "within_correct": 444,
+                      "within_errors_saved": -79
+                    },
+                    "macro_f1_pct": 52.98176762163166,
+                    "minimum_count_errors": 110,
+                    "nll": 1.1418711420869425,
+                    "pairwise_auc": {
+                      "0-1": 0.8709490740740741,
+                      "0-2": 0.8440875771604939,
+                      "0-3": 0.9365837191358025,
+                      "1-2": 0.8218557098765432,
+                      "1-3": 0.8551311728395061,
+                      "2-3": 0.8889853395061729
+                    },
+                    "recall_pct": {
+                      "0": 56.25,
+                      "1": 62.5,
+                      "2": 67.36111111111111,
+                      "3": 29.166666666666668
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  },
+                  "M4": {
+                    "brier": 0.5988502693367953,
+                    "confusion": [
+                      [
+                        63,
+                        30,
+                        48,
+                        3
+                      ],
+                      [
+                        13,
+                        88,
+                        39,
+                        4
+                      ],
+                      [
+                        14,
+                        23,
+                        100,
+                        7
+                      ],
+                      [
+                        6,
+                        42,
+                        47,
+                        49
+                      ]
+                    ],
+                    "correct": 300,
+                    "counts": [
+                      96,
+                      183,
+                      234,
+                      63
+                    ],
+                    "denominator": 576,
+                    "group": {
+                      "abs_hand_bias_pp": 1.5625,
+                      "cross_errors_saved": -179,
+                      "feet_tongue_direct": 73.26388888888889,
+                      "foot_tongue_auc": 86.1496913580247,
+                      "group_accuracy": 68.92361111111111,
+                      "group_errors": 179,
+                      "hand_auc": 83.42496141975309,
+                      "hand_pred_pct": 48.4375,
+                      "hand_to_other": 94,
+                      "left_hits": 63,
+                      "nll_group": 0.5564993394404184,
+                      "nll_within": 0.5285932056751562,
+                      "other_to_hand": 85,
+                      "right_hits": 88,
+                      "true_hand_direct": 75.34722222222223,
+                      "within_auc": 84.78732638888889,
+                      "within_blocked": 128,
+                      "within_correct": 428,
+                      "within_errors_saved": -97
+                    },
+                    "macro_f1_pct": 51.6439195121385,
+                    "minimum_count_errors": 129,
+                    "nll": 1.0850925451155744,
+                    "pairwise_auc": {
+                      "0-1": 0.8342496141975309,
+                      "0-2": 0.8097993827160493,
+                      "0-3": 0.9294945987654321,
+                      "1-2": 0.8411940586419753,
+                      "1-3": 0.8888406635802469,
+                      "2-3": 0.8614969135802469
+                    },
+                    "recall_pct": {
+                      "0": 43.75,
+                      "1": 61.111111111111114,
+                      "2": 69.44444444444444,
+                      "3": 34.02777777777778
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  },
+                  "S": {
+                    "brier": 0.5917755979358268,
+                    "confusion": [
+                      [
+                        90,
+                        14,
+                        40,
+                        0
+                      ],
+                      [
+                        37,
+                        69,
+                        33,
+                        5
+                      ],
+                      [
+                        19,
+                        20,
+                        102,
+                        3
+                      ],
+                      [
+                        31,
+                        22,
+                        36,
+                        55
+                      ]
+                    ],
+                    "correct": 316,
+                    "counts": [
+                      177,
+                      125,
+                      211,
+                      63
+                    ],
+                    "denominator": 576,
+                    "group": {
+                      "abs_hand_bias_pp": 2.4305555555555554,
+                      "cross_errors_saved": -170,
+                      "feet_tongue_direct": 78.125,
+                      "foot_tongue_auc": 90.0511188271605,
+                      "group_accuracy": 70.48611111111111,
+                      "group_errors": 170,
+                      "hand_auc": 85.98090277777777,
+                      "hand_pred_pct": 52.43055555555556,
+                      "hand_to_other": 78,
+                      "left_hits": 90,
+                      "nll_group": 0.5706486242506714,
+                      "nll_within": 0.5141569379644806,
+                      "other_to_hand": 92,
+                      "right_hits": 69,
+                      "true_hand_direct": 76.73611111111111,
+                      "within_auc": 88.01601080246914,
+                      "within_blocked": 130,
+                      "within_correct": 446,
+                      "within_errors_saved": -90
+                    },
+                    "macro_f1_pct": 54.495191736881935,
+                    "minimum_count_errors": 100,
+                    "nll": 1.084805562215152,
+                    "pairwise_auc": {
+                      "0-1": 0.8598090277777778,
+                      "0-2": 0.843798225308642,
+                      "0-3": 0.9376929012345679,
+                      "1-2": 0.8287519290123457,
+                      "1-3": 0.8858989197530864,
+                      "2-3": 0.9005111882716049
+                    },
+                    "recall_pct": {
+                      "0": 62.5,
+                      "1": 47.916666666666664,
+                      "2": 70.83333333333333,
+                      "3": 38.19444444444444
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  }
+                },
+                "seed12-outer4": {
+                  "F": {
+                    "brier": 0.5766642780367001,
+                    "confusion": [
+                      [
+                        131,
+                        10,
+                        0,
+                        3
+                      ],
+                      [
+                        9,
+                        127,
+                        0,
+                        8
+                      ],
+                      [
+                        50,
+                        52,
+                        38,
+                        4
+                      ],
+                      [
+                        56,
+                        67,
+                        0,
+                        21
+                      ]
+                    ],
+                    "correct": 317,
+                    "counts": [
+                      246,
+                      256,
+                      38,
+                      36
+                    ],
+                    "denominator": 576,
+                    "group": {
+                      "abs_hand_bias_pp": 37.15277777777778,
+                      "cross_errors_saved": -236,
+                      "feet_tongue_direct": 84.375,
+                      "foot_tongue_auc": 91.54610339506173,
+                      "group_accuracy": 59.02777777777778,
+                      "group_errors": 236,
+                      "hand_auc": 97.93595679012346,
+                      "hand_pred_pct": 87.15277777777777,
+                      "hand_to_other": 11,
+                      "left_hits": 131,
+                      "nll_group": 0.8046855518617028,
+                      "nll_within": 0.30873718108913084,
+                      "other_to_hand": 225,
+                      "right_hits": 127,
+                      "true_hand_direct": 92.70833333333333,
+                      "within_auc": 94.7410300925926,
+                      "within_blocked": 193,
+                      "within_correct": 510,
+                      "within_errors_saved": -23
+                    },
+                    "macro_f1_pct": 48.94276556776557,
+                    "minimum_count_errors": 214,
+                    "nll": 1.1134227329508335,
+                    "pairwise_auc": {
+                      "0-1": 0.9793595679012346,
+                      "0-2": 0.9342689043209876,
+                      "0-3": 0.8904320987654321,
+                      "1-2": 0.9305555555555556,
+                      "1-3": 0.8082079475308642,
+                      "2-3": 0.9154610339506173
+                    },
+                    "recall_pct": {
+                      "0": 90.97222222222223,
+                      "1": 88.19444444444444,
+                      "2": 26.38888888888889,
+                      "3": 14.583333333333334
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  },
+                  "M4": {
+                    "brier": 0.6503755612281069,
+                    "confusion": [
+                      [
+                        135,
+                        9,
+                        0,
+                        0
+                      ],
+                      [
+                        27,
+                        115,
+                        0,
+                        2
+                      ],
+                      [
+                        70,
+                        48,
+                        25,
+                        1
+                      ],
+                      [
+                        74,
+                        64,
+                        0,
+                        6
+                      ]
+                    ],
+                    "correct": 281,
+                    "counts": [
+                      306,
+                      236,
+                      25,
+                      9
+                    ],
+                    "denominator": 576,
+                    "group": {
+                      "abs_hand_bias_pp": 44.09722222222222,
+                      "cross_errors_saved": -258,
+                      "feet_tongue_direct": 78.81944444444444,
+                      "foot_tongue_auc": 89.36149691358025,
+                      "group_accuracy": 55.208333333333336,
+                      "group_errors": 258,
+                      "hand_auc": 94.78202160493827,
+                      "hand_pred_pct": 94.09722222222223,
+                      "hand_to_other": 2,
+                      "left_hits": 135,
+                      "nll_group": 0.8830944855217092,
+                      "nll_within": 0.40007646449494494,
+                      "other_to_hand": 256,
+                      "right_hits": 115,
+                      "true_hand_direct": 87.5,
+                      "within_auc": 92.07175925925925,
+                      "within_blocked": 198,
+                      "within_correct": 479,
+                      "within_errors_saved": -37
+                    },
+                    "macro_f1_pct": 39.48881296523592,
+                    "minimum_count_errors": 254,
+                    "nll": 1.2831709500166542,
+                    "pairwise_auc": {
+                      "0-1": 0.9478202160493827,
+                      "0-2": 0.9321469907407407,
+                      "0-3": 0.8043499228395061,
+                      "1-2": 0.91015625,
+                      "1-3": 0.8030960648148148,
+                      "2-3": 0.8936149691358025
+                    },
+                    "recall_pct": {
+                      "0": 93.75,
+                      "1": 79.86111111111111,
+                      "2": 17.36111111111111,
+                      "3": 4.166666666666667
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  },
+                  "S": {
+                    "brier": 0.5373225672277282,
+                    "confusion": [
+                      [
+                        132,
+                        7,
+                        2,
+                        3
+                      ],
+                      [
+                        14,
+                        114,
+                        3,
+                        13
+                      ],
+                      [
+                        43,
+                        38,
+                        56,
+                        7
+                      ],
+                      [
+                        53,
+                        57,
+                        3,
+                        31
+                      ]
+                    ],
+                    "correct": 333,
+                    "counts": [
+                      242,
+                      216,
+                      64,
+                      54
+                    ],
+                    "denominator": 576,
+                    "group": {
+                      "abs_hand_bias_pp": 29.51388888888889,
+                      "cross_errors_saved": -212,
+                      "feet_tongue_direct": 83.33333333333333,
+                      "foot_tongue_auc": 92.07658179012346,
+                      "group_accuracy": 63.19444444444444,
+                      "group_errors": 212,
+                      "hand_auc": 97.8346836419753,
+                      "hand_pred_pct": 79.51388888888889,
+                      "hand_to_other": 21,
+                      "left_hits": 132,
+                      "nll_group": 0.7208803170690399,
+                      "nll_within": 0.31932270466481755,
+                      "other_to_hand": 191,
+                      "right_hits": 114,
+                      "true_hand_direct": 90.97222222222223,
+                      "within_auc": 94.95563271604938,
+                      "within_blocked": 169,
+                      "within_correct": 502,
+                      "within_errors_saved": -31
+                    },
+                    "macro_f1_pct": 54.221600219009545,
+                    "minimum_count_errors": 170,
+                    "nll": 1.0402030217338574,
+                    "pairwise_auc": {
+                      "0-1": 0.9783468364197531,
+                      "0-2": 0.9345100308641975,
+                      "0-3": 0.8785686728395061,
+                      "1-2": 0.9240451388888888,
+                      "1-3": 0.7986111111111112,
+                      "2-3": 0.9207658179012346
+                    },
+                    "recall_pct": {
+                      "0": 91.66666666666667,
+                      "1": 79.16666666666667,
+                      "2": 38.888888888888886,
+                      "3": 21.52777777777778
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  }
+                },
+                "seed12-outer5": {
+                  "F": {
+                    "brier": 0.8401759026981321,
+                    "confusion": [
+                      [
+                        54,
+                        4,
+                        21,
+                        65
+                      ],
+                      [
+                        6,
+                        15,
+                        38,
+                        85
+                      ],
+                      [
+                        5,
+                        4,
+                        85,
+                        50
+                      ],
+                      [
+                        6,
+                        1,
+                        9,
+                        128
+                      ]
+                    ],
+                    "correct": 282,
+                    "counts": [
+                      71,
+                      24,
+                      153,
+                      328
+                    ],
+                    "denominator": 576,
+                    "group": {
+                      "abs_hand_bias_pp": 33.50694444444444,
+                      "cross_errors_saved": -225,
+                      "feet_tongue_direct": 76.04166666666667,
+                      "foot_tongue_auc": 85.23823302469135,
+                      "group_accuracy": 60.9375,
+                      "group_errors": 225,
+                      "hand_auc": 91.14101080246914,
+                      "hand_pred_pct": 16.493055555555557,
+                      "hand_to_other": 209,
+                      "left_hits": 54,
+                      "nll_group": 1.6947616209917666,
+                      "nll_within": 0.7270630405616224,
+                      "other_to_hand": 16,
+                      "right_hits": 15,
+                      "true_hand_direct": 84.375,
+                      "within_auc": 88.18962191358025,
+                      "within_blocked": 180,
+                      "within_correct": 462,
+                      "within_errors_saved": -69
+                    },
+                    "macro_f1_pct": 44.891511592832046,
+                    "minimum_count_errors": 193,
+                    "nll": 2.421824661553389,
+                    "pairwise_auc": {
+                      "0-1": 0.9114101080246914,
+                      "0-2": 0.8620756172839507,
+                      "0-3": 0.876977237654321,
+                      "1-2": 0.8126446759259259,
+                      "1-3": 0.816358024691358,
+                      "2-3": 0.8523823302469136
+                    },
+                    "recall_pct": {
+                      "0": 37.5,
+                      "1": 10.416666666666666,
+                      "2": 59.02777777777778,
+                      "3": 88.88888888888889
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  },
+                  "M4": {
+                    "brier": 0.833644375283319,
+                    "confusion": [
+                      [
+                        33,
+                        9,
+                        41,
+                        61
+                      ],
+                      [
+                        6,
+                        31,
+                        42,
+                        65
+                      ],
+                      [
+                        6,
+                        3,
+                        90,
+                        45
+                      ],
+                      [
+                        7,
+                        3,
+                        23,
+                        111
+                      ]
+                    ],
+                    "correct": 265,
+                    "counts": [
+                      52,
+                      46,
+                      196,
+                      282
+                    ],
+                    "denominator": 576,
+                    "group": {
+                      "abs_hand_bias_pp": 32.986111111111114,
+                      "cross_errors_saved": -228,
+                      "feet_tongue_direct": 74.30555555555556,
+                      "foot_tongue_auc": 80.08777006172839,
+                      "group_accuracy": 60.416666666666664,
+                      "group_errors": 228,
+                      "hand_auc": 85.11284722222223,
+                      "hand_pred_pct": 17.01388888888889,
+                      "hand_to_other": 209,
+                      "left_hits": 33,
+                      "nll_group": 1.4178170119288294,
+                      "nll_within": 0.79521832841835,
+                      "other_to_hand": 19,
+                      "right_hits": 31,
+                      "true_hand_direct": 76.04166666666667,
+                      "within_auc": 82.6003086419753,
+                      "within_blocked": 168,
+                      "within_correct": 433,
+                      "within_errors_saved": -83
+                    },
+                    "macro_f1_pct": 42.839725215512445,
+                    "minimum_count_errors": 190,
+                    "nll": 2.213035340347179,
+                    "pairwise_auc": {
+                      "0-1": 0.8511284722222222,
+                      "0-2": 0.8559992283950617,
+                      "0-3": 0.8387827932098766,
+                      "1-2": 0.8045428240740741,
+                      "1-3": 0.7924382716049383,
+                      "2-3": 0.8008777006172839
+                    },
+                    "recall_pct": {
+                      "0": 22.916666666666668,
+                      "1": 21.52777777777778,
+                      "2": 62.5,
+                      "3": 77.08333333333333
+                    },
+                    "truth": [
+                      144,
+                      144,
+                      144,
+                      144
+                    ]
+                  },
+                  "S": {
+                    "brier": 0.8339581892675588,
+                    "confusion": [
+                      [
+                        39,
+                        4,
+                        26,
+                        75
+                      ],
+                      [
+                        4,
+                        22,
+                        47,
+                        71
+                      ],
+                      [
+                        5,
+                        5,
+                        88,
+                        46
+                      ],
+                      [
+                        5,
+                        1,
+                        13,
+                        125
+                      ]
+                    ],
+                    "correct": 274,
+                    "counts": [
+                      53,
+                      32,
+                      174,
+                      317
+                    ],
+                    "denominator": 576,
+                    "group": {
+                      "abs_hand_bias_pp": 35.24305555555556,
+                      "cross_errors_saved": -235,
+                      "feet_tongue_direct": 77.43055555555556,
+                      "foot_tongue_auc": 86.12557870370371,
+                      "group_accuracy": 59.201388888888886,
+                      "group_errors": 235,
+                      "hand_auc": 92.52025462962963,
+                      "hand_pred_pct": 14.756944444444445,
+                      "hand_to_other": 219,
+                      "left_hits": 39,
+                      "nll_group": 1.8540512849765958,
+                      "nll_within": 0.6273179424939865,
+                      "other_to_hand": 16,
+                      "right_hits": 22,
+                      "true_hand_direct": 85.76388888888889,
+                      "within_auc": 89.32291666666667,
                       "within_blocked": 196,
                       "within_correct": 470,
                       "within_errors_saved": -67
@@ -8246,4546 +12286,5 @@
                       "raw_loss_parts": [
                         [
                           1.0243240594863892,
-                          0.8559436798095703
-                        ],
-                        [
-                          1.5135397911071777,
-                          1.56698739528656
-                        ]
-                      ],
-                      "reconstructed_loss_error": 2.384185791015625e-07,
-                      "route_common_abs": [
-                        0.012340343557298183,
-                        0.013978485018014908,
-                        0.015155319822952151,
-                        0.01142653333954513
-                      ],
-                      "route_gradient_error": 1.862645149230957e-09,
-                      "within_coarse_share": 0.5
-                    }
-                  ],
-                  "fit-G-BNCI2014001-seed14-outer0": [
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 8.700153233326429,
-                      "detail_logit_rms": 0.0,
-                      "detail_rms": 0.9995693887103632,
-                      "detail_weight": 0.0,
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.08958547562360764,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        6.499921131253068,
-                        1.65460281811162,
-                        10.724096812953773,
-                        3.0219228684851123
-                      ],
-                      "head_grad_cos": [
-                        0.4191726025763626,
-                        0.42226993174779537,
-                        0.441700442710783
-                      ],
-                      "loss_by_route": [
-                        1.4154365062713623,
-                        1.386972427368164,
-                        1.4182049036026,
-                        1.391986608505249
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          2.7844996452331543,
-                          2.8281006813049316
-                        ],
-                        [
-                          2.7844996452331543,
-                          2.8281006813049316
-                        ]
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.009616712108254433,
-                        0.010542616015300155,
-                        0.009954223409295082,
-                        0.009643624071031809
-                      ],
-                      "route_gradient_error": 1.862645149230957e-09,
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 8.470976979929935,
-                      "detail_logit_rms": 0.6322410680667817,
-                      "detail_rms": 0.9995799268666877,
-                      "detail_weight": 0.6326043210774737,
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.073152557015419,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        7.201497883382289,
-                        1.9870278600415372,
-                        19.834322516267765,
-                        2.442627555328248
-                      ],
-                      "head_grad_cos": [
-                        0.38952091304633585,
-                        0.3958131568901746,
-                        0.42379784635992523
-                      ],
-                      "loss_by_route": [
-                        1.1472052335739136,
-                        1.1199440956115723,
-                        1.0976394414901733,
-                        1.111541986465454
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          2.3943634033203125,
-                          2.0420525074005127
-                        ],
-                        [
-                          2.4741930961608887,
-                          2.3308322429656982
-                        ]
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.012592248618602753,
-                        0.011085394769906998,
-                        0.012099782470613718,
-                        0.012545936740934849
-                      ],
-                      "route_gradient_error": 2.7939677238464355e-09,
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 4.677455582274495,
-                      "detail_logit_rms": 1.1390950318488346,
-                      "detail_rms": 0.9993694344956285,
-                      "detail_weight": 1.1979669848381322,
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.04637879878282547,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        8.199155962959528,
-                        1.5160042179079551,
-                        8.823142814945847,
-                        1.2594386268008284
-                      ],
-                      "head_grad_cos": [
-                        0.17471856632587374,
-                        0.2227767699287681,
-                        0.2981720983250198
-                      ],
-                      "loss_by_route": [
-                        0.7671506404876709,
-                        0.7334160804748535,
-                        0.5585595369338989,
-                        0.6106146574020386
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          1.6702848672866821,
-                          0.9120205044746399
-                        ],
-                        [
-                          1.8451560735702515,
-                          1.4559646844863892
-                        ]
-                      ],
-                      "reconstructed_loss_error": 2.384185791015625e-07,
-                      "route_common_abs": [
-                        0.012993495911359787,
-                        0.014767337590456009,
-                        0.013542209315346554,
-                        0.01281389148789458
-                      ],
-                      "route_gradient_error": 1.988837539101951e-09,
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 4.214790854002147,
-                      "detail_logit_rms": 1.1339488200530046,
-                      "detail_rms": 0.9992419788239914,
-                      "detail_weight": 1.3470661724505206,
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.038514964282512665,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        10.404262559092935,
-                        1.543861452759507,
-                        13.078963645333522,
-                        0.879601394860693
-                      ],
-                      "head_grad_cos": [
-                        0.17390745373951577,
-                        0.11118312264766515,
-                        0.331256173917844
-                      ],
-                      "loss_by_route": [
-                        0.6759567260742188,
-                        0.5415536165237427,
-                        0.7472916841506958,
-                        0.66363924741745
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          1.8065963983535767,
-                          0.6825848817825317
-                        ],
-                        [
-                          2.085116386413574,
-                          1.312103509902954
-                        ]
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.015353588736616075,
-                        0.015195287647657096,
-                        0.015591775299981236,
-                        0.015522934394539334
-                      ],
-                      "route_gradient_error": 1.862645149230957e-09,
-                      "within_coarse_share": 0.0
-                    }
-                  ],
-                  "fit-G-BNCI2014001-seed14-outer1": [
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 8.679153319908831,
-                      "detail_logit_rms": 0.0,
-                      "detail_rms": 0.9995980119172385,
-                      "detail_weight": 0.0,
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.08962290734052658,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        6.4925105668173,
-                        1.6742883213150455,
-                        10.876366111765602,
-                        3.08248602307394
-                      ],
-                      "head_grad_cos": [
-                        0.428381207288089,
-                        0.42582427190591965,
-                        0.45557331700435216
-                      ],
-                      "loss_by_route": [
-                        1.4124724864959717,
-                        1.3801605701446533,
-                        1.4163849353790283,
-                        1.3947968482971191
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          2.7728679180145264,
-                          2.830946922302246
-                        ],
-                        [
-                          2.7728679180145264,
-                          2.830946922302246
-                        ]
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.009614423383027315,
-                        0.01050666393712163,
-                        0.009919836884364486,
-                        0.009604361839592457
-                      ],
-                      "route_gradient_error": 2.7939677238464355e-09,
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 8.019666067305312,
-                      "detail_logit_rms": 0.6431890871249594,
-                      "detail_rms": 0.9996523481311668,
-                      "detail_weight": 0.6147292257684848,
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.07063845545053482,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        8.851562082172562,
-                        2.5339470089208285,
-                        27.610347489672908,
-                        2.423560281999187
-                      ],
-                      "head_grad_cos": [
-                        0.38422430621982795,
-                        0.4272123127314629,
-                        0.4359963722288066
-                      ],
-                      "loss_by_route": [
-                        1.057652473449707,
-                        1.0939713716506958,
-                        1.0761661529541016,
-                        1.119102954864502
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          2.4144325256347656,
-                          1.9260566234588623
-                        ],
-                        [
-                          2.4272401332855225,
-                          2.3468637466430664
-                        ]
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.013480727793648839,
-                        0.012755827512592077,
-                        0.012543444754555821,
-                        0.01286351215094328
-                      ],
-                      "route_gradient_error": 1.862645149230957e-09,
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 4.556159092632799,
-                      "detail_logit_rms": 1.0436936296993478,
-                      "detail_rms": 0.9992878374388503,
-                      "detail_weight": 1.1382399125735703,
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.04404139518737793,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        7.611320862348806,
-                        1.3022663798184855,
-                        9.804421985959829,
-                        1.1511543531703679
-                      ],
-                      "head_grad_cos": [
-                        0.13035111783647346,
-                        0.07933118424993055,
-                        0.18164864104373463
-                      ],
-                      "loss_by_route": [
-                        0.6172685623168945,
-                        0.5985034704208374,
-                        0.4994755983352661,
-                        0.5796817541122437
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          1.3384606838226318,
-                          0.8496447801589966
-                        ],
-                        [
-                          1.5521085262298584,
-                          1.3232121467590332
-                        ]
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.013327436987310648,
-                        0.01485949382185936,
-                        0.012898057233542204,
-                        0.01412486145272851
-                      ],
-                      "route_gradient_error": 1.862645149230957e-09,
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 3.9967747161719687,
-                      "detail_logit_rms": 1.0833778763718587,
-                      "detail_rms": 0.9992314930974264,
-                      "detail_weight": 1.285257453741433,
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.03911714628338814,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        12.195384903316974,
-                        1.6983841857567727,
-                        9.058351738798327,
-                        0.7815417023161237
-                      ],
-                      "head_grad_cos": [
-                        0.4570180427722805,
-                        0.2864429822209413,
-                        0.41426650335818355
-                      ],
-                      "loss_by_route": [
-                        0.6111363768577576,
-                        0.5537786483764648,
-                        0.623233437538147,
-                        0.6206473112106323
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          1.5801377296447754,
-                          0.652567982673645
-                        ],
-                        [
-                          1.9323177337646484,
-                          1.0979911088943481
-                        ]
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.015380972254718017,
-                        0.011228827759623528,
-                        0.014026594115421176,
-                        0.015475964755751193
-                      ],
-                      "route_gradient_error": 1.8917489796876907e-09,
-                      "within_coarse_share": 0.0
-                    }
-                  ],
-                  "fit-G-BNCI2014001-seed14-outer2": [
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 8.950794639444007,
-                      "detail_logit_rms": 0.0,
-                      "detail_rms": 0.9996045546119134,
-                      "detail_weight": 0.0,
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.08970877528190613,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        7.156608466944705,
-                        1.685353954287381,
-                        10.193297237602952,
-                        3.0173597809083517
-                      ],
-                      "head_grad_cos": [
-                        0.42805813526536074,
-                        0.4161869393019314,
-                        0.450329335970884
-                      ],
-                      "loss_by_route": [
-                        1.4162343740463257,
-                        1.3816807270050049,
-                        1.4183778762817383,
-                        1.3925981521606445
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          2.773362398147583,
-                          2.835528612136841
-                        ],
-                        [
-                          2.773362398147583,
-                          2.835528612136841
-                        ]
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.009641074808314443,
-                        0.010539619950577617,
-                        0.009968492668122053,
-                        0.009614820592105389
-                      ],
-                      "route_gradient_error": 1.862645149230957e-09,
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 8.827501526682008,
-                      "detail_logit_rms": 0.5747005044083644,
-                      "detail_rms": 0.9996898381662187,
-                      "detail_weight": 0.5948387710859052,
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.0781717523932457,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        5.550511211362743,
-                        2.5876571285686247,
-                        21.5358915290552,
-                        2.6005995266456092
-                      ],
-                      "head_grad_cos": [
-                        0.41337961928873435,
-                        0.4261357323170844,
-                        0.4126715505519116
-                      ],
-                      "loss_by_route": [
-                        1.1942245960235596,
-                        1.167482852935791,
-                        1.186946153640747,
-                        1.2477736473083496
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          2.4184513092041016,
-                          2.3299155235290527
-                        ],
-                        [
-                          2.5145719051361084,
-                          2.6102192401885986
-                        ]
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.011085416190326214,
-                        0.011490213219076395,
-                        0.011932734632864594,
-                        0.01248124591074884
-                      ],
-                      "route_gradient_error": 1.862645149230957e-09,
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 4.628946885571319,
-                      "detail_logit_rms": 1.0652144982918512,
-                      "detail_rms": 0.9993700618615504,
-                      "detail_weight": 1.131806711842491,
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.0465104840695858,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        7.723848060556607,
-                        1.5482055263266414,
-                        9.94954153055803,
-                        1.1712789969659656
-                      ],
-                      "head_grad_cos": [
-                        0.3225234233785473,
-                        0.2719103890320767,
-                        0.32210735633113063
-                      ],
-                      "loss_by_route": [
-                        0.7054479718208313,
-                        0.6066141128540039,
-                        0.533706545829773,
-                        0.6107063889503479
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          1.405959129333496,
-                          0.9476134181022644
-                        ],
-                        [
-                          1.6117641925811768,
-                          1.5309820175170898
-                        ]
-                      ],
-                      "reconstructed_loss_error": 2.384185791015625e-07,
-                      "route_common_abs": [
-                        0.012419821228832006,
-                        0.01258489559404552,
-                        0.010876642540097237,
-                        0.015391955501399934
-                      ],
-                      "route_gradient_error": 1.862645149230957e-09,
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 4.0180633230871665,
-                      "detail_logit_rms": 1.1432704549149764,
-                      "detail_rms": 0.9992544583965229,
-                      "detail_weight": 1.2832038583154552,
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.040352270007133484,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        6.47845145366581,
-                        1.1454884325953647,
-                        11.425949326048915,
-                        0.9958020799357356
-                      ],
-                      "head_grad_cos": [
-                        0.24187248063421157,
-                        0.15274903026290187,
-                        0.20270585924172274
-                      ],
-                      "loss_by_route": [
-                        0.6705774068832397,
-                        0.5085698962211609,
-                        0.6190637350082397,
-                        0.39550262689590454
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          1.242746353149414,
-                          0.7224212288856506
-                        ],
-                        [
-                          1.699838399887085,
-                          1.3877077102661133
-                        ]
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.01344830822199583,
-                        0.012125478799134726,
-                        0.015308861495213932,
-                        0.010756019968539476
-                      ],
-                      "route_gradient_error": 1.862645149230957e-09,
-                      "within_coarse_share": 0.0
-                    }
-                  ],
-                  "fit-G-BNCI2014001-seed14-outer3": [
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 9.58955078900722,
-                      "detail_logit_rms": 0.0,
-                      "detail_rms": 0.9995760620877028,
-                      "detail_weight": 0.0,
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.08898817747831345,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        6.808723815917811,
-                        1.6822205880967054,
-                        9.399483176952529,
-                        3.052953384325614
-                      ],
-                      "head_grad_cos": [
-                        0.4167095072577303,
-                        0.4430137666999987,
-                        0.4507782553102931
-                      ],
-                      "loss_by_route": [
-                        1.4020705223083496,
-                        1.379902720451355,
-                        1.4042481184005737,
-                        1.3832776546478271
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          2.7693119049072266,
-                          2.800187349319458
-                        ],
-                        [
-                          2.7693119049072266,
-                          2.800187349319458
-                        ]
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.009529069066047668,
-                        0.01040669740177691,
-                        0.009818435180932283,
-                        0.00952993519604206
-                      ],
-                      "route_gradient_error": 1.862645149230957e-09,
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 8.448057245208728,
-                      "detail_logit_rms": 0.5528014302231727,
-                      "detail_rms": 0.9996150050719453,
-                      "detail_weight": 0.6051175590497399,
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.075661800801754,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        6.608514806960853,
-                        2.5944528631293675,
-                        15.178357129987004,
-                        2.537643855850271
-                      ],
-                      "head_grad_cos": [
-                        0.4028755758367099,
-                        0.384368474319339,
-                        0.4196226871302346
-                      ],
-                      "loss_by_route": [
-                        1.1651681661605835,
-                        1.0830061435699463,
-                        1.1488585472106934,
-                        1.1829442977905273
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          2.378237009048462,
-                          2.174483299255371
-                        ],
-                        [
-                          2.4327502250671387,
-                          2.544698715209961
-                        ]
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.011055070906877518,
-                        0.011949301697313786,
-                        0.012381379958242178,
-                        0.012763520702719688
-                      ],
-                      "route_gradient_error": 1.862645149230957e-09,
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 4.488116884289574,
-                      "detail_logit_rms": 1.0936989341991175,
-                      "detail_rms": 0.9993004119419407,
-                      "detail_weight": 1.161200557080684,
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.04631838575005531,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        8.757246937691585,
-                        1.4959633483990908,
-                        12.229728988244137,
-                        1.2000617018188497
-                      ],
-                      "head_grad_cos": [
-                        0.1856968711430011,
-                        0.3055429070419398,
-                        0.30393976851778315
-                      ],
-                      "loss_by_route": [
-                        0.5984642505645752,
-                        0.555514931678772,
-                        0.5843946933746338,
-                        0.5407707095146179
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          1.1329156160354614,
-                          0.9493886828422546
-                        ],
-                        [
-                          1.5265963077545166,
-                          1.340929627418518
-                        ]
-                      ],
-                      "reconstructed_loss_error": 2.384185791015625e-07,
-                      "route_common_abs": [
-                        0.00974550429964438,
-                        0.011976375011727214,
-                        0.0125104369572,
-                        0.013257108083053026
-                      ],
-                      "route_gradient_error": 1.862645149230957e-09,
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 3.9362930651855987,
-                      "detail_logit_rms": 1.080134529279882,
-                      "detail_rms": 0.9992638662954108,
-                      "detail_weight": 1.307182378422378,
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.03698067367076874,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        9.378416194883426,
-                        1.1693980363529268,
-                        9.19713274801788,
-                        0.8579654731103465
-                      ],
-                      "head_grad_cos": [
-                        0.3933132530981869,
-                        0.002995274432719866,
-                        0.09361376092582127
-                      ],
-                      "loss_by_route": [
-                        0.6304278373718262,
-                        0.5503721833229065,
-                        0.5029825568199158,
-                        0.6326919198036194
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          1.6155345439910889,
-                          0.6110879778862
-                        ],
-                        [
-                          1.7952384948730469,
-                          1.2871639728546143
-                        ]
-                      ],
-                      "reconstructed_loss_error": 2.384185791015625e-07,
-                      "route_common_abs": [
-                        0.015012445393949747,
-                        0.01383831212297082,
-                        0.015112185705220327,
-                        0.015218802262097597
-                      ],
-                      "route_gradient_error": 1.862645149230957e-09,
-                      "within_coarse_share": 0.0
-                    }
-                  ],
-                  "fit-G-BNCI2014001-seed14-outer4": [
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 9.69260888688967,
-                      "detail_logit_rms": 0.0,
-                      "detail_rms": 0.9995589219776911,
-                      "detail_weight": 0.0,
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.08841973543167114,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        7.314274284641524,
-                        1.789995302468411,
-                        11.84219276265536,
-                        3.0431136044475044
-                      ],
-                      "head_grad_cos": [
-                        0.43391643835900584,
-                        0.4433089685000975,
-                        0.461986512331932
-                      ],
-                      "loss_by_route": [
-                        1.3979742527008057,
-                        1.381687879562378,
-                        1.394885540008545,
-                        1.3872019052505493
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          2.7879085540771484,
-                          2.7738406658172607
-                        ],
-                        [
-                          2.7879085540771484,
-                          2.7738406658172607
-                        ]
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.009514621226117015,
-                        0.010391549440100789,
-                        0.009784922935068607,
-                        0.009917167946696281
-                      ],
-                      "route_gradient_error": 1.862645149230957e-09,
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 8.429861384686706,
-                      "detail_logit_rms": 0.48963147946693497,
-                      "detail_rms": 0.999630364113002,
-                      "detail_weight": 0.6046465683595155,
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.07640726119279861,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        4.844321701127067,
-                        2.3698061309967327,
-                        10.995882710844592,
-                        2.325169888588485
-                      ],
-                      "head_grad_cos": [
-                        0.34002734158646886,
-                        0.3452745332037408,
-                        0.3830204951327223
-                      ],
-                      "loss_by_route": [
-                        1.0747425556182861,
-                        1.1127185821533203,
-                        1.184672474861145,
-                        1.1830499172210693
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          2.2606983184814453,
-                          2.241466760635376
-                        ],
-                        [
-                          2.3667349815368652,
-                          2.5239906311035156
-                        ]
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.011608480475842953,
-                        0.01105200033634901,
-                        0.01210458343848586,
-                        0.012534983223304152
-                      ],
-                      "route_gradient_error": 1.862645149230957e-09,
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 4.724634382381912,
-                      "detail_logit_rms": 1.0474739061053755,
-                      "detail_rms": 0.9991984227128387,
-                      "detail_weight": 1.1739381320241653,
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.048099443316459656,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        8.75500543993844,
-                        1.3083074969759005,
-                        10.277625178971206,
-                        0.9783733105072072
-                      ],
-                      "head_grad_cos": [
-                        0.17703466482938024,
-                        0.23425863289667462,
-                        0.16967047116713013
-                      ],
-                      "loss_by_route": [
-                        0.5076135396957397,
-                        0.642911970615387,
-                        0.4699757397174835,
-                        0.5779359340667725
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          1.1171497106552124,
-                          0.9490572214126587
-                        ],
-                        [
-                          1.3816101551055908,
-                          1.4660284519195557
-                        ]
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.013341509271413088,
-                        0.014771023765206337,
-                        0.0106166010373272,
-                        0.012275983346626163
-                      ],
-                      "route_gradient_error": 1.862645149230957e-09,
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 5.379796833451062,
-                      "detail_logit_rms": 1.0607582323167752,
-                      "detail_rms": 0.9991312399660542,
-                      "detail_weight": 1.31061401177571,
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.051762230694293976,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        9.18213738677207,
-                        1.283345150357904,
-                        12.176472969197645,
-                        1.1461884157328333
-                      ],
-                      "head_grad_cos": [
-                        0.2759984623466063,
-                        0.08544474572927677,
-                        0.26249321045000684
-                      ],
-                      "loss_by_route": [
-                        0.7099848985671997,
-                        0.5786590576171875,
-                        0.5603782534599304,
-                        0.6905532479286194
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          1.429404377937317,
-                          1.0752019882202148
-                        ],
-                        [
-                          1.499342679977417,
-                          1.619126796722412
-                        ]
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.014789781799663615,
-                        0.012984014058019966,
-                        0.012931380770169199,
-                        0.015541609143838286
-                      ],
-                      "route_gradient_error": 1.862645149230957e-09,
-                      "within_coarse_share": 0.0
-                    }
-                  ],
-                  "fit-G-BNCI2014001-seed14-outer5": [
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 9.646612872134604,
-                      "detail_logit_rms": 0.0,
-                      "detail_rms": 0.9995772151129058,
-                      "detail_weight": 0.0,
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.08749599009752274,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        7.679523117343693,
-                        1.8286883200340163,
-                        10.479970661115756,
-                        2.914818512149959
-                      ],
-                      "head_grad_cos": [
-                        0.4292441258214541,
-                        0.4313932396193926,
-                        0.451140158761926
-                      ],
-                      "loss_by_route": [
-                        1.3849513530731201,
-                        1.379781723022461,
-                        1.3920875787734985,
-                        1.3714544773101807
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          2.7996912002563477,
-                          2.728583812713623
-                        ],
-                        [
-                          2.7996912002563477,
-                          2.728583812713623
-                        ]
-                      ],
-                      "reconstructed_loss_error": 4.76837158203125e-07,
-                      "route_common_abs": [
-                        0.009633555542677641,
-                        0.010563414078205824,
-                        0.009976795176044106,
-                        0.010028496384620667
-                      ],
-                      "route_gradient_error": 2.7939677238464355e-09,
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 8.189873898800627,
-                      "detail_logit_rms": 0.5281579551177418,
-                      "detail_rms": 0.9997032497234791,
-                      "detail_weight": 0.5830837492220586,
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.07040420174598694,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        5.404956121511223,
-                        3.055545172379264,
-                        9.187827252893596,
-                        2.1377666863751905
-                      ],
-                      "head_grad_cos": [
-                        0.4096063406928776,
-                        0.48445435008891147,
-                        0.46087984591735404
-                      ],
-                      "loss_by_route": [
-                        1.0681970119476318,
-                        1.0444297790527344,
-                        1.1151244640350342,
-                        1.109607219696045
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          2.293713092803955,
-                          1.9394981861114502
-                        ],
-                        [
-                          2.5020077228546143,
-                          2.422515392303467
-                        ]
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.011286566383205354,
-                        0.011996961082331836,
-                        0.013221565634012222,
-                        0.012024471070617437
-                      ],
-                      "route_gradient_error": 1.862645149230957e-09,
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 4.701821870979328,
-                      "detail_logit_rms": 1.085967508720628,
-                      "detail_rms": 0.9992467302043362,
-                      "detail_weight": 1.166186901402602,
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.0471763089299202,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        7.202844555637224,
-                        1.5877437262889564,
-                        11.134896044133127,
-                        1.004814351389575
-                      ],
-                      "head_grad_cos": [
-                        0.33502559346569355,
-                        0.328772637986837,
-                        0.3133934984885075
-                      ],
-                      "loss_by_route": [
-                        0.6457154750823975,
-                        0.573957085609436,
-                        0.5069283246994019,
-                        0.5614814758300781
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          1.217064619064331,
-                          0.9119269847869873
-                        ],
-                        [
-                          1.5352461338043213,
-                          1.2493499517440796
-                        ]
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.014511917252093554,
-                        0.014164557680487633,
-                        0.014184555038809776,
-                        0.012365694856271148
-                      ],
-                      "route_gradient_error": 2.3283064365386963e-09,
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 4.271070416821984,
-                      "detail_logit_rms": 1.1790827671111852,
-                      "detail_rms": 0.9991939504415897,
-                      "detail_weight": 1.3059507727977244,
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.04353576526045799,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        9.452876718879212,
-                        1.003666030080908,
-                        10.669515255276881,
-                        1.0244174777700787
-                      ],
-                      "head_grad_cos": [
-                        0.21885746072105905,
-                        0.1843965920137687,
-                        0.3700081277178942
-                      ],
-                      "loss_by_route": [
-                        0.6164435148239136,
-                        0.4634253680706024,
-                        0.5750406980514526,
-                        0.47955453395843506
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          1.2797937393188477,
-                          0.8128505945205688
-                        ],
-                        [
-                          1.3634333610534668,
-                          1.5637469291687012
-                        ]
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.013417362861218862,
-                        0.013910966234050193,
-                        0.015169098492540556,
-                        0.011350350920110941
-                      ],
-                      "route_gradient_error": 1.9063008949160576e-09,
-                      "within_coarse_share": 0.0
-                    }
-                  ],
-                  "fit-G-BNCI2014001-seed14-outer6": [
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 9.623656727436895,
-                      "detail_logit_rms": 0.0,
-                      "detail_rms": 0.9995764805870072,
-                      "detail_weight": 0.0,
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.08735670894384384,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        7.271925183263405,
-                        1.8260011918490122,
-                        9.693506258923291,
-                        2.8474921674639884
-                      ],
-                      "head_grad_cos": [
-                        0.4098162815064746,
-                        0.4137666570310635,
-                        0.43867808009475584
-                      ],
-                      "loss_by_route": [
-                        1.3739665746688843,
-                        1.3836380243301392,
-                        1.3896753787994385,
-                        1.366918683052063
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          2.7921054363250732,
-                          2.722093105316162
-                        ],
-                        [
-                          2.7921054363250732,
-                          2.722093105316162
-                        ]
-                      ],
-                      "reconstructed_loss_error": 4.76837158203125e-07,
-                      "route_common_abs": [
-                        0.009565477026626468,
-                        0.010502278804779053,
-                        0.009892011759802699,
-                        0.009985605720430613
-                      ],
-                      "route_gradient_error": 1.862645149230957e-09,
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 8.305419176046215,
-                      "detail_logit_rms": 0.5225500465950855,
-                      "detail_rms": 0.9995516625588556,
-                      "detail_weight": 0.5909443624079005,
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.07302893698215485,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        4.741595559641381,
-                        2.6752783803429327,
-                        12.390362962684955,
-                        2.1696548109912395
-                      ],
-                      "head_grad_cos": [
-                        0.3574921008596748,
-                        0.3798962877911227,
-                        0.38781662106583925
-                      ],
-                      "loss_by_route": [
-                        1.0988411903381348,
-                        1.0794309377670288,
-                        1.1515851020812988,
-                        1.1001569032669067
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          2.2697243690490723,
-                          2.0461387634277344
-                        ],
-                        [
-                          2.4980263710021973,
-                          2.470587968826294
-                        ]
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.012598797678947449,
-                        0.011679291725158691,
-                        0.012909686425700784,
-                        0.011287531815469265
-                      ],
-                      "route_gradient_error": 1.862645149230957e-09,
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 4.811815365910891,
-                      "detail_logit_rms": 1.058718300137135,
-                      "detail_rms": 0.9992059639373904,
-                      "detail_weight": 1.134664922813526,
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.050230108201503754,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        6.078664009404489,
-                        1.4123020738891048,
-                        9.407197906138808,
-                        1.2730941254484844
-                      ],
-                      "head_grad_cos": [
-                        0.14881433975644717,
-                        0.24102394967279805,
-                        0.2219566150836474
-                      ],
-                      "loss_by_route": [
-                        0.6343702077865601,
-                        0.5106250643730164,
-                        0.5820701122283936,
-                        0.5432416200637817
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          1.0955991744995117,
-                          1.0144200325012207
-                        ],
-                        [
-                          1.4161750078201294,
-                          1.470188856124878
-                        ]
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.012356779538094997,
-                        0.013135449029505253,
-                        0.01198367215692997,
-                        0.012152218376286328
-                      ],
-                      "route_gradient_error": 1.862645149230957e-09,
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 4.562984783542543,
-                      "detail_logit_rms": 1.0261008201845996,
-                      "detail_rms": 0.9990935409309799,
-                      "detail_weight": 1.2824724045031435,
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.04853742942214012,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        9.54737055072344,
-                        1.1659699177691059,
-                        12.79146914156255,
-                        1.2582913721866682
-                      ],
-                      "head_grad_cos": [
-                        0.41356909690852395,
-                        0.31995261337085196,
-                        0.4741395696039345
-                      ],
-                      "loss_by_route": [
-                        0.7374612092971802,
-                        0.5064364671707153,
-                        0.6916669607162476,
-                        0.553246021270752
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          1.396881341934204,
-                          1.033456563949585
-                        ],
-                        [
-                          1.513826608657837,
-                          1.6126717329025269
-                        ]
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.012493440764956176,
-                        0.012691650539636612,
-                        0.015286304280380136,
-                        0.012392167700454593
-                      ],
-                      "route_gradient_error": 2.0081643015146255e-09,
-                      "within_coarse_share": 0.0
-                    }
-                  ],
-                  "fit-G-BNCI2014001-seed14-outer7": [
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 9.451057927060553,
-                      "detail_logit_rms": 0.0,
-                      "detail_rms": 0.9996012133231683,
-                      "detail_weight": 0.0,
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.08835472911596298,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        7.954628758881048,
-                        1.853977662033095,
-                        8.479639759234775,
-                        2.763839567233676
-                      ],
-                      "head_grad_cos": [
-                        0.38623644557768716,
-                        0.391727264763035,
-                        0.39934686660900415
-                      ],
-                      "loss_by_route": [
-                        1.386742353439331,
-                        1.3943774700164795,
-                        1.391850471496582,
-                        1.3919153213500977
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          2.797278881072998,
-                          2.7676072120666504
-                        ],
-                        [
-                          2.797278881072998,
-                          2.7676072120666504
-                        ]
-                      ],
-                      "reconstructed_loss_error": 4.76837158203125e-07,
-                      "route_common_abs": [
-                        0.009207326918840408,
-                        0.010618315543979406,
-                        0.009861475322395563,
-                        0.010060480795800686
-                      ],
-                      "route_gradient_error": 1.862645149230957e-09,
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 7.602033652030322,
-                      "detail_logit_rms": 0.5551557268987878,
-                      "detail_rms": 0.9996099342492804,
-                      "detail_weight": 0.6212916413820605,
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.0665614902973175,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        6.1998135918912505,
-                        2.2980286366923752,
-                        10.722769910138377,
-                        2.637748649139508
-                      ],
-                      "head_grad_cos": [
-                        0.4077210755588472,
-                        0.40688064652788514,
-                        0.44492885989047565
-                      ],
-                      "loss_by_route": [
-                        1.0055668354034424,
-                        1.0146371126174927,
-                        1.0219398736953735,
-                        1.0209981203079224
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          2.0997347831726074,
-                          1.7770034074783325
-                        ],
-                        [
-                          2.4725427627563477,
-                          2.489388942718506
-                        ]
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.013052474125288427,
-                        0.013879154110327363,
-                        0.011748682241886854,
-                        0.011528697796165943
-                      ],
-                      "route_gradient_error": 1.862645149230957e-09,
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 5.4110855983494925,
-                      "detail_logit_rms": 1.1446070323475779,
-                      "detail_rms": 0.999242825221349,
-                      "detail_weight": 1.1475199678737564,
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.051144152879714966,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        6.584579205955926,
-                        1.4749257205245943,
-                        10.277215801142031,
-                        1.4617954899641747
-                      ],
-                      "head_grad_cos": [
-                        0.26288315343041024,
-                        0.2103137509172519,
-                        0.28644248013078855
-                      ],
-                      "loss_by_route": [
-                        0.5771018266677856,
-                        0.5704473257064819,
-                        0.6363691687583923,
-                        0.778943657875061
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          1.2628926038742065,
-                          1.1484990119934082
-                        ],
-                        [
-                          1.5658334493637085,
-                          1.9683377742767334
-                        ]
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.011158071458339691,
-                        0.013743095099925995,
-                        0.014870447106659412,
-                        0.014837043225838897
-                      ],
-                      "route_gradient_error": 2.7939677238464355e-09,
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 4.499909102298098,
-                      "detail_logit_rms": 1.1588852228198545,
-                      "detail_rms": 0.9991671726713849,
-                      "detail_weight": 1.2826237609838367,
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.04831456020474434,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        7.557652295433889,
-                        0.8643947606651613,
-                        12.937793388960513,
-                        1.260595612063316
-                      ],
-                      "head_grad_cos": [
-                        0.37303468830411013,
-                        0.397972768185879,
-                        0.3873302040554021
-                      ],
-                      "loss_by_route": [
-                        0.5559706687927246,
-                        0.6024743318557739,
-                        0.4977307915687561,
-                        0.6090540289878845
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          1.1926214694976807,
-                          0.9699332118034363
-                        ],
-                        [
-                          1.3979718685150146,
-                          1.8232598304748535
-                        ]
-                      ],
-                      "reconstructed_loss_error": 2.384185791015625e-07,
-                      "route_common_abs": [
-                        0.014078422915190458,
-                        0.013897008553612977,
-                        0.013447600416839123,
-                        0.011310168425552547
-                      ],
-                      "route_gradient_error": 1.862645149230957e-09,
-                      "within_coarse_share": 0.0
-                    }
-                  ],
-                  "fit-G-BNCI2014001-seed14-outer8": [
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 8.977298868453046,
-                      "detail_logit_rms": 0.0,
-                      "detail_rms": 0.9995951095696977,
-                      "detail_weight": 0.0,
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.08867983520030975,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        8.055245700153526,
-                        1.8536326922849056,
-                        8.167594264034955,
-                        2.8290667540733803
-                      ],
-                      "head_grad_cos": [
-                        0.39223071801557186,
-                        0.40151332826903885,
-                        0.3964268222501982
-                      ],
-                      "loss_by_route": [
-                        1.4045432806015015,
-                        1.387183666229248,
-                        1.3711514472961426,
-                        1.4005290269851685
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          2.7788660526275635,
-                          2.784541606903076
-                        ],
-                        [
-                          2.7788660526275635,
-                          2.784541606903076
-                        ]
-                      ],
-                      "reconstructed_loss_error": 9.5367431640625e-07,
-                      "route_common_abs": [
-                        0.009424029383808374,
-                        0.010204439051449299,
-                        0.009888314874842763,
-                        0.010150664020329714
-                      ],
-                      "route_gradient_error": 1.862645149230957e-09,
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 7.4896341877328645,
-                      "detail_logit_rms": 0.624266405989523,
-                      "detail_rms": 0.9996559530231106,
-                      "detail_weight": 0.6266154937018179,
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.06453408300876617,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        9.57316150049987,
-                        3.404932037452597,
-                        16.255838216131423,
-                        2.516816890462356
-                      ],
-                      "head_grad_cos": [
-                        0.6133305516449541,
-                        0.6405157399864936,
-                        0.60933145361467
-                      ],
-                      "loss_by_route": [
-                        0.9458343386650085,
-                        0.9436957836151123,
-                        0.9832024574279785,
-                        0.9529317617416382
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          2.017941951751709,
-                          1.6520004272460938
-                        ],
-                        [
-                          2.329385757446289,
-                          2.2865641117095947
-                        ]
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.012159444682765752,
-                        0.013633052818477154,
-                        0.011984308017417789,
-                        0.011612073634751141
-                      ],
-                      "route_gradient_error": 1.862645149230957e-09,
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 4.974224186203554,
-                      "detail_logit_rms": 1.0994712284962922,
-                      "detail_rms": 0.9991589759224577,
-                      "detail_weight": 1.121345537547268,
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.047348324209451675,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        8.980613048969985,
-                        1.3376839257438602,
-                        11.024695919999989,
-                        1.1276088898466679
-                      ],
-                      "head_grad_cos": [
-                        0.2551494341973684,
-                        0.2722848176126034,
-                        0.28054351478092365
-                      ],
-                      "loss_by_route": [
-                        0.5567112565040588,
-                        0.4905705451965332,
-                        0.7083721160888672,
-                        0.6246877908706665
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          1.3388121128082275,
-                          0.9147868752479553
-                        ],
-                        [
-                          1.5922975540161133,
-                          1.8234163522720337
-                        ]
-                      ],
-                      "reconstructed_loss_error": 2.384185791015625e-07,
-                      "route_common_abs": [
-                        0.014843607088550925,
-                        0.014217507559806108,
-                        0.015121012460440397,
-                        0.013589132577180862
-                      ],
-                      "route_gradient_error": 1.862645149230957e-09,
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 4.373361298771335,
-                      "detail_logit_rms": 1.137951140811868,
-                      "detail_rms": 0.9990764949101475,
-                      "detail_weight": 1.250546829818196,
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.04041215404868126,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        8.12450383474472,
-                        1.0322742014880621,
-                        11.18470967768472,
-                        0.9121685367483778
-                      ],
-                      "head_grad_cos": [
-                        0.3313317494346835,
-                        0.3968848027473037,
-                        0.2943596847812035
-                      ],
-                      "loss_by_route": [
-                        0.5401284694671631,
-                        0.5700657367706299,
-                        0.4654034674167633,
-                        0.53485107421875
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          1.2052106857299805,
-                          0.7569398880004883
-                        ],
-                        [
-                          1.5018072128295898,
-                          1.3484829664230347
-                        ]
-                      ],
-                      "reconstructed_loss_error": 2.384185791015625e-07,
-                      "route_common_abs": [
-                        0.012993052136152983,
-                        0.014811299042776227,
-                        0.012094639241695404,
-                        0.01249353215098381
-                      ],
-                      "route_gradient_error": 1.949956640601158e-09,
-                      "within_coarse_share": 0.0
-                    }
-                  ],
-                  "fit-G-BNCI2014001-seed15-outer0": [
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 9.439732147128229,
-                      "detail_logit_rms": 0.0,
-                      "detail_rms": 0.9994897622810858,
-                      "detail_weight": 0.0,
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.09010899066925049,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        6.400940676531036,
-                        1.7506894647691247,
-                        8.866310944355593,
-                        3.924842270841425
-                      ],
-                      "head_grad_cos": [
-                        0.5318286474976999,
-                        0.5398220941644418,
-                        0.5541150391195873
-                      ],
-                      "loss_by_route": [
-                        1.4212350845336914,
-                        1.428375244140625,
-                        1.394073247909546,
-                        1.4160065650939941
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          2.8041224479675293,
-                          2.855567693710327
-                        ],
-                        [
-                          2.8041224479675293,
-                          2.855567693710327
-                        ]
-                      ],
-                      "reconstructed_loss_error": 4.76837158203125e-07,
-                      "route_common_abs": [
-                        0.009737882995977998,
-                        0.010332293109968305,
-                        0.010453231865540147,
-                        0.010029774159193039
-                      ],
-                      "route_gradient_error": 2.7939677238464355e-09,
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 6.996237590872505,
-                      "detail_logit_rms": 0.7076257582803079,
-                      "detail_rms": 0.9995696402566515,
-                      "detail_weight": 0.6329584415195812,
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.059961963444948196,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        10.791061625006385,
-                        1.9277029664797245,
-                        13.635691419922022,
-                        2.3225834407173207
-                      ],
-                      "head_grad_cos": [
-                        0.4594373092348554,
-                        0.5258786402302346,
-                        0.4470438443079885
-                      ],
-                      "loss_by_route": [
-                        0.9175340533256531,
-                        0.9672455191612244,
-                        0.9118360280990601,
-                        0.981776237487793
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          2.2649855613708496,
-                          1.476340413093567
-                        ],
-                        [
-                          2.3391172885894775,
-                          2.1597707271575928
-                        ]
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.011926332022994757,
-                        0.013388168066740036,
-                        0.012846251018345356,
-                        0.01246553985401988
-                      ],
-                      "route_gradient_error": 1.862645149230957e-09,
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 5.465082400372942,
-                      "detail_logit_rms": 1.1705280663274293,
-                      "detail_rms": 0.9992009251205816,
-                      "detail_weight": 1.197242218354593,
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.052899789065122604,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        9.065385378092447,
-                        2.173528539586602,
-                        12.71181708084792,
-                        1.74973869557582
-                      ],
-                      "head_grad_cos": [
-                        0.14113297404251368,
-                        0.20465699073607035,
-                        0.16179884967292552
-                      ],
-                      "loss_by_route": [
-                        0.754887580871582,
-                        0.8242655992507935,
-                        0.8430544137954712,
-                        0.695117712020874
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          1.8761248588562012,
-                          1.1522482633590698
-                        ],
-                        [
-                          2.0540294647216797,
-                          1.4850425720214844
-                        ]
-                      ],
-                      "reconstructed_loss_error": 2.384185791015625e-07,
-                      "route_common_abs": [
-                        0.014115986766171318,
-                        0.013600685459095985,
-                        0.013572223164374009,
-                        0.015214616468178122
-                      ],
-                      "route_gradient_error": 1.862645149230957e-09,
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 3.8505644240462997,
-                      "detail_logit_rms": 1.2695535186525957,
-                      "detail_rms": 0.9991738638135477,
-                      "detail_weight": 1.3499192363491768,
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.03962121158838272,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        8.648820096066425,
-                        1.0906058878731926,
-                        9.979228218143575,
-                        1.2979555171913895
-                      ],
-                      "head_grad_cos": [
-                        0.3412820361864206,
-                        0.3594973321675178,
-                        0.46674373281032316
-                      ],
-                      "loss_by_route": [
-                        0.5120947360992432,
-                        0.5023173689842224,
-                        0.5145910382270813,
-                        0.4775445759296417
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          1.1682569980621338,
-                          0.6369534730911255
-                        ],
-                        [
-                          1.5709314346313477,
-                          1.2174967527389526
-                        ]
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.010519515257328749,
-                        0.01396426372230053,
-                        0.013197256252169609,
-                        0.012940108077600598
-                      ],
-                      "route_gradient_error": 1.9208528101444244e-09,
-                      "within_coarse_share": 0.0
-                    }
-                  ],
-                  "fit-G-BNCI2014001-seed15-outer1": [
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 9.155821661557733,
-                      "detail_logit_rms": 0.0,
-                      "detail_rms": 0.9995160742596659,
-                      "detail_weight": 0.0,
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.09043020009994507,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        5.693262897259096,
-                        1.6799927083444064,
-                        8.415344868108368,
-                        3.7291728480247976
-                      ],
-                      "head_grad_cos": [
-                        0.5023069012068515,
-                        0.49554206952760943,
-                        0.5281490971881533
-                      ],
-                      "loss_by_route": [
-                        1.4238876104354858,
-                        1.4413131475448608,
-                        1.3954691886901855,
-                        1.415794849395752
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          2.805798053741455,
-                          2.870666742324829
-                        ],
-                        [
-                          2.805798053741455,
-                          2.870666742324829
-                        ]
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.009732212871313095,
-                        0.010273252381011844,
-                        0.010420046281069517,
-                        0.010041158879175782
-                      ],
-                      "route_gradient_error": 2.7939677238464355e-09,
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 7.059565040779484,
-                      "detail_logit_rms": 0.6696155813776865,
-                      "detail_rms": 0.9996005659394496,
-                      "detail_weight": 0.6092763192210935,
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.05739116668701172,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        6.555202711364725,
-                        1.8968462965407373,
-                        13.637195263701106,
-                        2.2377361155974307
-                      ],
-                      "head_grad_cos": [
-                        0.4012005674156891,
-                        0.4383263711793899,
-                        0.42889160572541724
-                      ],
-                      "loss_by_route": [
-                        0.8340864181518555,
-                        0.8848789930343628,
-                        0.8214986324310303,
-                        0.9285505414009094
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          1.9635158777236938,
-                          1.369983196258545
-                        ],
-                        [
-                          2.2345471382141113,
-                          2.1335740089416504
-                        ]
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.011836015619337559,
-                        0.012918863678351045,
-                        0.01246480131521821,
-                        0.013422189746052027
-                      ],
-                      "route_gradient_error": 1.862645149230957e-09,
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 5.362677304610047,
-                      "detail_logit_rms": 1.0562509127947173,
-                      "detail_rms": 0.9991880868951871,
-                      "detail_weight": 1.1639853420392545,
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.04995783418416977,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        8.571583004662445,
-                        2.019283127013363,
-                        10.887061827869712,
-                        1.7361486696272213
-                      ],
-                      "head_grad_cos": [
-                        0.25840418957898653,
-                        0.24484635876432,
-                        0.3037805902167129
-                      ],
-                      "loss_by_route": [
-                        0.7199527025222778,
-                        0.6767629384994507,
-                        0.7467290163040161,
-                        0.49632471799850464
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          1.4812356233596802,
-                          1.0499470233917236
-                        ],
-                        [
-                          1.698409080505371,
-                          1.393147349357605
-                        ]
-                      ],
-                      "reconstructed_loss_error": 2.384185791015625e-07,
-                      "route_common_abs": [
-                        0.015392888337373734,
-                        0.013182127382606268,
-                        0.014467543922364712,
-                        0.013754760407595601
-                      ],
-                      "route_gradient_error": 1.862645149230957e-09,
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 4.418410229250278,
-                      "detail_logit_rms": 1.2884674326124912,
-                      "detail_rms": 0.9992231591608152,
-                      "detail_weight": 1.3142262050303037,
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.045910365879535675,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        11.284043278409689,
-                        1.0118357201305581,
-                        15.888743229570213,
-                        1.4686789081106055
-                      ],
-                      "head_grad_cos": [
-                        0.3104326626414279,
-                        0.45367137618488007,
-                        0.38893330822693384
-                      ],
-                      "loss_by_route": [
-                        0.5705227851867676,
-                        0.5487279891967773,
-                        0.4958016872406006,
-                        0.6688755750656128
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          1.256359338760376,
-                          0.9018874168395996
-                        ],
-                        [
-                          1.5077219009399414,
-                          1.5266566276550293
-                        ]
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.013145001605153084,
-                        0.013320228550583124,
-                        0.013182441936805844,
-                        0.015561981825158
-                      ],
-                      "route_gradient_error": 1.862645149230957e-09,
-                      "within_coarse_share": 0.0
-                    }
-                  ],
-                  "fit-G-BNCI2014001-seed15-outer2": [
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 9.327412814773103,
-                      "detail_logit_rms": 0.0,
-                      "detail_rms": 0.999519122185567,
-                      "detail_weight": 0.0,
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.090251125395298,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        5.649158209680701,
-                        1.717017585035278,
-                        8.389174459462762,
-                        3.7052907823586945
-                      ],
-                      "head_grad_cos": [
-                        0.48918861402388647,
-                        0.4965206596871724,
-                        0.5257081575064845
-                      ],
-                      "loss_by_route": [
-                        1.4253149032592773,
-                        1.4338698387145996,
-                        1.398876667022705,
-                        1.4147639274597168
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          2.810458183288574,
-                          2.8623673915863037
-                        ],
-                        [
-                          2.810458183288574,
-                          2.8623673915863037
-                        ]
-                      ],
-                      "reconstructed_loss_error": 9.5367431640625e-07,
-                      "route_common_abs": [
-                        0.00972348963841796,
-                        0.010328253265470266,
-                        0.010452899616211653,
-                        0.010020730085670948
-                      ],
-                      "route_gradient_error": 1.862645149230957e-09,
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 6.724257405000465,
-                      "detail_logit_rms": 0.5952616746706512,
-                      "detail_rms": 0.9996816147767074,
-                      "detail_weight": 0.5938026930559189,
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.06439676880836487,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        6.047861285338836,
-                        1.857174076021462,
-                        10.107140022008867,
-                        1.864355906516026
-                      ],
-                      "head_grad_cos": [
-                        0.29778354906868043,
-                        0.3964250123579236,
-                        0.32355058632905687
-                      ],
-                      "loss_by_route": [
-                        0.9618183374404907,
-                        0.9924848079681396,
-                        0.9637501239776611,
-                        0.9647659063339233
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          2.076181173324585,
-                          1.6540396213531494
-                        ],
-                        [
-                          2.381377935409546,
-                          2.289875030517578
-                        ]
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.012071004137396812,
-                        0.0127574666403234,
-                        0.011982884025201201,
-                        0.011596852913498878
-                      ],
-                      "route_gradient_error": 1.862645149230957e-09,
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 5.826844190498934,
-                      "detail_logit_rms": 1.0084390170128028,
-                      "detail_rms": 0.9993048952985737,
-                      "detail_weight": 1.1339527425246474,
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.05135728046298027,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        8.707807163124363,
-                        2.348924944383952,
-                        15.642094889275171,
-                        1.5884509138064677
-                      ],
-                      "head_grad_cos": [
-                        0.2746431505561881,
-                        0.3102776076004223,
-                        0.24020131408748707
-                      ],
-                      "loss_by_route": [
-                        0.6989080905914307,
-                        0.7976533770561218,
-                        0.7745723724365234,
-                        0.6606321930885315
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          1.6826533079147339,
-                          1.173163652420044
-                        ],
-                        [
-                          1.834551453590393,
-                          1.7681831121444702
-                        ]
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.01351704215630889,
-                        0.014883479812056066,
-                        0.01414968847208442,
-                        0.012814654037356377
-                      ],
-                      "route_gradient_error": 1.862645149230957e-09,
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 4.6349739177873515,
-                      "detail_logit_rms": 1.2442535447401177,
-                      "detail_rms": 0.9992523064888016,
-                      "detail_weight": 1.2839851752345233,
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.0482793003320694,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        9.326279556691343,
-                        1.0770930396460334,
-                        12.801295648375536,
-                        1.330034397917456
-                      ],
-                      "head_grad_cos": [
-                        0.4406221416365996,
-                        0.48042180779187715,
-                        0.3993476966406682
-                      ],
-                      "loss_by_route": [
-                        0.5411888360977173,
-                        0.6254618167877197,
-                        0.6600232720375061,
-                        0.6816549301147461
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          1.307174801826477,
-                          0.9752638339996338
-                        ],
-                        [
-                          1.758955478668213,
-                          1.593619704246521
-                        ]
-                      ],
-                      "reconstructed_loss_error": 2.384185791015625e-07,
-                      "route_common_abs": [
-                        0.011134746484458447,
-                        0.013870743845927791,
-                        0.010995009681209922,
-                        0.015133124077692628
-                      ],
-                      "route_gradient_error": 1.979060471057892e-09,
-                      "within_coarse_share": 0.0
-                    }
-                  ],
-                  "fit-G-BNCI2014001-seed15-outer3": [
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 9.434470883240527,
-                      "detail_logit_rms": 0.0,
-                      "detail_rms": 0.9994980681311938,
-                      "detail_weight": 0.0,
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.09028025716543198,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        5.280871170918017,
-                        1.651557251526374,
-                        8.173749333631559,
-                        3.2765905731646945
-                      ],
-                      "head_grad_cos": [
-                        0.4158475723312174,
-                        0.4049089320667371,
-                        0.4612813785786959
-                      ],
-                      "loss_by_route": [
-                        1.427231788635254,
-                        1.4206370115280151,
-                        1.4058282375335693,
-                        1.4127635955810547
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          2.802100896835327,
-                          2.8643598556518555
-                        ],
-                        [
-                          2.802100896835327,
-                          2.8643598556518555
-                        ]
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.009665720164775848,
-                        0.010253245243802667,
-                        0.010391642688773572,
-                        0.009943444048985839
-                      ],
-                      "route_gradient_error": 1.862645149230957e-09,
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 5.989500875782594,
-                      "detail_logit_rms": 0.6562490964794601,
-                      "detail_rms": 0.9995893643302188,
-                      "detail_weight": 0.625118308247659,
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.05819245055317879,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        7.1446779957255275,
-                        1.7861343723164709,
-                        9.137227082377951,
-                        1.7503459156785854
-                      ],
-                      "head_grad_cos": [
-                        0.34172308979420934,
-                        0.3916389744218033,
-                        0.36527449589137195
-                      ],
-                      "loss_by_route": [
-                        0.8392781019210815,
-                        0.8785630464553833,
-                        0.902389407157898,
-                        0.8697547912597656
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          1.922429084777832,
-                          1.3987398147583008
-                        ],
-                        [
-                          2.2600619792938232,
-                          2.2078065872192383
-                        ]
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.012596521293744445,
-                        0.012565680779516697,
-                        0.012238976079970598,
-                        0.011543081607669592
-                      ],
-                      "route_gradient_error": 1.862645149230957e-09,
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 5.258923959299678,
-                      "detail_logit_rms": 1.0494704403143718,
-                      "detail_rms": 0.9992028016869422,
-                      "detail_weight": 1.1525265408346785,
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.046534162014722824,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        9.592229518837913,
-                        2.595837844760646,
-                        11.58707060259174,
-                        1.3390445551567305
-                      ],
-                      "head_grad_cos": [
-                        0.4977944886629844,
-                        0.5060349364365657,
-                        0.4178580854218611
-                      ],
-                      "loss_by_route": [
-                        0.6257600784301758,
-                        0.6761137843132019,
-                        0.7848223447799683,
-                        0.6381433010101318
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          1.8266032934188843,
-                          0.8867750763893127
-                        ],
-                        [
-                          1.8495256900787354,
-                          1.3654661178588867
-                        ]
-                      ],
-                      "reconstructed_loss_error": 2.384185791015625e-07,
-                      "route_common_abs": [
-                        0.013583054882474244,
-                        0.014774990958699163,
-                        0.01484222072000918,
-                        0.015459817775990814
-                      ],
-                      "route_gradient_error": 1.862645149230957e-09,
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 4.517749633733493,
-                      "detail_logit_rms": 1.1879657478954866,
-                      "detail_rms": 0.999180924756997,
-                      "detail_weight": 1.3011010824904865,
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.046892885118722916,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        8.453989240563004,
-                        1.2498973023469002,
-                        14.040898213999396,
-                        1.343735017492811
-                      ],
-                      "head_grad_cos": [
-                        0.4502104931590222,
-                        0.5024300628334126,
-                        0.3138736092974329
-                      ],
-                      "loss_by_route": [
-                        0.6568864583969116,
-                        0.5755060911178589,
-                        0.6663289070129395,
-                        0.6753562092781067
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          1.3647147417068481,
-                          0.9273511171340942
-                        ],
-                        [
-                          1.9287385940551758,
-                          1.5378245115280151
-                        ]
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.013562752755660767,
-                        0.014396500347629626,
-                        0.01282943444675766,
-                        0.015578941304738692
-                      ],
-                      "route_gradient_error": 1.862645149230957e-09,
-                      "within_coarse_share": 0.0
-                    }
-                  ],
-                  "fit-G-BNCI2014001-seed15-outer4": [
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 9.267139458976036,
-                      "detail_logit_rms": 0.0,
-                      "detail_rms": 0.9994852531407761,
-                      "detail_weight": 0.0,
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.08956222236156464,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        5.074337391059586,
-                        1.5348892816222854,
-                        8.759684326384189,
-                        3.2318266825093755
-                      ],
-                      "head_grad_cos": [
-                        0.39451791569826566,
-                        0.38301460551844635,
-                        0.44125030144488825
-                      ],
-                      "loss_by_route": [
-                        1.4188714027404785,
-                        1.4201995134353638,
-                        1.4017869234085083,
-                        1.4069504737854004
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          2.8173511028289795,
-                          2.8304572105407715
-                        ],
-                        [
-                          2.8173511028289795,
-                          2.8304572105407715
-                        ]
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.009671411477029324,
-                        0.010198540985584259,
-                        0.010395172983407974,
-                        0.009970617946237326
-                      ],
-                      "route_gradient_error": 1.862645149230957e-09,
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 6.399483937249599,
-                      "detail_logit_rms": 0.6424419900373096,
-                      "detail_rms": 0.9996208558428884,
-                      "detail_weight": 0.599664558908291,
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.06551740318536758,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        6.7971436261317635,
-                        1.6854984018740706,
-                        11.58812987350636,
-                        1.9148949185723383
-                      ],
-                      "head_grad_cos": [
-                        0.2618722468456484,
-                        0.35569703079560144,
-                        0.3836504000324863
-                      ],
-                      "loss_by_route": [
-                        0.9623721837997437,
-                        1.0067579746246338,
-                        0.9717365503311157,
-                        0.9727151393890381
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          2.129831552505493,
-                          1.6935055255889893
-                        ],
-                        [
-                          2.310321092605591,
-                          2.3772640228271484
-                        ]
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.01229848898947239,
-                        0.012468901462852955,
-                        0.012738521210849285,
-                        0.012337086722254753
-                      ],
-                      "route_gradient_error": 1.862645149230957e-09,
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 6.048125271659175,
-                      "detail_logit_rms": 0.9952527455542554,
-                      "detail_rms": 0.9991452873926465,
-                      "detail_weight": 1.1435117810919315,
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.055261485278606415,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        8.952333088530496,
-                        2.002371638294483,
-                        17.314227249942377,
-                        1.9743002751099594
-                      ],
-                      "head_grad_cos": [
-                        0.356430633028196,
-                        0.3301500114328423,
-                        0.30545886652185483
-                      ],
-                      "loss_by_route": [
-                        0.732928991317749,
-                        0.708854079246521,
-                        0.715203046798706,
-                        0.7343571186065674
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          1.5540540218353271,
-                          1.2096514701843262
-                        ],
-                        [
-                          1.8093295097351074,
-                          1.4182705879211426
-                        ]
-                      ],
-                      "reconstructed_loss_error": 2.384185791015625e-07,
-                      "route_common_abs": [
-                        0.014594154548831284,
-                        0.014780207071453333,
-                        0.015102128392661562,
-                        0.015373052447102964
-                      ],
-                      "route_gradient_error": 2.7939677238464355e-09,
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 3.727251123432243,
-                      "detail_logit_rms": 1.2153618485146886,
-                      "detail_rms": 0.9990860355348539,
-                      "detail_weight": 1.2992640561640565,
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.03731744736433029,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        9.914410872531782,
-                        1.2414763895442174,
-                        8.085389081724685,
-                        0.8582874122728622
-                      ],
-                      "head_grad_cos": [
-                        0.5081075815380149,
-                        0.2622049141218898,
-                        0.33075179638905794
-                      ],
-                      "loss_by_route": [
-                        0.6245576739311218,
-                        0.5389911532402039,
-                        0.4917721748352051,
-                        0.5180248022079468
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          1.3166258335113525,
-                          0.6499055027961731
-                        ],
-                        [
-                          1.7302546501159668,
-                          1.535926342010498
-                        ]
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.012592521496117115,
-                        0.012421068968251348,
-                        0.010862398659810424,
-                        0.015472717757802457
-                      ],
-                      "route_gradient_error": 2.7939677238464355e-09,
-                      "within_coarse_share": 0.0
-                    }
-                  ],
-                  "fit-G-BNCI2014001-seed15-outer5": [
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 9.410704978679606,
-                      "detail_logit_rms": 0.0,
-                      "detail_rms": 0.9994751626825925,
-                      "detail_weight": 0.0,
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.08931006491184235,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        4.757854158628986,
-                        1.5655916549498132,
-                        8.226160628389032,
-                        2.8117147957614486
-                      ],
-                      "head_grad_cos": [
-                        0.34970589401361357,
-                        0.3247060894515603,
-                        0.3715073680505425
-                      ],
-                      "loss_by_route": [
-                        1.415043592453003,
-                        1.4196946620941162,
-                        1.388182282447815,
-                        1.4099512100219727
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          2.8153390884399414,
-                          2.817532539367676
-                        ],
-                        [
-                          2.8153390884399414,
-                          2.817532539367676
-                        ]
-                      ],
-                      "reconstructed_loss_error": 4.76837158203125e-07,
-                      "route_common_abs": [
-                        0.009185658767819405,
-                        0.01034244429320097,
-                        0.010522636584937572,
-                        0.010092226089909673
-                      ],
-                      "route_gradient_error": 1.862645149230957e-09,
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 6.404853965363558,
-                      "detail_logit_rms": 0.6396060893374014,
-                      "detail_rms": 0.9996605965160867,
-                      "detail_weight": 0.6241915181443354,
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.0638987272977829,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        8.467316879138087,
-                        1.8643328559871784,
-                        10.92828489802019,
-                        1.990826064323903
-                      ],
-                      "head_grad_cos": [
-                        0.3945837886443979,
-                        0.3921783982542425,
-                        0.3751405571631345
-                      ],
-                      "loss_by_route": [
-                        0.9266237616539001,
-                        0.999690592288971,
-                        0.9913709163665771,
-                        1.0095694065093994
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          2.2172656059265137,
-                          1.6307804584503174
-                        ],
-                        [
-                          2.375682830810547,
-                          2.3344247341156006
-                        ]
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.011919133365154266,
-                        0.013175426982343197,
-                        0.012496184557676315,
-                        0.011851689778268337
-                      ],
-                      "route_gradient_error": 1.862645149230957e-09,
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 5.253352439030311,
-                      "detail_logit_rms": 1.0987491998638126,
-                      "detail_rms": 0.9992333042034316,
-                      "detail_weight": 1.1545819032326423,
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.054059550166130066,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        9.658994444700093,
-                        1.3232512711170334,
-                        17.785315362933126,
-                        1.697115514540931
-                      ],
-                      "head_grad_cos": [
-                        0.37845911407951377,
-                        0.13097490992247568,
-                        0.15918885837370816
-                      ],
-                      "loss_by_route": [
-                        0.7064827084541321,
-                        0.6682369709014893,
-                        0.6969935894012451,
-                        0.7799854874610901
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          1.679286003112793,
-                          1.1588492393493652
-                        ],
-                        [
-                          1.7064130306243896,
-                          1.388861060142517
-                        ]
-                      ],
-                      "reconstructed_loss_error": 2.384185791015625e-07,
-                      "route_common_abs": [
-                        0.014786504178253779,
-                        0.014000049093738198,
-                        0.013924520695582032,
-                        0.015296225130441599
-                      ],
-                      "route_gradient_error": 1.862645149230957e-09,
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 5.007575209118235,
-                      "detail_logit_rms": 1.27343052517535,
-                      "detail_rms": 0.9991776984933477,
-                      "detail_weight": 1.3070364974956206,
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.04970996081829071,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        12.106860160552802,
-                        1.6140489615305371,
-                        17.200906305598696,
-                        1.9491386049205839
-                      ],
-                      "head_grad_cos": [
-                        0.40674128776958973,
-                        0.48621534083082774,
-                        0.48528859442685
-                      ],
-                      "loss_by_route": [
-                        0.5780380964279175,
-                        0.6003528237342834,
-                        0.6660301685333252,
-                        0.7333459854125977
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          1.3236712217330933,
-                          1.0308326482772827
-                        ],
-                        [
-                          1.7701973915100098,
-                          1.686765432357788
-                        ]
-                      ],
-                      "reconstructed_loss_error": 2.384185791015625e-07,
-                      "route_common_abs": [
-                        0.010653076460584998,
-                        0.014183838502503932,
-                        0.013060706667602062,
-                        0.015616753258787447
-                      ],
-                      "route_gradient_error": 1.862645149230957e-09,
-                      "within_coarse_share": 0.0
-                    }
-                  ],
-                  "fit-G-BNCI2014001-seed15-outer6": [
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 9.56518959052004,
-                      "detail_logit_rms": 0.0,
-                      "detail_rms": 0.9994656032210937,
-                      "detail_weight": 0.0,
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.08950874954462051,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        5.7869970276601155,
-                        1.5589353067168688,
-                        8.518518738877543,
-                        3.0665828362533247
-                      ],
-                      "head_grad_cos": [
-                        0.38464288646786693,
-                        0.3709128829039025,
-                        0.41580333925955637
-                      ],
-                      "loss_by_route": [
-                        1.4173641204833984,
-                        1.4142913818359375,
-                        1.3952703475952148,
-                        1.4168742895126343
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          2.8163137435913086,
-                          2.827486038208008
-                        ],
-                        [
-                          2.8163137435913086,
-                          2.827486038208008
-                        ]
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.00936668086796999,
-                        0.01022684806957841,
-                        0.010429294779896736,
-                        0.010232541244477034
-                      ],
-                      "route_gradient_error": 2.7939677238464355e-09,
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 6.518651299588389,
-                      "detail_logit_rms": 0.6011895685155888,
-                      "detail_rms": 0.9995527494140204,
-                      "detail_weight": 0.5918140453627466,
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.06368661671876907,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        5.747189579691583,
-                        1.7190213009594788,
-                        13.13599891835752,
-                        2.0097565304946303
-                      ],
-                      "head_grad_cos": [
-                        0.36368228326714147,
-                        0.35745146544885165,
-                        0.36093985929891126
-                      ],
-                      "loss_by_route": [
-                        0.9520697593688965,
-                        1.0164850950241089,
-                        0.9444049596786499,
-                        0.9722565412521362
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          2.157668352127075,
-                          1.6340835094451904
-                        ],
-                        [
-                          2.344597101211548,
-                          2.322129011154175
-                        ]
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.010738159762695432,
-                        0.012774121016263962,
-                        0.01180678466334939,
-                        0.012175942305475473
-                      ],
-                      "route_gradient_error": 1.862645149230957e-09,
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 5.829053236408185,
-                      "detail_logit_rms": 1.038895933410441,
-                      "detail_rms": 0.9992327282059956,
-                      "detail_weight": 1.1532095044488042,
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.0577378086745739,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        8.766864407421572,
-                        2.489586917877159,
-                        13.927178605752816,
-                        1.9018561323073937
-                      ],
-                      "head_grad_cos": [
-                        0.4571923613333754,
-                        0.44401426821156775,
-                        0.4352634525892229
-                      ],
-                      "loss_by_route": [
-                        0.7940831184387207,
-                        0.7844305038452148,
-                        0.7910932302474976,
-                        0.7560935616493225
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          1.7315165996551514,
-                          1.337689757347107
-                        ],
-                        [
-                          1.844504952430725,
-                          1.4957267045974731
-                        ]
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.014375624246895313,
-                        0.014032771345227957,
-                        0.01540317743729247,
-                        0.01518519250337036
-                      ],
-                      "route_gradient_error": 3.725290298461914e-09,
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 4.84171134081094,
-                      "detail_logit_rms": 1.2121570815148603,
-                      "detail_rms": 0.9991701910800619,
-                      "detail_weight": 1.3040597008171824,
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.04689238965511322,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        9.42852990916434,
-                        1.2782843881534882,
-                        17.482496107292,
-                        1.3559488607985875
-                      ],
-                      "head_grad_cos": [
-                        0.5121277795355645,
-                        0.3275013032158015,
-                        0.3540648886605958
-                      ],
-                      "loss_by_route": [
-                        0.5733975172042847,
-                        0.5975626111030579,
-                        0.7039890885353088,
-                        0.5704033970832825
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          1.1188606023788452,
-                          0.9597617387771606
-                        ],
-                        [
-                          1.8523211479187012,
-                          1.6293325424194336
-                        ]
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.010806427453644574,
-                        0.014725145883858204,
-                        0.012679553707130253,
-                        0.013679448078619316
-                      ],
-                      "route_gradient_error": 1.862645149230957e-09,
-                      "within_coarse_share": 0.0
-                    }
-                  ],
-                  "fit-G-BNCI2014001-seed15-outer7": [
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 9.810927613956112,
-                      "detail_logit_rms": 0.0,
-                      "detail_rms": 0.9995048567811337,
-                      "detail_weight": 0.0,
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.08913790434598923,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        6.761577687197006,
-                        1.7163171701278825,
-                        8.802735036503297,
-                        3.2342898891586844
-                      ],
-                      "head_grad_cos": [
-                        0.42030133982030704,
-                        0.41754031929369406,
-                        0.4603743620013696
-                      ],
-                      "loss_by_route": [
-                        1.4171160459518433,
-                        1.4159975051879883,
-                        1.4024529457092285,
-                        1.4107062816619873
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          2.8373491764068604,
-                          2.8089232444763184
-                        ],
-                        [
-                          2.8373491764068604,
-                          2.8089232444763184
-                        ]
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.009425547905266285,
-                        0.010327470488846302,
-                        0.010448679327964783,
-                        0.010249606566503644
-                      ],
-                      "route_gradient_error": 1.862645149230957e-09,
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 6.714035723575806,
-                      "detail_logit_rms": 0.7033496903214461,
-                      "detail_rms": 0.9996429574830533,
-                      "detail_weight": 0.6275528097796681,
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.06713713705539703,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        8.140837557977775,
-                        1.8004262368976693,
-                        17.194951293509984,
-                        1.7901431667361913
-                      ],
-                      "head_grad_cos": [
-                        0.27065091400985997,
-                        0.306368638557598,
-                        0.2669107874827579
-                      ],
-                      "loss_by_route": [
-                        0.9628095626831055,
-                        1.045842170715332,
-                        1.0255130529403687,
-                        0.9911393523216248
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          2.2375078201293945,
-                          1.7595601081848145
-                        ],
-                        [
-                          2.293980121612549,
-                          2.279585361480713
-                        ]
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.012575617292895913,
-                        0.012127000372856855,
-                        0.011796653270721436,
-                        0.012341579422354698
-                      ],
-                      "route_gradient_error": 1.862645149230957e-09,
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 5.756466503898148,
-                      "detail_logit_rms": 1.093699813880904,
-                      "detail_rms": 0.9992327711593018,
-                      "detail_weight": 1.1397933613606677,
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.05631342902779579,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        9.409876082921077,
-                        1.9847681308285785,
-                        12.057696595912356,
-                        1.7362813771972383
-                      ],
-                      "head_grad_cos": [
-                        0.3394471239413317,
-                        0.4407702642388555,
-                        0.4216964830214858
-                      ],
-                      "loss_by_route": [
-                        0.7714207172393799,
-                        0.7151257991790771,
-                        0.7449116110801697,
-                        0.8411932587623596
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          1.699863076210022,
-                          1.3099721670150757
-                        ],
-                        [
-                          1.8254952430725098,
-                          1.3928570747375488
-                        ]
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.013259735656902194,
-                        0.013144818129148916,
-                        0.013859619502909482,
-                        0.01346760624437593
-                      ],
-                      "route_gradient_error": 2.7939677238464355e-09,
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 5.3141951681069495,
-                      "detail_logit_rms": 1.224015241977116,
-                      "detail_rms": 0.9992057952280928,
-                      "detail_weight": 1.2734933555543755,
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.0541994608938694,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        10.409265967533408,
-                        1.52128774701788,
-                        18.054267079621948,
-                        1.4000008191706588
-                      ],
-                      "head_grad_cos": [
-                        0.5483404005206505,
-                        0.3827857181385464,
-                        0.5107906428095944
-                      ],
-                      "loss_by_route": [
-                        0.672745943069458,
-                        0.7048193216323853,
-                        0.6887502670288086,
-                        0.6989012956619263
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          1.3917068243026733,
-                          1.1598676443099976
-                        ],
-                        [
-                          1.8189915418624878,
-                          1.9080009460449219
-                        ]
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.01374978106468916,
-                        0.013841228594174027,
-                        0.015515330946072936,
-                        0.015251271368470043
-                      ],
-                      "route_gradient_error": 1.862645149230957e-09,
-                      "within_coarse_share": 0.0
-                    }
-                  ],
-                  "fit-G-BNCI2014001-seed15-outer8": [
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 10.042174938509593,
-                      "detail_logit_rms": 0.0,
-                      "detail_rms": 0.9995160619432426,
-                      "detail_weight": 0.0,
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.08937693387269974,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        6.400602550374988,
-                        1.6504051216390354,
-                        8.804059149735668,
-                        3.337029680545925
-                      ],
-                      "head_grad_cos": [
-                        0.43617081130458335,
-                        0.43957100060266563,
-                        0.46902273354955926
-                      ],
-                      "loss_by_route": [
-                        1.4134697914123535,
-                        1.409079670906067,
-                        1.4057090282440186,
-                        1.4118540287017822
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          2.8187472820281982,
-                          2.8213651180267334
-                        ],
-                        [
-                          2.8187472820281982,
-                          2.8213651180267334
-                        ]
-                      ],
-                      "reconstructed_loss_error": 4.76837158203125e-07,
-                      "route_common_abs": [
-                        0.009480791632086039,
-                        0.009943531709723175,
-                        0.00983103271573782,
-                        0.010427883360534906
-                      ],
-                      "route_gradient_error": 1.862645149230957e-09,
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 7.509783731074338,
-                      "detail_logit_rms": 0.6803795232857401,
-                      "detail_rms": 0.9996557332018784,
-                      "detail_weight": 0.6248351817557016,
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.0690113827586174,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        12.551774676982639,
-                        2.4517233998354877,
-                        11.333724398030665,
-                        2.4094595892717456
-                      ],
-                      "head_grad_cos": [
-                        0.48922208728876804,
-                        0.43581130582619887,
-                        0.46479154106955367
-                      ],
-                      "loss_by_route": [
-                        1.1237273216247559,
-                        1.1480759382247925,
-                        1.0750765800476074,
-                        1.0874170064926147
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          2.582226037979126,
-                          1.8588731288909912
-                        ],
-                        [
-                          2.5686216354370117,
-                          2.310178518295288
-                        ]
-                      ],
-                      "reconstructed_loss_error": 4.76837158203125e-07,
-                      "route_common_abs": [
-                        0.012433241005055606,
-                        0.014228373765945435,
-                        0.013037852477282286,
-                        0.01358736027032137
-                      ],
-                      "route_gradient_error": 1.862645149230957e-09,
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 5.1983863602785165,
-                      "detail_logit_rms": 1.0893457662606332,
-                      "detail_rms": 0.9993655128580281,
-                      "detail_weight": 1.1085207963863957,
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.05002276599407196,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        11.389136722418963,
-                        1.4149409715384058,
-                        10.736954041987175,
-                        1.4900394403877155
-                      ],
-                      "head_grad_cos": [
-                        0.50577313547822,
-                        0.4177035796799491,
-                        0.46798218893314225
-                      ],
-                      "loss_by_route": [
-                        0.6952210664749146,
-                        0.7098749876022339,
-                        0.6137334704399109,
-                        0.7145755887031555
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          1.6843012571334839,
-                          1.0089998245239258
-                        ],
-                        [
-                          1.7645094394683838,
-                          1.4899312257766724
-                        ]
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.014541213400661945,
-                        0.015391503926366568,
-                        0.014579216833226383,
-                        0.013565962261054665
-                      ],
-                      "route_gradient_error": 2.2628228180110455e-09,
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "detail_grad": 4.976739194274661,
-                      "detail_logit_rms": 1.2343970007680907,
-                      "detail_rms": 0.9991741883906932,
-                      "detail_weight": 1.2247522048479835,
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "ga_detail_gap_l2": 0.04991081729531288,
-                      "group_coarse_share": 0.5,
-                      "group_within_grad_l2": [
-                        8.019383928476046,
-                        1.4368427693210526,
-                        16.1645386034486,
-                        1.2106724612678021
-                      ],
-                      "head_grad_cos": [
-                        0.5320280856376582,
-                        0.4280630532214419,
-                        0.47375092027467036
-                      ],
-                      "loss_by_route": [
-                        0.5501245260238647,
-                        0.5840214490890503,
-                        0.6364173889160156,
-                        0.5313211679458618
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          1.0147823095321655,
-                          1.0031657218933105
-                        ],
-                        [
-                          1.5826555490493774,
-                          2.2032275199890137
-                        ]
-                      ],
-                      "reconstructed_loss_error": 2.384185791015625e-07,
-                      "route_common_abs": [
-                        0.01345997437601909,
-                        0.013578717751443037,
-                        0.012593002524226904,
-                        0.010216536931693554
-                      ],
-                      "route_gradient_error": 1.862645149230957e-09,
-                      "within_coarse_share": 0.0
-                    }
-                  ],
-                  "fit-M4-BNCI2014001-seed14-outer0": [
-                    {
-                      "affine_l2": [],
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_coarse_share": 0.0,
-                      "group_within_grad_l2": [
-                        6.499921131253068,
-                        1.65460281811162,
-                        10.724096812953773,
-                        3.0219228684851123
-                      ],
-                      "head_grad_cos": [
-                        0.4191725973209105,
-                        0.4222699311356962,
-                        0.4417004369832235
-                      ],
-                      "loss_by_route": [
-                        1.4154365062713623,
-                        1.386972427368164,
-                        1.4182049036026,
-                        1.391986608505249
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          2.7844996452331543,
-                          2.8281006813049316
-                        ],
-                        [
-                          2.7844996452331543,
-                          2.8281006813049316
-                        ]
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.00961671257391572,
-                        0.010542615782469511,
-                        0.009954222245141864,
-                        0.009643624071031809
-                      ],
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_coarse_share": 0.0,
-                      "group_within_grad_l2": [
-                        4.45142709698493,
-                        2.386691884313227,
-                        7.307986321969368,
-                        2.9506285708374693
-                      ],
-                      "head_grad_cos": [
-                        0.40037207004332087,
-                        0.3763046440884915,
-                        0.4080697185051172
-                      ],
-                      "loss_by_route": [
-                        1.1984738111495972,
-                        1.1530189514160156,
-                        1.174989938735962,
-                        1.152940273284912
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          2.493990659713745,
-                          2.185432195663452
-                        ],
-                        [
-                          2.493990659713745,
-                          2.185432195663452
-                        ]
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.013473772443830967,
-                        0.012916404753923416,
-                        0.014598574140109122,
-                        0.013646889943629503
-                      ],
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_coarse_share": 0.0,
-                      "group_within_grad_l2": [
-                        6.767892322202155,
-                        1.5405969525437295,
-                        7.544452970164466,
-                        1.3702509125600513
-                      ],
-                      "head_grad_cos": [
-                        0.19059720121012902,
-                        0.15284273664045017,
-                        0.2089404681744677
-                      ],
-                      "loss_by_route": [
-                        0.745377779006958,
-                        0.7228574752807617,
-                        0.7119691371917725,
-                        0.7190039157867432
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          1.7493562698364258,
-                          1.1498520374298096
-                        ],
-                        [
-                          1.7493562698364258,
-                          1.1498520374298096
-                        ]
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.011814987985417247,
-                        0.015606740124894714,
-                        0.015312639801209116,
-                        0.013821164902765304
-                      ],
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_coarse_share": 0.0,
-                      "group_within_grad_l2": [
-                        12.639829138585359,
-                        1.6078260619583158,
-                        6.997556975013247,
-                        1.0366857515818508
-                      ],
-                      "head_grad_cos": [
-                        0.3627686609061548,
-                        0.1757167365662935,
-                        0.2711232464611322
-                      ],
-                      "loss_by_route": [
-                        0.8329946398735046,
-                        0.7135387063026428,
-                        0.6820058822631836,
-                        0.7341917753219604
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          2.017765522003174,
-                          0.9449653625488281
-                        ],
-                        [
-                          2.017765522003174,
-                          0.9449653625488281
-                        ]
-                      ],
-                      "reconstructed_loss_error": 2.384185791015625e-07,
-                      "route_common_abs": [
-                        0.015499205905143754,
-                        0.014658038831839804,
-                        0.014545619327691384,
-                        0.015573641685477924
-                      ],
-                      "within_coarse_share": 0.0
-                    }
-                  ],
-                  "fit-M4-BNCI2014001-seed14-outer1": [
-                    {
-                      "affine_l2": [],
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_coarse_share": 0.0,
-                      "group_within_grad_l2": [
-                        6.4925105668173,
-                        1.6742883213150455,
-                        10.876366111765602,
-                        3.08248602307394
-                      ],
-                      "head_grad_cos": [
-                        0.4283812069264015,
-                        0.42582427530801503,
-                        0.45557331926061684
-                      ],
-                      "loss_by_route": [
-                        1.4124724864959717,
-                        1.3801605701446533,
-                        1.4163849353790283,
-                        1.3947968482971191
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          2.7728679180145264,
-                          2.830946922302246
-                        ],
-                        [
-                          2.7728679180145264,
-                          2.830946922302246
-                        ]
-                      ],
-                      "reconstructed_loss_error": 4.76837158203125e-07,
-                      "route_common_abs": [
-                        0.009614423383027315,
-                        0.010506663704290986,
-                        0.009919837350025773,
-                        0.009604361839592457
-                      ],
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_coarse_share": 0.0,
-                      "group_within_grad_l2": [
-                        5.316859767488353,
-                        2.54949449344229,
-                        8.700901769481547,
-                        3.148231636496926
-                      ],
-                      "head_grad_cos": [
-                        0.4014742454221023,
-                        0.38840337073403663,
-                        0.3939492930727519
-                      ],
-                      "loss_by_route": [
-                        1.1997301578521729,
-                        1.2076928615570068,
-                        1.1947839260101318,
-                        1.1921312808990479
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          2.4485926628112793,
-                          2.34574556350708
-                        ],
-                        [
-                          2.4485926628112793,
-                          2.34574556350708
-                        ]
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.013086531253065914,
-                        0.01451405556872487,
-                        0.014437261430430226,
-                        0.013452786079142243
-                      ],
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_coarse_share": 0.0,
-                      "group_within_grad_l2": [
-                        6.603701301791285,
-                        1.4502526819481318,
-                        7.013393833509082,
-                        1.221900042204945
-                      ],
-                      "head_grad_cos": [
-                        0.2176170462131934,
-                        0.2524840601905236,
-                        0.30867152007315846
-                      ],
-                      "loss_by_route": [
-                        0.6563745737075806,
-                        0.6845512390136719,
-                        0.5460025668144226,
-                        0.549659013748169
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          1.437410593032837,
-                          0.9991768002510071
-                        ],
-                        [
-                          1.437410593032837,
-                          0.9991768002510071
-                        ]
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.014981590837123804,
-                        0.015587743577725632,
-                        0.012982373125851154,
-                        0.011449330486357212
-                      ],
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_coarse_share": 0.0,
-                      "group_within_grad_l2": [
-                        9.267346639888324,
-                        1.5392442699005222,
-                        8.691233503517639,
-                        1.3833092791486192
-                      ],
-                      "head_grad_cos": [
-                        0.38754879111882257,
-                        0.376212286920228,
-                        0.35200184534816753
-                      ],
-                      "loss_by_route": [
-                        0.6581144332885742,
-                        0.5472077131271362,
-                        0.6625949740409851,
-                        0.6603260636329651
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          1.5859253406524658,
-                          0.94231778383255
-                        ],
-                        [
-                          1.5859253406524658,
-                          0.94231778383255
-                        ]
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.013938522490207106,
-                        0.01195769252262835,
-                        0.014444296757574193,
-                        0.01523024675771012
-                      ],
-                      "within_coarse_share": 0.0
-                    }
-                  ],
-                  "fit-M4-BNCI2014001-seed14-outer2": [
-                    {
-                      "affine_l2": [],
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_coarse_share": 0.0,
-                      "group_within_grad_l2": [
-                        7.156608466944705,
-                        1.685353954287381,
-                        10.193297237602952,
-                        3.0173597809083517
-                      ],
-                      "head_grad_cos": [
-                        0.4280581403386592,
-                        0.4161869440503323,
-                        0.45032933754848714
-                      ],
-                      "loss_by_route": [
-                        1.4162343740463257,
-                        1.3816807270050049,
-                        1.4183778762817383,
-                        1.3925981521606445
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          2.773362398147583,
-                          2.835528612136841
-                        ],
-                        [
-                          2.773362398147583,
-                          2.835528612136841
-                        ]
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.00964107527397573,
-                        0.01053962018340826,
-                        0.009968492202460766,
-                        0.009614820592105389
-                      ],
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_coarse_share": 0.0,
-                      "group_within_grad_l2": [
-                        5.143790163103973,
-                        2.6761810346102055,
-                        8.16659046957466,
-                        3.0675850850502333
-                      ],
-                      "head_grad_cos": [
-                        0.43372500970637295,
-                        0.4688679194066949,
-                        0.46065326560976805
-                      ],
-                      "loss_by_route": [
-                        1.255409598350525,
-                        1.23568594455719,
-                        1.2625515460968018,
-                        1.2255277633666992
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          2.558305263519287,
-                          2.4208693504333496
-                        ],
-                        [
-                          2.558305263519287,
-                          2.4208693504333496
-                        ]
-                      ],
-                      "reconstructed_loss_error": 4.76837158203125e-07,
-                      "route_common_abs": [
-                        0.01384191308170557,
-                        0.012558852438814938,
-                        0.013836651618476026,
-                        0.011378530878573656
-                      ],
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_coarse_share": 0.0,
-                      "group_within_grad_l2": [
-                        7.097323341488074,
-                        1.5100128489759694,
-                        8.113101170192575,
-                        1.281607976457684
-                      ],
-                      "head_grad_cos": [
-                        0.27592526909364556,
-                        0.2643859691946149,
-                        0.26708497996667746
-                      ],
-                      "loss_by_route": [
-                        0.6248092651367188,
-                        0.6972737312316895,
-                        0.6081571578979492,
-                        0.5977010726928711
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          1.4514760971069336,
-                          1.0764652490615845
-                        ],
-                        [
-                          1.4514760971069336,
-                          1.0764652490615845
-                        ]
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.01165220735128969,
-                        0.015578525606542826,
-                        0.013242641701026514,
-                        0.012807310806238092
-                      ],
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_coarse_share": 0.0,
-                      "group_within_grad_l2": [
-                        8.841898509880014,
-                        1.4816296967738454,
-                        5.999904046943579,
-                        0.8980684489201635
-                      ],
-                      "head_grad_cos": [
-                        0.394311877320635,
-                        0.25615984389318264,
-                        0.2405079433263089
-                      ],
-                      "loss_by_route": [
-                        0.6583495140075684,
-                        0.5391541719436646,
-                        0.6408529877662659,
-                        0.5954740643501282
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          1.6049668788909912,
-                          0.8288639187812805
-                        ],
-                        [
-                          1.6049668788909912,
-                          0.8288639187812805
-                        ]
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.015220853994833305,
-                        0.013377261580899358,
-                        0.014276681293267757,
-                        0.01498709096267703
-                      ],
-                      "within_coarse_share": 0.0
-                    }
-                  ],
-                  "fit-M4-BNCI2014001-seed14-outer3": [
-                    {
-                      "affine_l2": [],
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_coarse_share": 0.0,
-                      "group_within_grad_l2": [
-                        6.808723815917811,
-                        1.6822205880967054,
-                        9.399483176952529,
-                        3.052953384325614
-                      ],
-                      "head_grad_cos": [
-                        0.4167095135440215,
-                        0.44301377001481584,
-                        0.45077825611947464
-                      ],
-                      "loss_by_route": [
-                        1.4020705223083496,
-                        1.379902720451355,
-                        1.4042481184005737,
-                        1.3832776546478271
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          2.7693119049072266,
-                          2.800187349319458
-                        ],
-                        [
-                          2.7693119049072266,
-                          2.800187349319458
-                        ]
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.009529069066047668,
-                        0.010406697168946266,
-                        0.009818435180932283,
-                        0.009529935661703348
-                      ],
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_coarse_share": 0.0,
-                      "group_within_grad_l2": [
-                        5.304499795930446,
-                        2.2803775916715145,
-                        7.30188910455606,
-                        3.1387936191054293
-                      ],
-                      "head_grad_cos": [
-                        0.44914429595342753,
-                        0.4489097076227191,
-                        0.45235472677007826
-                      ],
-                      "loss_by_route": [
-                        1.1703195571899414,
-                        1.1524603366851807,
-                        1.2221596240997314,
-                        1.2322561740875244
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          2.383211612701416,
-                          2.393984317779541
-                        ],
-                        [
-                          2.383211612701416,
-                          2.393984317779541
-                        ]
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.0115503896959126,
-                        0.012034775107167661,
-                        0.013628229731693864,
-                        0.012740363832563162
-                      ],
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "epoch": 50,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_coarse_share": 0.0,
-                      "group_within_grad_l2": [
-                        8.414982908610915,
-                        1.872816908645703,
-                        9.075077946294781,
-                        1.3656384358561073
-                      ],
-                      "head_grad_cos": [
-                        0.40788579666637304,
-                        0.4428511295753505,
-                        0.4619687423743065
-                      ],
-                      "loss_by_route": [
-                        0.6067337393760681,
-                        0.725951075553894,
-                        0.5674623250961304,
-                        0.5394184589385986
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          1.4934977293014526,
-                          0.9460678100585938
-                        ],
-                        [
-                          1.4934977293014526,
-                          0.9460678100585938
-                        ]
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.014145027787776598,
-                        0.015611390641424805,
-                        0.012153965421020985,
-                        0.01293313612404745
-                      ],
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "epoch": 100,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_coarse_share": 0.0,
-                      "group_within_grad_l2": [
-                        9.754669278241208,
-                        1.2705730076134947,
-                        6.5682070488607645,
-                        1.0836018403138663
-                      ],
-                      "head_grad_cos": [
-                        0.3609307973385555,
-                        0.2301420632448791,
-                        0.35276885132964203
-                      ],
-                      "loss_by_route": [
-                        0.7260381579399109,
-                        0.5219190120697021,
-                        0.5692799091339111,
-                        0.706055223941803
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          1.6486482620239258,
-                          0.8746440410614014
-                        ],
-                        [
-                          1.6486482620239258,
-                          0.8746440410614014
-                        ]
-                      ],
-                      "reconstructed_loss_error": 2.384185791015625e-07,
-                      "route_common_abs": [
-                        0.014564236858859658,
-                        0.01406025339383632,
-                        0.014881592593155801,
-                        0.015576281934045255
-                      ],
-                      "within_coarse_share": 0.0
-                    }
-                  ],
-                  "fit-M4-BNCI2014001-seed14-outer4": [
-                    {
-                      "affine_l2": [],
-                      "epoch": 1,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_coarse_share": 0.0,
-                      "group_within_grad_l2": [
-                        7.314274284641524,
-                        1.789995302468411,
-                        11.84219276265536,
-                        3.0431136044475044
-                      ],
-                      "head_grad_cos": [
-                        0.4339164438884339,
-                        0.4433089731279127,
-                        0.46198651828114967
-                      ],
-                      "loss_by_route": [
-                        1.3979742527008057,
-                        1.381687879562378,
-                        1.394885540008545,
-                        1.3872019052505493
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          2.7879085540771484,
-                          2.7738406658172607
-                        ],
-                        [
-                          2.7879085540771484,
-                          2.7738406658172607
-                        ]
-                      ],
-                      "reconstructed_loss_error": 4.76837158203125e-07,
-                      "route_common_abs": [
-                        0.009514620993286371,
-                        0.010391549672931433,
-                        0.009784922702237964,
-                        0.009917167481034994
-                      ],
-                      "within_coarse_share": 0.0
-                    },
-                    {
-                      "affine_l2": [],
-                      "epoch": 5,
-                      "feature_rel_l2": [
-                        0.0,
-                        0.0,
-                        0.0
-                      ],
-                      "group_coarse_share": 0.0,
-                      "group_within_grad_l2": [
-                        5.270294429436422,
-                        2.5708553934608585,
-                        6.3766870299800225,
-                        2.6601039292299014
-                      ],
-                      "head_grad_cos": [
-                        0.3931233972816961,
-                        0.41011685295870404,
-                        0.42278134683915736
-                      ],
-                      "loss_by_route": [
-                        1.1538095474243164,
-                        1.1695817708969116,
-                        1.208756446838379,
-                        1.1892571449279785
-                      ],
-                      "raw_loss_parts": [
-                        [
-                          2.3631372451782227,
-                          2.3582680225372314
-                        ],
-                        [
-                          2.3631372451782227,
-                          2.3582680225372314
-                        ]
-                      ],
-                      "reconstructed_loss_error": 0.0,
-                      "route_common_abs": [
-                        0.013308306690305471,
-                        0.012327311851549894,
-                        0.01385288976598531,
-                      
+                
 ```

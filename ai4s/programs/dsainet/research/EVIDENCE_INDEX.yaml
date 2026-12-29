@@ -19035,6 +19035,64 @@
       "round_contract": "ai4s/programs/dsainet/research/dsainet-coupled-without-correction-r1.yaml",
       "round_id": "dsainet-coupled-without-correction-r1",
       "run_id": "2026-12-28_dsainet_coupled_without_correction_r1-full-w1"
+    },
+    {
+      "claim_status": "no_paper_claim",
+      "decision": "NO_SIGNAL",
+      "decision_record": "ai4s/programs/dsainet/research/dsainet-coupled-reindexed-readout-r1_decision.yaml",
+      "evidence_id": "AI4S-DSAINET-dsainet-coupled-reindexed-readout-r1",
+      "executor_id": "lab10",
+      "follow_up_status": "v3_record_design_constraint_or_precise_closure",
+      "intake_status": "verified_ai4s_round",
+      "interpretation_boundary": "Exposed development only. No shared training, direct transfer, independent confirmation, mechanism attribution, automatic host replacement or new training authority.",
+      "prohibited_follow_up": "exact_candidate_rescue_or_recombination_under_the_frozen_contract",
+      "role": "exact_negative_boundary",
+      "round_contract": "ai4s/programs/dsainet/research/dsainet-coupled-reindexed-readout-r1.yaml",
+      "round_id": "dsainet-coupled-reindexed-readout-r1",
+      "run_id": "2026-12-28_dsainet_coupled_reindexed_readout_r1-full-w1"
+    },
+    {
+      "claim_status": "no_paper_claim",
+      "decision": "INVALID",
+      "decision_record": "ai4s/programs/dsainet/research/dsainet-early-mixing-k-001-r1_decision.yaml",
+      "evidence_id": "AI4S-DSAINET-dsainet-early-mixing-k-001-r1",
+      "failure_input_sha256": "588d5786c8158b7122adaae6362d9c75588c17e8ffc10b6dd2e727e39675b609",
+      "follow_up_status": "repair_requires_new_immutable_run_and_frozen_contract",
+      "intake_status": "verified_failure_metadata_only",
+      "interpretation_boundary": "Only metadata-only engineering failure evidence was verified; scientific effects were not evaluated and partial artifacts are ineligible.",
+      "partial_artifacts_eligible": false,
+      "role": "invalid_non_scientific_record",
+      "round_id": "dsainet-early-mixing-k-001-r1",
+      "run_id": "2026-12-29_dsainet_early_mixing_k_001_r1-full-w1",
+      "scientific_effect_evaluated": false
+    },
+    {
+      "claim_status": "no_paper_claim",
+      "decision": "INVALID",
+      "decision_record": "ai4s/programs/dsainet/research/dsainet-early-mixing-k-001-r1-smoke1_decision.yaml",
+      "eligible_completed_qualification_task_ids": [],
+      "evidence_id": "AI4S-DSAINET-dsainet-early-mixing-k-001-r1-smoke1",
+      "failure_input_sha256": "baebdea83e0e39e20b710f80a99a6351e6adc9b5bd4a5d16c774fe909a06569e",
+      "follow_up_status": "repair_requires_new_immutable_run_and_frozen_contract",
+      "intake_status": "verified_failure_metadata_only",
+      "interpretation_boundary": "Only completed SMOKE_001 measurements eligible for independent CPU budget recalculation. Source node FAILED. No node PASS, scientific intake or further GPU qualification attempts.",
+      "partial_artifacts_eligible": false,
+      "role": "invalid_non_scientific_record",
+      "round_id": "dsainet-early-mixing-k-001-r1-smoke1",
+      "run_id": "2026-12-29_dsainet_early_mixing_k_001_r1_smoke1-full-w1",
+      "scientific_effect_evaluated": false,
+      "technical_artifact_reuse_binding": {
+        "measured_worker_ids": [
+          "SMOKE_001"
+        ],
+        "new_gpu_qualification_attempts": 0,
+        "node_pass": false,
+        "path": "ai4s/programs/dsainet/research/v5_early_mixing_k_20261229/budget1/COST_INTAKE.json",
+        "scope": "complete_worker_measurements_only",
+        "sha256": "710a6d12cc3ecc2070ac6e2b482dcc9a0ee08954111b2883ac92011c9ba13b5d",
+        "source_proof_sha256": "41ff6e19fcb2886e32158295fdbeafb4cea14e5334fb34715a8282417574a5c5",
+        "task_ids": []
+      }
     }
   ],
   "schema_version": "mieeg-ai4s-evidence-index-v1",
