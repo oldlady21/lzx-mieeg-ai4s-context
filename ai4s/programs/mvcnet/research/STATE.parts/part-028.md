@@ -2,12 +2,51 @@
 
 完整脱敏文件：`ai4s/programs/mvcnet/research/STATE.yaml`（[原文件](../STATE.yaml)）。
 
-完整公开文件 SHA-256：`093ed5a398310d9e5becd942186041c51e388fb87d426b0459019f9b9c783d1f`。UTF-8 字节范围：[13500000, 14000000) / 32954666。
+完整公开文件 SHA-256：`b33e7c73ae8f99cedf1826b019198b5cbb302b9510022e3b30aa4e40fac38f82`。UTF-8 字节范围：[13500000, 14000000) / 34406103。
 
 这是连续文本片段，可能从 JSON 字段中间开始；按分段顺序拼接代码块可恢复完整脱敏正文。不是单独有效的 State，也不授予执行权限。
 
 ```yaml
-            "Kappa": 0.7,
+       "run_action": "STOP"
+      },
+      "closing_round": "mvcnet-cue-004-v1",
+      "closing_run": {
+        "analysis_receipt_sha256": "b4b49150f52a006758d0fe20faa469927c5b91902b4f72768ca629590d45c19c",
+        "artifact_manifest_sha256": "53edeca437c191952cbec09ae0c92d8d628dd51fa0f1bbeb0dc049c9180d596c",
+        "contract_sha256": "2550ee640e40527677339ae0231dbd15411b289bd838657d1993d72a57dca7d2",
+        "full_payload_local": false,
+        "intake_path": "results/logs/remote/2026-12-24_mvcnet_cue_004_lab10-full-w1",
+        "intake_scope": "analysis_v1",
+        "run_id": "2026-12-24_mvcnet_cue_004_lab10-full-w1",
+        "run_status": "complete",
+        "transaction_id": "2026-12-24_mvcnet_cue_004_lab10-tx",
+        "transfer_bytes": 64211654,
+        "verified": true,
+        "verified_at": null
+      },
+      "closing_status": "COMPLETE_MAX_ROUNDS",
+      "closure_reason": "Explicit two-host EV and SEP development screen, local review exception, external review pending, see ai4s/programs/mvcnet/research/ev_pair_20261224/AUTHORITY.md"
+    },
+    {
+      "campaign_id": "mvcnet-ev-pair-20261224",
+      "closed_at": "2026-12-25T13:31:14.451749+00:00",
+      "closing_decision": {
+        "claim_status": "no_paper_claim",
+        "decision": "NO_SIGNAL",
+        "mvcnet_ev_pair_analysis": {
+          "check_count": 130,
+          "contract_sha256": "762b611d912a3a4da81b1ee581110ee805547ac39431d8156ba58136c6fd1955",
+          "datasets": {
+            "BNCI2014004": {
+              "cells": [
+                {
+                  "by_session": {
+                    "0": {
+                      "EV": {
+                        "ACC": 85.0,
+                        "AUC": 0.9194444444444444,
+                        "F1": 0.8484848484848485,
+                        "Kappa": 0.7,
                         "L": 0.75,
                         "R": 0.95
                       },
@@ -12270,45 +12309,5 @@
                     },
                     "M4": {
                       "ACC": 82.97297297297297,
-                      "AUC": 0.9167202337472607,
-                      "F1": 0.8273985383299642,
-                      "Kappa": 0.6594594594594594,
-                      "L": 0.7135135135135136,
-                      "R": 0.9459459459459459
-                    },
-                    "SEP": {
-                      "ACC": 80.27027027027027,
-                      "AUC": 0.921336742147553,
-                      "F1": 0.797555070866968,
-                      "Kappa": 0.6054054054054054,
-                      "L": 0.6432432432432432,
-                      "R": 0.9621621621621622
-                    },
-                    "SN": {
-                      "ACC": 83.24324324324324,
-                      "AUC": 0.9313221329437545,
-                      "F1": 0.8293154761904762,
-                      "Kappa": 0.664864864864865,
-                      "L": 0.6972972972972973,
-                      "R": 0.9675675675675676
-                    },
-                    "U": {
-                      "ACC": 82.97297297297297,
-                      "AUC": 0.9179693206720234,
-                      "F1": 0.8273985383299642,
-                      "Kappa": 0.6594594594594594,
-                      "L": 0.7135135135135136,
-                      "R": 0.9459459459459459
-                    }
-                  },
-                  "values": {
-                    "EV-M4": 0.8108108108108109,
-                    "EV-SEP": 3.5135135135135136,
-                    "EV-SEP_even_ACC": 0.6756756756756757,
-                    "EV-SEP_even_AUC": -0.0016070124178231282,
-                    "EV-SEP_odd_increment_ACC": 2.8378378378378377,
-                    "EV-SEP_odd_increment_AUC": 0.00025566106647167963,
-                    "EV-SN": 0.5405405405405406,
-                    "EV-U": 0.8108108108108109,
-                    "EV
+                      "AUC": 0.
 ```

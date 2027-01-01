@@ -2,12 +2,67 @@
 
 完整脱敏文件：`ai4s/programs/mvcnet/research/STATE.yaml`（[原文件](../STATE.yaml)）。
 
-完整公开文件 SHA-256：`093ed5a398310d9e5becd942186041c51e388fb87d426b0459019f9b9c783d1f`。UTF-8 字节范围：[12000000, 12500000) / 32954666。
+完整公开文件 SHA-256：`b33e7c73ae8f99cedf1826b019198b5cbb302b9510022e3b30aa4e40fac38f82`。UTF-8 字节范围：[12000000, 12500000) / 34406103。
 
 这是连续文本片段，可能从 JSON 字段中间开始；按分段顺序拼接代码块可恢复完整脱敏正文。不是单独有效的 State，也不授予执行权限。
 
 ```yaml
-ft": 145,
+,
+                      "n": 160,
+                      "right": 127
+                    },
+                    "SN vs U 3": {
+                      "fixed": 6,
+                      "left": 119,
+                      "lost": 5,
+                      "n": 160,
+                      "right": 118
+                    },
+                    "SN vs U 4": {
+                      "fixed": 3,
+                      "left": 147,
+                      "lost": 5,
+                      "n": 160,
+                      "right": 149
+                    },
+                    "SN vs U all": {
+                      "fixed": 26,
+                      "left": 548,
+                      "lost": 37,
+                      "n": 760,
+                      "right": 559
+                    },
+                    "ST vs M4 0": {
+                      "fixed": 9,
+                      "left": 86,
+                      "lost": 17,
+                      "n": 160,
+                      "right": 94
+                    },
+                    "ST vs M4 1": {
+                      "fixed": 4,
+                      "left": 69,
+                      "lost": 8,
+                      "n": 120,
+                      "right": 73
+                    },
+                    "ST vs M4 2": {
+                      "fixed": 2,
+                      "left": 126,
+                      "lost": 4,
+                      "n": 160,
+                      "right": 128
+                    },
+                    "ST vs M4 3": {
+                      "fixed": 7,
+                      "left": 118,
+                      "lost": 6,
+                      "n": 160,
+                      "right": 117
+                    },
+                    "ST vs M4 4": {
+                      "fixed": 2,
+                      "left": 145,
                       "lost": 7,
                       "n": 160,
                       "right": 150
@@ -12859,59 +12914,5 @@ ft": 145,
                       "left": 132,
                       "lost": 3,
                       "n": 160,
-                      "right": 123
-                    },
-                    "A vs M4 3": {
-                      "fixed": 8,
-                      "left": 127,
-                      "lost": 9,
-                      "n": 160,
-                      "right": 128
-                    },
-                    "A vs M4 4": {
-                      "fixed": 11,
-                      "left": 130,
-                      "lost": 7,
-                      "n": 160,
-                      "right": 126
-                    },
-                    "A vs M4 all": {
-                      "fixed": 50,
-                      "left": 587,
-                      "lost": 33,
-                      "n": 720,
-                      "right": 570
-                    },
-                    "A vs SN 0": {
-                      "fixed": 9,
-                      "left": 94,
-                      "lost": 11,
-                      "n": 120,
-                      "right": 96
-                    },
-                    "A vs SN 1": {
-                      "fixed": 9,
-                      "left": 104,
-                      "lost": 6,
-                      "n": 120,
-                      "right": 101
-                    },
-                    "A vs SN 2": {
-                      "fixed": 16,
-                      "left": 132,
-                      "lost": 5,
-                      "n": 160,
-                      "right": 121
-                    },
-                    "A vs SN 3": {
-                      "fixed": 10,
-                      "left": 127,
-                      "lost": 13,
-                      "n": 160,
-                      "right": 130
-                    },
-                    "A vs SN 4": {
-                      "fixed": 11,
-                      "left": 130,
-                      "l
+  
 ```

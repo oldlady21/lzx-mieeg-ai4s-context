@@ -2,12 +2,46 @@
 
 完整脱敏文件：`ai4s/programs/mvcnet/research/STATE.yaml`（[原文件](../STATE.yaml)）。
 
-完整公开文件 SHA-256：`093ed5a398310d9e5becd942186041c51e388fb87d426b0459019f9b9c783d1f`。UTF-8 字节范围：[1000000, 1500000) / 32954666。
+完整公开文件 SHA-256：`b33e7c73ae8f99cedf1826b019198b5cbb302b9510022e3b30aa4e40fac38f82`。UTF-8 字节范围：[1000000, 1500000) / 34406103。
 
 这是连续文本片段，可能从 JSON 字段中间开始；按分段顺序拼接代码块可恢复完整脱敏正文。不是单独有效的 State，也不授予执行权限。
 
 ```yaml
-"gradient_l2": 14.89986801147461,
+           "train_loss": 4.964382242334301,
+                        "val_acc": 0.6314655172413793,
+                        "val_ce_original": 0.9693972404797873,
+                        "val_ce_sample_weighted": 0.9718758021963053
+                      },
+                      "21-30": {
+                        "gradient_l2": 14.021666049957275,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.6310326086956521,
+                        "train_loss": 4.654819378770631,
+                        "val_acc": 0.6688577586206896,
+                        "val_ce_original": 0.8894990785916648,
+                        "val_ce_sample_weighted": 0.8920803945640039
+                      },
+                      "81-90": {
+                        "gradient_l2": 15.067469024658203,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7039130434782608,
+                        "train_loss": 3.9968621706140453,
+                        "val_acc": 0.7370689655172413,
+                        "val_ce_original": 0.710441082517306,
+                        "val_ce_sample_weighted": 0.7143445559616748
+                      },
+                      "91-100": {
+                        "gradient_l2": 16.28892765045166,
+                        "learning_rate": 0.0010000000000000002,
+                        "train_acc": 0.7123369565217391,
+                        "train_loss": 3.9459462926305577,
+                        "val_acc": 0.7370689655172413,
+                        "val_ce_original": 0.7018539641300837,
+                        "val_ce_sample_weighted": 0.7060730243551321
+                      }
+                    },
+                    "selected": {
+                      "gradient_l2": 14.89986801147461,
                       "learning_rate": 0.001,
                       "train_acc": 0.7084239130434783,
                       "train_loss": 3.9205914735794067,
@@ -11086,41 +11120,5 @@
                     },
                     "selected": {
                       "gradient_l2": 19.52582550048828,
-                      "learning_rate": 0.001,
-                      "train_acc": 0.7008152173913044,
-                      "train_loss": 4.048963707068871,
-                      "val_acc": 0.7349137931034483,
-                      "val_ce_original": 0.7523260792096456,
-                      "val_ce_sample_weighted": 0.7681532204151154
-                    },
-                    "selected_epoch": 90,
-                    "spikes": {
-                      "train_loss": [],
-                      "val_ce_original": []
-                    }
-                  },
-                  "fit-S0-BNCI2014001-seed2-outer8": {
-                    "by_window": {
-                      "1-10": {
-                        "gradient_l2": 9.902420997619629,
-                        "learning_rate": 0.0010000000000000002,
-                        "train_acc": 0.4900543478260869,
-                        "train_loss": 5.709116136616673,
-                        "val_acc": 0.5229525862068966,
-                        "val_ce_original": 1.1391096615791318,
-                        "val_ce_sample_weighted": 1.1429682893999693
-                      },
-                      "11-20": {
-                        "gradient_l2": 13.600224876403809,
-                        "learning_rate": 0.0010000000000000002,
-                        "train_acc": 0.5940489130434783,
-                        "train_loss": 4.995712498960824,
-                        "val_acc": 0.6226293103448276,
-                        "val_ce_original": 0.9761710655689241,
-                        "val_ce_sample_weighted": 0.9799126781266312
-                      },
-                      "21-30": {
-                        "gradient_l2": 13.546904373168946,
-                        "learning_rate": 0.0010000000000000002,
-                        "train_acc": 0.62519021739
+                      "learning_rate":
 ```

@@ -2,12 +2,55 @@
 
 完整脱敏文件：`ai4s/programs/mvcnet/research/STATE.yaml`（[原文件](../STATE.yaml)）。
 
-完整公开文件 SHA-256：`093ed5a398310d9e5becd942186041c51e388fb87d426b0459019f9b9c783d1f`。UTF-8 字节范围：[13000000, 13500000) / 32954666。
+完整公开文件 SHA-256：`b33e7c73ae8f99cedf1826b019198b5cbb302b9510022e3b30aa4e40fac38f82`。UTF-8 字节范围：[13000000, 13500000) / 34406103。
 
 这是连续文本片段，可能从 JSON 字段中间开始；按分段顺序拼接代码块可恢复完整脱敏正文。不是单独有效的 State，也不授予执行权限。
 
 ```yaml
-          "F1": 0.9124984808764041,
+      "Kappa": 0.95,
+                        "L": 0.9625,
+                        "R": 0.9875
+                      }
+                    },
+                    "early": {
+                      "A": {
+                        "ACC": 67.3076923076923,
+                        "AUC": 0.7848520710059171,
+                        "F1": 0.6599947691502945,
+                        "Kappa": 0.34615384615384626,
+                        "L": 0.47692307692307695,
+                        "R": 0.8692307692307693
+                      },
+                      "M4": {
+                        "ACC": 68.84615384615384,
+                        "AUC": 0.7834319526627219,
+                        "F1": 0.6788410217308425,
+                        "Kappa": 0.3769230769230769,
+                        "L": 0.5153846153846153,
+                        "R": 0.8615384615384616
+                      },
+                      "SN": {
+                        "ACC": 70.76923076923077,
+                        "AUC": 0.8170414201183432,
+                        "F1": 0.6934723256391164,
+                        "Kappa": 0.41538461538461546,
+                        "L": 0.49230769230769234,
+                        "R": 0.9230769230769231
+                      },
+                      "U": {
+                        "ACC": 67.6923076923077,
+                        "AUC": 0.7869822485207101,
+                        "F1": 0.6655231560891939,
+                        "Kappa": 0.3538461538461539,
+                        "L": 0.49230769230769234,
+                        "R": 0.8615384615384616
+                      }
+                    },
+                    "late": {
+                      "A": {
+                        "ACC": 91.25,
+                        "AUC": 0.9497916666666667,
+                        "F1": 0.9124984808764041,
                         "Kappa": 0.825,
                         "L": 0.9083333333333333,
                         "R": 0.9166666666666666
@@ -12903,44 +12946,5 @@
         "next_training_authorized": false,
         "reason": "SN_STOP / A_BELOW_GATE / 004 development only, no promotion or new run",
         "round_id": "mvcnet-cue-004-v1",
-        "run_action": "STOP"
-      },
-      "closing_round": "mvcnet-cue-004-v1",
-      "closing_run": {
-        "analysis_receipt_sha256": "b4b49150f52a006758d0fe20faa469927c5b91902b4f72768ca629590d45c19c",
-        "artifact_manifest_sha256": "53edeca437c191952cbec09ae0c92d8d628dd51fa0f1bbeb0dc049c9180d596c",
-        "contract_sha256": "2550ee640e40527677339ae0231dbd15411b289bd838657d1993d72a57dca7d2",
-        "full_payload_local": false,
-        "intake_path": "results/logs/remote/2026-12-24_mvcnet_cue_004_lab10-full-w1",
-        "intake_scope": "analysis_v1",
-        "run_id": "2026-12-24_mvcnet_cue_004_lab10-full-w1",
-        "run_status": "complete",
-        "transaction_id": "2026-12-24_mvcnet_cue_004_lab10-tx",
-        "transfer_bytes": 64211654,
-        "verified": true,
-        "verified_at": null
-      },
-      "closing_status": "COMPLETE_MAX_ROUNDS",
-      "closure_reason": "Explicit two-host EV and SEP development screen, local review exception, external review pending, see ai4s/programs/mvcnet/research/ev_pair_20261224/AUTHORITY.md"
-    },
-    {
-      "campaign_id": "mvcnet-ev-pair-20261224",
-      "closed_at": "2026-12-25T13:31:14.451749+00:00",
-      "closing_decision": {
-        "claim_status": "no_paper_claim",
-        "decision": "NO_SIGNAL",
-        "mvcnet_ev_pair_analysis": {
-          "check_count": 130,
-          "contract_sha256": "762b611d912a3a4da81b1ee581110ee805547ac39431d8156ba58136c6fd1955",
-          "datasets": {
-            "BNCI2014004": {
-              "cells": [
-                {
-                  "by_session": {
-                    "0": {
-                      "EV": {
-                        "ACC": 85.0,
-                        "AUC": 0.9194444444444444,
-                        "F1": 0.8484848484848485,
-            
+ 
 ```

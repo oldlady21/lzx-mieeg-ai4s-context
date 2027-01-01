@@ -143,6 +143,272 @@
           }
         ]
       }
+    ],
+    "DSA-R14-PN-CORRECTED-CT-V1": [
+      {
+        "audit_ref": {
+          "path": "ai4s/programs/dsainet/research/v5_pn_correction_transfer_20261230/claim_review/EXPERIMENT_AUDIT.json",
+          "sha256": "94391212833d4c190cac00e59e8755df5095e021168886d1fd99f71567bc143e"
+        },
+        "claim_definition": {
+          "claim_id": "DSA-R14-PN-CORRECTED-CT-V1",
+          "decision_rule": "Eligibility and health of all four, full integrity and prior R14 anchor. For each of the three primary contrasts >=1pp, >=4/5 symmetric positive seeds, each deletion >=0.5pp, strict person majority and all risk caps. All three yes, nonempty proper subset partial, none no. Missing integrity or qualification pending. The CTMF-CTM transfer diagnostic is separate.",
+          "negative_consequence": "No broad advantage or mechanism escalation. Keep all harms and 001 stop. No further seed, selection-window or recipe search.",
+          "scope_ids": [
+            "v5-r14-pn-transfer-five"
+          ],
+          "statement": "Within the selection-exposed PN cohort and V5 100-epoch protocol, fixed R14 retains a stable practical advantage with limited personal harm against both corrected CTNet recipes and plain CTNet trained with the R14 recipe."
+        },
+        "claim_id": "DSA-R14-PN-CORRECTED-CT-V1",
+        "evaluation_plan": {
+          "path": "ai4s/programs/dsainet/research/v5_pn_correction_transfer_20261230/EVALUATION_PLAN.yaml",
+          "sha256": "c10fe794e236dfdc0660cd71c2472c1df27aaeb1e96d0c245bf73002fb7aabcc"
+        },
+        "evidence_refs": [
+          {
+            "evidence_id": "AI4S-DSAINET-dsainet-r14-pn-transfer-r1",
+            "roles": [
+              "benchmark"
+            ],
+            "scope_id": "v5-r14-pn-transfer-five"
+          }
+        ],
+        "gaps": [
+          "Integrity gate PENDING. No scientific claim released.",
+          "隔离包在protocol.py:L67后截断的102758字节封存源码与记录(protocol.py:L68+、train_screen.py、schedule_screen.py、records.py、measure.py、analyze.py、reflection_coupled_patch.py、CTNet.py、FIRST_TERMINAL.md、design_review/DISPOSITION.md、design_delta/RESPONSE.md、INITIALIZATION_PROBE.json)。",
+          "本地完整档案、原始EEG信号、predictions.npz与checkpoint.pt二进制、完整task.log原文及未传输JSON/CSV全表(CONTROLLER_RESULT.json,HEALTH.json,PERSON_METRICS.json/csv)。",
+          "独立第三方签章形式的特批存证(当前AUTHORIZATION.md仅仓内文本)与可用的ARIS evidence_check.py。",
+          "未暴露新数据集/新受试者的前瞻验证证据(仅影响外推主张，不要求用于本轮已暴露描述性判断)。"
+        ],
+        "judgement": "pending",
+        "limitations": [
+          "本审查者为只读隔离审查，未见原始EEG信号、本地完整档案、predictions.npz/checkpoint.pt二进制及完整task.log原文，未亲自运行脚本或逐字验证未传输文件。",
+          "【真实完整性缺口】输入隔离包在protocol.py:L67后截断102758字节，导致protocol.py:L68+、train_screen.py、schedule_screen.py、records.py、measure.py、analyze.py、reflection_coupled_patch.py、CTNet.py、FIRST_TERMINAL.md、design_review/DISPOSITION.md及INITIALIZATION_PROBE.json等核心文件缺失，无法完成代码级隔离/防泄漏/死代码/历史复现与OOM拒绝闸门审查。",
+          "【工程验证边界】批独立性仅在CPU合成张量抽检4/200格(SEALED_PROBE.json,fold 1 seed 0,same_size_neighbor_max=0.0,one_vs_full_max<=7.15e-7)，且未见CTNet.py/reflection_coupled_patch.py源码；AUTHORIZATION.md为仓内文本记录而非独立第三方签章，不可宣称零例外执行。",
+          "【领域适用性限制，不影响本协议公平性】PN全109人与5种子属selection_used已暴露情景，共享拟合折使重采样CI与符号翻转p值仅具描述性；仅单库V5无增强100轮配方；CT系选点偏晚(CTF 19/50格落91-100轮,虽未触及>25/50警戒)；合成CPU延迟不可外推真实在线电极部署；001止损与历史F/I反例限制机制外推。"
+        ],
+        "program_id": "dsainet",
+        "result_to_claim_ref": {
+          "path": "ai4s/programs/dsainet/research/v5_pn_correction_transfer_20261230/claim_review/RESULT_TO_CLAIM.json",
+          "sha256": "fef1fb95674520d4d25782f0351df90d21bb9c2f4d7a32e63a26cfca829361e2"
+        },
+        "review_sha256": "67c6469269208add4b30c18a511757ff7893482c8cf4944009e539a7db20f55c",
+        "revision": "20261230-initial",
+        "unique_artifacts": 1,
+        "unique_evidence_ids": [
+          "AI4S-DSAINET-dsainet-r14-pn-transfer-r1"
+        ],
+        "verified_evidence": [
+          {
+            "artifact_manifest_sha256": "f6ca6ce778a9294b03ba3926c5228ca36744a3d3b849f96393bbe55becb322f2",
+            "evidence_id": "AI4S-DSAINET-dsainet-r14-pn-transfer-r1",
+            "outcome_exposure": "selection_used",
+            "run_id": "2026-12-30_dsainet_r14_pn_transfer_r1-full-w1",
+            "scope_id": "v5-r14-pn-transfer-five",
+            "source_evidence_ids": [
+              "AI4S-DSAINET-dsainet-r14-pn-transfer-r1"
+            ]
+          }
+        ]
+      },
+      {
+        "audit_ref": {
+          "path": "ai4s/programs/dsainet/research/v5_pn_correction_transfer_20261230/claim_review/delta/EXPERIMENT_AUDIT.json",
+          "sha256": "bd0544983492576cc8e2ae566083082b92ea334b22e54972b1c2041058c7e7a5"
+        },
+        "claim_definition": {
+          "claim_id": "DSA-R14-PN-CORRECTED-CT-V1",
+          "decision_rule": "Eligibility and health of all four, full integrity and prior R14 anchor. For each of the three primary contrasts >=1pp, >=4/5 symmetric positive seeds, each deletion >=0.5pp, strict person majority and all risk caps. All three yes, nonempty proper subset partial, none no. Missing integrity or qualification pending. The CTMF-CTM transfer diagnostic is separate.",
+          "negative_consequence": "No broad advantage or mechanism escalation. Keep all harms and 001 stop. No further seed, selection-window or recipe search.",
+          "scope_ids": [
+            "v5-r14-pn-transfer-five"
+          ],
+          "statement": "Within the selection-exposed PN cohort and V5 100-epoch protocol, fixed R14 retains a stable practical advantage with limited personal harm against both corrected CTNet recipes and plain CTNet trained with the R14 recipe."
+        },
+        "claim_id": "DSA-R14-PN-CORRECTED-CT-V1",
+        "evaluation_plan": {
+          "path": "ai4s/programs/dsainet/research/v5_pn_correction_transfer_20261230/EVALUATION_PLAN.yaml",
+          "sha256": "c10fe794e236dfdc0660cd71c2472c1df27aaeb1e96d0c245bf73002fb7aabcc"
+        },
+        "evidence_refs": [
+          {
+            "evidence_id": "AI4S-DSAINET-dsainet-r14-pn-transfer-r1",
+            "roles": [
+              "benchmark"
+            ],
+            "scope_id": "v5-r14-pn-transfer-five"
+          }
+        ],
+        "gaps": [
+          "未暴露新受试者或新多被试运动想象数据集上的前瞻验证证据(本轮PN全109人与5种子均已暴露)。",
+          "同一Run内原生+固定校正(native+F)、分向独立模型及未校正原配方CT0的同期对照(目前仅作历史约束/背景)。",
+          "本地原始EEG、二进制predictions.npz/checkpoint.pt、完整task.log原文及第三方加密签章形式特批存证(只读隔离边界)。",
+          "真实在线采集电极布局与非100轮固定预算下CTNet更长训练窗口的收敛边界证据。"
+        ],
+        "judgement": "partial",
+        "limitations": [
+          "只读隔离审查边界：看不到原始EEG信号、本地完整档案、predictions.npz/checkpoint.pt二进制、完整task.log原文及未传输JSON/CSV全表，未亲自运行脚本或逐字核验未传文件。",
+          "工程存证边界：AUTHORIZATION.md为仓内文本而非第三方加密签章，不可宣称零例外执行；批独立性仅在CPU合成张量抽检4/200格(复用初审SEALED_PROBE.json)；ARIS evidence_check.py不可用；exception_gate.py依赖assert(对-O敏感)。",
+          "领域适用性限制(不影响本轮四臂同协议公平性)：PN全109人与5种子属selection_used已暴露数据，共享拟合折使重采样CI与符号翻转p值仅具描述性；单库V5无增强100轮固定预算下CT系选点偏晚(CTF 19/50、CTMF 13/50落91-100轮，虽未触及>25/50警戒)；合成CPU测时不可外推真实在线电极部署；001止损与历史F/I反例严格限制机制外推。",
+          "登记人补充执行边界。仅 pn_R14_s3_t9 一项拟合在首次 cuDNN 非 OOM 卷积错误、未产出权重和预测后，经揭示前授权按原条件补一次，原 199 项保留。另两项冷载分别由原 OOM 规则处理。PN 为 selection_used，001 两项负结果保留，历史 F 和分向对照不属同期。三主比较只通过 R14−CTM，校正迁移单列。",
+          "登记人核对。正式评分只来自真实标签。生产形状资格使用真实源拟合行，故障演练与 CPU 测时使用合成材料，均不进入正式评分。CTMF 与 CTF 的优化器配方不同。报告概率损失与极低真类概率事件，未单独证明概率校准或因果贡献比例。"
+        ],
+        "program_id": "dsainet",
+        "result_to_claim_ref": {
+          "path": "ai4s/programs/dsainet/research/v5_pn_correction_transfer_20261230/claim_review/delta/RESULT_TO_CLAIM.json",
+          "sha256": "b22371d5475a915ee9251541635788b52d15f087a8f4f8b5a58386e3cc8be554"
+        },
+        "review_sha256": "6c34b19a5c5335b9c100187696b023c8aad7a37478cc1501d7701fdd33315d77",
+        "revision": "20261230-delta",
+        "unique_artifacts": 1,
+        "unique_evidence_ids": [
+          "AI4S-DSAINET-dsainet-r14-pn-transfer-r1"
+        ],
+        "verified_evidence": [
+          {
+            "artifact_manifest_sha256": "f6ca6ce778a9294b03ba3926c5228ca36744a3d3b849f96393bbe55becb322f2",
+            "evidence_id": "AI4S-DSAINET-dsainet-r14-pn-transfer-r1",
+            "outcome_exposure": "selection_used",
+            "run_id": "2026-12-30_dsainet_r14_pn_transfer_r1-full-w1",
+            "scope_id": "v5-r14-pn-transfer-five",
+            "source_evidence_ids": [
+              "AI4S-DSAINET-dsainet-r14-pn-transfer-r1"
+            ]
+          }
+        ]
+      }
+    ],
+    "DSA-R14-STRONG-001-PN-V1": [
+      {
+        "audit_ref": {
+          "path": "ai4s/programs/dsainet/research/v5_strong_baselines_20261230/claim_review/EXPERIMENT_AUDIT.json",
+          "sha256": "4c0c8a841211ec7e47d2b8db9193037baac32edd9574ed209c64e953bddedde0"
+        },
+        "claim_definition": {
+          "claim_id": "DSA-R14-STRONG-001-PN-V1",
+          "decision_rule": "Complete and eligible in each corpus. For each of 4 contrasts: >=1pp, >=4 positive seeds including seed 4, each leave-seed-out >=0.5pp, strict person majority and all risk limits. See frozen performance_rules and research_brief. Partial only for a proper nonempty subset of eligible stable risk-qualified contrasts. No independent confirmation.",
+          "negative_consequence": "Do not advance a general advantage. Localize a residual effect or stop. No post hoc checkpoint, denominator, protocol, seed or comparator change.",
+          "scope_ids": [
+            "v5-r14-001-pn-strong-five"
+          ],
+          "statement": "On each of the two selection-exposed cohorts, the fixed R14 method has a stable practical paired accuracy advantage over both specific CTNet and EEGNet ports under V5 with limited individual harm."
+        },
+        "claim_id": "DSA-R14-STRONG-001-PN-V1",
+        "evaluation_plan": {
+          "path": "ai4s/programs/dsainet/research/v5_strong_baselines_20261230/EVALUATION_PLAN.yaml",
+          "sha256": "361123ae2d4220a293ce64459acb05ff7fedafa6c5f46f97336bbd5919ef8bdd"
+        },
+        "evidence_refs": [
+          {
+            "evidence_id": "AI4S-DSAINET-dsainet-r14-bench-joint-r1",
+            "roles": [
+              "benchmark"
+            ],
+            "scope_id": "v5-r14-001-pn-strong-five"
+          }
+        ],
+        "gaps": [
+          "Integrity gate WARN. No scientific claim released.",
+          "未暴露于历史22轮选择的独立外部跨人四类MI验证队列(判断PN优势是真实泛化还是选择暴露产物)。",
+          "R14、EEGNet与CTNet组件源码及配方对称性对照证据(尤其将R14拟合人参考与单试次校正迁移至CTNet/EEGNet，以及验证PN上CTNet更长训练/调整配方是否缩小差距，和定位001上R14严重过拟合与高概率代价的根因)。",
+          "本次隔离外审包外未传输的原始EEG数据、逐试次predictions.npz、checkpoint.pt、完整artifact_manifest.json、首错task.log原文及独立环境复跑核验记录。"
+        ],
+        "judgement": "pending",
+        "limitations": [
+          "审查边界(非已证实违规)：无法查看原始EEG信号(X.npy)、原始标签二进制、逐试次predictions.npz、select_trace.json、checkpoint.pt、完整artifact_manifest.json、FIT_BARRIER.json、audit_recovery首错task.log及模型源码(reflection_coupled_patch.py/EEGNet.py/CTNet.py)，亦未亲自运行脚本或复算文件SHA-256；full_payload_local=false。",
+          "审查边界：未能通过transaction.py亲自核验dsainet-r14-bench-joint-r1.yaml原始文件哈希(2972d6e2...)到canonical contract_sha256(7da0d6f1...)的转换，且未见模型forward源码以亲自确认批量审计(batch=32/128)下不存在跨试次耦合(仅见eval/inference_mode与权重哈希不变检查)；methods.py:L68-70在PN构建基线后重设RNG，因未见native_factory前半段无法直接比对R14对应RNG状态。",
+          "真实完整性/合规注意事项：发生1项偏离原冻结简报OOM限定条款的冷载审计工程恢复例外(虽经结果揭示前特批并有哈希留痕)；EVIDENCE_PRECHECK.json说明ARIS evidence_check.py不可用而改用自研键值比对；用户授权记录存于操作方提交的AUTHORIZATION.md而非独立第三方签名。",
+          "领域适用性限制：两库均已暴露于22轮选择史，不构成独立人群确认；共享训练折导致自助CI与符号翻转p值仅作描述性敏感性分析；001仅9名被试，统计功效极低；仅对比固定V5无增强配方下的两个具体公开端口，且三臂结构/优化器配方非对称(PN上CTNet选点偏晚中位77.5轮)；INFERENCE_COST.json仅为单线程CPU合成张量测时，不能外推真实在线延迟。"
+        ],
+        "program_id": "dsainet",
+        "result_to_claim_ref": {
+          "path": "ai4s/programs/dsainet/research/v5_strong_baselines_20261230/claim_review/RESULT_TO_CLAIM.json",
+          "sha256": "bc3bafe1325e35c7a1cb971c514887f186b77abaf7f1ee72e9a3a946d52c6af7"
+        },
+        "review_sha256": "592481022db41e0d17206dd7a446f72b64973f8189c1abae30be9ea6673a9b44",
+        "revision": "20261230-initial",
+        "unique_artifacts": 1,
+        "unique_evidence_ids": [
+          "AI4S-DSAINET-dsainet-r14-bench-joint-r1"
+        ],
+        "verified_evidence": [
+          {
+            "artifact_manifest_sha256": "e993d7ee73ab74f5ae7e4071b91dad29fab5adb9adb08b76c3ea3ac53276ef31",
+            "evidence_id": "AI4S-DSAINET-dsainet-r14-bench-joint-r1",
+            "outcome_exposure": "selection_used",
+            "run_id": "2026-12-30_dsainet_r14_bench_joint_r1-full-w1",
+            "scope_id": "v5-r14-001-pn-strong-five",
+            "source_evidence_ids": [
+              "AI4S-DSAINET-dsainet-r14-bench-joint-r1"
+            ]
+          }
+        ]
+      },
+      {
+        "audit_ref": {
+          "path": "ai4s/programs/dsainet/research/v5_strong_baselines_20261230/claim_review/delta/EXPERIMENT_AUDIT.json",
+          "sha256": "f7ce3a201046d58d422ff884314cd1c0f6d8ffe87064e39beb57a0a953998dd6"
+        },
+        "claim_definition": {
+          "claim_id": "DSA-R14-STRONG-001-PN-V1",
+          "decision_rule": "Complete and eligible in each corpus. For each of 4 contrasts: >=1pp, >=4 positive seeds including seed 4, each leave-seed-out >=0.5pp, strict person majority and all risk limits. See frozen performance_rules and research_brief. Partial only for a proper nonempty subset of eligible stable risk-qualified contrasts. No independent confirmation.",
+          "negative_consequence": "Do not advance a general advantage. Localize a residual effect or stop. No post hoc checkpoint, denominator, protocol, seed or comparator change.",
+          "scope_ids": [
+            "v5-r14-001-pn-strong-five"
+          ],
+          "statement": "On each of the two selection-exposed cohorts, the fixed R14 method has a stable practical paired accuracy advantage over both specific CTNet and EEGNet ports under V5 with limited individual harm."
+        },
+        "claim_id": "DSA-R14-STRONG-001-PN-V1",
+        "evaluation_plan": {
+          "path": "ai4s/programs/dsainet/research/v5_strong_baselines_20261230/EVALUATION_PLAN.yaml",
+          "sha256": "361123ae2d4220a293ce64459acb05ff7fedafa6c5f46f97336bbd5919ef8bdd"
+        },
+        "evidence_refs": [
+          {
+            "evidence_id": "AI4S-DSAINET-dsainet-r14-bench-joint-r1",
+            "roles": [
+              "benchmark"
+            ],
+            "scope_id": "v5-r14-001-pn-strong-five"
+          }
+        ],
+        "gaps": [
+          "未暴露于22轮历史选择的全新多被试跨人四类MI外部队列证据(区分PN优势是真实跨人泛化还是选择暴露产物)。",
+          "将R14拟合人参考与单试次校正迁移至CTNet/EEGNet及检验PN上CTNet充分收敛预算的对照证据(拆分架构增益与适配/优化器配方差异)。",
+          "解释001反例(5人22导小拟合折严重过拟合分化44/45格与9.275%极端错误)是否源于明确可修复瓶颈的受控诊断证据。",
+          "跨工作区独立第三方对原始全量远端归档(含GPU全折重推理、原始task.log全文与第三方授权时间戳)的独立复验(若需从medium升至high信心)。"
+        ],
+        "judgement": "partial",
+        "limitations": [
+          "【证据完整性与核验边界层】本审查者为只读隔离文本审查者，未亲手执行replay.py或probe_sealed.py，未直接检视原始EEG信号、predictions.npz二进制、首错task.log完整40行原文及probe_sealed.py:L1-18路径常量；local_replay在同工作区由本地执行者基于analysis_v1完成(full_remote_payload_local=false)，其脱离analyze.main()的独立自算覆盖4项主准确率差(次要指标依赖重放经审计的analyze.main())；Lab10批次独立性抽验为6/285格合成CPU张量而非全折GPU真实数据重推理；ARIS evidence_check.py不可用(已由local_replay实质替代)。上述边界不妨碍本轮PASS，但将信心限定为medium。",
+          "【协议合规层】发生1项偏离原冻结简报OOM限定条款的pn_CTNet_s0_t1_audit冷载审计恢复例外，虽经结果揭示前书面特批且哈希/日志/权重链已闭环，但AUTHORIZATION.md为工作区内文本记录而非独立第三方加密签章；该例外不可取消，禁止宣称零例外执行。",
+          "【方法比较与解释层】三臂固定实现与配方非对称：R14包含拟合人协方差参考与单试次校正，EEGNet与CTNet无此适配；CTNet沿用不同Adam betas且PN选点偏晚(中位77.5轮,13/50格落于91-100轮,22/50格末十轮验证NLL仍下降，虽未触发原冻结50%/0.02窗口警戒)；固定端口EEGNet.py:L26定义norm_rate但未施加最大范数约束；001上三臂因不重置torch RNG导致模型初始化后torch_rng状态不同(与原工厂一致，numpy_rng全等)。因此不能将PN优势归因于R14骨干架构机制专属增益，也不能排除同等校正或更长训练改变PN CTNet差距。",
+          "【领域适用性与外推层】001与PN两库均暴露于22轮选择史(selection_used)，不构成独立人群确认；共享拟合折使自助CI与符号翻转p值仅作描述性敏感性分析；001仅9名被试，统计功效极低；三臂仅测试V5无增强单配方，且R14训练时长与合成CPU单试次延迟均高于两基线，合成测时不可外推真实在线部署延迟。"
+        ],
+        "program_id": "dsainet",
+        "result_to_claim_ref": {
+          "path": "ai4s/programs/dsainet/research/v5_strong_baselines_20261230/claim_review/delta/RESULT_TO_CLAIM.json",
+          "sha256": "43eafe407a3775751307dd0404b9f01ca091408fb16387c5ae6ff4eefc3afccf"
+        },
+        "review_sha256": "d7c527c8eea9281c9af2741e9fe56193063c500cb295f6222157888a54d0fee7",
+        "revision": "20261230-evidence-supplement",
+        "unique_artifacts": 1,
+        "unique_evidence_ids": [
+          "AI4S-DSAINET-dsainet-r14-bench-joint-r1"
+        ],
+        "verified_evidence": [
+          {
+            "artifact_manifest_sha256": "e993d7ee73ab74f5ae7e4071b91dad29fab5adb9adb08b76c3ea3ac53276ef31",
+            "evidence_id": "AI4S-DSAINET-dsainet-r14-bench-joint-r1",
+            "outcome_exposure": "selection_used",
+            "run_id": "2026-12-30_dsainet_r14_bench_joint_r1-full-w1",
+            "scope_id": "v5-r14-001-pn-strong-five",
+            "source_evidence_ids": [
+              "AI4S-DSAINET-dsainet-r14-bench-joint-r1"
+            ]
+          }
+        ]
+      }
     ]
   },
   "program_id": "dsainet",

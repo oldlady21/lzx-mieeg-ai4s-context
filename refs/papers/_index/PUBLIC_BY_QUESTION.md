@@ -1,17 +1,32 @@
 # 按研究问题找文献
 
-共 210 项著作，按主要研究用途分组。
+共 250 项著作，按主要研究用途分组。
 题名检索用于定位公开出处，引用前请核对论文原文和评估协议。
 
 [检索指南](PUBLIC_SEARCH.md) · [分类规则](../README.md)
 
 ## 传统基线
 
+- **A regularized discriminative framework for EEG analysis with application to brain–computer interface**（regularized-eeg-tomioka2010） · [按题名检索](https://search.crossref.org/?q=A+regularized+discriminative+framework+for+EEG+analysis+with+application+to+brain%E2%80%93computer+interface)
+  - 研究问题：如何在统一正则化判别框架中同时建模一阶时空模板与二阶空间协方差特征？
+  - 方法：在统一逻辑回归判别目标下对二维时空/通道权重矩阵施加 Frobenius 范数与迹范数（低秩）等矩阵正则，将一阶 ERP 时空判别与二阶 MI 空间协方差判别纳入同一凸优化框架。
+  - 领域与协议：多任务 EEG。MI 与 ERP 多套 BCI 竞赛数据集，系统比较不同矩阵正则化器在小样本 EEG 判别中的泛化能力。
+  - 用途：传统基线、机制参照
+- **Combining Features for BCI**（combining-features-dornhege2002） · [按题名检索](https://search.crossref.org/?q=Combining+Features+for+BCI)
+  - 研究问题：如何将运动相关皮层慢电位（MRP 分段均值）与事件相关去同步（ERD 功率）特征联合用于 BCI 分类？
+  - 方法：并行提取低频时域慢电位（MRP）分段均值特征与 7–30 Hz 带功率（ERD）特征，通过多种特征/决策级融合策略结合两类互补神经生理信号输入正则化线性分类器。
+  - 领域与协议：运动想象 EEG。运动执行/想象左右手 EEG 试次分类，比较单 MRP、单 ERD 与多种联合融合方式。
+  - 用途：传统基线、机制参照
 - **CTSSP: A Temporal-Spectral-Spatio Joint Optimization Algorithm for Motor Imagery EEG Decoding**（ctssp-pan） · [按题名检索](https://search.crossref.org/?q=CTSSP%3A+A+Temporal-Spectral-Spatio+Joint+Optimization+Algorithm+for+Motor+Imagery+EEG+Decoding)
   - 研究问题：如何在跨会话解码中联合选择时间窗和频带？
   - 方法：多时间窗与 FIR 滤波器组结合空间模式建模。
   - 领域与协议：运动想象 EEG。PDF 第 9 页区分同被试比较与跨会话实验。
   - 用途：传统基线、协议参照
+- **Transfer Learning for Brain-Computer Interfaces: A Euclidean Space Data Alignment Approach**（euclidean-alignment-he2020） · [按题名检索](https://search.crossref.org/?q=Transfer+Learning+for+Brain-Computer+Interfaces%3A+A+Euclidean+Space+Data+Alignment+Approach)
+  - 研究问题：如何在欧氏空间中无需目标标签实现跨被试 EEG 试次协方差对齐？
+  - 方法：计算每个域（被试）全部试次空间协方差矩阵的算术均值 R，并用 R^{-1/2} 左乘各试次，使所有被试对齐后的平均空间协方差均等于单位矩阵，直接输出对齐后的时域试次供后续传统或深度模型使用。
+  - 领域与协议：多任务 EEG。多套 MI 与 ERP 数据集上的跨被试离线与在线迁移实验，对比无对齐与黎曼对齐（RA）。
+  - 用途：传统基线、关键对照、协议参照
 
 ## 关键对照
 
@@ -48,11 +63,36 @@
   - 方法：构建统一预处理与解耦骨干-解码头评测平台，系统组合冻结骨干、LoRA 与全参数微调、单/多任务设定及三类分类头，并引入梯度余弦相似度、冲突概率、CKA 与 RSA 诊断内部优化动态。
   - 领域与协议：多任务 EEG。在覆盖 10 个范式的 14 个数据集（含 BCIC-2a 与 PhysioMI 运动想象，主要采用被试独立划分，情绪识别采用被试内划分）上评测 7 个 EEG 基础模型与 2 个通用时序基础模型，报告 5 个种子的 Balanced Accuracy、Weighted F1、Kappa、AUROC 与 AUC-PR。
   - 用途：协议参照、关键对照、训练对照
+- **Evidence for decoder-label-regime-dependent effects of complementary leaky integrate-and-fire temporal-state decoding in motor-imagery EEG**（clif-mi-sha2026） · [按题名检索](https://search.crossref.org/?q=Evidence+for+decoder-label-regime-dependent+effects+of+complementary+leaky+integrate-and-fire+temporal-state+decoding+in+motor-imagery+EEG)
+  - 研究问题：在低标签预算与全标签预算下，互补脉冲时序状态解码器（SEW-CLIF）的收益如何随标签规模变化？
+  - 方法：在固定多分支频谱空间前端（含 FBCNet 风格特征）之上接入因果深度可分离 SEW-CLIF 残差状态块，通过开发集、内部封存集与事前预测集分离验证低标签区间的条件性增益。
+  - 领域与协议：运动想象 EEG。四库分工（BCI-IV 2a 与 OpenBMI 开发，2b 内部封存复核，BNCI2015-001 检验事前低标签斜率预测），系统对比 ANN/PLIF/CLIF 与连续 GRU 参照。
+  - 用途：协议参照、关键对照、直接近邻
+- **Integrating simultaneous motor imagery and spatial attention for EEG-BCI control**（forenzo-mi-osa-2024） · [按题名检索](https://search.crossref.org/?q=Integrating+simultaneous+motor+imagery+and+spatial+attention+for+EEG-BCI+control)
+  - 研究问题：同一人群在同一屏幕方向目标下分别采用运动想象（MI）与外显空间注意（OSA）时，两种内源策略如何区分与融合？
+  - 方法：在在线 1D/2D 光标控制范式中系统比较纯运动想象（MI）、外显空间注意（OSA）与二者同步联合控制三种策略的解码性能与皮层空间分布差异。
+  - 领域与协议：脑机接口应用。25 名受试者各完成 5 次访视（64 导 1 kHz 采样，BCI2000 每 40 ms 在线更新），含 1D 左右/上下与 2D 光标控制任务，公开完整数据集。
+  - 用途：协议参照、数据资源、机制参照
 - **NeuroAtlas: Benchmarking Foundation Models for Clinical EEG and Brain-Computer Interfaces**（neuroatlas） · [DOI](https://doi.org/10.48550/arxiv.2605.14698)
   - 研究问题：冻结的 EEG 基础模型表征在跨数据集与临床指标下是否稳定优于通用时序基础模型且不受非神经伪迹混杂驱动？
   - 方法：在统一冻结编码器+线性探测协议下，横向对比 10 个 EEG 基础模型、3 个通用时序基础模型、7 个任务专用有监督基线及随机初始化 CBraMod，并设计临床相关指标与非神经混杂滤波验证。
   - 领域与协议：多任务 EEG。横跨癫痫（7 个数据集）、睡眠（15 个数据集）、脑龄估计及 BCI（17 个数据集，含多套运动想象数据集并采用 LOSO 跨被试评估）共 42 个数据集约 26 万小时 EEG，在全冻结线性探测下对比去混杂滤波前后的统计显著表现。
   - 用途：协议参照、关键对照、传统基线
+- **The largest EEG-based BCI reproducibility study for open science: the MOABB benchmark**（moabb-benchmark-chevallier2024） · [按题名检索](https://search.crossref.org/?q=The+largest+EEG-based+BCI+reproducibility+study+for+open+science%3A+the+MOABB+benchmark)
+  - 研究问题：在大规模跨数据集统一评测下，传统黎曼/CSP 管线与深度学习管线在各类 BCI 范式中的可复现排序如何？
+  - 方法：构建开放可复现的大规模 BCI 评测基准（MOABB），在统一预处理、划分与统计检验框架下系统比较 30 条传统与深度学习解码管线并记录计算与能耗成本。
+  - 领域与协议：EEG 综述。36 个公开 EEG 数据集（含 14 个 MI 数据集）、超 400 名被试，覆盖被试内、跨会话与跨被试评测，结合元分析显著性与效应量汇总。
+  - 用途：协议参照、综述入口、传统基线
+- **ThinkNet: Evolutionary Deep Ensembles for Efficient Motor-Imagery EEG Classification**（thinknet-basit2026） · [按题名检索](https://search.crossref.org/?q=ThinkNet%3A+Evolutionary+Deep+Ensembles+for+Efficient+Motor-Imagery+EEG+Classification)
+  - 研究问题：在严格源侧验证选模（无目标反馈）下，多家族架构进化搜索与轻量集成的实际精度-规模权衡如何？
+  - 方法：在严格源侧折内搜索空间中联合优化参数规模与验证精度，评估十个模型家族共 15,390 次训练的验证选模可靠性、遗憾度与轻量进化集成。
+  - 领域与协议：运动想象 EEG。BCI-IV 2a（仅 T 会话，9 折 LOSO）及 Lee2019 一致性核查，3 种子重训，报告折内秩迁移、选模遗憾、参数量与边缘设备推理延迟。
+  - 用途：协议参照、关键对照
+- **Visual cues in MI-BCI induce biases in EEG classification models with deep learning but not with standard machine learning**（visual-cue-bias-trocellier2026） · [按题名检索](https://search.crossref.org/?q=Visual+cues+in+MI-BCI+induce+biases+in+EEG+classification+models+with+deep+learning+but+not+with+standard+machine+learning)
+  - 研究问题：包含视觉提示起点的截窗是否会在深度学习 MI 解码中引入非运动想象偏差？
+  - 方法：在相同跨被试协议下系统对比“包含视觉提示起点”与“提示后移半秒”两种截窗，并结合时域与头皮归因图诊断深度模型（DeepConvNet、REVE）与传统方法（CSP+LDA）对视觉诱发成分的依赖。
+  - 领域与协议：运动想象 EEG。Dreyer2023（4 s 窗）与 Lee2019（3 s 窗）两大公开 MI 数据集，跨被试评估，对比含/不含视觉提示起点的分类精度与归因分布。
+  - 用途：协议参照、关键对照、机制参照
 
 ## 基模来源
 
@@ -106,6 +146,11 @@
   - 方法：时间与空间 Conformer 并行，结合通道注意力。
   - 领域与协议：多任务 EEG。涵盖 MI、癫痫检测和 SSVEP；并行设计消融聚焦 MI。
   - 用途：基模来源、关键对照
+- **Deep Learning With Convolutional Neural Networks for EEG Decoding and Visualization**（deep-shallow-convnet-schirrmeister2017） · [按题名检索](https://search.crossref.org/?q=Deep+Learning+With+Convolutional+Neural+Networks+for+EEG+Decoding+and+Visualization)
+  - 研究问题：如何设计端到端 Shallow ConvNet 与 Deep ConvNet 直接从原始 EEG 学习频带功率特征并可视化空间谱贡献？
+  - 方法：提出受 FBCSP 启发的 Shallow ConvNet（时间卷积 + 空间卷积 + 平方非线性 + 均值池化 + 对数变换）与更深的 5 层 Deep ConvNet，并提出频谱扰动相关可视化方法映射学到的脑电带功率拓扑。
+  - 领域与协议：多任务 EEG。BCI Competition IV 2a、2b 及高伽马数据集（HGD，14 人四类执行运动），对比 FBCSP、Shallow ConvNet、Deep ConvNet 与 Hybrid ConvNet。
+  - 用途：基模来源、传统基线、关键对照
 - **DMAE-EEG: A Pretraining Framework for EEG Spatiotemporal Representation Learning**（dmae-eeg） · [DOI](https://doi.org/10.1109/tnnls.2025.3581991)
   - 研究问题：结合脑区拓扑划分与去噪伪标签的掩码自编码器能否提升带噪EEG重建与运动意图跨场景迁移？
   - 方法：利用脑区拓扑异质性（BRTH）方法按皮层先验将异构电极聚合为10个超节点以对齐通道，并在75%掩码率的非对称自编码器中引入去噪伪标签生成器（DPLG）提供的干净信号目标，联合优化掩码重建与整体去噪损失。
@@ -130,6 +175,16 @@
   - 研究问题：双向选择性状态空间模型（Mamba2）能否替代Transformer以线性复杂度学习通用EEG基础表征？
   - 方法：预训练时通过随机子集采样与通道洗牌实现通道重组，结合时域卷积、频域FFT与2D深度可分离条件位置编码（CPE）构建patch嵌入，再由堆叠的双向Mamba2块以线性复杂度捕获长程时空依赖并通过掩码EEG重建学习通用表征。
   - 领域与协议：多任务 EEG。在TUEG与PhysioNet 2018等5个数据集共16,724小时EEG上预训练，随后进行全模型端到端微调及10%/30%/50%低资源微调，在6项任务（含PhysioNet-MI跨被试划分与BCIC2020-3官方划分）上报告Balanced Accuracy、Cohen's Kappa、Weighted F1、AUROC与AUC-PR。
+  - 用途：基模来源、关键对照
+- **EEGNet: A Compact Convolutional Neural Network for EEG-based Brain-Computer Interfaces**（eegnet-lawhern2018） · [按题名检索](https://search.crossref.org/?q=EEGNet%3A+A+Compact+Convolutional+Neural+Network+for+EEG-based+Brain-Computer+Interfaces)
+  - 研究问题：如何用深度卷积与可分离卷积构建参数极少且跨范式通用的紧凑 EEG 解码网络？
+  - 方法：先用时间卷积学习频率滤波器，接逐特征图深度空间卷积学习频带特定空间滤波器，再经 ELU、平均池化与深度可分离卷积组合特征并展平线性分类。
+  - 领域与协议：多任务 EEG。P300、ERN、MRCP 与 SMR（BCI-IV 2a 四分类）四大 BCI 范式，含被试内与跨被试评估及跨范式特征可视化。
+  - 用途：基模来源、关键对照、传统基线
+- **FBCNet: A Multi-view Convolutional Neural Network for Brain-Computer Interface**（fbcnet-mane2021） · [按题名检索](https://search.crossref.org/?q=FBCNet%3A+A+Multi-view+Convolutional+Neural+Network+for+Brain-Computer+Interface)
+  - 研究问题：如何将多频带滤波组表示与可微时间方差汇聚层结合以缓解 MI-EEG 小样本过拟合？
+  - 方法：先用固定多频带滤波器组构造频谱-空间多视图输入，对各频带独立施加深度空间卷积，再通过分段对数方差层（Variance Layer）紧凑聚合时间维度送入线性分类器。
+  - 领域与协议：运动想象 EEG。BCIC-IV 2a（9 人四类）、OpenBMI（54 人二类）及两个脑卒中患者 MI 队列（37/34 人），含交叉验证、留出会话与小样本比例敏感性测试。
   - 用途：基模来源、关键对照
 - **Fusion of Spatio-Temporal and Multi-Scale Frequency Features for Dry Electrodes MI-EEG Decoding**（stgmfm） · [DOI](https://doi.org/10.1109/icassp55912.2026.11464935)
   - 研究问题：干电极信号中，时空图的传播顺序和 RMS 包络能提供怎样的互补证据？
@@ -238,6 +293,19 @@
   - 领域与协议：运动想象 EEG-fNIRS 多模态数据集。数据集包含 18 名受试者；每人完成右上肢八类任务，单次 session 含 8 个 block、每 block 40 trials（每类 5 trials），共 5,760 trials。论文描述了 EEG-fNIRS 同步采集与数据组织；这是数据资源论文，不应把其示例分类结果当作统一基准成绩。
   - 用途：数据资源、协议参照
 
+## 机制参照
+
+- **Effects of Gaze Fixation on the Performance of a Motor Imagery-Based Brain-Computer Interface**（gaze-fixation-mi-2022） · [按题名检索](https://search.crossref.org/?q=Effects+of+Gaze+Fixation+on+the+Performance+of+a+Motor+Imagery-Based+Brain-Computer+Interface)
+  - 研究问题：主动操纵注视方向（同侧、中央、对侧）是否会改变运动想象 BCI 的表现与头皮 ERD/ERS 侧化？
+  - 方法：在带眼动追踪与下颌托固定的 1D 左右手在线 MI-BCI 范式中，强制受试者在不同试次执行与目标一致（congruent）、相反（incongruent）或中央注视，比较在线控制性能与 ERD/ERS 侧化指数。
+  - 领域与协议：脑机接口应用。14 名受试者，三类注视条件（同侧、对侧、中央十字），同步记录 EEG 与眼动轨迹及响应时间。
+  - 用途：机制参照、协议参照
+- **Ordered onset of regional desynchronization and a transition in movement-class discriminability during cue-paced motor imagery**（regional-desync-onset-lee2026） · [按题名检索](https://search.crossref.org/?q=Ordered+onset+of+regional+desynchronization+and+a+transition+in+movement-class+discriminability+during+cue-paced+motor+imagery)
+  - 研究问题：在提示节奏化运动想象中，各脑区去同步起始与类别可分性沿试次时间轴如何有序演进？
+  - 方法：采用因果滤波、眼电回归与表面拉普拉斯（CSD）分析提示出现后各脑区事件相关去同步（ERD）的有序起始潜伏期及动作类别可分性的时序转换。
+  - 领域与协议：运动想象 EEG。两个公开健康人 MI 数据集（内部开发集与外部验证集，含 BCI-IV 2a），通过 0.5–10 Hz 诱发响应核实真实提示时刻并追踪时间窗内可分性演进。
+  - 用途：机制参照、协议参照
+
 ## 直接近邻
 
 - **A hierarchical graph learning framework for VR-based motor imagery decoding driven by MVMD and feature optimization**（mvmd-fsgcn） · [DOI](https://doi.org/10.1088/1741-2552/aeabf5)
@@ -264,6 +332,11 @@
   - 研究问题：持续同调提取的频谱拓扑结构，如何与时空特征进行跨域融合？
   - 方法：Welch 频谱进入谱拓扑处理，利用持续同调刻画频谱拓扑，经谱间递归注意力建模，再以交叉注意力融合频谱拓扑与时空特征。
   - 领域与协议：运动想象 EEG。报告 BCIC-IV-2a、BCIC-IV-2b 和 BCIC-III-IVa。已核实数据集及结果段，复用各表结果前仍需核对具体训练测试划分。
+  - 用途：直接近邻、关键对照
+- **A Two-Branch CNN Fusing Temporal and Frequency Features for Motor Imagery EEG Decoding**（tbtf-cnn-yang2022） · [按题名检索](https://search.crossref.org/?q=A+Two-Branch+CNN+Fusing+Temporal+and+Frequency+Features+for+Motor+Imagery+EEG+Decoding)
+  - 研究问题：并行双分支 CNN 分别提取时域与频域特征并在高层融合能否优于单域编码？
+  - 方法：构建两条独立卷积支路分别处理时域与频域 MI-EEG 表示，使用 ELU 激活提取各自特征后在融合层拼接送入分类器。
+  - 领域与协议：运动想象 EEG。BCI Competition IV 2a 与 2b，比较单时域分支、单频域分支与双分支融合消融。
   - 用途：直接近邻、关键对照
 - **Advancing BCI with a transformer-based model for motor imagery classification**（eegencoder） · [DOI](https://doi.org/10.1038/s41598-025-06364-4)
   - 研究问题：时间卷积与 Transformer 结合时，重复的时空融合分支承担什么作用？
@@ -315,11 +388,21 @@
   - 方法：傅里叶重组空间补丁令牌并引导 Mamba 状态传播，通过共享与私有原型校准目标伪标签。
   - 领域与协议：运动想象 EEG。arXiv v1。XW-Stroke、2019-Stroke，留一患者作目标域并使用其无标签试次进行适配。
   - 用途：直接近邻、协议参照
+- **Channel Reflection: Knowledge-Driven Data Augmentation for EEG-Based Brain-Computer Interfaces**（channel-reflection-wang2024） · [按题名检索](https://search.crossref.org/?q=Channel+Reflection%3A+Knowledge-Driven+Data+Augmentation+for+EEG-Based+Brain-Computer+Interfaces)
+  - 研究问题：镜像变换（通道反射）在单极与双极导联下应如何交换标签并提升跨被试泛化？
+  - 方法：基于大脑半球解剖对称先验构造通道反射（CR）增强：互换左右对称电极信号，并在左右手运动想象等偏侧任务中同步交换类别标签，区分于不换标签的普通对称扰动（Symm）。
+  - 领域与协议：多任务 EEG。8 个公开 EEG 数据集（覆盖 MI、SSVEP、P300 与癫痫），含被试内与跨被试场景，对比 Noise、Flip、Scale、Freq、Symm 与 CR。
+  - 用途：直接近邻、训练对照、关键对照
 - **CNNViT-MILF-a: A Novel Architecture Leveraging the Synergy of CNN and ViT for Motor Imagery Classification**（cnnvit-milf-a） · [DOI](https://doi.org/10.1109/jbhi.2025.3587026)
   - 研究问题：局部 CNN 和全局 ViT 的融合位置怎样影响运动想象分类？
   - 方法：比较并行、串行、分层、早期和晚期五个融合策略构成的八种候选。MILF-a 以 ViT 提取全局特征，在后段融合 CNN 提取的局部表示。
   - 领域与协议：运动想象 EEG。BCI Competition IV 2a、2b、HGD 和自采卒中 MI-GS。论文采用按被试留一的 LOSOCV，称每轮留一人为验证、其余人训练，并提及每轮在测试集评估。
   - 用途：直接近邻、关键对照
+- **CovMix: Covariance Mixing Regularization for Motor Imagery Decoding**（covmix-zoumpourlis2022） · [按题名检索](https://search.crossref.org/?q=CovMix%3A+Covariance+Mixing+Regularization+for+Motor+Imagery+Decoding)
+  - 研究问题：训练期在黎曼流形上混合不同会话的空间协方差能否提升跨被试 MI 解码泛化？
+  - 方法：在训练期对源会话 SPD 协方差矩阵进行随机混合以扰动试次空间分布，对 EEG 试次施加混合白化/着色变换作为正则化，配合测试期会话黎曼对齐提升跨被试表现。
+  - 领域与协议：运动想象 EEG。BCI Competition IV 2a 四分类 9 名被试 LOSO（3 次运行均值），对照基线 EEGNet 与标准黎曼对齐。
+  - 用途：直接近邻、训练对照
 - **Cross-Channel Specific-Mutual Feature Transfer Learning for Motor Imagery EEG Signals Decoding**（ccsm-ft） · [DOI](https://doi.org/10.1109/tnnls.2023.3269512)
   - 研究问题：如何分离脑区特异性特征与跨脑区共享特征，并在推理时借助训练集样本构建图关联以增强 MI 解码？
   - 方法：先按中央与顶叶脑区划分并结合 OVR-CSP 提取空间特征，经三分支 DenseNet（联合 Focal Loss、Triplet Loss、Center Loss 与 BNNeck）和对抗判别器分离脑区特异特征与全区共享特征，再基于样本间相似性构建 Top-k 亲和图，通过 GCN 将训练集辅助样本的特异-共享特征迁移至测试样本。
@@ -360,6 +443,11 @@
   - 方法：双路 CNN 分别处理原始 EEG 与小波时频输入，融合后由 Transformer 建模长程关系。
   - 领域与协议：多任务 EEG 解码。arXiv v1。涵盖 BCI IV 2a、2b 及 SEED。第 6 页明确说明 2a 的前后会话训练与测试。
   - 用途：直接近邻、关键对照
+- **Dynamic pruning group equivariant network for motor imagery EEG recognition**（dpgen-tang2023） · [按题名检索](https://search.crossref.org/?q=Dynamic+pruning+group+equivariant+network+for+motor+imagery+EEG+recognition)
+  - 研究问题：在 MI-EEG 时频表示上施加群等变卷积并动态剪枝不合理对称组合能否提升识别效果？
+  - 方法：在 EEG 时频表示上引入 P4/P4M 群等变卷积，并通过可恢复的动态剪枝机制保留有效对称组合、抑制不合理或冗余的群变换分支。
+  - 领域与协议：运动想象 EEG。MI-EEG 公开与自采数据集（含 5 人 4:1 划分），对比普通 CNN、旋转群与带镜像群卷积及剪枝策略。
+  - 用途：直接近邻、关键对照
 - **DyST-GT: Learning interpretable dynamic brain connectivity for motor-related BCI via spatio-temporal graph transformer**（dyst-gt） · [DOI](https://doi.org/10.1016/j.smhl.2026.100688)
   - 研究问题：先时序后图的动态脑连接建模能否在不预设静态邻接矩阵的前提下提升跨被试运动相关 EEG 解码与神经生理可解释性？
   - 方法：采用“先时序后图”架构，先以独立通道 1D 卷积编码时序特征，再以自注意力与 Top-K 稀疏化（K=10）生成随时间演化的动态邻接矩阵，经图 Transformer、时序注意力及多任务正则损失解码。
@@ -390,6 +478,11 @@
   - 方法：通过傅里叶域动态权重提取全局特征，多尺度下采样后融合细粒度的瞬时特征与粗粒度趋势。
   - 领域与协议：运动想象 EEG。BCIC-IV-2a、2b 和 OpenBMI。数据集段给出按会话划分，正文另列跨被试 LOSO 实验。保留论文结果小节与明确划分术语的差异，跨协议引用核对对应表。
   - 用途：直接近邻、协议参照
+- **EEGSym: Overcoming Inter-Subject Variability in Motor Imagery Based BCIs With Deep Learning**（eegsym） · [按题名检索](https://search.crossref.org/?q=EEGSym%3A+Overcoming+Inter-Subject+Variability+in+Motor+Imagery+Based+BCIs+With+Deep+Learning)
+  - 研究问题：如何利用左右半球对称拓扑结构与跨库预训练克服跨被试 MI-EEG 变异？
+  - 方法：将左右半球对称电极成对组织并复制中线通道，先通过共享卷积与残差块独立处理双半球，再合并输出跨被试分类。
+  - 领域与协议：运动想象 EEG。5 个公开 MI 数据集（共 280 名被试，左右手二分类，8/16 导），四库预训练加目标库 LOSO 微调，测试被试免校准。
+  - 用途：直接近邻、关键对照、协议参照
 - **Enhancing the Capability and Accuracy of Motor Imagery Classification: A Deep Neural Network-Powered Multifaceted Strategy Model**（dpms-net） · [按题名检索](https://search.crossref.org/?q=Enhancing+the+Capability+and+Accuracy+of+Motor+Imagery+Classification%3A+A+Deep+Neural+Network-Powered+Multifaceted+Strategy+Model)
   - 研究问题：动态卷积结合时频空多维注意力能否同时提升健康人与脑卒中患者的 MI 解码？
   - 方法：以动态卷积为主干，结合水平相邻电极空间卷积（HSCM）、多尺度时间感知、时间方差洞察、局部-全局通道交叉关联注意力（AFCAM）、FFT 频域卷积感知（FIPM）、分层分组卷积及无参数神经元聚焦时间注意力（NFMM），并用交叉熵联合 R-Drop 训练。
@@ -435,6 +528,11 @@
   - 方法：先用空洞因果 TCN 提取时间依赖，在每个 mini-batch 中对基于 Pearson 相关的稀疏邻接矩阵施加边、边权或混合拓扑扰动（MTP），经多分支余弦相似度图注意力与逐层退火 Top-K 稀疏聚合（MBDSCA），再将时空特征滑窗切分为分段时空图（SSTG）并用残差 GAT 融合。
   - 领域与协议：运动想象 EEG。在 HGD、BCI Competition IV-2a 与自采 20 人 VR-MI 数据集上评估跨会话（cross-session）与跨被试（cross-subject）解码，另在 1 名 VR-MI 受试者上测试 20 试次在线推理，指标为准确率、Cohen's Kappa、ANOVA p 值与参数量/推理时间。
   - 用途：直接近邻、关键对照
+- **MCL-SWT: Mirror Contrastive Learning with Sliding Window Transformer for Subject-Independent EEG Recognition**（mcl-swt） · [按题名检索](https://search.crossref.org/?q=MCL-SWT%3A+Mirror+Contrastive+Learning+with+Sliding+Window+Transformer+for+Subject-Independent+EEG+Recognition)
+  - 研究问题：如何结合镜像对比学习与滑窗 Transformer 提升跨被试运动想象解码？
+  - 方法：以时空卷积前端提取局部特征，接时序滑窗多头自注意力（SWT），并在训练期利用左右电极镜像生成负样本对执行镜像对比学习（MCL）。
+  - 领域与协议：运动想象 EEG。BCI-IV 2a 与 2b（含跨库互测与 7 折留被试评估），4.5 s 窗（&#91;-0.5, 3.98&#93; s），同时报告训练损失选点、尾段均值与峰值指标。
+  - 用途：直接近邻、训练对照、关键对照
 - **Memory-Augmented Online Test-Time Adaptation for EEG Motor Imagery via Perturbation Consistency and Confidence Calibration**（mopc） · [DOI](https://doi.org/10.1109/tim.2026.3736160)
   - 研究问题：单遍流式 MI 解码中如何利用短期记忆同时缓解分布漂移与类别不平衡？
   - 方法：维护 B=24 的 FIFO 记忆库动态重估计欧氏对齐（EA），每试次经 5 折集成软投票预测后轮流更新单个成员的 BN 仿射参数，联合优化时间掩码扰动一致性、联合熵与置信度校准类平衡损失。
@@ -445,6 +543,16 @@
   - 方法：通过核化相位锁相值（KPLV）构造正定功能连接矩阵，在 Log-Euclidean 域用注意力自适应融合多频带，再经基于平滑 Softplus 特征值修正的 BiSRe 模块按全脑、左右半球与局部滑动窗三尺度提取特征并分类。
   - 领域与协议：运动想象 EEG。在 BCI-IV 2a（被试内与被试间）及临床脑卒中下肢 LL-MI 数据集（被试间）上评估准确率、F1 与 Kappa，并开展频带、三尺度消融及小世界图论可解释性分析。
   - 用途：直接近邻、关键对照
+- **Modal compression of augmented covariance matrices for motor-imagery EEG decoding: Benchmarking methods borrowed from cosmology and seismology**（modal-compression-delay-cov-2026） · [按题名检索](https://search.crossref.org/?q=Modal+compression+of+augmented+covariance+matrices+for+motor-imagery+EEG+decoding%3A+Benchmarking+methods+borrowed+from+cosmology+and+seismology)
+  - 研究问题：在高维电极上直接构建时滞增广协方差矩阵估计困难时，固定模态压缩能否恢复可估计性？
+  - 方法：针对多通道 EEG 时滞嵌入后增广协方差矩阵（ACM）维数暴涨与有限样本估计失稳问题，引入固定低维模态压缩后再进入切空间密度表示与无缩放逻辑回归。
+  - 领域与协议：运动想象 EEG。BNCI2014001（n=9）、Lee2019（n=54）与 PhysioNet（n=106）左右手二分类，同会话 5 折交叉验证，以单表示逐步骤消融对比原始 6 滞后 ACM 与宽带协方差。
+  - 用途：直接近邻、关键对照
+- **Motor Imagery Decoding Using Ensemble Curriculum Learning and Collaborative Training**（ensemble-curriculum-zoumpourlis2024） · [按题名检索](https://search.crossref.org/?q=Motor+Imagery+Decoding+Using+Ensemble+Curriculum+Learning+and+Collaborative+Training)
+  - 研究问题：如何让多个轻量特征提取器按课程专长于不同训练被试子集并通过协同蒸馏共享分类器？
+  - 方法：并行训练 K 个紧凑特征提取器并共享同一分类头，借助课程学习引导每个提取器专长于不同被试子集，同时对非专属样本施加集成内协同蒸馏损失，推理时汇总预测。
+  - 领域与协议：运动想象 EEG。PhysioNet MI 与 OpenBMI 左右手二分类，5 折跨被试（3/1/1）及 LOSO，结合会话级黎曼对齐预处理。
+  - 用途：直接近邻、训练对照、关键对照
 - **MSHANet: A Multiscale Hybrid Attention Network for Motor Imagery EEG Decoding**（mshanet） · [DOI](https://doi.org/10.1109/tbme.2026.3653824)
   - 研究问题：如何结合跨头注意、通道重标定与电极空间结构编码来处理 MI-EEG？
   - 方法：结合时空特征提取、跨头自注意力、动态 squeeze-and-excitation 和时间卷积，另引入电极空间结构感知编码。
@@ -495,6 +603,11 @@
   - 方法：PRSM 将慢节律和快瞬态纳入选择性状态传播。PGTC 以源域运动区模板约束目标伪标签。
   - 领域与协议：运动想象 EEG。arXiv v1。XW-Stroke、2019-Stroke，留一患者作为目标并用目标域伪标签进行适配。
   - 用途：直接近邻、协议参照
+- **Physiology-Guided Spiking Neural Networks for EEG Motor-Imagery Recognition**（pg-snn-sun2026） · [按题名检索](https://search.crossref.org/?q=Physiology-Guided+Spiking+Neural+Networks+for+EEG+Motor-Imagery+Recognition)
+  - 研究问题：融合神经生理算子、正负符号事件编码与左右同名电极连边的脉冲网络能给跨被试 MI 带来多少增量？
+  - 方法：先对连续 EEG 施加因果滤波、对数功率滞后差与空间拉普拉斯等生理算子并按训练集统计标准化，经正负双极事件阈值转为脉冲，再在含左右同名电极连边的脑图上运行脉冲图网络。
+  - 领域与协议：运动想象 EEG。BCI-IV 2a（9 人四类）与 PhysioNet MI（109 人四类），涵盖被试依赖、无校准 LOSO 跨被试及低标签比例测试，5 种子。
+  - 用途：直接近邻、关键对照、协议参照
 - **SDDA: Spatial Distillation based Distribution Alignment for Cross-Headset EEG Classification**（sdda） · [DOI](https://doi.org/10.1109/tbme.2025.3631604)
   - 研究问题：当源域与目标域 EEG 头戴设备电极数不同时，如何利用多余源电极空间信息迁移？
   - 方法：用源域全通道教师模型通过 KL 散度空间蒸馏指导仅使用公共通道的学生模型，并结合输入会话级欧氏对齐（EA）、特征 MK-MMD 边际对齐与输出最小类混淆损失缩小跨设备域差距。
@@ -520,6 +633,16 @@
   - 方法：提出双分支被试对齐泛化网络 DSGNet，并行设置时域与频域模拟卷积分支（局部深度可分离卷积 + 滑窗 SE 重校准与空洞因果卷积全局块），并引入类内紧致、类间分离与跨被试类中心对齐复合损失。
   - 领域与协议：运动想象 EEG。在 OpenBMI（54 人二分类）、BCI Competition IV-2a（9 人四分类）、BCI Competition IV-2b（9 人二分类）及 SHUv5（11 人三分类子集）上采用严格留一被试（LOSO）跨被试交叉验证，报告准确率、宏平均 F1 与 Kappa。
   - 用途：直接近邻、关键对照、训练对照
+- **Task-Informed Low-Rank Correction for Online Riemannian Alignment in Motor-Imagery BCI**（low-rank-online-ra-li2026） · [按题名检索](https://search.crossref.org/?q=Task-Informed+Low-Rank+Correction+for+Online+Riemannian+Alignment+in+Motor-Imagery+BCI)
+  - 研究问题：在冻结源模型与先预测再入队的在线黎曼对齐接口下，低秩协方差校正能否改善会话偏移？
+  - 方法：在严格因果的先预测再入队在线黎曼对齐（FIFO-RA）基础上，利用源参照与在线目标参照的相对形变低秩谱模式进行任务引导的低秩空间校正。
+  - 领域与协议：运动想象 EEG。OpenBMI 开发选定秩 r=5，在 Yang2025 与 Shin2017A 上作封存留出评估，冻结源分类器并采用无未来泄漏的顺序接口。
+  - 用途：直接近邻、协议参照
+- **Temporal convolutional transformer for EEG based motor imagery decoding**（tcformer-altaheri2025） · [按题名检索](https://search.crossref.org/?q=Temporal+convolutional+transformer+for+EEG+based+motor+imagery+decoding)
+  - 研究问题：如何组合多核时空卷积、分组查询注意力 Transformer 与时间卷积网络兼顾 MI 精度与计算效率？
+  - 方法：先用多核卷积（MK-CNN）提取早期多尺度时频特征，经分组查询注意力（GQA）Transformer 建模全局依赖，再接时间卷积网络（TCN）与分组 1x1 卷积头平均输出类别分数。
+  - 领域与协议：运动想象 EEG。BCI-IV 2a、2b 与 HGD，含被试内跨会话与跨被试 LOSO 评估，最小预处理（逐通道标准化），并报告逐被试胜出分布。
+  - 用途：直接近邻、关键对照
 - **TFCA-TransNet: Convolutional time–frequency–spatial feature fusion with channel attention transformer network for EEG-MI signal decoding**（tfca-transnet） · [DOI](https://doi.org/10.1016/j.bspc.2025.108692)
   - 研究问题：时域、FFT 幅值与相位特征如何经通道注意力和 Transformer 融合？
   - 方法：TFCA-TransNet 将时域信号、FFT 幅值谱和相位谱分别编码，以二维深度可分离卷积提取空间特征，再用通道注意力和多头 Transformer 融合全局/局部依赖。
@@ -550,6 +673,11 @@
   - 方法：采用依频带先验设计的纯 CNN 共享编码器，并行连接时间块掩码自监督重建解码器与因果卷积、一维卷积、全局平均池化三分支软投票集成分类器。
   - 领域与协议：运动想象 EEG。在 BCI Competition IV 2a（MI1 四分类、MI2 二分类）与 2b（MI3 二分类）上执行零校准留一被试交叉验证（LOOCV，不用目标被试数据），对比零校准与 UDA 基线的准确率。
   - 用途：直接近邻、关键对照
+- **面向运动想象脑电图识别的镜卷积神经网络**（mcnn-mirror-luo2021） · [按题名检索](https://search.crossref.org/?q=%E9%9D%A2%E5%90%91%E8%BF%90%E5%8A%A8%E6%83%B3%E8%B1%A1%E8%84%91%E7%94%B5%E5%9B%BE%E8%AF%86%E5%88%AB%E7%9A%84%E9%95%9C%E5%8D%B7%E7%A7%AF%E7%A5%9E%E7%BB%8F%E7%BD%91%E7%BB%9C)
+  - 研究问题：镜像变换后如何处理左右手标签以及推理期双路平均能带来多大增益？
+  - 方法：训练期通过左右半球电极互换生成镜像脑电样本，对左右手互换标签、舌与双脚保持标签不变；预测期将原样本与镜像样本分别输入源模型并将镜像输出左右类概率换回后平均。
+  - 领域与协议：运动想象 EEG。BCI Competition IV 2a（四分类）与 2b（左右手二分类），搭配 EEGNet、Shallow ConvNet 与 Deep ConvNet 骨干评估，4.5 s 窗（提示前 0.5 s 至后 4 s）。
+  - 用途：直接近邻、训练对照
 
 ## 系统应用参照
 
@@ -624,6 +752,11 @@
   - 方法：系统分类 67 篇 MI-EEG 深度学习论文的输入形态与网络架构，提出公平对比五原则，并基于作者开源代码统一复现 13 个代表模型及关键模块消融。
   - 领域与协议：EEG 综述。在 PhysioNet（104 人二分类，按被试 70%/10%/20% 跨被试五次划分）与 BCI-IV-2a（9 人四分类，被试内四折交叉验证）上统一重跑 13 个开源模型并做架构消融。
   - 用途：综述入口、协议参照、关键对照
+- **Data augmentation for learning predictive models on EEG: a systematic comparison**（eeg-augmentation-rommel2022） · [按题名检索](https://search.crossref.org/?q=Data+augmentation+for+learning+predictive+models+on+EEG%3A+a+systematic+comparison)
+  - 研究问题：常见 13 类 EEG 数据增强（反相、频移、通道对称、傅里叶相移等）在不同脑电任务上的适用边界是什么？
+  - 方法：在统一 Braindecode 深度卷积管线下，系统调参并横向评测频域、时域与空间域共 13 类 EEG 数据增强在不同数据规模与不同类别下的效果差异。
+  - 领域与协议：多任务 EEG。BCI-IV 2a 运动想象与睡眠分期两大任务，覆盖不同训练样本比例与逐类误差分析。
+  - 用途：综述入口、训练对照、协议参照
 - **Deep Learning Approaches for EEG-Motor Imagery-Based BCIs: Current Models, Generalization Challenges, and Emerging Trends**（raza-mi-dl-survey） · [DOI](https://doi.org/10.1109/access.2025.3604528)
   - 研究问题：2024–2025 年 MI-EEG 深度学习模型在跨被试域自适应、可解释性与真实场景部署上存在哪些关键缺口？
   - 方法：采用 PRISMA 流程梳理 2024–2025 年 68 篇 MI-EEG 深度学习研究，围绕预处理协同、混合架构、域自适应失效模式、XAI 可解释性及联邦/神经拟态部署展开综合评述。
@@ -677,6 +810,11 @@
   - 方法：将异构基础模型池（LaBraM、CBraMod、CodeBrain）的输入嵌入与末层注意力图映射至统一流形，利用 10 维时频节律生理元特征动态计算样本级融合权重，并通过特征-标签 RDM 相关性选出最优单一载体模型进行联合微调内化。
   - 领域与协议：多任务 EEG。在覆盖 8 个 BCI 范式的 12 个公开数据集（含 BCICIV-2A、PhysioNet-MI、SHU-MI 跨被试划分及 FACED、ISRUC 等）上微调选中载体模型，以 5 个随机种子报告 Balanced Acc、Weighted F1、Kappa、AUC-PR、AUROC 及训练/推理效率。
   - 用途：训练对照、关键对照
+- **Entropy-Based Dual-Teacher Distillation for Efficient Motor Imagery EEG Classification**（dual-teacher-kd-xu2026） · [按题名检索](https://search.crossref.org/?q=Entropy-Based+Dual-Teacher+Distillation+for+Efficient+Motor+Imagery+EEG+Classification)
+  - 研究问题：如何利用离线集成教师与熵门控 EMA 教师蒸馏提升单学生 MI 模型且不增加推理开销？
+  - 方法：离线训练 K 折同骨干集成作为静态教师提供平滑软目标，同时维护学生参数的指数移动平均（EMA）作为动态教师并按预测熵加权蒸馏，测试期仅部署单个学生模型。
+  - 领域与协议：运动想象 EEG。BCI-IV 2a 与 2b 跨会话划分（提示前 0.5 s 至后 4 s），覆盖三个骨干（含 EEGNet、ATCNet），3 次运行并基于逐人分数做显著性检验与消融。
+  - 用途：训练对照、直接近邻
 - **Essentia: Boosting Artifact Removal from EEG through Semantic Guidance Utilizing Diffusion Model**（essentia） · [DOI](https://doi.org/10.1109/icassp49660.2025.10887905)
   - 研究问题：如何用对比语义引导的一维扩散模型在去除 EEG 伪迹的同时保持下游分类所需的神经语义一致性？
   - 方法：构建以含噪 EEG 为交叉注意力条件的一维 DDIM U-Net 扩散去噪模型，并引入基于对比学习（InfoNCE）的时频语义引导模块（SGM），动态重标定跳跃连接特征以抑制干扰低频神经语义的中高频伪迹。
@@ -730,6 +868,16 @@
   - 方法：基于 SGLD 收敛稳态后验推导 μP 无限宽极限下 RNN 与时间展平 DNN 的统一表征核平均场理论，将架构差异精确归结为时间核上的掩码操作，解析刻画端点监督下的时间相干二阶相变以及序列任务中的跨时间步标签插值归纳偏置。
   - 领域与协议：AI 方法与理论。以理论推导（线性与 erf 激活）配合正弦时间序列回归、正交二分类与 2D 旋转序列回归等合成任务的 SGLD 权重实验（宽至 N=2048），验证理论与经验核的 CKA 对齐度、相变阶参数及序列泛化误差。
   - 用途：跨领域类比
+- **Adaptive wavelet pooling for convolutional neural networks**（adaptive-wavelet-pooling-wolter2021） · [按题名检索](https://search.crossref.org/?q=Adaptive+wavelet+pooling+for+convolutional+neural+networks)
+  - 研究问题：如何把满足完美重构与抗混叠条件的可学习小波滤波器组嵌入 CNN 池化层以保留高频细节？
+  - 方法：用可学习小波分析滤波器对（低通近似与高通细节，含 Haar 初始化与完美重构/抗混叠正则）替代常规池化层，在降采样时显式分离低频均值与高频局部差分信息。
+  - 领域与协议：AI 方法与理论。MNIST、CIFAR 等图像与序列基准，比较标准池化、静态小波池化、Haar 小波与自适应优化小波池化。
+  - 用途：跨领域类比、机制参照
+- **Adversarial Examples Improve Image Recognition**（advprop-xie2020） · [按题名检索](https://search.crossref.org/?q=Adversarial+Examples+Improve+Image+Recognition)
+  - 研究问题：把干净样本与强扰动（对抗）样本的批归一化统计分离能否避免分布失配并提升干净测试性能？
+  - 方法：提出 AdvProp，在共享卷积权重下为主干净样本和辅助对抗样本分别维护独立 BatchNorm（主 BN 与辅助 BN），推理期丢弃辅助 BN 仅用干净主路。
+  - 领域与协议：AI 方法与理论。ImageNet（EfficientNet-B0 至 B7）及多项鲁棒性与分布外泛化基准，对比联合单 BN 训练与分离辅助 BN。
+  - 用途：跨领域类比、训练对照
 - **Affine-Scaled Attention: Towards Flexible and Stable Transformer Attention**（affine-scaled-attn） · [按题名检索](https://search.crossref.org/?q=Affine-Scaled+Attention%3A+Towards+Flexible+and+Stable+Transformer+Attention)
   - 研究问题：如何直接放松 Softmax 注意力的单位和约束，在不依赖固定汇聚点下缓解注意力过度集中并提升训练稳定性？
   - 方法：依据查询隐藏状态经分段线性裁剪激活生成缩放系数 α(X) 及基于其移动平均与序列长度归一化的偏置 β(X)，直接对 Softmax 权重做仿射变换，动态调节注意力总质量并缓解首 token 过度集中。
@@ -745,6 +893,11 @@
   - 方法：构建共享双流编码器与注意力门控递归解码器 ARNet，在粗到细多尺度迭代中用前一步解码特征门控融合对齐后的特征并预测残差微分同胚形变场，另提供可选对比一致性正则变体 ARNet-CL。
   - 领域与协议：医学图像分割。无分割标签监督训练；在 LPBA40、Mindboggle101 与 Original Mindboggle101 脑部 MRI（评测 DSC、HD95、ASSD 与非正雅可比行列式）及 RIRE 跨模态 CT–MRI 配准上对比 9 种无监督方法。
   - 用途：跨领域类比
+- **Augmentation Pathways Network for Visual Recognition**（augmentation-pathways-ap） · [按题名检索](https://search.crossref.org/?q=Augmentation+Pathways+Network+for+Visual+Recognition)
+  - 研究问题：如何把强数据增强的影响限制在部分网络通道而保持干净主路推理？
+  - 方法：将网络通道划分为轻增强主路与重增强共享通路，在训练期为不同强度增强提供独立路径与分类头，推理仅保留干净主路。
+  - 领域与协议：AI 方法与理论。ImageNet、ImageNet100、ImageNet20 等视觉分类基准，比较轻增强、强增强、无跨路共享与随机分送消融。
+  - 用途：跨领域类比、训练对照
 - **Backward Oversmoothing: why is it hard to train deep Graph Neural Networks?**（backward-oversmoothing） · [按题名检索](https://search.crossref.org/?q=Backward+Oversmoothing%3A+why+is+it+hard+to+train+deep+Graph+Neural+Networks%3F)
   - 研究问题：深层图神经网络难以优化的根源是否在于反向误差过平滑导致的伪平稳点？
   - 方法：分析随机不可约传播矩阵与非线性激活下前向和反向过平滑的交互，证明中间层反传误差被平滑并产生高损失全局 δ-平稳点，同时构造反例说明普通 MLP 不受此现象支配。
@@ -805,6 +958,11 @@
   - 方法：基于动力系统拓扑共轭建立自由边界问题的万有逼近定理，采用两个并行神经算子（基于 MIONet）分别预测演化域与固定参考域间的微分同胚及共轭相位场，并通过雅可比约束或自编码正则保证双射，兼容纯物理约束与纯数据驱动训练。
   - 领域与协议：科学机器学习。在 1D Stefan 相变（300 测试算例）、热-结构耦合（10 个低分辨率物理约束训练样本、200 高分辨率测试样本）及 2D 非凸几何肿瘤生长（600 测试算例）上评估场量与自由边界相对 L2 误差及计算加速比。
   - 用途：跨领域类比
+- **Deep Sets**（deep-sets-zaheer2017） · [按题名检索](https://search.crossref.org/?q=Deep+Sets)
+  - 研究问题：置换不变与置换等变线性层的充要参数共享结构是什么？
+  - 方法：证明集合上的置换不变函数可分解为逐元素映射求和后再变换，并给出置换等变线性层必然具有“对角元素相等、非对角元素相等”的矩阵绑权结构（引理 3）。
+  - 领域与协议：AI 方法与理论。总体统计估计、点云分类与集合异常检测等多项合成与视觉基准。
+  - 用途：跨领域类比、机制参照
 - **Dichotomy of Feature Learning and Unlearning: Fast-Slow Analysis on Neural Networks with Stochastic Gradient Descent**（fast-slow-unlearning） · [按题名检索](https://search.crossref.org/?q=Dichotomy+of+Feature+Learning+and+Unlearning%3A+Fast-Slow+Analysis+on+Neural+Networks+with+Stochastic+Gradient+Descent)
   - 研究问题：两层网络在单遍 SGD 训练中为何会先学到特征对齐又在长时训练中出现总体层面的特征遗忘？
   - 方法：通过 Tensor Programs 与奇异摄动快慢分析将无限宽两层网络的单遍 SGD 约化为第一层教师对齐度与第二层权重尺度的二维 ODE，证明即使无有限样本过拟合，学生网络中未匹配教师的低阶冗余非线性与特定第二层初始化尺度也会在慢流形上引发特征对齐衰减（特征遗忘）及其幂律标度律。
@@ -825,6 +983,11 @@
   - 方法：设计双分支网络 ConvNeur：局部分支以大核深度卷积保留空间细节；全局分支降维并分块后用惊奇度驱动的神经记忆逐块读写重组，再以 sigmoid 门控逐点调制局部特征。
   - 领域与协议：AI 方法与理论。在 ImageNet-1K 分类（Top-1）、COCO 2017 检测与实例分割（AP）及 ADE20K 语义分割（mIoU、mAcc）对比高效骨干，并在 ImageNet-1K 上对 ConvNeur-M3 做记忆位置、融合方式与维度消融。
   - 用途：跨领域类比、关键对照
+- **Efficient and Effective Augmentation Strategy for Adversarial Training**（dajat-addepalli2022） · [按题名检索](https://search.crossref.org/?q=Efficient+and+Effective+Augmentation+Strategy+for+Adversarial+Training)
+  - 研究问题：在强数据增强与基础增强共存的训练中，如何通过分离批归一化统计与一致性约束避免分布冲突？
+  - 方法：在共享卷积权重下，为基础增强与强组合增强（如 AutoAugment）分别配置独立 BatchNorm 层，并结合 TRADES 与 JS 散度一致性约束联合优化，同时配合权重平均抑制过拟合。
+  - 领域与协议：AI 方法与理论。CIFAR-10/100、Imagenette 等图像鲁棒分类基准，对比仅基础增强、仅强增强、单 BN 混训与双 BN 一致性训练（DAJAT）。
+  - 用途：跨领域类比、训练对照
 - **Explainable multiscale temporal convolutional neural network model for sleep stage detection based on electroencephalogram activities**（mtcnn-sleep） · [DOI](https://doi.org/10.1088/1741-2552/adb90c)
   - 研究问题：仿神经生理的多尺度时域卷积核能否在少样本下实现可解释的睡眠分期？
   - 方法：并联 0.1 s 短核与 1.0 s 长核两条时域卷积分支及四频带功率线性分支，分别捕获高频瞬态波与低频慢波，并通过直接可视化首层卷积核权重解释睡眠期波形与频谱。
@@ -865,6 +1028,11 @@
   - 方法：用 Hartman-Grobman 线性化稳定性条件将 13 种有向三节点网络模体分为三级稳定性层级，并设计基于可微松弛邻接矩阵的模体分布正则项 L&#95;motif，直接把目标拓扑模体先验注入连续时间 RNN 的循环连接矩阵。
   - 领域与协议：AI 方法与理论。结合局部 ODE 稳定性证明与低秩 RNN 潜流形分析，在加噪分类任务（PDM、TIDIGITS 语音、Sequential MNIST 准确率）与 MuJoCo 强化学习（InvertedPendulum-v2、Ant-v2 回报）上对比三级模体及 LSTM/GRU/低秩/谱归一化基线。
   - 用途：跨领域类比、训练对照
+- **Gaussian Error Linear Units (GELUs)**（gelu-hendrycks2016） · [按题名检索](https://search.crossref.org/?q=Gaussian+Error+Linear+Units+%28GELUs%29)
+  - 研究问题：GELU 激活函数的概率门控定义及其奇偶分解性质是什么？
+  - 方法：定义 GELU(x) = x &#42; Phi(x)（其中 Phi 为标准正态分布累积函数），按输入自身幅值进行平滑随机正则门控，在视觉、语言与语音任务中普遍优于 ReLU/ELU。
+  - 领域与协议：AI 方法与理论。MNIST 自编码、CIFAR-10/100 分类与 TIMIT 语音识别基准，对比 GELU、ReLU 与 ELU 的收敛与测试误差。
+  - 用途：跨领域类比、机制参照
 - **Generalization Bounds for Kolmogorov-Arnold Networks (KANs) and Enhanced KANs with Lower Lipschitz Complexity**（lipkan） · [按题名检索](https://search.crossref.org/?q=Generalization+Bounds+for+Kolmogorov-Arnold+Networks+%28KANs%29+and+Enhanced+KANs+with+Lower+Lipschitz+Complexity)
   - 研究问题：如何刻画 KAN 的结构泛化复杂度，并通过约束 Lipschitz 复杂度缓解其在复杂分布上的过拟合问题？
   - 方法：将 KAN 重构为激活函数族与线性张量的复合，提出结构化 Lipschitz 复杂度并推导覆盖数泛化界；据此在激活族与线性权重间加入有界 Lip 层，并以针对 (2,2,1)-张量范数的 L1.5 正则替代 L1 正则。
@@ -880,6 +1048,11 @@
   - 方法：由下游任务监督学习可微李雅普诺夫能量函数，并将节点特征演化正交分解为能量梯度下降流与沿能量等值面移动的保守切向流，使系统在保持能量稳定性的同时突破平坦或病态能量区瓶颈。
   - 领域与协议：AI 方法与理论。理论分析能量单调性与二阶牛顿方向逼近能力，并在合成图属性预测（4 种子 log10(MSE)）、LRGB（3 种子 AP/MAE）、5 项 Dwivedi 基准（4 种子）与异配节点分类上评测四种 GNN 主干。
   - 用途：跨领域类比
+- **Group Equivariant Convolutional Networks**（group-equivariant-cnn-cohen2016） · [按题名检索](https://search.crossref.org/?q=Group+Equivariant+Convolutional+Networks)
+  - 研究问题：如何把平移卷积推广到包含旋转与反射的离散对称群以获得严格的逐层群等变性？
+  - 方法：定义提升卷积（从输入空间到群函数）与群内相关卷积算子，使输入施加群变换时特征图在群索引维上同步置换，且配套说明池化与批归一化保持群等变的条件。
+  - 领域与协议：AI 方法与理论。旋转 MNIST 与 CIFAR-10 图像分类基准，在等参数预算下比较普通 CNN 与 P4/P4M 群等变网络。
+  - 用途：跨领域类比、机制参照
 - **Heavy-tailed Physics-Informed Neural Networks**（t-pinn） · [按题名检索](https://search.crossref.org/?q=Heavy-tailed+Physics-Informed+Neural+Networks)
   - 研究问题：用重尾 Student-t 残差似然与 EM 自适应加权替代标准 MSE 的高斯假设能否抑制极端残差对 PINN 梯度的主导？
   - 方法：针对 PDE 残差呈重尾分布而标准 MSE 隐含高斯假设导致少数极大残差主导梯度的问题，采用 Student-t 残差似然并利用其高斯-伽马层级表示导出 EM/IRLS 算法，交替计算残差自适应权重并在 M 步求解加权 MSE。
@@ -940,6 +1113,11 @@
   - 方法：先以小波变换按尺度分解信号并为各频带分配独立坐标 MLP 子网络，再在最细尺度引入基于粗尺度局部邻域上采样的轻量增强模块以恢复高频物理细节。
   - 领域与协议：科学机器学习。在 X 射线散射（Cu3Au、Fe(Te,Se)）、中子散射、超快 XFEL 散射、相干衍射/叠层成像及太阳磁图等科学数据集上，与 SIREN、WIRE、FINER、TCNN、MINER 及传统编码器比较 PSNR、SSIM、R2、局部误差与编码时延。
   - 用途：跨领域类比、关键对照
+- **Multi-Sample Dropout for Accelerated Training and Better Generalization**（multi-sample-dropout-inoue2019） · [按题名检索](https://search.crossref.org/?q=Multi-Sample+Dropout+for+Accelerated+Training+and+Better+Generalization)
+  - 研究问题：在共享主干特征后重复施加多次独立 Dropout 掩码并平均多份分类损失能否加速收敛并改善泛化？
+  - 方法：保持前期卷积特征前向仅算一次，在末端全连接分类层前并行复制 M 份不同随机掩码的 Dropout 分支并共享分类权重，平均多份损失回传更新。
+  - 领域与协议：AI 方法与理论。CIFAR-10/100、ImageNet 等图像分类基准，对比无 Dropout、标准单次 Dropout 与 2–64 份多样本 Dropout。
+  - 用途：跨领域类比、训练对照
 - **MUSA-PINN: Multi-scale Weak-form Physics-Informed Neural Networks for Fluid Flow in Complex Geometries**（musa-pinn） · [按题名检索](https://search.crossref.org/?q=MUSA-PINN%3A+Multi-scale+Weak-form+Physics-Informed+Neural+Networks+for+Fluid+Flow+in+Complex+Geometries)
   - 研究问题：如何在复杂几何流场中通过多尺度弱形式守恒约束缓解逐点残差 PINN 的局部与全局失配？
   - 方法：将三维定常不可压 Navier-Stokes 方程通过散度定理改写为三尺度球形控制体（全局大尺度、沿几何骨架的中尺度、局部小尺度）表面通量平衡弱形式残差，并与逐点强形式残差及两阶段调度（先连续性预热后激活强弱动量项）联合优化。
@@ -965,6 +1143,11 @@
   - 方法：通过 Hilbert 变换提取 EEG 慢波振荡（~0.8 Hz）及心率低频（0.04–0.15 Hz）与高频（0.15–0.4 Hz）瞬时相位，进行连续相位滑窗分析及单/多模态上行/下行相位锁定对比。
   - 领域与协议：睡眠 EEG。NCANDA 数据集 133 名青少年（多维锁相分析纳入 104 名）NREM 睡眠随机听觉刺激 PSG 数据，对比刺激与非刺激段（Monte Carlo 代理基线），以慢波振幅、SWA 功率与纺锤波概率评估。
   - 用途：跨领域类比、协议参照
+- **Packed-Ensembles for Efficient Uncertainty Estimation**（packed-ensembles-laurent2023） · [按题名检索](https://search.crossref.org/?q=Packed-Ensembles+for+Efficient+Uncertainty+Estimation)
+  - 研究问题：如何用分组卷积把多个独立子网络打包进单次前向网络以高效实现深度集成？
+  - 方法：通过宽度倍率、成员数与分组卷积将 M 个独立子网络并行嵌入同一卷积主干，实现单次前向并行计算多成员预测并平均 softmax 概率。
+  - 领域与协议：AI 方法与理论。CIFAR-10/100 与 ImageNet 分类及不确定性校准、OOD 检测与推理吞吐对比。
+  - 用途：跨领域类比、训练对照
 - **PGAP: Purity-Guided Active Prompting for EEG Decoding With LLMs**（pgap） · [DOI](https://doi.org/10.1109/mci.2026.3665159)
   - 研究问题：如何为大语言模型上下文学习一次性筛选高纯度 EEG 原型示例以实现免微调分类？
   - 方法：按任务先提取紧凑领域特征（MI 用 4 子带 FBCSP 8 维特征），再依 k 近邻同类纯度分数一次性选出固定且类均衡的典型示范样本，拼接批量测试输入以激活大语言模型的免更新上下文学习（ICL）。
@@ -1030,6 +1213,11 @@
   - 方法：用基于可学习码本的软分类后验（Softmax 加权聚合多码字）替代离散 VQ-VAE 的硬 argmin 量化，结合 ViT 编解码器的 1D 潜 token 与预训练语义特征余弦对齐，消除直通估计器与承诺损失。
   - 领域与协议：图像分词与生成。在 ImageNet-1K（256×256 与 512×512）上评测 32/64 token 的重建 rFID、冻结分词器与 SiT 中间特征的线性探针准确率，以及下游 DiT、SiT 和 MAR-H 条件生成的 gFID、IS 与吞吐量。
   - 用途：跨领域类比、关键对照
+- **Speech enhancement with multichannel Wiener filter techniques in multimicrophone binaural hearing aids**（mwf-n-vandenbogaert2009） · [按题名检索](https://search.crossref.org/?q=Speech+enhancement+with+multichannel+Wiener+filter+techniques+in+multimicrophone+binaural+hearing+aids)
+  - 研究问题：如何通过将原始输入与多通道 Wiener 滤波输出按比例线性混合（MWF-N）在降噪与保留空间线索间折中？
+  - 方法：推导多通道 Wiener 滤波（MWF）及其带部分噪声保留参数的 MWF-N 形式，输出等价于原始输入信号与纯 Wiener 估计的凸/线性组合以保持双耳空间定位线索。
+  - 领域与协议：语音识别。双耳助听器多麦克风语音增强与 10 名正常听力受试者的言语接收阈值（SRT）感知实验。
+  - 用途：跨领域类比、机制参照
 - **State Space Model with Continuous Limit of HiPPO Matrix: Eigenvalue Analysis and Explicit Solution Formula**（continuized-hippo） · [按题名检索](https://search.crossref.org/?q=State+Space+Model+with+Continuous+Limit+of+HiPPO+Matrix%3A+Eigenvalue+Analysis+and+Explicit+Solution+Formula)
   - 研究问题：在状态维度趋于无穷的连续极限下，HiPPO 矩阵正规部分的特征值渐近行为及卷积核显式解是什么？
   - 方法：将有限维 HiPPO 矩阵连续化为 L2 空间上的可分离 Volterra 积分算子（CHIP 算子），据此严格证明正规部分特征值虚部的二阶渐近表达式（修正既有猜想常数项符号）并导出以 Bessel 函数表达的 LSSL 显式卷积核公式。
@@ -1065,11 +1253,26 @@
   - 方法：提出 Hodge Spectral Duality (HSD) 双分支算子：在有向单纯复形上通过离散外微分求解 Hodge Laplacian 谱基空间（Base 分支）以严格保持调和上同调不变量，并在辅助欧氏网格上以 FNO 建模度量驱动的高频局部动态（Fiber 分支），结合 Hodge 正交投影与交换子校正 MLP 实现耦合。
   - 领域与协议：科学机器学习。在外部空气动力学（DrivAerNet++ 3000 节点曲面）、多连通域静磁学与环面平流-扩散传输三项任务上，在相近参数量（约 207k–310k）下对比 5 个主基线的 MSE、物理守恒及拓扑一致性指标，并做组件消融与重网格化测试。
   - 用途：跨领域类比、关键对照
+- **Towards Better Accuracy-Efficiency Trade-offs: Divide and Co-training**（divide-cotraining-zhao2022） · [按题名检索](https://search.crossref.org/?q=Towards+Better+Accuracy-Efficiency+Trade-offs%3A+Divide+and+Co-training)
+  - 研究问题：把单个宽网络拆分为多个窄子网并用显式协同损失联合训练能否在同等预算下超过原宽网？
+  - 方法：将单一大网络按宽度切分为 S 个窄子网，分别查看不同增强视图并计算各自交叉熵，再叠加各子网输出与集成平均输出之间的一致性协同训练损失，推理时在 softmax 前平均分数。
+  - 领域与协议：AI 方法与理论。CIFAR-10/100 与 ImageNet 图像分类，在等参数与等 FLOPs 预算下对比不同拆分份数 S 与原宽网络。
+  - 用途：跨领域类比、训练对照
+- **Training Independent Subnetworks for Robust Prediction**（mimo-havasi2021） · [按题名检索](https://search.crossref.org/?q=Training+Independent+Subnetworks+for+Robust+Prediction)
+  - 研究问题：单个过参数化网络能否在训练期同时接收多份独立输入以隐式承载多个独立子网络并在推理时集成？
+  - 方法：采用多输入多输出（MIMO）配置，训练期向同一网络并行喂入 M 个独立样本并预测各自标签，迫使内部形成多个近似独立子网；推理期将同一测试样本复制 M 份输入并平均预测。
+  - 领域与协议：AI 方法与理论。CIFAR-10/100、ImageNet 及分布偏移鲁棒性与不确定性基准，对照单网、Deep Ensembles 与 TreeNet。
+  - 用途：跨领域类比、训练对照
 - **Universal Approximation with Softmax Attention**（softmax-attn-uap） · [按题名检索](https://search.crossref.org/?q=Universal+Approximation+with+Softmax+Attention)
   - 研究问题：仅靠带有线性变换的 Softmax 自注意力（不依赖 FFN 层）是否足以成为序列到序列连续函数的通用逼近器？
   - 方法：通过将目标函数输出区间离散为锚点并编码进键值查询矩阵，使 Softmax 注意力执行近似最近邻插值选择，从而在无 FFN 条件下以两层多头注意力实现序列到序列通用逼近并模拟上下文梯度下降。
   - 领域与协议：AI 方法与理论。纯理论构造与逼近误差上界证明（Lp 与 L∞ 范数），覆盖紧致域上的连续序列到序列映射及有界输入下的上下文梯度下降（ICGD），无外部数据集实证实验。
   - 用途：跨领域类比
+- **Universal Style Transfer via Feature Transforms**（wct-style-transfer-li2017） · [按题名检索](https://search.crossref.org/?q=Universal+Style+Transfer+via+Feature+Transforms)
+  - 研究问题：如何用特征协方差白化再着色（WCT）并与原特征插值实现无训练目标风格对齐？
+  - 方法：对预训练编码器特征先做协方差白化去除内容二阶相关性，再乘目标风格协方差平方根完成着色，最后与原内容特征按权重线性插值控制对齐强度。
+  - 领域与协议：AI 方法与理论。图像通用风格迁移定性与定量（协方差差异、用户偏好与耗时）评估。
+  - 用途：跨领域类比、机制参照
 - **Var-JEPA: A Variational Formulation of the Joint-Embedding Predictive Architecture – Bridging Predictive and Generative Self-Supervised Learning**（var-jepa） · [按题名检索](https://search.crossref.org/?q=Var-JEPA%3A+A+Variational+Formulation+of+the+Joint-Embedding+Predictive+Architecture+%E2%80%93+Bridging+Predictive+and+Generative+Self-Supervised+Learning)
   - 研究问题：如何将联合嵌入预测架构（JEPA）形式化为变分生成模型以替代启发式防坍缩并量化潜空间不确定性？
   - 方法：将 JEPA 反向重构为耦合潜变量生成模型，以摊销高斯后验与可学习潜空间条件先验配对观测重建解码器形成单一加权 ELBO 目标（Var-JEPA），无需 EMA 或额外防坍缩启发式即可防止坍缩并输出潜空间不确定性（面向表格数据实例化为 Var-T-JEPA）。

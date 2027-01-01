@@ -2,12 +2,73 @@
 
 完整脱敏文件：`ai4s/programs/mvcnet/research/STATE.yaml`（[原文件](../STATE.yaml)）。
 
-完整公开文件 SHA-256：`093ed5a398310d9e5becd942186041c51e388fb87d426b0459019f9b9c783d1f`。UTF-8 字节范围：[10500000, 11000000) / 32954666。
+完整公开文件 SHA-256：`b33e7c73ae8f99cedf1826b019198b5cbb302b9510022e3b30aa4e40fac38f82`。UTF-8 字节范围：[10500000, 11000000) / 34406103。
 
 这是连续文本片段，可能从 JSON 字段中间开始；按分段顺序拼接代码块可恢复完整脱敏正文。不是单独有效的 State，也不授予执行权限。
 
 ```yaml
-
+0338,
+                    "augmentation": 3.7815126050420167,
+                    "bn": -1.2605042016806722,
+                    "mirror_x_temporal": -2.5210084033613445
+                  }
+                },
+                {
+                  "costs": {
+                    "C": [
+                      31.966,
+                      189,
+                      false,
+                      2
+                    ],
+                    "D2": [
+                      52.856,
+                      1573,
+                      false,
+                      3
+                    ],
+                    "H": [
+                      56.37,
+                      1573,
+                      false,
+                      8
+                    ],
+                    "R": [
+                      35.007,
+                      183,
+                      false,
+                      9
+                    ],
+                    "T": [
+                      60.51,
+                      1573,
+                      false,
+                      4
+                    ],
+                    "U": [
+                      36.121,
+                      315,
+                      false,
+                      8
+                    ]
+                  },
+                  "outer": 1,
+                  "pairs": {
+                    "C vs M4 A": {
+                      "fixed": 0,
+                      "left": 35,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 35
+                    },
+                    "C vs M4 B": {
+                      "fixed": 0,
+                      "left": 37,
+                      "lost": 0,
+                      "n": 50,
+                      "right": 37
+                    },
+                    "C vs M4 all": {
                       "fixed": 0,
                       "left": 72,
                       "lost": 0,
@@ -14637,60 +14698,5 @@
                     },
                     "SF vs U B": {
                       "fixed": 0,
-                      "left": 36,
-                      "lost": 2,
-                      "n": 50,
-                      "right": 38
-                    },
-                    "SF vs U all": {
-                      "fixed": 3,
-                      "left": 74,
-                      "lost": 5,
-                      "n": 100,
-                      "right": 76
-                    },
-                    "SN vs C A": {
-                      "fixed": 9,
-                      "left": 42,
-                      "lost": 3,
-                      "n": 50,
-                      "right": 36
-                    },
-                    "SN vs C B": {
-                      "fixed": 6,
-                      "left": 40,
-                      "lost": 4,
-                      "n": 50,
-                      "right": 38
-                    },
-                    "SN vs C all": {
-                      "fixed": 15,
-                      "left": 82,
-                      "lost": 7,
-                      "n": 100,
-                      "right": 74
-                    },
-                    "SN vs U A": {
-                      "fixed": 8,
-                      "left": 42,
-                      "lost": 4,
-                      "n": 50,
-                      "right": 38
-                    },
-                    "SN vs U B": {
-                      "fixed": 5,
-                      "left": 40,
-                      "lost": 3,
-                      "n": 50,
-                      "right": 38
-                    },
-                    "SN vs U all": {
-                      "fixed": 13,
-                      "left": 82,
-                      "lost": 7,
-                      "n": 100,
-                      "right": 76
-                    },
-                    "ST vs C A": {
-                      
+          
 ```
